@@ -1,4 +1,8 @@
-﻿# Sorting
+---
+outline: [2, 2]
+---
+
+# Sorting
 
 ## 1. Lesson Goals
 
@@ -9,14 +13,17 @@ By the end of this lesson, students should be able to:
 - explain why sorting is useful before searching, reporting, or ranking data
 - trace a simple sorting algorithm step by step
 - explain the purpose of comparing and swapping values
-- write and trace **bubble sort** in IB pseudocode and Java
-- write and trace **insertion sort** at a basic level
+- write and trace **bubble sort** in learning pseudocode and Java
+- write and trace **selection sort** and explain its time and auxiliary-space complexity
+- use insertion sort as optional comparison practice
 - identify common sorting errors in nested loops and swap logic
 - answer exam-style tracing, debugging, and explanation questions
 
 ---
 
 ## Start here: sorting is repeated comparison and movement
+
+[Detailed explanations](#detailed-explanations-and-worked-examples) · [Find the syllabus skill](../course-overview/syllabus-checklist)
 
 Sorting means arranging values into an order, such as ascending or descending.
 
@@ -36,8 +43,8 @@ In exam questions, students usually need to trace comparisons, swaps, and passes
    Move from left to right and record each comparison.
 5. Trace repeated passes until the array is sorted.
    Do not stop after one pass unless the algorithm says it is finished.
-6. Compare bubble sort and insertion sort at a simple level.
-   Bubble sort swaps adjacent values; insertion sort inserts a key into a sorted section.
+6. Compare and contrast bubble sort and selection sort.
+   Bubble sort swaps adjacent values; selection sort finds the smallest remaining value and puts it at the next position.
 7. Check the final order carefully.
    Read the whole array from left to right before giving your final answer.
 
@@ -66,7 +73,7 @@ After studying this page, you should be able to:
 | Label | SL Core |
 | Main skill | Arranging array data into order |
 | Connected topics | Loops, arrays, selection, searching, testing |
-| Programming language focus | IB pseudocode + Java |
+| Programming language focus | learning pseudocode + Java |
 | Exam relevance | Algorithm tracing, nested loops, comparison, swapping, output prediction |
 
 ::: tip Learning Focus
@@ -75,7 +82,69 @@ Sorting is difficult because it combines **arrays**, **selection**, **loops**, a
 
 ---
 
-## 3. Key Terms
+## Selection sort: core algorithm
+
+**B2.4.3 — SL core.** Bubble sort and selection sort are the required sorting algorithms. Insertion sort later on this page is optional comparison practice. The method below belongs inside a Java class.
+
+::: code-group
+
+```java
+static void selectionSort(int[] values) {
+    for (int start = 0; start < values.length - 1; start++) {
+        int smallest = start;
+        for (int index = start + 1; index < values.length; index++) {
+            if (values[index] < values[smallest]) smallest = index;
+        }
+        int temp = values[start];
+        values[start] = values[smallest];
+        values[smallest] = temp;
+    }
+}
+```
+
+```python
+def selection_sort(values):
+    for start in range(len(values) - 1):
+        smallest = start
+        for index in range(start + 1, len(values)):
+            if values[index] < values[smallest]:
+                smallest = index
+        temp = values[start]
+        values[start] = values[smallest]
+        values[smallest] = temp
+```
+
+:::
+
+### Worked trace
+
+| Pass | Array before | Smallest remaining value | Array after placement |
+|---|---|---|---|
+| start = 0 | `[7, 2, 5, 1]` | 1 at index 3 | `[1, 2, 5, 7]` |
+| start = 1 | `[1, 2, 5, 7]` | 2 at index 1 | `[1, 2, 5, 7]` |
+| start = 2 | `[1, 2, 5, 7]` | 5 at index 2 | `[1, 2, 5, 7]` |
+
+The algorithm still performs all minimum scans even though the array becomes sorted after the first pass. It performs `3 + 2 + 1 = 6` comparisons here. For n items this is `n(n − 1)/2`, so best and worst time are O(n²); only a few variables are added, so auxiliary space is O(1).
+
+Bubble sort also has O(n²) worst-case time and can operate in place. A version with an early-exit flag can stop after one unchanged pass on sorted data, giving O(n) best-case time. Analyse the actual code: the unoptimized version does not get that improvement. Read [algorithm efficiency](./algorithm-efficiency) before answering scaling questions.
+
+### Independent practice
+
+Trace selection sort on `[4, 1, 3, 2]`. Record the array after each outer-loop pass and count comparisons.
+
+<details><summary>Answer</summary>
+
+After pass 0: `[1, 4, 3, 2]`; after pass 1: `[1, 2, 3, 4]`; after pass 2: `[1, 2, 3, 4]`. There are six comparisons. Swapping an element with itself leaves the array unchanged.
+
+</details>
+
+---
+
+## Detailed explanations and worked examples
+
+Use these sections when you need another explanation or a different example. For a first pass, complete the core route above and then attempt the practice below.
+
+### 3. Key Terms
 
 | English Term | 中文解释 | Exam-style meaning |
 |---|---|---|
@@ -92,12 +161,12 @@ Sorting is difficult because it combines **arrays**, **selection**, **loops**, a
 
 ---
 
-## 4. Concept Explanation
+### 4. Concept Explanation
 
 <LangBlock>
 <template #cn>
 
-### 中文讲解
+#### 中文讲解
 
 **Sorting（排序）** 是把数据按照某种顺序排列。
 
@@ -136,7 +205,7 @@ alphabetical order：按字母顺序
 
 <template #en>
 
-### English Explanation
+#### English Explanation
 
 **Sorting** means arranging data into a specific order.
 
@@ -176,9 +245,9 @@ The core idea of many sorting algorithms is:
 
 ---
 
-## 5. Real-life Example
+### 5. Real-life Example
 
-### Example: Ranking Exam Scores
+#### Example: Ranking Exam Scores
 
 A teacher has student scores:
 
@@ -203,14 +272,14 @@ Sorting makes it easier to:
 
 ---
 
-## 6. Ascending vs Descending Order
+### 6. Ascending vs Descending Order
 
 | Order | Meaning | Example |
 |---|---|---|
 | Ascending | Smallest to largest | `[1, 3, 6, 8]` |
 | Descending | Largest to smallest | `[8, 6, 3, 1]` |
 
-### Java Comparison for Ascending
+#### Java Comparison for Ascending
 
 If the left value is greater than the right value, swap:
 
@@ -220,7 +289,7 @@ if (values[i] > values[i + 1]) {
 }
 ```
 
-### Java Comparison for Descending
+#### Java Comparison for Descending
 
 If the left value is smaller than the right value, swap:
 
@@ -236,7 +305,7 @@ Changing ascending to descending usually means changing the comparison operator.
 
 ---
 
-## 7. The Swap Operation
+### 7. The Swap Operation
 
 Sorting often needs to exchange two values.
 
@@ -332,9 +401,9 @@ Use this pattern when answering sorting trace questions:
 
 ---
 
-## 8. Bubble Sort
+### 8. Bubble Sort
 
-### 8.1 Core Idea
+#### 8.1 Core Idea
 
 **Bubble sort** repeatedly compares adjacent elements.
 
@@ -350,9 +419,9 @@ Large values slowly “bubble” toward the end of the array.
 
 ---
 
-### 8.2 Bubble Sort One Pass Example
+#### 8.2 Bubble Sort One Pass Example
 
-### One pass example
+#### One pass example
 
 Start:
 
@@ -372,9 +441,9 @@ After one pass, the largest value `8` is at the end.
 
 ---
 
-### 8.3 Full Bubble Sort Trace
+#### 8.3 Full Bubble Sort Trace
 
-### Bubble sort trace example
+#### Bubble sort trace example
 
 Start:
 
@@ -382,7 +451,7 @@ Start:
 [5, 2, 8, 1]
 ```
 
-### Pass 1
+#### Pass 1
 
 | Step | Compare | Action | Array |
 |---:|---|---|---|
@@ -390,14 +459,14 @@ Start:
 | 2 | 5 and 8 | no swap | `[2, 5, 8, 1]` |
 | 3 | 8 and 1 | swap | `[2, 5, 1, 8]` |
 
-### Pass 2
+#### Pass 2
 
 | Step | Compare | Action | Array |
 |---:|---|---|---|
 | 1 | 2 and 5 | no swap | `[2, 5, 1, 8]` |
 | 2 | 5 and 1 | swap | `[2, 1, 5, 8]` |
 
-### Pass 3
+#### Pass 3
 
 | Step | Compare | Action | Array |
 |---:|---|---|---|
@@ -411,7 +480,7 @@ Final sorted array:
 
 ---
 
-## 9. Bubble Sort IB Pseudocode
+### 9. Bubble Sort Learning Pseudocode
 
 ```text
 FOR pass = 0 TO LENGTH(values) - 2 DO
@@ -425,7 +494,7 @@ FOR pass = 0 TO LENGTH(values) - 2 DO
 END FOR
 ```
 
-### Explanation
+#### Explanation
 
 | Line | Meaning |
 |---|---|
@@ -437,7 +506,7 @@ END FOR
 
 ---
 
-## 10. Bubble Sort Java Code
+### 10. Bubble Sort Java Code
 
 ```java
 import java.util.Arrays;
@@ -469,7 +538,7 @@ Output:
 
 ---
 
-## 11. Java Code Explanation
+### 11. Java Code Explanation
 
 | Code | Explanation |
 |---|---|
@@ -495,11 +564,11 @@ Without it, Java will not recognize `Arrays`.
 
 ---
 
-## 12. Optimized Bubble Sort with Swapped Flag
+### 12. Optimized Bubble Sort with Swapped Flag
 
 Bubble sort can stop early if a full pass makes no swaps.
 
-### Java Code
+#### Java Code
 
 ```java
 import java.util.Arrays;
@@ -530,7 +599,7 @@ public class OptimizedBubbleSort {
 }
 ```
 
-### Why Use `swapped`?
+#### Why Use `swapped`?
 
 | Value of `swapped` | Meaning |
 |---|---|
@@ -539,9 +608,9 @@ public class OptimizedBubbleSort {
 
 ---
 
-## 13. Insertion Sort
+### 13. Optional Comparison: Insertion Sort
 
-### 13.1 Core Idea
+#### 13.1 Core Idea
 
 **Insertion sort** builds a sorted section from left to right.
 
@@ -580,9 +649,9 @@ Insert 1:
 
 ---
 
-### 13.2 Insertion Sort Trace
+#### 13.2 Insertion Sort Trace
 
-### Insertion sort trace example
+#### Insertion sort trace example
 
 Start:
 
@@ -598,7 +667,7 @@ Start:
 
 ---
 
-### 13.3 Insertion Sort Java Code
+#### 13.3 Insertion Sort Java Code
 
 ```java
 import java.util.Arrays;
@@ -632,7 +701,7 @@ Output:
 
 ---
 
-### 13.4 Insertion Sort Code Explanation
+#### 13.4 Insertion Sort Code Explanation
 
 | Code | Explanation |
 |---|---|
@@ -646,7 +715,7 @@ Output:
 
 ---
 
-## 14. Bubble Sort vs Insertion Sort
+### 14. Optional Comparison: Bubble Sort vs Insertion Sort
 
 | Feature | Bubble Sort | Insertion Sort |
 |---|---|---|
@@ -662,7 +731,7 @@ For beginner learning, bubble sort is usually easier to trace first. Insertion s
 
 ---
 
-## 15. Sorting Strings
+### 15. Sorting Strings
 
 Sorting names alphabetically requires comparing Strings.
 
@@ -1032,7 +1101,7 @@ A temporary variable is needed because assigning one variable to another can ove
 
 ### Question 5 [6 marks]
 
-Compare bubble sort and linear search.
+Compare and contrast bubble sort and linear search.
 
 <details>
 <summary>Mark Scheme Style Answer</summary>

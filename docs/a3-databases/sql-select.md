@@ -1,4 +1,8 @@
-﻿# SQL SELECT
+---
+outline: [2, 2]
+---
+
+# SQL SELECT
 
 ## 1. Lesson Goals
 
@@ -38,6 +42,8 @@ This page focuses on basic `SELECT` and `FROM`. Conditions such as `WHERE`, sort
 ---
 
 ## Start here: the basic SELECT pattern
+
+[Detailed explanations](#detailed-explanations-and-worked-examples) · [Find the syllabus skill](../course-overview/syllabus-checklist)
 
 Most SQL exam questions start with the same basic structure.
 
@@ -132,7 +138,17 @@ When writing a basic `SELECT` query, use this order:
 
 ---
 
-## 3. Key Terms
+## Continue to two-table queries
+
+SELECT is the starting point. Continue with [joins, DDL/DML, GROUP BY, HAVING and data changes](./sql-relational-operations) to complete the SL database-programming route.
+
+---
+
+## Detailed explanations and worked examples
+
+Use these sections when you need another explanation or a different example. For a first pass, complete the core route above and then attempt the practice below.
+
+### 3. Key Terms
 
 | English Term | 中文解释 | Exam-style meaning |
 |---|---|---|
@@ -157,12 +173,12 @@ When writing a basic `SELECT` query, use this order:
 
 ---
 
-## 4. Concept Explanation
+### 4. Concept Explanation
 
 <LangBlock>
 <template #cn>
 
-### 中文讲解
+#### 中文讲解
 
 **SQL** 全称是：
 
@@ -228,7 +244,7 @@ FROM = choose which table to get data from
 
 <template #en>
 
-### English Explanation
+#### English Explanation
 
 **SQL** stands for:
 
@@ -295,7 +311,7 @@ FROM = choose which table to get data from
 
 ---
 
-## 5. What Is SQL?
+### 5. What Is SQL?
 
 SQL stands for **Structured Query Language**.
 
@@ -316,7 +332,7 @@ This page focuses on retrieving data using:
 SELECT
 ```
 
-### SQL in Relational Databases
+#### SQL in Relational Databases
 
 SQL is commonly used with relational databases such as:
 
@@ -329,7 +345,7 @@ Oracle Database
 Microsoft Access
 ```
 
-### Main Idea
+#### Main Idea
 
 A query asks the database a question.
 
@@ -352,25 +368,25 @@ SQL is a language used to manage and query relational databases. A SELECT query 
 
 ---
 
-## 6. What Is a SELECT Query?
+### 6. What Is a SELECT Query?
 
 A `SELECT` query retrieves data from a database table.
 
-### Basic Structure
+#### Basic Structure
 
 ```sql
 SELECT field1, field2
 FROM table_name;
 ```
 
-### Meaning
+#### Meaning
 
 ```text
 SELECT = which fields to display
 FROM = which table to read from
 ```
 
-### Example
+#### Example
 
 ```sql
 SELECT FirstName, LastName
@@ -385,9 +401,9 @@ Show the FirstName and LastName fields from the Student table.
 
 ---
 
-## 7. Sample Tables Used in This Page
+### 7. Sample Tables Used in This Page
 
-### Student Table
+#### Student Table
 
 | StudentID | FirstName | LastName | GradeLevel | Email |
 |---:|---|---|---:|---|
@@ -395,7 +411,7 @@ Show the FirstName and LastName fields from the Student table.
 | 102 | Ben | Wang | 10 | ben.wang@school.edu |
 | 103 | Cara | Liu | 11 | cara.liu@school.edu |
 
-### Course Table
+#### Course Table
 
 | CourseID | CourseName | TeacherName |
 |---|---|---|
@@ -403,7 +419,7 @@ Show the FirstName and LastName fields from the Student table.
 | MATH | Mathematics | Ms Smith |
 | ENG | English | Mr Brown |
 
-### Product Table
+#### Product Table
 
 | ProductID | ProductName | Category | Price |
 |---:|---|---|---:|
@@ -415,7 +431,7 @@ These examples will be used to explain basic SELECT syntax.
 
 ---
 
-## 8. Basic SELECT example: SELECT all fields
+### 8. Basic SELECT example: SELECT all fields
 
 To retrieve all fields from a table, use:
 
@@ -430,7 +446,7 @@ The `*` means:
 all fields / all columns
 ```
 
-### Result
+#### Result
 
 | StudentID | FirstName | LastName | GradeLevel | Email |
 |---:|---|---|---:|---|
@@ -438,7 +454,7 @@ all fields / all columns
 | 102 | Ben | Wang | 10 | ben.wang@school.edu |
 | 103 | Cara | Liu | 11 | cara.liu@school.edu |
 
-### When Useful
+#### When Useful
 
 `SELECT *` is useful for:
 
@@ -448,24 +464,24 @@ checking a small table
 testing during learning
 ```
 
-### Caution
+#### Caution
 
 In real systems, selecting all fields may be inefficient or may reveal unnecessary sensitive data.
 
 ---
 
-## 9. Specific fields example: SELECT specific fields
+### 9. Specific fields example: SELECT specific fields
 
 To retrieve only certain fields, list the field names after `SELECT`.
 
-### Example
+#### Example
 
 ```sql
 SELECT FirstName, LastName
 FROM Student;
 ```
 
-### Result
+#### Result
 
 | FirstName | LastName |
 |---|---|
@@ -473,7 +489,7 @@ FROM Student;
 | Ben | Wang |
 | Cara | Liu |
 
-### Why Select Specific Fields?
+#### Why Select Specific Fields?
 
 It can:
 
@@ -485,7 +501,7 @@ avoid exposing sensitive fields
 make reports cleaner
 ```
 
-### Another Example
+#### Another Example
 
 ```sql
 SELECT ProductName, Price
@@ -502,11 +518,11 @@ Result:
 
 ---
 
-## 10. FROM Clause
+### 10. FROM Clause
 
 The `FROM` clause tells the database which table to get data from.
 
-### Example
+#### Example
 
 ```sql
 SELECT CourseName
@@ -519,7 +535,7 @@ This means:
 Show the CourseName field from the Course table.
 ```
 
-### Result
+#### Result
 
 | CourseName |
 |---|
@@ -527,7 +543,7 @@ Show the CourseName field from the Course table.
 | Mathematics |
 | English |
 
-### Common Mistake
+#### Common Mistake
 
 Forgetting `FROM`:
 
@@ -539,7 +555,7 @@ This is incomplete in normal table queries because the database does not know wh
 
 ---
 
-## 11. SQL Statement Format
+### 11. SQL Statement Format
 
 A simple SELECT statement often has this layout:
 
@@ -548,7 +564,7 @@ SELECT field1, field2
 FROM table_name;
 ```
 
-### Style Notes
+#### Style Notes
 
 SQL keywords are often written in uppercase:
 
@@ -565,7 +581,7 @@ FirstName
 Student
 ```
 
-### Semicolon
+#### Semicolon
 
 Many SQL environments use semicolon `;` to mark the end of a statement.
 
@@ -574,13 +590,13 @@ SELECT FirstName
 FROM Student;
 ```
 
-### Important
+#### Important
 
 SQL formatting can be flexible, but clear formatting makes queries easier to read.
 
 ---
 
-## 12. SQL Keywords and Case
+### 12. SQL Keywords and Case
 
 SQL keywords are usually not case-sensitive in many database systems.
 
@@ -592,7 +608,7 @@ select FirstName from Student;
 Select FirstName From Student;
 ```
 
-### Recommended Style
+#### Recommended Style
 
 Use uppercase for SQL keywords:
 
@@ -603,25 +619,25 @@ FROM Student;
 
 This makes the query clearer for exams and readers.
 
-### Caution
+#### Caution
 
 Table and field name case sensitivity may depend on the database system.  
 In exams, follow the exact names given in the question.
 
 ---
 
-## 13. Result Set
+### 13. Result Set
 
 A result set is the data returned by a query.
 
-### Example Query
+#### Example Query
 
 ```sql
 SELECT FirstName, GradeLevel
 FROM Student;
 ```
 
-### Result Set
+#### Result Set
 
 | FirstName | GradeLevel |
 |---|---:|
@@ -629,14 +645,14 @@ FROM Student;
 | Ben | 10 |
 | Cara | 11 |
 
-### Key Idea
+#### Key Idea
 
 A query does not usually change the original table when using simple `SELECT`.  
 It returns a view of selected data.
 
 ---
 
-## 14. Fields and Records in Query Results
+### 14. Fields and Records in Query Results
 
 A query result may include:
 
@@ -653,7 +669,7 @@ selected fields
 for all records in the table
 ```
 
-### Example
+#### Example
 
 ```sql
 SELECT FirstName, LastName
@@ -671,35 +687,35 @@ Filtering records with `WHERE` is covered in the next page.
 
 ---
 
-## 15. DISTINCT example: select unique values
+### 15. DISTINCT example: select unique values
 
 `DISTINCT` removes duplicate values from the result.
 
-### Example
+#### Example
 
 ```sql
 SELECT DISTINCT GradeLevel
 FROM Student;
 ```
 
-### Result
+#### Result
 
 | GradeLevel |
 |---:|
 | 10 |
 | 11 |
 
-### Key Idea
+#### Key Idea
 
 Use `DISTINCT` only when the question asks for unique values, each value once, or no duplicates.
 
 ---
 
-## 16. Field Order in SELECT
+### 16. Field Order in SELECT
 
 The order of fields in the `SELECT` clause controls the order of columns in the result.
 
-### Query 1
+#### Query 1
 
 ```sql
 SELECT FirstName, LastName
@@ -712,7 +728,7 @@ Result:
 |---|---|
 | Amy | Chen |
 
-### Query 2
+#### Query 2
 
 ```sql
 SELECT LastName, FirstName
@@ -725,22 +741,22 @@ Result:
 |---|---|
 | Chen | Amy |
 
-### Key Idea
+#### Key Idea
 
 The same fields can be shown in different order.
 
 ---
 
-## 17. Selecting Fields from Product Table
+### 17. Selecting Fields from Product Table
 
-### Query
+#### Query
 
 ```sql
 SELECT ProductName, Price
 FROM Product;
 ```
 
-### Result
+#### Result
 
 | ProductName | Price |
 |---|---:|
@@ -748,7 +764,7 @@ FROM Product;
 | Mouse | 19.99 |
 | Monitor | 179.99 |
 
-### Explanation
+#### Explanation
 
 The query shows only two fields:
 
@@ -765,16 +781,16 @@ Product
 
 ---
 
-## 18. Selecting Fields from Course Table
+### 18. Selecting Fields from Course Table
 
-### Query
+#### Query
 
 ```sql
 SELECT CourseID, CourseName
 FROM Course;
 ```
 
-### Result
+#### Result
 
 | CourseID | CourseName |
 |---|---|
@@ -782,24 +798,24 @@ FROM Course;
 | MATH | Mathematics |
 | ENG | English |
 
-### Explanation
+#### Explanation
 
 This query does not show `TeacherName` because it was not listed after `SELECT`.
 
 ---
 
-## 19. Column Aliases
+### 19. Column Aliases
 
 An alias gives a field a different name in the query result.
 
-### Example
+#### Example
 
 ```sql
 SELECT FirstName AS GivenName, LastName AS FamilyName
 FROM Student;
 ```
 
-### Result
+#### Result
 
 | GivenName | FamilyName |
 |---|---|
@@ -807,7 +823,7 @@ FROM Student;
 | Ben | Wang |
 | Cara | Liu |
 
-### Why Use Aliases?
+#### Why Use Aliases?
 
 Aliases can make output:
 
@@ -818,7 +834,7 @@ more user-friendly
 better for reports
 ```
 
-### Simple Rule
+#### Simple Rule
 
 ```text
 original field name AS output name
@@ -826,7 +842,7 @@ original field name AS output name
 
 ---
 
-## 20. Aliases Without AS
+### 20. Aliases Without AS
 
 Some SQL systems allow aliases without `AS`.
 
@@ -842,17 +858,17 @@ SELECT FirstName AS GivenName
 FROM Student;
 ```
 
-### Recommendation
+#### Recommendation
 
 Use `AS` when writing aliases because it shows your intention clearly.
 
 ---
 
-## 21. Selecting Calculated Values Preview
+### 21. Selecting Calculated Values Preview
 
 SQL can sometimes calculate values in a SELECT query.
 
-### Example
+#### Example
 
 Product table:
 
@@ -868,21 +884,21 @@ SELECT ProductName, Price * 2 AS DoublePrice
 FROM Product;
 ```
 
-### Result
+#### Result
 
 | ProductName | DoublePrice |
 |---|---:|
 | Keyboard | 99.98 |
 | Mouse | 39.98 |
 
-### Level Control
+#### Level Control
 
 This is a useful preview.  
 Most basic SELECT questions only require selecting fields from a table.
 
 ---
 
-## 22. SELECT Does Not Mean “Choose Records” Only
+### 22. SELECT Does Not Mean “Choose Records” Only
 
 Students sometimes think `SELECT` means selecting rows.
 
@@ -894,7 +910,7 @@ FROM chooses table
 WHERE chooses records/rows to include
 ```
 
-### Example Without WHERE
+#### Example Without WHERE
 
 ```sql
 SELECT FirstName
@@ -903,7 +919,7 @@ FROM Student;
 
 This shows the FirstName field for all records.
 
-### Filtering Records
+#### Filtering Records
 
 To choose only Grade 10 students, use `WHERE`:
 
@@ -917,7 +933,7 @@ WHERE GradeLevel = 10;
 
 ---
 
-## 23. Reading a SELECT Query
+### 23. Reading a SELECT Query
 
 When reading SQL, use this process:
 
@@ -930,7 +946,7 @@ When reading SQL, use this process:
 6. Check aliases if used.
 ```
 
-### Example
+#### Example
 
 ```sql
 SELECT LastName, FirstName
@@ -948,7 +964,7 @@ Output order = LastName first, FirstName second
 
 ---
 
-## 24. Writing a SELECT Query
+### 24. Writing a SELECT Query
 
 When writing SQL from a question:
 
@@ -960,26 +976,26 @@ When writing SQL from a question:
 5. Add semicolon.
 ```
 
-### Example Prompt
+#### Example Prompt
 
 ```text
 Show the first name and email of all students.
 ```
 
-### SQL
+#### SQL
 
 ```sql
 SELECT FirstName, Email
 FROM Student;
 ```
 
-### Prompt
+#### Prompt
 
 ```text
 Show the product name and price of all products.
 ```
 
-### SQL
+#### SQL
 
 ```sql
 SELECT ProductName, Price
@@ -988,30 +1004,30 @@ FROM Product;
 
 ---
 
-## 25. Common SELECT Patterns
+### 25. Common SELECT Patterns
 
-### Pattern 1: All Fields
+#### Pattern 1: All Fields
 
 ```sql
 SELECT *
 FROM TableName;
 ```
 
-### Pattern 2: Selected Fields
+#### Pattern 2: Selected Fields
 
 ```sql
 SELECT Field1, Field2
 FROM TableName;
 ```
 
-### Pattern 3: Alias
+#### Pattern 3: Alias
 
 ```sql
 SELECT Field1 AS NewName
 FROM TableName;
 ```
 
-### Pattern 4: Calculated Output Preview
+#### Pattern 4: Calculated Output Preview
 
 ```sql
 SELECT Field1, Field2 * 2 AS NewField
@@ -1020,11 +1036,11 @@ FROM TableName;
 
 ---
 
-## 26. SELECT and Database Design
+### 26. SELECT and Database Design
 
 Good database design makes SELECT queries easier.
 
-### Example
+#### Example
 
 If student names and emails are stored clearly:
 
@@ -1039,7 +1055,7 @@ SELECT FirstName, LastName, Email
 FROM Student;
 ```
 
-### Poor Design
+#### Poor Design
 
 If names are mixed in one field:
 
@@ -1049,7 +1065,7 @@ FullName
 
 it may be harder to sort or search by last name.
 
-### Connection
+#### Connection
 
 SQL SELECT depends on:
 
@@ -1062,18 +1078,18 @@ good normalization
 
 ---
 
-## 27. SELECT and Keys
+### 27. SELECT and Keys
 
 Keys can be selected like normal fields.
 
-### Example
+#### Example
 
 ```sql
 SELECT StudentID, FirstName, LastName
 FROM Student;
 ```
 
-### Why Include Keys?
+#### Why Include Keys?
 
 Keys help identify records clearly.
 
@@ -1086,17 +1102,17 @@ Example:
 
 If two students have the same name, `StudentID` distinguishes them.
 
-### Good Practice
+#### Good Practice
 
 When output needs to identify a specific record, include the primary key.
 
 ---
 
-## 28. SELECT and Sensitive Data
+### 28. SELECT and Sensitive Data
 
 A query should only retrieve data that is needed.
 
-### Example
+#### Example
 
 If a teacher only needs student names:
 
@@ -1114,7 +1130,7 @@ parent phone
 medical information
 ```
 
-### Security Link
+#### Security Link
 
 Selecting only required fields supports:
 
@@ -1127,20 +1143,20 @@ reduced accidental exposure
 
 ---
 
-## 29. Worked Example: Student Names
+### 29. Worked Example: Student Names
 
-### Prompt
+#### Prompt
 
 Show all students' first names and last names.
 
-### SQL
+#### SQL
 
 ```sql
 SELECT FirstName, LastName
 FROM Student;
 ```
 
-### Explanation
+#### Explanation
 
 ```text
 SELECT chooses FirstName and LastName.
@@ -1150,20 +1166,20 @@ No WHERE means all student records are included.
 
 ---
 
-## 30. Worked Example: Course List
+### 30. Worked Example: Course List
 
-### Prompt
+#### Prompt
 
 Show all course IDs and course names.
 
-### SQL
+#### SQL
 
 ```sql
 SELECT CourseID, CourseName
 FROM Course;
 ```
 
-### Result
+#### Result
 
 | CourseID | CourseName |
 |---|---|
@@ -1171,26 +1187,26 @@ FROM Course;
 | MATH | Mathematics |
 | ENG | English |
 
-### Explanation
+#### Explanation
 
 This shows two selected fields from the Course table.
 
 ---
 
-## 31. Worked Example: Product Prices
+### 31. Worked Example: Product Prices
 
-### Prompt
+#### Prompt
 
 Show the product name and price for all products.
 
-### SQL
+#### SQL
 
 ```sql
 SELECT ProductName, Price
 FROM Product;
 ```
 
-### Result
+#### Result
 
 | ProductName | Price |
 |---|---:|
@@ -1200,39 +1216,39 @@ FROM Product;
 
 ---
 
-## 32. Worked Example: All Product Fields
+### 32. Worked Example: All Product Fields
 
-### Prompt
+#### Prompt
 
 Show all fields from the Product table.
 
-### SQL
+#### SQL
 
 ```sql
 SELECT *
 FROM Product;
 ```
 
-### Explanation
+#### Explanation
 
 `*` means all fields in the Product table.
 
 ---
 
-## 33. Worked Example: Alias
+### 33. Worked Example: Alias
 
-### Prompt
+#### Prompt
 
 Show product names under the heading `Item`.
 
-### SQL
+#### SQL
 
 ```sql
 SELECT ProductName AS Item
 FROM Product;
 ```
 
-### Result
+#### Result
 
 | Item |
 |---|
@@ -1240,23 +1256,23 @@ FROM Product;
 | Mouse |
 | Monitor |
 
-### Explanation
+#### Explanation
 
 `AS Item` changes the output heading.  
 It does not rename the actual database field permanently.
 
 ---
 
-## 34. Worked Example: Identify the Output
+### 34. Worked Example: Identify the Output
 
-### Query
+#### Query
 
 ```sql
 SELECT LastName, Email
 FROM Student;
 ```
 
-### Output
+#### Output
 
 | LastName | Email |
 |---|---|
@@ -1264,7 +1280,7 @@ FROM Student;
 | Wang | ben.wang@school.edu |
 | Liu | cara.liu@school.edu |
 
-### Explanation
+#### Explanation
 
 The query returns:
 
@@ -1275,20 +1291,20 @@ for all records in Student
 
 ---
 
-## 35. Common exam trap: correct the query
+### 35. Common exam trap: correct the query
 
-### Incorrect Query
+#### Incorrect Query
 
 ```sql
 SELECT FirstName LastName
 FROM Student;
 ```
 
-### Problem
+#### Problem
 
 There is a missing comma between field names.
 
-### Correct Query
+#### Correct Query
 
 ```sql
 SELECT FirstName, LastName
@@ -1297,19 +1313,19 @@ FROM Student;
 
 ---
 
-## 36. Common exam trap: correct missing FROM
+### 36. Common exam trap: correct missing FROM
 
-### Incorrect Query
+#### Incorrect Query
 
 ```sql
 SELECT ProductName, Price;
 ```
 
-### Problem
+#### Problem
 
 The query does not say which table to retrieve data from.
 
-### Correct Query
+#### Correct Query
 
 ```sql
 SELECT ProductName, Price
@@ -1318,9 +1334,9 @@ FROM Product;
 
 ---
 
-## 37. Scenario Answer Bank
+### 37. Scenario Answer Bank
 
-### If Asked: “Write a query to show all fields”
+#### If Asked: “Write a query to show all fields”
 
 Use:
 
@@ -1329,7 +1345,7 @@ SELECT *
 FROM TableName;
 ```
 
-### If Asked: “Write a query to show selected fields”
+#### If Asked: “Write a query to show selected fields”
 
 Use:
 
@@ -1338,7 +1354,7 @@ SELECT Field1, Field2
 FROM TableName;
 ```
 
-### If Asked: “Explain a SELECT query”
+#### If Asked: “Explain a SELECT query”
 
 Use this structure:
 
@@ -1346,7 +1362,7 @@ Use this structure:
 The query retrieves [fields] from the [table] table. Since there is no WHERE clause, it returns those fields for all records in the table.
 ```
 
-### If Asked: “Identify error”
+#### If Asked: “Identify error”
 
 Check for:
 

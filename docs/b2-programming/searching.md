@@ -1,4 +1,8 @@
-﻿# Searching
+---
+outline: [2, 2]
+---
+
+# Searching
 
 ## 1. Lesson Goals
 
@@ -6,12 +10,12 @@ By the end of this lesson, students should be able to:
 
 - explain what searching means in programming
 - distinguish between finding a value and finding a position
-- write and trace a **linear search** algorithm
+- write and trace **linear search** and **binary search**, using sorted input for binary search
 - use a Boolean `found` flag correctly
 - use an index variable to record the position of a target
 - explain what happens when the target is not found
 - compare full traversal and early stopping
-- write searching algorithms in IB pseudocode and Java
+- write searching algorithms in learning pseudocode and Java
 - identify common searching errors
 - answer exam-style tracing, debugging, and algorithm-writing questions
 
@@ -25,8 +29,8 @@ By the end of this lesson, students should be able to:
 | Label | SL Core |
 | Main skill | Searching data stored in arrays |
 | Connected topics | Selection, loops, arrays, testing, sorting |
-| Programming language focus | IB pseudocode + Java |
-| Exam relevance | Trace tables, linear search, Boolean flags, output prediction, algorithm writing |
+| Programming language focus | learning pseudocode + Java |
+| Exam relevance | Linear/binary search, tracing, preconditions, time/space complexity and algorithm writing |
 
 ::: tip Learning Focus
 Searching combines three core skills: **array traversal**, **loops**, and **selection**. Students must understand all three before searching becomes easy.
@@ -34,11 +38,13 @@ Searching combines three core skills: **array traversal**, **loops**, and **sele
 
 ---
 
-## Start here: searching means checking values one by one
+## Start here: choose linear or binary search
+
+[Detailed explanations](#detailed-explanations-and-worked-examples) · [Find the syllabus skill](../course-overview/syllabus-checklist)
 
 Searching is used to find whether a value exists in a list or array.
 
-In SL exam questions, **linear search** is the main pattern students must understand. A search algorithm usually checks elements one by one until the target is found or the end is reached.
+SL requires both **linear search** and **binary search** (B2.4.2). Linear search checks items in sequence; binary search repeatedly halves a sorted search interval. Choose according to the data and explain the time and space costs.
 
 Students should track:
 
@@ -50,7 +56,7 @@ found = whether the target has been found
 
 ---
 
-## Search workflow
+## Linear search workflow
 
 1. Identify the target value.
 2. Start at the first index.
@@ -66,7 +72,7 @@ found = whether the target has been found
 
 After studying this page, you should be able to:
 
-- explain what linear search does
+- explain what linear and binary search do and when each is suitable
 - trace a search through an array
 - compare each element with a target value
 - use a found flag correctly
@@ -142,7 +148,71 @@ When tracing or writing a searching algorithm, use this order:
 
 ---
 
-## 3. Key Terms
+## Binary search: code, trace and efficiency
+
+Binary search requires data sorted in the order assumed by its comparisons. Track `low`, `high` and `mid`; after rejecting a middle item, exclude it from the next interval. The Java method belongs inside a class.
+
+::: code-group
+
+```java
+static int binarySearch(int[] values, int target) {
+    int low = 0;
+    int high = values.length - 1;
+    while (low <= high) {
+        int mid = low + (high - low) / 2;
+        if (values[mid] == target) return mid;
+        if (values[mid] < target) low = mid + 1;
+        else high = mid - 1;
+    }
+    return -1;
+}
+```
+
+```python
+def binary_search(values, target):
+    low = 0
+    high = len(values) - 1
+    while low <= high:
+        mid = low + (high - low) // 2
+        if values[mid] == target:
+            return mid
+        if values[mid] < target:
+            low = mid + 1
+        else:
+            high = mid - 1
+    return -1
+```
+
+:::
+
+For `[2, 5, 9, 12, 18]` and target `12`:
+
+| Iteration | low | high | mid | middle value | Action |
+|---|---|---|---|---|---|
+| 1 | 0 | 4 | 2 | 9 | Set low to 3 |
+| 2 | 3 | 4 | 3 | 12 | Return index 3 |
+
+An empty array starts with `high = -1` and returns `-1` without reading an element. With duplicate target values, this version returns a matching index, not necessarily the first match.
+
+Explain the methods' similarities when asked to **compare**: both inspect values, test for a match and return a result indicating presence or absence. When asked to **compare and contrast**, also explain that linear search works on unsorted data and can take O(n) time, while binary search requires sorting and takes O(log n) worst-case time. These iterative versions need O(1) auxiliary space. See [algorithm efficiency](./algorithm-efficiency).
+
+### Independent trace
+
+Trace the binary search above for target `7` in `[2, 5, 9, 12, 18]`. State the final result and explain why the loop ends.
+
+<details><summary>Answer</summary>
+
+`(low, high, mid)` is `(0,4,2)`, then `(0,1,0)`, then `(1,1,1)`. The comparisons narrow the interval until low becomes 2 and high is 1. The loop ends and returns `-1`; no item equals 7.
+
+</details>
+
+---
+
+## Detailed explanations and worked examples
+
+Use these sections when you need another explanation or a different example. For a first pass, complete the core route above and then attempt the practice below.
+
+### 3. Key Terms
 
 | English Term | 中文解释 | Exam-style meaning |
 |---|---|---|
@@ -159,12 +229,12 @@ When tracing or writing a searching algorithm, use this order:
 
 ---
 
-## 4. Concept Explanation
+### 4. Concept Explanation
 
 <LangBlock>
 <template #cn>
 
-### 中文讲解
+#### 中文讲解
 
 **Searching（搜索 / 查找）** 是在一组数据中寻找某个目标值。
 
@@ -198,7 +268,7 @@ Linear search 的优点是简单，而且不要求数据已经排序。
 
 <template #en>
 
-### English Explanation
+#### English Explanation
 
 **Searching** means looking through a set of data to find a target value.
 
@@ -233,9 +303,9 @@ However, if the array is long, many elements may need to be checked.
 
 ---
 
-## 5. Real-life Example
+### 5. Real-life Example
 
-### Example: Finding a Student Name
+#### Example: Finding a Student Name
 
 A teacher has a list of students:
 
@@ -258,9 +328,9 @@ Linear search is like checking names on a list from top to bottom.
 
 ---
 
-## 6. Linear Search Core Pattern
+### 6. Linear Search Core Pattern
 
-### 6.1 General Idea
+#### 6.1 General Idea
 
 ```text
 set found to false
@@ -272,7 +342,7 @@ after loop:
     output whether target was found
 ```
 
-### 6.2 Why Use `found = false` First?
+#### 6.2 Why Use `found = false` First?
 
 At the start, the program has not checked the array yet.
 
@@ -290,9 +360,9 @@ found = true
 
 ---
 
-## 7. Found flag example: linear search with Boolean found flag
+### 7. Found flag example: linear search with Boolean found flag
 
-## 7.1 IB Pseudocode
+#### 7.1 Learning Pseudocode
 
 ```text
 values = [4, 9, 15, 21]
@@ -308,7 +378,7 @@ END FOR
 OUTPUT found
 ```
 
-## 7.2 Java Code
+#### 7.2 Java Code
 
 ```java
 public class LinearSearchFound {
@@ -328,7 +398,7 @@ public class LinearSearchFound {
 }
 ```
 
-## 7.3 Line-by-line Explanation
+#### 7.3 Line-by-line Explanation
 
 | Code | Explanation |
 |---|---|
@@ -340,7 +410,7 @@ public class LinearSearchFound {
 | `found = true;` | Records that the target was found |
 | `System.out.println(found);` | Outputs final search result |
 
-## 7.4 Trace Table
+#### 7.4 Trace Table
 
 | i | values[i] | target | Condition `values[i] == target` | found |
 |---:|---:|---:|---|---|
@@ -362,9 +432,9 @@ Once `found` becomes true, it should not be changed back to false later in the s
 
 ---
 
-## 8. Not found example: target not found case
+### 8. Not found example: target not found case
 
-### 8.1 Java Code
+#### 8.1 Java Code
 
 ```java
 public class LinearSearchNotFound {
@@ -384,7 +454,7 @@ public class LinearSearchNotFound {
 }
 ```
 
-### 8.2 Trace Table
+#### 8.2 Trace Table
 
 | i | values[i] | target | Condition `values[i] == target` | found |
 |---:|---:|---:|---|---|
@@ -400,17 +470,17 @@ Final output:
 false
 ```
 
-### 8.3 Explanation
+#### 8.3 Explanation
 
 The target `10` is not equal to any element in the array. Therefore, `found` remains false.
 
 ---
 
-## 9. Position tracking example: search and return position
+### 9. Position tracking example: search and return position
 
 Sometimes it is not enough to know whether the target exists. We may need to know **where** it is.
 
-### 9.1 IB Pseudocode
+#### 9.1 Learning Pseudocode
 
 ```text
 position = -1
@@ -424,7 +494,7 @@ END FOR
 OUTPUT position
 ```
 
-### 9.2 Why Use `-1`?
+#### 9.2 Why Use `-1`?
 
 Java array indexes start at 0, so `-1` is not a valid index.
 
@@ -434,7 +504,7 @@ This makes `-1` useful to mean:
 not found
 ```
 
-### 9.3 Java Code
+#### 9.3 Java Code
 
 ```java
 public class LinearSearchPosition {
@@ -454,7 +524,7 @@ public class LinearSearchPosition {
 }
 ```
 
-### 9.4 Trace Table
+#### 9.4 Trace Table
 
 | i | values[i] | target | Match? | position |
 |---:|---:|---:|---|---:|
@@ -472,15 +542,15 @@ Final output:
 
 ---
 
-## 10. Early stopping example
+### 10. Early stopping example
 
-### 10.1 Why Stop Early?
+#### 10.1 Why Stop Early?
 
 If the target has already been found, the program may not need to check the rest of the array.
 
 This can make the search more efficient.
 
-### 10.2 Java Code with Early Stopping
+#### 10.2 Java Code with Early Stopping
 
 ```java
 public class LinearSearchEarlyStop {
@@ -505,7 +575,7 @@ public class LinearSearchEarlyStop {
 }
 ```
 
-### 10.3 Explanation of Condition
+#### 10.3 Explanation of Condition
 
 ```java
 while (i < values.length && !found)
@@ -517,7 +587,7 @@ This means:
 continue while index is valid AND target has not been found yet
 ```
 
-### 10.4 Trace Table
+#### 10.4 Trace Table
 
 | Iteration | i at start | values[i] | found at start | Match? | found after | position |
 |---:|---:|---:|---|---|---|---:|
@@ -530,24 +600,24 @@ The element at index 3 is not checked because the target has already been found.
 
 ---
 
-## 11. Full Traversal vs Early Stopping
+### 11. Full Traversal vs Early Stopping
 
 | Version | Behaviour | Advantage | Disadvantage |
 |---|---|---|---|
 | Full traversal | Checks every element even after finding target | Simpler to write and trace | May do unnecessary checks |
 | Early stopping | Stops as soon as target is found | More efficient if target appears early | Slightly more complex logic |
 
-### Exam-friendly sentence
+#### Exam-friendly sentence
 
 A linear search with early stopping can be more efficient because it stops checking elements once the target has been found.
 
 ---
 
-## 12. Searching Strings
+### 12. Searching Strings
 
 When searching for text in Java, use `.equals()`.
 
-### 12.1 Wrong Version
+#### 12.1 Wrong Version
 
 ```java
 if (names[i] == target) {
@@ -557,7 +627,7 @@ if (names[i] == target) {
 
 This may not compare the text correctly.
 
-### 12.2 Correct Version
+#### 12.2 Correct Version
 
 ```java
 if (names[i].equals(target)) {
@@ -565,7 +635,7 @@ if (names[i].equals(target)) {
 }
 ```
 
-### 12.3 Full Java Example
+#### 12.3 Full Java Example
 
 ```java
 public class SearchNames {
@@ -587,9 +657,9 @@ public class SearchNames {
 
 ---
 
-## 13. Searching with Parallel Arrays
+### 13. Searching with Parallel Arrays
 
-### 13.1 Scenario
+#### 13.1 Scenario
 
 A program stores student names and marks in parallel arrays.
 
@@ -600,7 +670,7 @@ int[] marks = {85, 72, 90};
 
 If the target name is `"Ben"`, output Ben's mark.
 
-### 13.2 Java Code
+#### 13.2 Java Code
 
 ```java
 public class SearchParallelArrays {
@@ -625,7 +695,7 @@ public class SearchParallelArrays {
 }
 ```
 
-### 13.3 Trace Table
+#### 13.3 Trace Table
 
 | i | names[i] | target | Match? | position |
 |---:|---|---|---|---:|
@@ -646,11 +716,11 @@ Parallel arrays only work safely if related data uses the same index in each arr
 
 ---
 
-## 14. Searching for Multiple Matches
+### 14. Searching for Multiple Matches
 
 Sometimes there may be more than one matching value.
 
-### Example
+#### Example
 
 Count how many marks are equal to 100.
 
@@ -904,7 +974,7 @@ Output `true` if found.
 
 ### Question 2
 
-Write IB pseudocode to search for a name in an array of names.
+Write learning pseudocode to search for a name in an array of names.
 
 ### Question 3
 
@@ -1074,7 +1144,7 @@ In parallel arrays, related data is stored at the same index in each array. The 
 
 ### Question 5 [6 marks]
 
-Compare full traversal linear search and early-stopping linear search.
+Compare and contrast full traversal linear search and early-stopping linear search.
 
 <details>
 <summary>Mark Scheme Style Answer</summary>

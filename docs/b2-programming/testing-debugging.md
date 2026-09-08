@@ -1,4 +1,8 @@
-﻿# Testing and Debugging
+---
+outline: [2, 2]
+---
+
+# Testing and Debugging
 
 ## 1. Lesson Goals
 
@@ -23,7 +27,7 @@ By the end of this lesson, students should be able to:
 | Label | SL Core |
 | Main skill | Checking, finding, and fixing errors in programs |
 | Connected topics | Variables, data types, selection, loops, arrays, searching, sorting |
-| Programming language focus | IB pseudocode + Java |
+| Programming language focus | learning pseudocode + Java |
 | Exam relevance | Test data design, trace tables, error classification, debugging explanation |
 
 ::: tip Learning Focus
@@ -33,6 +37,8 @@ Testing is not just “running the program once”. Good testing uses carefully 
 ---
 
 ## Start here: testing finds problems, debugging fixes them
+
+[Detailed explanations](#detailed-explanations-and-worked-examples) · [Find the syllabus skill](../course-overview/syllabus-checklist)
 
 Testing checks whether a program works as expected.
 
@@ -124,7 +130,11 @@ When you meet a debugging or trace question, use this order:
 
 ---
 
-## 3. Key Terms
+## Detailed explanations and worked examples
+
+Use these sections when you need another explanation or a different example. For a first pass, complete the core route above and then attempt the practice below.
+
+### 3. Key Terms
 
 | English Term | 中文解释 | Exam-style meaning |
 |---|---|---|
@@ -144,12 +154,12 @@ When you meet a debugging or trace question, use this order:
 
 ---
 
-## 4. Concept Explanation
+### 4. Concept Explanation
 
 <LangBlock>
 <template #cn>
 
-### 中文讲解
+#### 中文讲解
 
 **Testing（测试）** 是运行程序并检查程序是否按预期工作。
 
@@ -184,7 +194,7 @@ if (mark > 50) {
 
 <template #en>
 
-### English Explanation
+#### English Explanation
 
 **Testing** means running a program and checking whether it works as expected.
 
@@ -220,9 +230,9 @@ Therefore, we use different types of test data:
 
 ---
 
-## 5. Real-life Example
+### 5. Real-life Example
 
-### Example: Testing a Mark Validation Program
+#### Example: Testing a Mark Validation Program
 
 Boundary test data example: this shows why edge values such as 0 and 100 must be tested.
 
@@ -251,14 +261,14 @@ Testing only with `75` is not enough. A program may work for normal values but f
 
 ---
 
-## 6. Testing vs Debugging
+### 6. Testing vs Debugging
 
 | Term | Meaning | Example |
 |---|---|---|
 | Testing | Running the program with test data to check result | Input `50` and check output |
 | Debugging | Finding and fixing the cause of an error | Change `mark > 50` to `mark >= 50` |
 
-### Simple Process
+#### Simple Process
 
 ```text
 Write code
@@ -271,13 +281,13 @@ Write code
 
 ---
 
-## 7. Types of Errors
+### 7. Types of Errors
 
-## 7.1 Syntax Error
+#### 7.1 Syntax Error
 
 A syntax error happens when the program breaks the grammar rules of the language.
 
-### Syntax error example
+##### Syntax error example
 
 ```java
 System.out.println("Hello")
@@ -295,7 +305,7 @@ Corrected:
 System.out.println("Hello");
 ```
 
-### Features
+##### Features
 
 | Feature | Explanation |
 |---|---|
@@ -305,11 +315,11 @@ System.out.println("Hello");
 
 ---
 
-## 7.2 Runtime Error
+#### 7.2 Runtime Error
 
 A runtime error happens while the program is running.
 
-### Runtime error example: divide by zero
+##### Runtime error example: divide by zero
 
 ```java
 int result = 10 / 0;
@@ -317,7 +327,7 @@ int result = 10 / 0;
 
 The program compiles, but crashes when this line runs.
 
-### Runtime error example: array index out of bounds
+##### Runtime error example: array index out of bounds
 
 ```java
 int[] values = {2, 4, 6};
@@ -334,11 +344,11 @@ Index `3` does not exist.
 
 ---
 
-## 7.3 Logic Error
+#### 7.3 Logic Error
 
 A logic error happens when the program runs but gives the wrong result.
 
-### Logic error example
+##### Logic error example
 
 ```java
 int mark = 50;
@@ -368,13 +378,13 @@ Corrected condition:
 if (mark >= 50) {
 ```
 
-### Why Logic Errors Are Hard
+##### Why Logic Errors Are Hard
 
 Logic errors may not crash the program. The program looks like it works, but the result is wrong.
 
 ---
 
-## 8. Error Type Comparison
+### 8. Error Type Comparison
 
 | Error Type | When It Happens | Does Program Run? | Example |
 |---|---|---|---|
@@ -384,9 +394,9 @@ Logic errors may not crash the program. The program looks like it works, but the
 
 ---
 
-## 9. Test Data Types
+### 9. Test Data Types
 
-## 9.1 Normal Test Data
+#### 9.1 Normal Test Data
 
 Normal test data is valid and typical.
 
@@ -406,7 +416,7 @@ Accepted
 
 ---
 
-## 9.2 Boundary Test Data
+#### 9.2 Boundary Test Data
 
 Boundary data tests the edges of valid ranges.
 
@@ -425,7 +435,7 @@ Boundary tests are useful because many errors happen at edges.
 
 ---
 
-## 9.3 Invalid Test Data
+#### 9.3 Invalid Test Data
 
 Invalid test data should be rejected.
 
@@ -444,7 +454,7 @@ Invalid testing checks whether the program handles wrong input safely.
 
 ---
 
-## 9.4 Extreme Test Data
+#### 9.4 Extreme Test Data
 
 Extreme test data uses very unusual or large values.
 
@@ -461,11 +471,11 @@ Extreme data checks whether the program can handle unusual situations.
 
 ---
 
-## 10. Test Table
+### 10. Test Table
 
 A good test table records expected and actual results.
 
-### Example: Mark Validation Test Table
+#### Example: Mark Validation Test Table
 
 | Test ID | Test Type | Input | Expected Result | Actual Result | Pass/Fail |
 |---|---|---:|---|---|---|
@@ -475,7 +485,7 @@ A good test table records expected and actual results.
 | T4 | Invalid | -1 | Invalid | Invalid | Pass |
 | T5 | Invalid | 101 | Invalid | Valid | Fail |
 
-### What to Do if a Test Fails
+#### What to Do if a Test Fails
 
 If actual result is different from expected result:
 
@@ -489,11 +499,11 @@ If actual result is different from expected result:
 
 ---
 
-## 11. Worked Example 1: Debug Mark Validation
+### 11. Worked Example 1: Debug Mark Validation
 
 Boundary test data example: this bug appears because the boundary values are incorrectly excluded.
 
-### Problem Code
+#### Problem Code
 
 ```java
 int mark = 100;
@@ -505,7 +515,7 @@ if (mark > 0 && mark < 100) {
 }
 ```
 
-### Expected Rule
+#### Expected Rule
 
 A valid mark is from 0 to 100 inclusive.
 
@@ -513,7 +523,7 @@ A valid mark is from 0 to 100 inclusive.
 0 and 100 should both be valid
 ```
 
-### Test Table
+#### Test Table
 
 | Input | Expected | Actual | Result |
 |---:|---|---|---|
@@ -523,7 +533,7 @@ A valid mark is from 0 to 100 inclusive.
 | -1 | Invalid | Invalid | Pass |
 | 101 | Invalid | Invalid | Pass |
 
-### Bug
+#### Bug
 
 The code uses:
 
@@ -533,7 +543,7 @@ mark > 0 && mark < 100
 
 This excludes 0 and 100.
 
-### Corrected Code
+#### Corrected Code
 
 ```java
 if (mark >= 0 && mark <= 100) {
@@ -545,11 +555,11 @@ if (mark >= 0 && mark <= 100) {
 
 ---
 
-## 12. Worked Example 2: Debug an Array Loop
+### 12. Worked Example 2: Debug an Array Loop
 
 Runtime error example: this bug happens when the loop tries to access an array index that does not exist.
 
-### Problem Code
+#### Problem Code
 
 ```java
 int[] values = {3, 6, 9};
@@ -559,11 +569,11 @@ for (int i = 0; i <= values.length; i++) {
 }
 ```
 
-### Error Type
+#### Error Type
 
 This is a runtime error.
 
-### Why?
+#### Why?
 
 The array length is 3. Valid indexes are:
 
@@ -581,7 +591,7 @@ values[3]
 
 This index does not exist.
 
-### Corrected Code
+#### Corrected Code
 
 ```java
 for (int i = 0; i < values.length; i++) {
@@ -591,11 +601,11 @@ for (int i = 0; i < values.length; i++) {
 
 ---
 
-## 13. Worked Example 3: Debug a Logic Error Using Trace Table
+### 13. Worked Example 3: Debug a Logic Error Using Trace Table
 
 Debugging trace example: this trace table shows where the total first follows the wrong condition.
 
-### Problem Code
+#### Problem Code
 
 This code should calculate the total of values greater than 5.
 
@@ -612,7 +622,7 @@ for (int i = 0; i < values.length; i++) {
 System.out.println(total);
 ```
 
-### Expected Logic
+#### Expected Logic
 
 Add values greater than 5:
 
@@ -620,7 +630,7 @@ Add values greater than 5:
 8 + 10 = 18
 ```
 
-### Trace Table
+#### Trace Table
 
 | i | values[i] | Condition `values[i] < 5` | total |
 |---:|---:|---|---:|
@@ -641,7 +651,7 @@ Expected output:
 18
 ```
 
-### Bug
+#### Bug
 
 The condition is wrong:
 
@@ -655,7 +665,7 @@ It should be:
 values[i] > 5
 ```
 
-### Corrected Code
+#### Corrected Code
 
 ```java
 if (values[i] > 5) {
@@ -665,16 +675,16 @@ if (values[i] > 5) {
 
 ---
 
-## 14. Trace Tables for Debugging
+### 14. Trace Tables for Debugging
 
 A trace table helps find logic errors by recording variable changes.
 
-### Trace Table Template
+#### Trace Table Template
 
 | Step / Iteration | Variable 1 | Variable 2 | Condition | Output |
 |---|---|---|---|---|
 
-### When to Use Trace Tables
+#### When to Use Trace Tables
 
 Use a trace table when:
 
@@ -690,7 +700,7 @@ If a question asks you to trace code, show variable values after each important 
 
 ---
 
-## 15. Common Java Errors
+### 15. Common Java Errors
 
 | Error | Example | Fix |
 |---|---|---|
@@ -707,11 +717,11 @@ If a question asks you to trace code, show variable values after each important 
 
 ---
 
-## 16. Defensive Programming
+### 16. Defensive Programming
 
 Defensive programming means writing code that expects possible problems.
 
-### Example: Avoid Divide by Zero
+#### Example: Avoid Divide by Zero
 
 ```java
 if (divisor != 0) {
@@ -722,7 +732,7 @@ if (divisor != 0) {
 }
 ```
 
-### Example: Check Array Index
+#### Example: Check Array Index
 
 ```java
 if (index >= 0 && index < values.length) {
@@ -732,7 +742,7 @@ if (index >= 0 && index < values.length) {
 }
 ```
 
-### Why Defensive Programming Helps
+#### Why Defensive Programming Helps
 
 It can prevent runtime errors and make the program more robust.
 

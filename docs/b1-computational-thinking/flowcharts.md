@@ -1,6 +1,12 @@
-﻿# Flowcharts
+---
+outline: [2, 2]
+---
+
+# Flowcharts
 
 ## Start here
+
+[Detailed explanations](#detailed-explanations-and-worked-examples) · [Find the syllabus skill](../course-overview/syllabus-checklist)
 
 A **flowchart** is a diagram that visually represents the steps and decisions in an **algorithm**. It uses standard symbols to show **sequence**, **selection**, **iteration**, input/output, processing, decisions, and the direction of control flow.
 
@@ -263,10 +269,10 @@ The flowchart should start with a terminator, then use a process symbol for `cou
 
 ## Page map
 
-- [Lesson goals](#1-lesson-goals)
-- [Syllabus mapping](#2-syllabus-mapping)
+- [Lesson goals](#_1-lesson-goals)
+- [Syllabus mapping](#_2-syllabus-mapping)
 - [Core checklist](#core-checklist)
-- [Key terms and detailed lesson](#3-key-terms)
+- [Key terms and detailed lesson](#_3-key-terms)
 
 ---
 
@@ -306,7 +312,11 @@ A flowchart is a graphical representation of an algorithm. It uses standard symb
 
 ---
 
-## 3. Key Terms
+## Detailed explanations and worked examples
+
+Use these sections when you need another explanation or a different example. For a first pass, complete the core route above and then attempt the practice below.
+
+### 3. Key Terms
 
 | English Term | 中文解释 | Exam-style meaning |
 |---|---|---|
@@ -331,12 +341,12 @@ A flowchart is a graphical representation of an algorithm. It uses standard symb
 
 ---
 
-## 4. Concept Explanation
+### 4. Concept Explanation
 
 <LangBlock>
 <template #cn>
 
-### 中文讲解
+#### 中文讲解
 
 **Flowchart（流程图）** 是一种用图形表示 algorithm 的方式。  
 它不是 code，但是它可以清楚展示 algorithm 的执行顺序。
@@ -389,7 +399,7 @@ flowchart = visual algorithm
 
 <template #en>
 
-### English Explanation
+#### English Explanation
 
 A **flowchart** is a way to represent an algorithm using a diagram.  
 It is not code, but it clearly shows the order of algorithm steps.
@@ -443,7 +453,7 @@ flowchart = visual algorithm
 
 ---
 
-## 5. What Is a Flowchart?
+### 5. What Is a Flowchart?
 
 A flowchart is a graphical representation of an algorithm.
 
@@ -458,7 +468,7 @@ what output is produced
 where the algorithm ends
 ```
 
-### Simple Definition
+#### Simple Definition
 
 ```text
 A flowchart is a diagram that shows the steps of an algorithm using standard symbols and arrows.
@@ -470,11 +480,11 @@ A flowchart is a graphical representation of an algorithm that uses standard sym
 
 ---
 
-## 6. Why Flowcharts Are Useful
+### 6. Why Flowcharts Are Useful
 
 Flowcharts are useful because they make algorithm logic easier to see.
 
-### Benefits
+#### Benefits
 
 | Benefit | Explanation |
 |---|---|
@@ -487,13 +497,13 @@ Flowcharts are useful because they make algorithm logic easier to see.
 | Helps debugging | mistakes in flow can be spotted |
 | Supports conversion | can be converted into pseudocode or program code |
 
-### Key Idea
+#### Key Idea
 
 A flowchart is useful when you want to see the structure of an algorithm clearly.
 
 ---
 
-## 7. Common Flowchart Symbols
+### 7. Common Flowchart Symbols
 
 | Symbol | Name | Purpose |
 |---|---|---|
@@ -504,7 +514,7 @@ A flowchart is useful when you want to see the structure of an algorithm clearly
 | Arrow | Flowline | Direction of control flow |
 | Circle | Connector | Connects separated parts of a flowchart |
 
-### Important
+#### Important
 
 Use the correct symbol for the correct purpose.
 
@@ -522,18 +532,18 @@ use a diamond for conditions such as score >= 50?
 
 ---
 
-## 8. Start and End Symbol
+### 8. Start and End Symbol
 
 The start/end symbol is usually an oval.
 
-### Use
+#### Use
 
 ```text
 Start
 End
 ```
 
-### Rules
+#### Rules
 
 ```text
 Every flowchart should have a clear Start.
@@ -541,7 +551,7 @@ Every flowchart should have at least one End.
 Control flow should begin at Start and eventually reach End.
 ```
 
-### Example
+#### Example
 
 ```mermaid
 flowchart TD
@@ -551,7 +561,7 @@ flowchart TD
 
 ---
 
-## 9. Process Symbol
+### 9. Process Symbol
 
 A process symbol is usually a rectangle.
 
@@ -565,7 +575,7 @@ processing data
 performing an action
 ```
 
-### Examples
+#### Examples
 
 ```text
 total ← total + score
@@ -574,7 +584,7 @@ count ← count + 1
 discount ← price * 0.10
 ```
 
-### Mermaid Example
+#### Mermaid Example
 
 ```mermaid
 flowchart TD
@@ -585,11 +595,11 @@ flowchart TD
 
 ---
 
-## 10. Input/Output Symbol
+### 10. Input/Output Symbol
 
 Input/output is usually shown using a parallelogram.
 
-### Input Examples
+#### Input Examples
 
 ```text
 Input score
@@ -598,7 +608,7 @@ Input price
 Input password
 ```
 
-### Output Examples
+#### Output Examples
 
 ```text
 Output average
@@ -607,7 +617,7 @@ Output finalPrice
 Output "Access denied"
 ```
 
-### Mermaid Example
+#### Mermaid Example
 
 ```mermaid
 flowchart TD
@@ -618,13 +628,13 @@ flowchart TD
 
 ---
 
-## 11. Decision Symbol
+### 11. Decision Symbol
 
 A decision is usually shown using a diamond.
 
 It contains a condition.
 
-### Examples
+#### Examples
 
 ```text
 score >= 50?
@@ -634,7 +644,7 @@ total > 100?
 found = true?
 ```
 
-### Branches
+#### Branches
 
 A decision usually has two branches:
 
@@ -643,7 +653,7 @@ Yes / No
 True / False
 ```
 
-### Mermaid Example
+#### Mermaid Example
 
 ```mermaid
 flowchart TD
@@ -657,11 +667,11 @@ flowchart TD
 
 ---
 
-## 12. Arrows / Flowlines
+### 12. Arrows / Flowlines
 
 Arrows show the direction of control flow.
 
-### Rules
+#### Rules
 
 ```text
 follow arrows from Start
@@ -671,18 +681,18 @@ loops use arrows going back to earlier steps
 avoid crossing arrows if possible
 ```
 
-### Common Mistake
+#### Common Mistake
 
 Do not assume the next step based on position only.  
 Always follow the arrow.
 
 ---
 
-## 13. Sequence in Flowcharts
+### 13. Sequence in Flowcharts
 
 Sequence means steps happen in order.
 
-### Example: Rectangle Area
+#### Example: Rectangle Area
 
 ```mermaid
 flowchart TD
@@ -693,7 +703,7 @@ flowchart TD
     E --> F([End])
 ```
 
-### Explanation
+#### Explanation
 
 The algorithm:
 
@@ -708,11 +718,11 @@ This is sequence because each step follows the previous one.
 
 ---
 
-## 14. Selection in Flowcharts
+### 14. Selection in Flowcharts
 
 Selection means the flowchart chooses a path based on a condition.
 
-### Example: Pass or Fail
+#### Example: Pass or Fail
 
 ```mermaid
 flowchart TD
@@ -724,7 +734,7 @@ flowchart TD
     E --> F
 ```
 
-### Pseudocode Equivalent
+#### Pseudocode Equivalent
 
 ```text
 INPUT score
@@ -736,17 +746,17 @@ ELSE
 ENDIF
 ```
 
-### Key Idea
+#### Key Idea
 
 The diamond creates different branches.
 
 ---
 
-## 15. Iteration in Flowcharts
+### 15. Iteration in Flowcharts
 
 Iteration means steps are repeated.
 
-### Example: Count from 1 to 5
+#### Example: Count from 1 to 5
 
 ```mermaid
 flowchart TD
@@ -758,7 +768,7 @@ flowchart TD
     C -- No --> F([End])
 ```
 
-### Pseudocode Equivalent
+#### Pseudocode Equivalent
 
 ```text
 count ← 1
@@ -769,17 +779,17 @@ WHILE count <= 5
 ENDWHILE
 ```
 
-### Key Idea
+#### Key Idea
 
 An arrow goes back to the decision to repeat the loop.
 
 ---
 
-## 16. Flowchart for FOR Loop
+### 16. Flowchart for FOR Loop
 
 A FOR loop can be represented using a counter and decision.
 
-### Example: Add 5 Scores
+#### Example: Add 5 Scores
 
 ```mermaid
 flowchart TD
@@ -794,7 +804,7 @@ flowchart TD
     H --> I([End])
 ```
 
-### Key Variables
+#### Key Variables
 
 ```text
 total = accumulator
@@ -804,11 +814,11 @@ score = input
 
 ---
 
-## 17. Flowchart for WHILE Loop
+### 17. Flowchart for WHILE Loop
 
 A WHILE loop checks the condition before the loop body.
 
-### Example: Password Until Correct
+#### Example: Password Until Correct
 
 ```mermaid
 flowchart TD
@@ -820,17 +830,17 @@ flowchart TD
     E --> F([End])
 ```
 
-### Key Point
+#### Key Point
 
 If the condition is false, the loop repeats.
 
 ---
 
-## 18. Flowchart for REPEAT UNTIL
+### 18. Flowchart for REPEAT UNTIL
 
 A REPEAT UNTIL loop runs at least once.
 
-### Example
+#### Example
 
 ```mermaid
 flowchart TD
@@ -841,7 +851,7 @@ flowchart TD
     D --> E([End])
 ```
 
-### Difference from WHILE
+#### Difference from WHILE
 
 ```text
 WHILE checks before loop body
@@ -852,11 +862,11 @@ In a flowchart, this usually means the input/action occurs before the decision.
 
 ---
 
-## 19. Nested Decisions
+### 19. Nested Decisions
 
 A flowchart may contain decisions inside other decisions.
 
-### Example: Grade Boundary
+#### Example: Grade Boundary
 
 ```mermaid
 flowchart TD
@@ -874,13 +884,13 @@ flowchart TD
     I --> J
 ```
 
-### Key Idea
+#### Key Idea
 
 Each decision should be checked only when the flow reaches it.
 
 ---
 
-## 20. Flowchart Reading Method
+### 20. Flowchart Reading Method
 
 To read a flowchart:
 
@@ -895,14 +905,14 @@ To read a flowchart:
 8. Continue until End is reached.
 ```
 
-### Exam Tip
+#### Exam Tip
 
 Do not skip variable updates.  
 Most trace-table errors happen because students forget to update variables inside loops.
 
 ---
 
-## 21. Converting Algorithm to Flowchart
+### 21. Converting Algorithm to Flowchart
 
 Use this mapping:
 
@@ -918,7 +928,7 @@ Use this mapping:
 | FOR loop | counter + decision + update |
 | repeated step | arrow back |
 
-### Example
+#### Example
 
 Algorithm:
 
@@ -940,7 +950,7 @@ Start → Input score → score >= 50? → Yes: Output Pass → End
 
 ---
 
-## 22. Converting Flowchart to Pseudocode
+### 22. Converting Flowchart to Pseudocode
 
 To convert a flowchart to pseudocode:
 
@@ -953,7 +963,7 @@ To convert a flowchart to pseudocode:
 6. Stop at End.
 ```
 
-### Example
+#### Example
 
 Flowchart idea:
 
@@ -975,13 +985,13 @@ ENDIF
 
 ---
 
-## 23. Worked Example: Rectangle Area
+### 23. Worked Example: Rectangle Area
 
-### Problem
+#### Problem
 
 Input length and width. Output area.
 
-### Flowchart
+#### Flowchart
 
 ```mermaid
 flowchart TD
@@ -992,7 +1002,7 @@ flowchart TD
     E --> F([End])
 ```
 
-### Pseudocode
+#### Pseudocode
 
 ```text
 INPUT length
@@ -1001,7 +1011,7 @@ area ← length * width
 OUTPUT area
 ```
 
-### Structures
+#### Structures
 
 ```text
 sequence
@@ -1012,13 +1022,13 @@ output
 
 ---
 
-## 24. Worked Example: Pass or Fail
+### 24. Worked Example: Pass or Fail
 
-### Problem
+#### Problem
 
 Input a mark. Output Pass if mark is at least 50. Otherwise output Fail.
 
-### Flowchart
+#### Flowchart
 
 ```mermaid
 flowchart TD
@@ -1030,7 +1040,7 @@ flowchart TD
     E --> F
 ```
 
-### Pseudocode
+#### Pseudocode
 
 ```text
 INPUT mark
@@ -1042,7 +1052,7 @@ ELSE
 ENDIF
 ```
 
-### Structure
+#### Structure
 
 ```text
 selection
@@ -1050,13 +1060,13 @@ selection
 
 ---
 
-## 25. Worked Example: Discount Calculator
+### 25. Worked Example: Discount Calculator
 
-### Problem
+#### Problem
 
 Input total price. If total is over 100, apply 10% discount. Output final price.
 
-### Flowchart
+#### Flowchart
 
 ```mermaid
 flowchart TD
@@ -1070,7 +1080,7 @@ flowchart TD
     G --> H([End])
 ```
 
-### Pseudocode
+#### Pseudocode
 
 ```text
 INPUT total
@@ -1087,13 +1097,13 @@ OUTPUT finalPrice
 
 ---
 
-## 26. Worked Example: Add Five Scores
+### 26. Worked Example: Add Five Scores
 
-### Problem
+#### Problem
 
 Input five scores and output the total.
 
-### Flowchart
+#### Flowchart
 
 ```mermaid
 flowchart TD
@@ -1108,7 +1118,7 @@ flowchart TD
     H --> I([End])
 ```
 
-### Pseudocode
+#### Pseudocode
 
 ```text
 total ← 0
@@ -1125,13 +1135,13 @@ OUTPUT total
 
 ---
 
-## 27. Worked Example: Find Largest Number
+### 27. Worked Example: Find Largest Number
 
-### Problem
+#### Problem
 
 Input five numbers and output the largest.
 
-### Flowchart
+#### Flowchart
 
 ```mermaid
 flowchart TD
@@ -1149,23 +1159,23 @@ flowchart TD
     J --> K([End])
 ```
 
-### Key Idea
+#### Key Idea
 
 The first input becomes the starting value of `largest`.
 
-### Common Mistake
+#### Common Mistake
 
 Starting `largest` at 0 may fail if all numbers are negative.
 
 ---
 
-## 28. Worked Example: Password Attempts
+### 28. Worked Example: Password Attempts
 
-### Problem
+#### Problem
 
 Allow up to three password attempts.
 
-### Flowchart
+#### Flowchart
 
 ```mermaid
 flowchart TD
@@ -1186,7 +1196,7 @@ flowchart TD
     L --> M
 ```
 
-### Variables
+#### Variables
 
 ```text
 attempts = counter
@@ -1195,13 +1205,13 @@ loggedIn = flag
 
 ---
 
-## 29. Worked Example: Linear Search
+### 29. Worked Example: Linear Search
 
-### Problem
+#### Problem
 
 Search a list for a target.
 
-### Flowchart Idea
+#### Flowchart Idea
 
 ```mermaid
 flowchart TD
@@ -1220,13 +1230,13 @@ flowchart TD
     J --> K
 ```
 
-### Key Idea
+#### Key Idea
 
 The loop continues while there are still items and the target has not been found.
 
 ---
 
-## 30. Common Flowchart Errors
+### 30. Common Flowchart Errors
 
 | Error | Why It Is a Problem | Fix |
 |---|---|---|
@@ -1243,7 +1253,7 @@ The loop continues while there are still items and the target has not been found
 
 ---
 
-## 31. Flowchart Exam Strategy
+### 31. Flowchart Exam Strategy
 
 When answering flowchart questions:
 
@@ -1259,7 +1269,7 @@ When answering flowchart questions:
 9. Stop when End is reached.
 ```
 
-### For Drawing Questions
+#### For Drawing Questions
 
 Make sure to include:
 
@@ -1274,33 +1284,33 @@ clear End
 
 ---
 
-## 32. Scenario Answer Bank
+### 32. Scenario Answer Bank
 
-### If Asked: “Define flowchart”
+#### If Asked: “Define flowchart”
 
 ```text
 A flowchart is a graphical representation of an algorithm that uses standard symbols and arrows to show the order of steps and decisions.
 ```
 
-### If Asked: “Why are flowcharts useful?”
+#### If Asked: “Why are flowcharts useful?”
 
 ```text
 Flowcharts are useful because they visually show the logic of an algorithm, including sequence, decisions, and loops, making the algorithm easier to understand and check.
 ```
 
-### If Asked: “What does a diamond show?”
+#### If Asked: “What does a diamond show?”
 
 ```text
 A diamond represents a decision or condition, usually with Yes/No or True/False branches.
 ```
 
-### If Asked: “How does a flowchart show iteration?”
+#### If Asked: “How does a flowchart show iteration?”
 
 ```text
 Iteration is shown by an arrow that returns to an earlier decision or step, causing part of the flowchart to repeat while a condition is true.
 ```
 
-### If Asked: “Convert to pseudocode”
+#### If Asked: “Convert to pseudocode”
 
 Use this pattern:
 
@@ -1313,7 +1323,7 @@ Decision diamonds become IF/ELSE or loop conditions.
 
 ---
 
-## 33. Common Misconceptions
+### 33. Common Misconceptions
 
 | Mistake | Why it is wrong | Better understanding |
 |---|---|---|
@@ -1399,9 +1409,11 @@ The loop may never end because the condition may remain true forever.
 
 ## 35. Independent Practice
 
-### Question 1
+### Question 1 (Review)
 
-Define flowchart.
+[Review: Define flowchart](../exam-practice/b1-practice#review-3110bc0f79). Attempt the linked question again from memory before checking the explanation. This returns to the original exercise rather than introducing a new question.
+
+---
 
 ### Question 2
 

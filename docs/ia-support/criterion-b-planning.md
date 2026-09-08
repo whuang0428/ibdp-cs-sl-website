@@ -18,10 +18,25 @@ Criterion B should connect to Criterion A and prepare for Criteria C, D, and E:
 See the [PantryTrack Criterion B example](./worked-evidence-example#criterion-b-planning-evidence) for task dependencies, success-criterion links, resources, time estimates, risks, and a recorded plan change caused by test evidence.
 :::
 
+## Problem decomposition before the timetable
+
+Criterion B carries **4 marks**. Show how the problem scenario from Criterion A is divided into manageable component problems, then construct a plan that addresses the success criteria. A calendar alone does not show that decomposition.
+
+For a library system, decompose “manage borrowing” into identifying the member and copy, checking eligibility, recording the loan, handling returns and producing an overdue list. State each part's responsibility and how it contributes to the required solution. This problem breakdown supports the plan; Criterion C develops the system model and algorithms further.
+
+| Component problem | Required result | Success-criterion link | Planned task |
+|---|---|---|---|
+| Check borrowing eligibility | A clear allow/refuse result without an invalid loan | SC2: reject unavailable copies | Define rules and test boundary cases |
+| Record and retrieve loans | The correct loan remains available after restart | SC3: preserve loan records | Choose storage and test save/reload |
+| Identify overdue copies | Only unreturned loans before today's date appear | SC4: accurate overdue list | Design the filter and test dates |
+
+Use a diagram or concise table for the decomposition and link it to your chronology. The recommended prose allocation is about 150 words, so prioritize the assessed problem breakdown and success-criterion coverage over a long risk narrative.
+
 ## 2. What Criterion B Should Include
 
 | Planning element | What to include | Why it matters |
 |---|---|---|
+| Problem decomposition | Component problems, responsibilities and links to success criteria | Makes the problem breakdown explicit |
 | Development stages | Planning, designing, developing, testing, evaluating | Shows the full project route |
 | Task order | What should be done first, next, and later | Helps development happen logically |
 | Dependencies | Which tasks depend on earlier tasks | Prevents unrealistic planning |
@@ -63,7 +78,7 @@ Test the product against success criteria and test important algorithms with val
 
 ### Evaluating
 
-Compare the final product with the success criteria, user needs, limitations, and possible improvements.
+Evaluate the final product against the success criteria and user needs, explaining limitations and possible improvements.
 
 ## 5. Chronological Plan Template
 

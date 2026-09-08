@@ -1,11 +1,15 @@
-﻿# Database Fundamentals
+---
+outline: [2, 2]
+---
+
+# Database Fundamentals
 
 ## Page map
 
-- [Lesson goals](#1-lesson-goals)
-- [Syllabus mapping](#2-syllabus-mapping)
+- [Lesson goals](#_1-lesson-goals)
+- [Syllabus mapping](#_2-syllabus-mapping)
 - [Core checklist](#core-checklist)
-- [Key terms and detailed lesson](#3-key-terms)
+- [Key terms and detailed lesson](#_3-key-terms)
 
 ---
 
@@ -46,6 +50,8 @@ A database is not just a table. A database is an organized collection of related
 ---
 
 ## Start here: databases organise related data
+
+[Detailed explanations](#detailed-explanations-and-worked-examples) · [Find the syllabus skill](../course-overview/syllabus-checklist)
 
 A **database** is an organised collection of related data. Students should first understand how data is stored in **tables**, where each **record** is a row and each **field** is a column.
 
@@ -209,7 +215,7 @@ flowchart LR
 | Outline | Give the main idea plus one relevant detail. |
 | Describe | Explain what the concept does, using correct database vocabulary. |
 | Explain | Link the concept to the scenario and say why it matters. |
-| Compare | Give clear similarities and differences, usually in paired points. |
+| Compare and contrast | Give clear similarities and differences, usually in paired points. |
 
 For mark levels:
 
@@ -346,7 +352,31 @@ The shop has data redundancy because the same customer address is repeated in ma
 
 ---
 
-## 3. Key Terms
+## Database schemas and relational trade-offs
+
+**SL focus: A3.1.1 and A3.2.1.** A schema describes how data is organized; it is not the current set of stored records.
+
+| Level | Main question | Library example |
+|---|---|---|
+| Conceptual schema | Which entities and relationships are needed? | Members borrow copies of books |
+| Logical schema | Which tables, fields, keys, types and constraints represent them? | `Loan(LoanID, MemberID, CopyID, DueDate)` with foreign keys |
+| Physical schema | How does a particular DBMS store and access them? | Indexes and storage organization chosen for frequent lookups |
+
+Changing an index affects the physical design without necessarily changing the logical columns. Adding a required field changes the logical design. Use an [ERD](./erd-basics) to develop the model before implementing tables.
+
+Relational databases support structured retrieval, constraints, consistency and controlled concurrent access. A mature DBMS may provide security tools, reliable updates and a large support community. These are capabilities that still need correct design and configuration.
+
+Their fixed schema can make rapidly changing or unstructured data awkward. Very large distributed workloads can be difficult to scale. Hierarchical data and program objects do not always map naturally to rows: **object-relational impedance mismatch** is the extra work needed to translate between an application's object model and relational tables. Choose based on the data and access requirements, rather than assuming one model is always best.
+
+**Quick check:** Adding an index for MemberID is a physical-design decision. Deciding that every loan links to one member is a conceptual relationship expressed as keys and constraints in the logical schema.
+
+---
+
+## Detailed explanations and worked examples
+
+Use these sections when you need another explanation or a different example. For a first pass, complete the core route above and then attempt the practice below.
+
+### 3. Key Terms
 
 | English Term | 中文解释 | Exam-style meaning |
 |---|---|---|
@@ -373,12 +403,12 @@ The shop has data redundancy because the same customer address is repeated in ma
 
 ---
 
-## 4. Concept Explanation
+### 4. Concept Explanation
 
 <LangBlock>
 <template #cn>
 
-### 中文讲解
+#### 中文讲解
 
 **Database（数据库）** 是一个有组织的数据集合。  
 它不是随便把数据放在文件里，而是按照一定结构存储，方便：
@@ -448,7 +478,7 @@ DBMS = software that manages the database
 
 <template #en>
 
-### English Explanation
+#### English Explanation
 
 A **database** is an organized collection of data.  
 It is not just data randomly stored in files. It stores data in a structured way so it is easier to:
@@ -519,9 +549,9 @@ DBMS = software that manages the database
 
 ---
 
-## 5. Data and Information
+### 5. Data and Information
 
-### Data
+#### Data
 
 Data means raw facts or values.
 
@@ -537,7 +567,7 @@ A102
 
 By itself, data may not have enough meaning.
 
-### Information
+#### Information
 
 Information is data that has been processed, organized, or given context.
 
@@ -549,7 +579,7 @@ Student Jerome scored 98 in Computer Science on 2026-05-22.
 
 This is more meaningful because the data has context.
 
-### Comparison
+#### Comparison
 
 | Data | Information |
 |---|---|
@@ -564,11 +594,11 @@ Data is raw facts or values, while information is data that has been processed o
 
 ---
 
-## 6. What Is a Database?
+### 6. What Is a Database?
 
 A database is an organized collection of related data.
 
-### Examples of Databases
+#### Examples of Databases
 
 ```text
 school student database
@@ -581,7 +611,7 @@ airline booking database
 social media user database
 ```
 
-### Why Organized?
+#### Why Organized?
 
 Data must be organized so that the system can:
 
@@ -594,7 +624,7 @@ support many users
 generate useful reports
 ```
 
-### Simple Example
+#### Simple Example
 
 A school database may store:
 
@@ -611,7 +641,7 @@ These are related pieces of data.
 
 ---
 
-## 7. What Is a DBMS?
+### 7. What Is a DBMS?
 
 A **DBMS** is software used to manage databases.
 
@@ -621,7 +651,7 @@ DBMS stands for:
 Database Management System
 ```
 
-### Examples
+#### Examples
 
 ```text
 MySQL
@@ -633,7 +663,7 @@ Microsoft SQL Server
 MongoDB
 ```
 
-### Main Roles of a DBMS
+#### Main Roles of a DBMS
 
 | Role | Explanation |
 |---|---|
@@ -653,7 +683,7 @@ A DBMS is software that allows users and applications to create, store, manage, 
 
 ---
 
-## 8. Database vs DBMS
+### 8. Database vs DBMS
 
 Students often mix these up.
 
@@ -662,14 +692,14 @@ Students often mix these up.
 | Database | organized data itself | school student records |
 | DBMS | software managing the database | MySQL, Access, PostgreSQL |
 
-### Simple Analogy
+#### Simple Analogy
 
 ```text
 database = the organized collection of books
 DBMS = the librarian system that manages the books
 ```
 
-### Example
+#### Example
 
 A school may have:
 
@@ -680,11 +710,11 @@ DBMS = software used to store, search, update, and protect that data
 
 ---
 
-## 9. Why Databases Are Used
+### 9. Why Databases Are Used
 
 Databases are used because they make data easier to manage.
 
-### Main Reasons
+#### Main Reasons
 
 ```text
 store large amounts of related data
@@ -698,7 +728,7 @@ generate reports
 support decision-making
 ```
 
-### Example: School
+#### Example: School
 
 A school database can help answer:
 
@@ -712,7 +742,7 @@ Which parent should be contacted?
 
 ---
 
-## 10. File-based Storage vs Database
+### 10. File-based Storage vs Database
 
 Before databases, organizations often stored data in separate files.
 
@@ -728,7 +758,7 @@ courses.xlsx
 
 This can work for small tasks but becomes difficult as data grows.
 
-### Comparison
+#### Comparison
 
 | File-based Storage | Database System |
 |---|---|
@@ -742,9 +772,9 @@ This can work for small tasks but becomes difficult as data grows.
 
 ---
 
-## 11. Problems with File-based Systems
+### 11. Problems with File-based Systems
 
-### Data Redundancy
+#### Data Redundancy
 
 Data redundancy means the same data is stored unnecessarily in multiple places.
 
@@ -754,7 +784,7 @@ Example:
 student phone number appears in grades file, attendance file, and parent contact file
 ```
 
-### Data Inconsistency
+#### Data Inconsistency
 
 Data inconsistency happens when duplicated data has different values.
 
@@ -765,7 +795,7 @@ one file says student's phone number is 1234
 another file says it is 5678
 ```
 
-### Data Isolation
+#### Data Isolation
 
 Data isolation means data is separated in different files, making it hard to combine or search.
 
@@ -785,11 +815,11 @@ Which absent students also scored below 60?
 
 ---
 
-## 12. Relational Database Overview
+### 12. Relational Database Overview
 
 A relational database stores data in tables that can be linked.
 
-### Example Tables
+#### Example Tables
 
 ```text
 Student
@@ -801,7 +831,7 @@ Grade
 
 Each table stores data about one main entity type.
 
-### Simple Table Example
+#### Simple Table Example
 
 | StudentID | FirstName | LastName | GradeLevel |
 |---:|---|---|---:|
@@ -809,7 +839,7 @@ Each table stores data about one main entity type.
 | 102 | Ben | Wang | 10 |
 | 103 | Cara | Liu | 11 |
 
-### Key Idea
+#### Key Idea
 
 In a relational database:
 
@@ -822,11 +852,11 @@ tables can be linked using keys
 
 ---
 
-## 13. Tables, Records, and Fields Preview
+### 13. Tables, Records, and Fields Preview
 
 A table stores data about one type of thing.
 
-### Table
+#### Table
 
 Example:
 
@@ -834,7 +864,7 @@ Example:
 Student
 ```
 
-### Field
+#### Field
 
 A field is a column.
 
@@ -848,7 +878,7 @@ GradeLevel
 Email
 ```
 
-### Record
+#### Record
 
 A record is a row.
 
@@ -858,7 +888,7 @@ Example:
 101, Amy, Chen, 10, amy@example.com
 ```
 
-### Diagram
+#### Diagram
 
 | StudentID | FirstName | LastName | GradeLevel |
 |---:|---|---|---:|
@@ -874,11 +904,11 @@ records = each row
 
 ---
 
-## 14. Entity and Attribute
+### 14. Entity and Attribute
 
 These terms are often used in database design.
 
-### Entity
+#### Entity
 
 An entity is a real-world object or concept that data is stored about.
 
@@ -896,7 +926,7 @@ Patient
 Appointment
 ```
 
-### Attribute
+#### Attribute
 
 An attribute is a property of an entity.
 
@@ -907,7 +937,7 @@ Student has StudentID, Name, DateOfBirth, Email
 Book has BookID, Title, Author, ISBN
 ```
 
-### Link to Tables
+#### Link to Tables
 
 In a relational database:
 
@@ -918,11 +948,11 @@ attribute often becomes field
 
 ---
 
-## 15. Keys Preview
+### 15. Keys Preview
 
 Keys are used to identify records and link tables.
 
-### Primary Key
+#### Primary Key
 
 A primary key uniquely identifies each record in a table.
 
@@ -935,7 +965,7 @@ OrderID
 CustomerID
 ```
 
-### Foreign Key
+#### Foreign Key
 
 A foreign key links one table to another table.
 
@@ -945,7 +975,7 @@ Example:
 Enrollment table has StudentID to link to Student table
 ```
 
-### Why Keys Matter
+#### Why Keys Matter
 
 Keys help:
 
@@ -961,11 +991,11 @@ Keys are covered in more detail in later pages.
 
 ---
 
-## 16. Queries
+### 16. Queries
 
 A query is a request for data from a database.
 
-### Query Examples
+#### Query Examples
 
 ```text
 Find all Grade 10 students.
@@ -975,7 +1005,7 @@ Find orders placed after 2026-01-01.
 Find products with stock below 10.
 ```
 
-### SQL Preview
+#### SQL Preview
 
 Many relational databases use SQL.
 
@@ -987,15 +1017,15 @@ FROM Student
 WHERE GradeLevel = 10;
 ```
 
-### Key Idea
+#### Key Idea
 
 Queries allow users to retrieve specific information from large amounts of data.
 
 ---
 
-## 17. Forms and Reports
+### 17. Forms and Reports
 
-### Forms
+#### Forms
 
 Forms help users enter or edit data.
 
@@ -1017,7 +1047,7 @@ validation checks
 clear labels
 ```
 
-### Reports
+#### Reports
 
 Reports present database data in a useful format.
 
@@ -1033,7 +1063,7 @@ library overdue report
 
 ---
 
-## 18. Data Types Preview
+### 18. Data Types Preview
 
 Fields usually have data types.
 
@@ -1048,7 +1078,7 @@ Common data types include:
 | Boolean | `true` / `false` |
 | currency | `$19.99` |
 
-### Why Data Types Matter
+#### Why Data Types Matter
 
 Data types help:
 
@@ -1069,9 +1099,9 @@ Price should be decimal/currency, not text
 
 ---
 
-## 19. Data Validation and Verification Preview
+### 19. Data Validation and Verification Preview
 
-### Validation
+#### Validation
 
 Validation checks whether data follows rules.
 
@@ -1085,7 +1115,7 @@ required field cannot be blank
 score must be 0 to 100
 ```
 
-### Verification
+#### Verification
 
 Verification checks whether data was entered correctly.
 
@@ -1097,7 +1127,7 @@ user checks confirmation screen
 proofreading entered data
 ```
 
-### Difference
+#### Difference
 
 ```text
 validation = checks if data is reasonable/allowed
@@ -1106,7 +1136,7 @@ verification = checks if data matches original/intended value
 
 ---
 
-## 20. Advantages of Databases
+### 20. Advantages of Databases
 
 | Advantage | Explanation |
 |---|---|
@@ -1123,7 +1153,7 @@ verification = checks if data matches original/intended value
 
 ---
 
-## 21. Disadvantages and Challenges of Databases
+### 21. Disadvantages and Challenges of Databases
 
 | Challenge | Explanation |
 |---|---|
@@ -1138,17 +1168,17 @@ verification = checks if data matches original/intended value
 | Migration difficulty | moving from old systems can be hard |
 | Privacy concerns | personal data must be protected |
 
-### Balanced View
+#### Balanced View
 
 Databases are powerful, but they must be designed, secured, and maintained properly.
 
 ---
 
-## 22. Data Integrity
+### 22. Data Integrity
 
 Data integrity means data is accurate, consistent, and reliable.
 
-### Examples of Integrity Problems
+#### Examples of Integrity Problems
 
 ```text
 student has two different birth dates
@@ -1158,7 +1188,7 @@ score is entered as 150 when maximum is 100
 deleted customer still has orders
 ```
 
-### Ways to Improve Integrity
+#### Ways to Improve Integrity
 
 ```text
 primary keys
@@ -1173,7 +1203,7 @@ audit logs
 
 ---
 
-## 23. Data Security and Privacy Preview
+### 23. Data Security and Privacy Preview
 
 Databases often store sensitive data.
 
@@ -1189,7 +1219,7 @@ purchase history
 personal messages
 ```
 
-### Security Measures
+#### Security Measures
 
 ```text
 authentication
@@ -1203,7 +1233,7 @@ least privilege
 regular updates
 ```
 
-### Privacy Concerns
+#### Privacy Concerns
 
 Organizations should consider:
 
@@ -1220,11 +1250,11 @@ Database security and privacy are covered in more detail later.
 
 ---
 
-## 24. Transactions and Recovery Preview
+### 24. Transactions and Recovery Preview
 
 A transaction is a group of database operations treated as one unit.
 
-### Example: Bank Transfer
+#### Example: Bank Transfer
 
 ```text
 subtract $100 from Account A
@@ -1239,7 +1269,7 @@ If one step fails:
 the whole transaction should be cancelled or rolled back
 ```
 
-### Why Transactions Matter
+#### Why Transactions Matter
 
 Transactions help protect:
 
@@ -1254,7 +1284,7 @@ Transactions are covered in more detail later.
 
 ---
 
-## 25. Worked Example: School Database
+### 25. Worked Example: School Database
 
 A school database may include:
 
@@ -1268,7 +1298,7 @@ Grade
 ParentContact
 ```
 
-### Possible Questions
+#### Possible Questions
 
 ```text
 Which students are enrolled in Computer Science?
@@ -1278,7 +1308,7 @@ Which teacher teaches each course?
 Which parents should receive attendance alerts?
 ```
 
-### Why Use Database?
+#### Why Use Database?
 
 ```text
 data can be linked
@@ -1290,7 +1320,7 @@ reports can be generated
 
 ---
 
-## 26. Worked Example: Library Database
+### 26. Worked Example: Library Database
 
 A library database may include:
 
@@ -1302,7 +1332,7 @@ Author
 Category
 ```
 
-### Possible Questions
+#### Possible Questions
 
 ```text
 Which books are overdue?
@@ -1312,7 +1342,7 @@ How many books are in each category?
 Which author wrote each book?
 ```
 
-### Example Tables
+#### Example Tables
 
 ```text
 Book(BookID, Title, AuthorID, ISBN)
@@ -1324,7 +1354,7 @@ This avoids storing full member details inside every loan record.
 
 ---
 
-## 27. Worked Example: Online Shop Database
+### 27. Worked Example: Online Shop Database
 
 An online shop database may include:
 
@@ -1337,7 +1367,7 @@ Payment
 Delivery
 ```
 
-### Possible Questions
+#### Possible Questions
 
 ```text
 Which products are low in stock?
@@ -1347,7 +1377,7 @@ Which orders are waiting for delivery?
 Which products sell the most?
 ```
 
-### Why Database Is Needed
+#### Why Database Is Needed
 
 An online shop must handle:
 
@@ -1363,7 +1393,7 @@ security and privacy
 
 ---
 
-## 28. Worked Example: Hospital Database
+### 28. Worked Example: Hospital Database
 
 A hospital database may include:
 
@@ -1376,7 +1406,7 @@ Treatment
 MedicalRecord
 ```
 
-### Important Requirements
+#### Important Requirements
 
 ```text
 accuracy
@@ -1388,14 +1418,14 @@ backup and recovery
 controlled access
 ```
 
-### Why Security Is Critical
+#### Why Security Is Critical
 
 Medical data is sensitive.  
 Unauthorized access or incorrect data can cause serious harm.
 
 ---
 
-## 29. Databases and Websites
+### 29. Databases and Websites
 
 Many websites use databases.
 
@@ -1413,7 +1443,7 @@ shopping carts
 course content
 ```
 
-### Example: Login
+#### Example: Login
 
 ```text
 user enters username and password
@@ -1422,7 +1452,7 @@ database returns matching account information
 server allows or rejects login
 ```
 
-### Example: Search
+#### Example: Search
 
 ```text
 user searches for product
@@ -1433,7 +1463,7 @@ website displays products
 
 ---
 
-## 30. Databases and Cloud Systems
+### 30. Databases and Cloud Systems
 
 Cloud services often depend on databases.
 
@@ -1449,7 +1479,7 @@ sharing links
 activity logs
 ```
 
-### Benefits
+#### Benefits
 
 ```text
 remote access
@@ -1459,7 +1489,7 @@ backup/recovery options
 centralized management
 ```
 
-### Risks
+#### Risks
 
 ```text
 privacy concerns
@@ -1471,7 +1501,7 @@ data location/legal issues
 
 ---
 
-## 31. Choosing Whether to Use a Database
+### 31. Choosing Whether to Use a Database
 
 A database is usually suitable when:
 
@@ -1496,7 +1526,7 @@ searching is simple
 security needs are low
 ```
 
-### Example
+#### Example
 
 A personal shopping list may not need a database.  
 A supermarket stock and sales system needs a database.
@@ -1600,9 +1630,11 @@ An online shop has many related data items such as customers, products, orders, 
 
 Define data and information.
 
-### Question 2
+### Question 2 (Review)
 
-Define database.
+[Review: Define database](../exam-practice/a3-a4-practice#review-8550012ff1). Attempt the linked question again from memory before checking the explanation. This returns to the original exercise rather than introducing a new question.
+
+---
 
 ### Question 3
 
@@ -1665,6 +1697,8 @@ Data is raw facts or values that may not have meaning by themselves, such as `98
 </details>
 
 ---
+
+<a id="review-bf986a73e8"></a>
 
 ### Question 3 [6 marks]
 

@@ -13,7 +13,7 @@ This page gives you the big picture before you move into exam practice or IA Sup
 | IA computational solution | 35 hours | 30% | An individual computational solution to a real-world problem of the student's own choosing |
 
 ::: info Official reference
-These SL assessment figures were checked on **22 July 2026** against the [IB Computer Science subject brief for first assessment 2027](https://www.ibo.org/globalassets/new-structure/university-admission/pdfs/dp_comp_sci_subjectbrief_en.pdf) and the [IB Computer Science curriculum update](https://www.ibo.org/university-admission/latest-curriculum-updates/computer-science-updates/). Session instructions can still change, so follow the latest guidance from your teacher and school.
+The SL assessment structure is described in the [IB Computer Science subject brief for first assessment 2027](https://www.ibo.org/globalassets/new-structure/university-admission/pdfs/dp_comp_sci_subjectbrief_en.pdf) and the [IB Computer Science curriculum update](https://www.ibo.org/university-admission/latest-curriculum-updates/computer-science-updates/). Session instructions can still change, so follow the latest guidance from your teacher and school.
 :::
 
 ## 2. Paper 1
@@ -41,13 +41,13 @@ Useful starting points:
 
 ## 3. Paper 2
 
-Paper 2 should be prepared separately from Paper 1 because it focuses on Theme B: computational thinking and problem-solving. Programming is required for some questions, and equivalent Java and Python versions are provided. Prepare using the language studied by your class.
+Paper 2 should be prepared separately from Paper 1 because it focuses on Theme B: computational thinking and problem-solving. Programming is required for some questions, and equivalent Java and Python versions are provided. Prepare using the language studied by your class: Option A is Java and Option B is Python. Answer one option throughout the paper. Pseudocode is a learning aid, not the requested programming language in Paper 2. Both SL written papers carry 50 marks.
 
 You should be ready to:
 
 * understand the Paper 2 skills required by your class
 * read longer contexts carefully
-* trace algorithms, flowcharts, pseudocode, or code carefully
+* trace algorithms and flowcharts, and read code in your chosen Java or Python option
 * connect computational thinking ideas to a scenario
 * justify choices and trade-offs
 * use precise terminology
@@ -100,7 +100,7 @@ The project is part of the course practical programme, but it is not listed as a
 | Mistake | Why it causes problems | Better approach |
 | ------- | ---------------------- | --------------- |
 | Only revising definitions | Exams often require application and explanation | Practise using terms in scenario-based answers |
-| Treating Paper 2 like extra Paper 1 practice | Paper 2 has its own applied problem-solving focus | Practise Theme B, programming / pseudocode, and scenario-based questions separately |
+| Treating Paper 2 like extra Paper 1 practice | Paper 2 has its own applied problem-solving focus | Practise Theme B, Java or Python programming, and scenario-based questions separately |
 | Starting the IA too late | The IA needs planning, development, testing, and evaluation | Use IA Support early and keep evidence as you build |
 | Ignoring command terms | Answers may not match what the question asks for | Practise explain, compare, evaluate, outline, and justify-style responses |
 | Writing unsupported claims | Marks usually require clear evidence or reasoning | Link each answer to technical detail or the given scenario |

@@ -1,11 +1,19 @@
-﻿# Model Evaluation
+---
+outline: [2, 2]
+---
+
+# Model Evaluation
+
+::: info Study scope
+Detailed accuracy, precision, recall, F1 and tuning are A4.3.3 (HL). SL students should first complete [learning types](./ml-fundamentals), [hardware](./ml-hardware-deployment) and [ethical decisions](./bias-ethics-privacy).
+:::
 
 ## Page map
 
-- [Lesson goals](#1-lesson-goals)
-- [Syllabus mapping](#2-syllabus-mapping)
-- [Core checklist](#core-checklist)
-- [Key terms and detailed lesson](#3-key-terms)
+- [Lesson goals](#_1-lesson-goals)
+- [Syllabus mapping](#_2-syllabus-mapping)
+- [Core checklist](#study-checklist)
+- [Key terms and detailed lesson](#_3-key-terms)
 
 ---
 
@@ -33,6 +41,8 @@ By the end of this lesson, students should be able to:
 
 ## Start here: accuracy is not always enough
 
+[Detailed explanations](#detailed-explanations-and-worked-examples) · [Find the syllabus skill](../course-overview/syllabus-checklist)
+
 Model evaluation checks how well a machine learning model performs.
 
 Accuracy can be useful, but it does not always show the full picture. In some scenarios, false positives or false negatives may be more important than overall accuracy.
@@ -53,7 +63,7 @@ Students should choose evaluation measures based on the scenario, not just memor
 
 ---
 
-## Core checklist
+## Study checklist
 
 After studying this page, you should be able to:
 
@@ -103,7 +113,7 @@ The more serious error depends on the scenario. In medical screening, a false ne
 | Item | Detail |
 |---|---|
 | Unit | A4 Machine Learning |
-| Label | SL Core |
+| Label | HL extension |
 | Main skill | Judging whether a trained model performs well enough for its purpose |
 | Connected topics | Supervised learning, classification/regression, training/testing/validation, overfitting/underfitting, bias/ethics/privacy |
 | Practical focus | Choosing and explaining suitable evaluation ideas for scenario-based ML tasks |
@@ -115,7 +125,11 @@ Evaluation checks how well a trained model performs. Classification models are o
 
 ---
 
-## 3. Key Terms
+## Detailed explanations and worked examples
+
+Use these sections when you need another explanation or a different example. For a first pass, complete the core route above and then attempt the practice below.
+
+### 3. Key Terms
 
 | English Term | 中文解释 | Exam-style meaning |
 |---|---|---|
@@ -146,12 +160,12 @@ Evaluation checks how well a trained model performs. Classification models are o
 
 ---
 
-## 4. Concept Explanation
+### 4. Concept Explanation
 
 <LangBlock>
 <template #cn>
 
-### 中文讲解
+#### 中文讲解
 
 训练完 machine learning model 之后，我们不能直接假设它一定好用。  
 我们需要 **model evaluation（模型评估）** 来检查它的表现。
@@ -224,7 +238,7 @@ Is the model good enough for this context?
 
 <template #en>
 
-### English Explanation
+#### English Explanation
 
 After training a machine learning model, we cannot simply assume it works well.  
 We need **model evaluation** to check its performance.
@@ -298,11 +312,11 @@ Is the model good enough for this context?
 
 ---
 
-## 5. What Is Model Evaluation?
+### 5. What Is Model Evaluation?
 
 Model evaluation is the process of checking how well a trained machine learning model performs.
 
-### It Checks
+#### It Checks
 
 ```text
 how accurate predictions are
@@ -313,7 +327,7 @@ whether the model is useful for the real task
 whether the model is fair and safe enough
 ```
 
-### Why It Matters
+#### Why It Matters
 
 A model may look good during training but perform badly in real use.
 
@@ -333,34 +347,34 @@ Model evaluation measures how well a trained model performs, usually using unsee
 
 ---
 
-## 6. Why Testing Data Should Be Unseen
+### 6. Why Testing Data Should Be Unseen
 
 A model should be evaluated on data it did not use for training.
 
-### Why?
+#### Why?
 
 If the model is tested on data it already saw, it may only be remembering training examples.
 
-### Better Evaluation
+#### Better Evaluation
 
 ```text
 training data = used to train model
 testing data = used to evaluate final model
 ```
 
-### Example
+#### Example
 
 A student who memorizes practice questions may do well on those same questions but poorly on a new exam.
 
 A model can have the same issue.
 
-### Key Idea
+#### Key Idea
 
 Unseen testing data gives a better estimate of real-world performance.
 
 ---
 
-## 7. Classification Evaluation
+### 7. Classification Evaluation
 
 Classification predicts categories.
 
@@ -374,13 +388,13 @@ Disease / NoDisease
 Cat / Dog / Car
 ```
 
-### Evaluation Question
+#### Evaluation Question
 
 ```text
 Did the model predict the correct class?
 ```
 
-### Common Metrics
+#### Common Metrics
 
 ```text
 accuracy
@@ -390,7 +404,7 @@ recall
 F1 score
 ```
 
-### Example
+#### Example
 
 If a model classifies 100 emails and gets 90 correct:
 
@@ -400,19 +414,19 @@ accuracy = 90 / 100 = 90%
 
 ---
 
-## 8. Accuracy
+### 8. Accuracy
 
 Accuracy is the proportion of predictions that are correct.
 
-### Accuracy example
+#### Accuracy example
 
-### Formula
+#### Formula
 
 ```text
 accuracy = number of correct predictions / total number of predictions
 ```
 
-### Example
+#### Example
 
 A model predicts 80 out of 100 examples correctly.
 
@@ -420,11 +434,11 @@ A model predicts 80 out of 100 examples correctly.
 accuracy = 80 / 100 = 0.8 = 80%
 ```
 
-### Good Use
+#### Good Use
 
 Accuracy is easy to understand and useful when classes are balanced and errors have similar importance.
 
-### Limitation
+#### Limitation
 
 Accuracy can be misleading when:
 
@@ -436,9 +450,9 @@ fairness across groups matters
 
 ---
 
-## 9. Why Accuracy Can Be Misleading
+### 9. Why Accuracy Can Be Misleading
 
-### Example: Fraud Detection
+#### Example: Fraud Detection
 
 Suppose 10,000 transactions include:
 
@@ -466,23 +480,23 @@ But it catches:
 0 fraud cases
 ```
 
-### Problem
+#### Problem
 
 High accuracy does not mean the model is useful.
 
-### Strong Exam Phrase
+#### Strong Exam Phrase
 
 Accuracy can be misleading for imbalanced datasets because a model can achieve high accuracy by predicting the majority class while performing poorly on the minority class.
 
 ---
 
-## 10. Confusion Matrix
+### 10. Confusion Matrix
 
 A confusion matrix shows correct and incorrect classification predictions.
 
-### Confusion matrix example
+#### Confusion matrix example
 
-### Binary Classification Example
+#### Binary Classification Example
 
 Task:
 
@@ -495,7 +509,7 @@ predict Spam or NotSpam
 | Actual Spam | True Positive | False Negative |
 | Actual NotSpam | False Positive | True Negative |
 
-### Why Useful?
+#### Why Useful?
 
 It shows:
 
@@ -512,7 +526,7 @@ A confusion matrix shows the counts of correct and incorrect predictions for eac
 
 ---
 
-## 11. True Positive, False Positive, True Negative, False Negative
+### 11. True Positive, False Positive, True Negative, False Negative
 
 For a binary classifier, choose one class as the positive class.
 
@@ -530,7 +544,7 @@ negative class = NotSpam
 | True negative | predicted negative and actually negative | normal email correctly left alone |
 | False negative | predicted negative but actually positive | spam wrongly allowed through |
 
-### Memory
+#### Memory
 
 ```text
 true = correct
@@ -541,11 +555,11 @@ negative = model says no
 
 ---
 
-## 12. False Positive
+### 12. False Positive
 
 A false positive happens when the model predicts positive but the actual class is negative.
 
-### Examples
+#### Examples
 
 | Scenario | False Positive |
 |---|---|
@@ -554,7 +568,7 @@ A false positive happens when the model predicts positive but the actual class i
 | medical screening | healthy patient flagged as possible disease |
 | student risk model | student wrongly labelled at risk |
 
-### Impact
+#### Impact
 
 False positives may cause:
 
@@ -568,11 +582,11 @@ unfair treatment
 
 ---
 
-## 13. False Negative
+### 13. False Negative
 
 A false negative happens when the model predicts negative but the actual class is positive.
 
-### Examples
+#### Examples
 
 | Scenario | False Negative |
 |---|---|
@@ -581,7 +595,7 @@ A false negative happens when the model predicts negative but the actual class i
 | medical screening | disease case is missed |
 | security system | attack is not detected |
 
-### Impact
+#### Impact
 
 False negatives may cause:
 
@@ -593,29 +607,29 @@ delayed intervention
 harm to users
 ```
 
-### Important
+#### Important
 
 In some contexts, false negatives are more serious than false positives.
 
 ---
 
-## 14. Precision
+### 14. Precision
 
 Precision asks:
 
-### Precision example
+#### Precision example
 
 ```text
 Of the cases predicted positive, how many were actually positive?
 ```
 
-### Formula
+#### Formula
 
 ```text
 precision = true positives / (true positives + false positives)
 ```
 
-### Example
+#### Example
 
 A fraud model flags 100 transactions as fraud.
 
@@ -630,29 +644,29 @@ Precision:
 80 / 100 = 80%
 ```
 
-### Meaning
+#### Meaning
 
 High precision means fewer false alarms among positive predictions.
 
 ---
 
-## 15. Recall
+### 15. Recall
 
 Recall asks:
 
-### Recall example
+#### Recall example
 
 ```text
 Of all actual positive cases, how many did the model find?
 ```
 
-### Formula
+#### Formula
 
 ```text
 recall = true positives / (true positives + false negatives)
 ```
 
-### Example
+#### Example
 
 There are 100 actual fraud transactions.
 
@@ -667,20 +681,20 @@ Recall:
 70 / 100 = 70%
 ```
 
-### Meaning
+#### Meaning
 
 High recall means fewer positive cases are missed.
 
 ---
 
-## 16. Precision vs Recall
+### 16. Precision vs Recall
 
 | Metric | Main Question | Concern |
 |---|---|---|
 | Precision | When the model says positive, is it usually right? | false positives |
 | Recall | Did the model find most actual positives? | false negatives |
 
-### Spam Example
+#### Spam Example
 
 High precision:
 
@@ -694,37 +708,37 @@ High recall:
 most spam emails are caught
 ```
 
-### Trade-off
+#### Trade-off
 
 Sometimes increasing recall creates more false positives.  
 Sometimes increasing precision misses more positives.
 
 ---
 
-## 17. F1 Score Preview
+### 17. F1 Score Preview
 
 F1 score combines precision and recall into one measure.
 
-### F1 score example
+#### F1 score example
 
-### Why Useful?
+#### Why Useful?
 
 It is useful when both false positives and false negatives matter.
 
-### Student-Level Meaning
+#### Student-Level Meaning
 
 ```text
 F1 score balances precision and recall
 ```
 
-### Level Control
+#### Level Control
 
 You do not need to calculate F1 unless specifically asked.  
 Understand that it is used when accuracy alone is not enough and both precision and recall matter.
 
 ---
 
-## 18. Regression Evaluation
+### 18. Regression Evaluation
 
 Regression predicts numbers.
 
@@ -739,13 +753,13 @@ sales amount
 electricity demand
 ```
 
-### Evaluation Question
+#### Evaluation Question
 
 ```text
 How close is the predicted number to the actual number?
 ```
 
-### Common Metrics
+#### Common Metrics
 
 ```text
 mean absolute error
@@ -753,17 +767,17 @@ mean squared error
 root mean squared error
 ```
 
-### Simple Idea
+#### Simple Idea
 
 For regression, we measure prediction error.
 
 ---
 
-## 19. Prediction Error
+### 19. Prediction Error
 
 Prediction error is the difference between predicted and actual value.
 
-### Example
+#### Example
 
 ```text
 actual delivery time = 45 minutes
@@ -776,7 +790,7 @@ Error size:
 7 minutes
 ```
 
-### Another Example
+#### Another Example
 
 ```text
 actual house price = 800000
@@ -789,17 +803,17 @@ Error size:
 40000
 ```
 
-### Key Idea
+#### Key Idea
 
 Smaller error usually means better regression performance.
 
 ---
 
-## 20. Mean Absolute Error
+### 20. Mean Absolute Error
 
 Mean absolute error, or MAE, is the average absolute size of prediction errors.
 
-### Example
+#### Example
 
 | Actual | Predicted | Absolute Error |
 |---:|---:|---:|
@@ -813,43 +827,43 @@ Mean absolute error:
 (2 + 10 + 3) / 3 = 5
 ```
 
-### Meaning
+#### Meaning
 
 The model is wrong by about 5 units on average.
 
-### Why Useful?
+#### Why Useful?
 
 MAE is easy to interpret because it uses the same unit as the label.
 
 ---
 
-## 21. Mean Squared Error Preview
+### 21. Mean Squared Error Preview
 
 Mean squared error, or MSE, squares each error before averaging.
 
-### Simple Meaning
+#### Simple Meaning
 
 MSE gives larger penalty to large errors.
 
-### Example
+#### Example
 
 A delivery model with one very large error may get a worse MSE.
 
-### Level Control
+#### Level Control
 
 For student-friendly answers, MAE is usually easier to explain.  
 MSE is useful to mention if the question asks about regression metrics.
 
 ---
 
-## 22. Classification vs Regression Evaluation
+### 22. Classification vs Regression Evaluation
 
 | Task Type | Output | Evaluation Idea |
 |---|---|---|
 | Classification | category | compare predicted class with actual class |
 | Regression | number | measure size of numerical errors |
 
-### Examples
+#### Examples
 
 Classification:
 
@@ -868,39 +882,39 @@ mean squared error
 root mean squared error
 ```
 
-### Exam Phrase
+#### Exam Phrase
 
 Classification evaluation checks whether predicted classes match actual classes, while regression evaluation measures how close predicted numerical values are to actual values.
 
 ---
 
-## 23. Baseline Model
+### 23. Baseline Model
 
 A baseline is a simple comparison point.
 
-### Example: Classification
+#### Example: Classification
 
 If 90% of emails are NotSpam, a simple baseline may always predict NotSpam.
 
 A model should ideally do better than this baseline, especially on important classes.
 
-### Example: Regression
+#### Example: Regression
 
 A simple baseline may always predict the average house price.
 
 A good regression model should have lower error than this simple baseline.
 
-### Why Useful?
+#### Why Useful?
 
 A baseline helps judge whether a model is actually useful.
 
 ---
 
-## 24. Evaluation and Overfitting
+### 24. Evaluation and Overfitting
 
 Evaluation helps detect overfitting.
 
-### Pattern
+#### Pattern
 
 ```text
 training performance very high
@@ -914,7 +928,7 @@ model learned training data too specifically
 model does not generalize well
 ```
 
-### Example
+#### Example
 
 ```text
 training accuracy = 99%
@@ -929,18 +943,18 @@ overfitting
 
 ---
 
-## 25. Evaluation and Underfitting
+### 25. Evaluation and Underfitting
 
 Underfitting means the model is too simple or has not learned enough.
 
-### Pattern
+#### Pattern
 
 ```text
 training performance low
 testing performance low
 ```
 
-### Example
+#### Example
 
 ```text
 training accuracy = 58%
@@ -953,7 +967,7 @@ Likely issue:
 underfitting
 ```
 
-### Possible Causes
+#### Possible Causes
 
 ```text
 model too simple
@@ -965,11 +979,11 @@ wrong algorithm
 
 ---
 
-## 26. Evaluation and Fairness
+### 26. Evaluation and Fairness
 
 A model may perform well overall but poorly for some groups.
 
-### Example
+#### Example
 
 Speech model:
 
@@ -979,25 +993,25 @@ accuracy for group A = 96%
 accuracy for group B = 72%
 ```
 
-### Problem
+#### Problem
 
 The model may be unfair or unsafe for group B.
 
-### Good Practice
+#### Good Practice
 
 Evaluate performance across relevant groups, especially when the model affects people.
 
-### Exam Phrase
+#### Exam Phrase
 
 Overall performance may hide poor performance for specific groups, so models should be evaluated for fairness across relevant groups when decisions affect people.
 
 ---
 
-## 27. Evaluation and Safety
+### 27. Evaluation and Safety
 
 Some mistakes are more serious than others.
 
-### Medical Example
+#### Medical Example
 
 False negative:
 
@@ -1015,7 +1029,7 @@ model says possible disease when none is present
 
 This may cause stress and extra tests.
 
-### Key Idea
+#### Key Idea
 
 The best metric depends on the consequences of errors.
 
@@ -1023,11 +1037,11 @@ High-risk systems need stricter evaluation and human oversight.
 
 ---
 
-## 28. Evaluation and Privacy
+### 28. Evaluation and Privacy
 
 Evaluation data may contain personal data.
 
-### Privacy Concerns
+#### Privacy Concerns
 
 ```text
 testing data may contain sensitive records
@@ -1036,7 +1050,7 @@ model errors may reveal private details
 data may be reused beyond original purpose
 ```
 
-### Controls
+#### Controls
 
 ```text
 anonymization or pseudonymization
@@ -1047,19 +1061,19 @@ retention limits
 clear purpose
 ```
 
-### Connection
+#### Connection
 
 Evaluation must be technically useful and privacy-respecting.
 
 ---
 
-## 29. Worked Example: Spam Filter
+### 29. Worked Example: Spam Filter
 
-### Task
+#### Task
 
 Classify emails as spam or not spam.
 
-### Good Metrics
+#### Good Metrics
 
 ```text
 accuracy
@@ -1068,7 +1082,7 @@ precision
 recall
 ```
 
-### False Positive
+#### False Positive
 
 ```text
 normal email marked as spam
@@ -1080,7 +1094,7 @@ Impact:
 important message may be missed
 ```
 
-### False Negative
+#### False Negative
 
 ```text
 spam email allowed into inbox
@@ -1092,23 +1106,23 @@ Impact:
 user may see scam/phishing email
 ```
 
-### Evaluation Need
+#### Evaluation Need
 
 Balance catching spam with avoiding blocking important normal emails.
 
 ---
 
-## 30. Worked Example: Fraud Detection
+### 30. Worked Example: Fraud Detection
 
-### Task
+#### Task
 
 Classify transactions as fraud or not fraud.
 
-### Why Accuracy Is Not Enough
+#### Why Accuracy Is Not Enough
 
 Fraud is rare, so a model can get high accuracy by predicting NotFraud most of the time.
 
-### Important Metrics
+#### Important Metrics
 
 ```text
 recall = how many actual fraud cases are caught
@@ -1116,19 +1130,19 @@ precision = how many flagged cases are actually fraud
 confusion matrix = types of errors
 ```
 
-### Human Review
+#### Human Review
 
 Flagged transactions may need human or extra system review because false positives can harm normal customers.
 
 ---
 
-## 31. Worked Example: Medical Screening
+### 31. Worked Example: Medical Screening
 
-### Task
+#### Task
 
 Classify whether a scan shows possible disease signs.
 
-### False Negative
+#### False Negative
 
 ```text
 disease missed
@@ -1136,7 +1150,7 @@ disease missed
 
 This may be very serious.
 
-### False Positive
+#### False Positive
 
 ```text
 healthy patient flagged
@@ -1144,19 +1158,19 @@ healthy patient flagged
 
 This may cause stress and extra testing.
 
-### Evaluation Need
+#### Evaluation Need
 
 The model should be carefully evaluated, tested across patient groups, and reviewed by medical experts.
 
 ---
 
-## 32. Worked Example: Student Risk Model
+### 32. Worked Example: Student Risk Model
 
-### Task
+#### Task
 
 Predict whether a student is at risk of failing.
 
-### Metrics
+#### Metrics
 
 ```text
 accuracy
@@ -1166,31 +1180,31 @@ confusion matrix
 fairness across student groups
 ```
 
-### Risk
+#### Risk
 
 False positives may unfairly label students.  
 False negatives may miss students who need support.
 
-### Good Use
+#### Good Use
 
 The model should support teachers and students, not automatically punish students.
 
 ---
 
-## 33. Worked Example: House Price Prediction
+### 33. Worked Example: House Price Prediction
 
-### Task
+#### Task
 
 Predict house price.
 
-### Regression Metrics
+#### Regression Metrics
 
 ```text
 mean absolute error
 mean squared error
 ```
 
-### Example
+#### Example
 
 If MAE is:
 
@@ -1200,7 +1214,7 @@ If MAE is:
 
 then predictions are wrong by about 50,000 on average.
 
-### Evaluation Need
+#### Evaluation Need
 
 Check whether the error is acceptable for the use case.
 
@@ -1208,19 +1222,19 @@ An error of 50,000 may be too large for some users.
 
 ---
 
-## 34. Worked Example: Delivery Time Prediction
+### 34. Worked Example: Delivery Time Prediction
 
-### Task
+#### Task
 
 Predict delivery time in minutes.
 
-### Metric
+#### Metric
 
 ```text
 mean absolute error
 ```
 
-### Example
+#### Example
 
 MAE:
 
@@ -1234,39 +1248,39 @@ Meaning:
 prediction is wrong by about 6 minutes on average
 ```
 
-### Context
+#### Context
 
 A 6-minute error may be acceptable for food delivery, but not for emergency medical delivery.
 
 ---
 
-## 35. Scenario Answer Bank
+### 35. Scenario Answer Bank
 
-### If Asked: “Why evaluate a model?”
+#### If Asked: “Why evaluate a model?”
 
 ```text
 A model is evaluated to check how well it performs on unseen data, what errors it makes, and whether it is reliable enough for real-world use.
 ```
 
-### If Asked: “Explain accuracy”
+#### If Asked: “Explain accuracy”
 
 ```text
 Accuracy is the proportion of predictions that are correct. It is calculated as correct predictions divided by total predictions.
 ```
 
-### If Asked: “Why accuracy can be misleading”
+#### If Asked: “Why accuracy can be misleading”
 
 ```text
 Accuracy can be misleading when classes are imbalanced because a model may get high accuracy by predicting the majority class while failing to detect the minority class.
 ```
 
-### If Asked: “Explain precision and recall”
+#### If Asked: “Explain precision and recall”
 
 ```text
 Precision measures how many predicted positives are actually positive. Recall measures how many actual positives the model correctly finds.
 ```
 
-### If Asked: “Regression evaluation”
+#### If Asked: “Regression evaluation”
 
 ```text
 Regression models are evaluated by measuring how close predicted numerical values are to actual values, for example using mean absolute error.
@@ -1293,7 +1307,7 @@ A metric name alone is not enough. Explain why that metric fits the cost of erro
 
 ---
 
-## 36. Common Misconceptions
+### 36. Common Misconceptions
 
 | Mistake | Why it is wrong | Better understanding |
 |---|---|---|

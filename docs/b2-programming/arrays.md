@@ -1,4 +1,12 @@
-﻿# Arrays
+---
+outline: [2, 2]
+---
+
+# Arrays
+
+::: info Programming practice
+Pseudocode tasks on this page are algorithm-planning drills. Paper 2 programming questions use your chosen Java or Python option. After planning an answer, implement it in that language; use the [integrated practice set](../exam-practice/paper-2-integrated-practice) for paired Java/Python questions.
+:::
 
 ## 1. Lesson Goals
 
@@ -11,7 +19,7 @@ By the end of this lesson, students should be able to:
 - explain zero-based indexing
 - traverse an array using a loop
 - use arrays to calculate total, average, count, maximum, and minimum
-- write and trace array algorithms in IB pseudocode and Java
+- write and trace array algorithms in learning pseudocode and Java
 - identify common array errors such as out-of-bounds errors
 - answer exam-style code tracing and algorithm writing questions
 
@@ -25,7 +33,7 @@ By the end of this lesson, students should be able to:
 | Label | SL Core |
 | Main skill | Storing and processing multiple values using arrays |
 | Connected topics | Variables, loops, selection, searching, sorting, testing |
-| Programming language focus | IB pseudocode + Java |
+| Programming language focus | learning pseudocode + Java |
 | Exam relevance | Trace tables, array traversal, algorithm writing, output prediction, error correction |
 
 ::: tip Learning Focus
@@ -35,6 +43,8 @@ Arrays connect directly to loops. Most array algorithms use a loop to visit each
 ---
 
 ## Start here: arrays before searching and sorting
+
+[Detailed explanations](#detailed-explanations-and-worked-examples) · [Find the syllabus skill](../course-overview/syllabus-checklist)
 
 Arrays store multiple values under one variable name. Each item is accessed using an index.
 
@@ -73,7 +83,7 @@ After studying this page, you should be able to:
 
 Traversal means visiting each element in order. The loop variable is used as the index, and the stopping condition must match the array length.
 
-IB-style pseudocode:
+Learning pseudocode:
 
 ```text
 FOR i = 0 TO LENGTH(array) - 1 DO
@@ -127,7 +137,11 @@ When tracing or writing array pseudocode, use this order:
 
 ---
 
-## 3. Key Terms
+## Detailed explanations and worked examples
+
+Use these sections when you need another explanation or a different example. For a first pass, complete the core route above and then attempt the practice below.
+
+### 3. Key Terms
 
 | English Term | 中文解释 | Exam-style meaning |
 |---|---|---|
@@ -144,12 +158,12 @@ When tracing or writing array pseudocode, use this order:
 
 ---
 
-## 4. Concept Explanation
+### 4. Concept Explanation
 
 <LangBlock>
 <template #cn>
 
-### 中文讲解
+#### 中文讲解
 
 **Array（数组）** 是一种可以在同一个名字下存储多个值的数据结构。
 
@@ -201,7 +215,7 @@ marks[3] 是 62
 
 <template #en>
 
-### English Explanation
+#### English Explanation
 
 An **array** is a data structure that stores multiple values under one name.
 
@@ -254,9 +268,9 @@ The key skills for arrays are:
 
 ---
 
-## 5. Real-life Example
+### 5. Real-life Example
 
-### Example: Student Marks
+#### Example: Student Marks
 
 A teacher wants to store marks for one class.
 
@@ -288,9 +302,9 @@ Arrays are useful when a program needs to store and process many related values 
 
 ---
 
-## 6. Array Declaration and Initialization
+### 6. Array Declaration and Initialization
 
-## 6.1 Java: Create an Array with Values
+#### 6.1 Java: Create an Array with Values
 
 ```java
 int[] marks = {80, 75, 90, 62};
@@ -304,7 +318,7 @@ int[] marks = {80, 75, 90, 62};
 
 ---
 
-## 6.2 Java: Create an Empty Array with Fixed Size
+#### 6.2 Java: Create an Empty Array with Fixed Size
 
 ```java
 int[] marks = new int[5];
@@ -330,7 +344,7 @@ marks[4] = 88;
 
 ---
 
-## 6.3 IB Pseudocode Style
+#### 6.3 Learning Pseudocode Style
 
 ```text
 marks = [80, 75, 90, 62]
@@ -346,7 +360,7 @@ Different teachers and resources may write pseudocode slightly differently. The 
 
 ---
 
-## 7. Indexing example: zero-based indexing
+### 7. Indexing example: zero-based indexing
 
 Java arrays start from index `0`.
 
@@ -388,9 +402,9 @@ For an array with length `n`, valid Java indexes are from `0` to `n - 1`.
 
 ---
 
-## 8. Updating example: accessing and updating elements
+### 8. Updating example: accessing and updating elements
 
-### 8.1 Access an Element
+#### 8.1 Access an Element
 
 ```java
 int[] marks = {80, 75, 90};
@@ -406,7 +420,7 @@ Output:
 
 Because `marks[1]` is the second element.
 
-### 8.2 Update an Element
+#### 8.2 Update an Element
 
 ```java
 marks[1] = 88;
@@ -418,7 +432,7 @@ Now the array becomes:
 [80, 88, 90]
 ```
 
-### 8.3 Trace example
+#### 8.3 Trace example
 
 | Step | Code | Array |
 |---|---|---|
@@ -428,11 +442,11 @@ Now the array becomes:
 
 ---
 
-## 9. Array Traversal
+### 9. Array Traversal
 
 **Traversal** means visiting each element in an array.
 
-### 9.1 IB Pseudocode Pattern
+#### 9.1 Learning Pseudocode Pattern
 
 ```text
 FOR i = 0 TO LENGTH(marks) - 1 DO
@@ -440,7 +454,7 @@ FOR i = 0 TO LENGTH(marks) - 1 DO
 END FOR
 ```
 
-### 9.2 Java Pattern
+#### 9.2 Java Pattern
 
 ```java
 for (int i = 0; i < marks.length; i++) {
@@ -448,7 +462,7 @@ for (int i = 0; i < marks.length; i++) {
 }
 ```
 
-### 9.3 Why `i < marks.length`?
+#### 9.3 Why `i < marks.length`?
 
 If the array has 5 elements:
 
@@ -473,9 +487,9 @@ because index 5 does not exist.
 
 ---
 
-## 10. Traversal example: output all elements
+### 10. Traversal example: output all elements
 
-### Java Code
+#### Java Code
 
 ```java
 public class OutputArray {
@@ -489,7 +503,7 @@ public class OutputArray {
 }
 ```
 
-### Line-by-line Explanation
+#### Line-by-line Explanation
 
 | Code | Explanation |
 |---|---|
@@ -500,7 +514,7 @@ public class OutputArray {
 | `marks[i]` | Accesses the current element |
 | `System.out.println(...)` | Outputs current element |
 
-### Trace Table
+#### Trace Table
 
 | Iteration | i | marks[i] | Output |
 |---:|---:|---:|---:|
@@ -521,9 +535,9 @@ Final output:
 
 ---
 
-## 11. Worked Example 2: Calculate Total
+### 11. Worked Example 2: Calculate Total
 
-### IB Pseudocode
+#### Learning Pseudocode
 
 ```text
 marks = [80, 75, 90, 62]
@@ -536,7 +550,7 @@ END FOR
 OUTPUT total
 ```
 
-### Java Code
+#### Java Code
 
 ```java
 public class ArrayTotal {
@@ -553,7 +567,7 @@ public class ArrayTotal {
 }
 ```
 
-### Trace Table
+#### Trace Table
 
 | Iteration | i | marks[i] | total before | total after |
 |---:|---:|---:|---:|---:|
@@ -574,9 +588,9 @@ The variable `total` is an accumulator because it stores a running total as the 
 
 ---
 
-## 12. Worked Example 3: Calculate Average
+### 12. Worked Example 3: Calculate Average
 
-### Java Code
+#### Java Code
 
 ```java
 public class ArrayAverage {
@@ -594,7 +608,7 @@ public class ArrayAverage {
 }
 ```
 
-### Explanation
+#### Explanation
 
 | Code | Explanation |
 |---|---|
@@ -603,7 +617,7 @@ public class ArrayAverage {
 | `(double) total` | Converts total to double to avoid integer-only division |
 | `average` | Stores the mean value |
 
-### Example Calculation
+#### Example Calculation
 
 ```text
 total = 307
@@ -613,13 +627,13 @@ average = 307 / 4 = 76.75
 
 ---
 
-## 13. Worked Example 4: Count Values Meeting a Condition
+### 13. Worked Example 4: Count Values Meeting a Condition
 
-### Problem
+#### Problem
 
 Count how many marks are greater than or equal to 50.
 
-### IB Pseudocode
+#### Learning Pseudocode
 
 ```text
 count = 0
@@ -633,7 +647,7 @@ END FOR
 OUTPUT count
 ```
 
-### Java Code
+#### Java Code
 
 ```java
 public class CountPassMarks {
@@ -652,7 +666,7 @@ public class CountPassMarks {
 }
 ```
 
-### Trace Table
+#### Trace Table
 
 | i | marks[i] | Condition `marks[i] >= 50` | count |
 |---:|---:|---|---:|
@@ -670,13 +684,13 @@ Pass count: 3
 
 ---
 
-## 14. Worked Example 5: Find Maximum Value
+### 14. Worked Example 5: Find Maximum Value
 
-### Problem
+#### Problem
 
 Find the largest value in an array.
 
-### Key Idea
+#### Key Idea
 
 Start by assuming the first value is the maximum:
 
@@ -686,7 +700,7 @@ int max = values[0];
 
 Then compare every other value with `max`.
 
-### IB Pseudocode
+#### Learning Pseudocode
 
 ```text
 max = values[0]
@@ -700,7 +714,7 @@ END FOR
 OUTPUT max
 ```
 
-### Java Code
+#### Java Code
 
 ```java
 public class FindMax {
@@ -719,7 +733,7 @@ public class FindMax {
 }
 ```
 
-### Trace Table
+#### Trace Table
 
 | i | values[i] | max before | Condition `values[i] > max` | max after |
 |---:|---:|---:|---|---:|
@@ -741,9 +755,9 @@ Do not set `max = 0` unless you are sure all values are positive. If all values 
 
 ---
 
-## 15. Worked Example 6: Find Minimum Value
+### 15. Worked Example 6: Find Minimum Value
 
-### Java Code
+#### Java Code
 
 ```java
 public class FindMin {
@@ -762,7 +776,7 @@ public class FindMin {
 }
 ```
 
-### Difference from Maximum
+#### Difference from Maximum
 
 | Maximum Algorithm | Minimum Algorithm |
 |---|---|
@@ -772,15 +786,15 @@ public class FindMin {
 
 ---
 
-## 16. Common exam bridge: simple linear search preview
+### 16. Common exam bridge: simple linear search preview
 
 Searching will be covered in more detail in the next page, but arrays are the foundation.
 
-### Problem
+#### Problem
 
 Check whether `target` exists in the array.
 
-### Java Code
+#### Java Code
 
 ```java
 public class SearchPreview {
@@ -800,7 +814,7 @@ public class SearchPreview {
 }
 ```
 
-### Trace Table
+#### Trace Table
 
 | i | values[i] | target | Condition `values[i] == target` | found |
 |---:|---:|---:|---|---|
@@ -818,9 +832,9 @@ true
 
 ---
 
-## 17. Parallel Arrays
+### 17. Parallel Arrays
 
-### 17.1 What are Parallel Arrays?
+#### 17.1 What are Parallel Arrays?
 
 Parallel arrays are two or more arrays where related data is stored at the same index.
 
@@ -845,7 +859,7 @@ Ben has 72
 Clara has 90
 ```
 
-### 17.2 Java Example
+#### 17.2 Java Example
 
 ```java
 public class ParallelArrays {
@@ -1303,7 +1317,7 @@ Write a Java program that:
 
 ### Independent practice part C: Pseudocode
 
-Write IB pseudocode to find the smallest value in an array.
+Write learning pseudocode to find the smallest value in an array.
 
 ---
 

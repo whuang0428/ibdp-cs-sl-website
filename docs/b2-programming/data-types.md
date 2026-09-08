@@ -1,6 +1,12 @@
-﻿# Data Types
+---
+outline: [2, 2]
+---
+
+# Data Types
 
 ## Start here
+
+[Detailed explanations](#detailed-explanations-and-worked-examples) · [Find the syllabus skill](../course-overview/syllabus-checklist)
 
 A **data type** tells a program what kind of **value** a **variable** can store and what operations are valid for that value. In simple terms, it helps the program decide whether a value should be treated as a number, text, true/false flag, single symbol, or collection.
 
@@ -322,10 +328,10 @@ Identify the problem and explain how it could be fixed.
 
 ## Page map
 
-- [Lesson goals](#1-lesson-goals)
-- [Syllabus mapping](#2-syllabus-mapping)
+- [Lesson goals](#_1-lesson-goals)
+- [Syllabus mapping](#_2-syllabus-mapping)
 - [Core checklist](#core-checklist)
-- [Key terms and detailed lesson](#3-key-terms)
+- [Key terms and detailed lesson](#_3-key-terms)
 
 ---
 
@@ -336,7 +342,7 @@ By the end of this lesson, students should be able to:
 - explain what a data type is
 - choose suitable data types for different values
 - distinguish `int`, `double`, `boolean`, `char`, and `String` in Java
-- compare Java data types with IB pseudocode data types
+- compare Java data types with learning pseudocode data types
 - explain why choosing the correct data type matters
 - identify common errors caused by wrong data types
 - explain integer division and decimal division
@@ -354,7 +360,7 @@ By the end of this lesson, students should be able to:
 | Label | SL Core |
 | Main skill | Choosing and using suitable data types |
 | Connected topics | Variables, input/output, selection, loops, arrays, testing |
-| Programming language focus | IB pseudocode + Java |
+| Programming language focus | learning pseudocode + Java |
 | Exam relevance | Variable declaration, data type selection, expression tracing, debugging |
 
 ::: tip Learning Focus
@@ -363,7 +369,11 @@ A variable is not only a name. It also has a data type. The data type controls w
 
 ---
 
-## 3. Key Terms
+## Detailed explanations and worked examples
+
+Use these sections when you need another explanation or a different example. For a first pass, complete the core route above and then attempt the practice below.
+
+### 3. Key Terms
 
 | English Term | 中文解释 | Exam-style meaning |
 |---|---|---|
@@ -381,12 +391,12 @@ A variable is not only a name. It also has a data type. The data type controls w
 
 ---
 
-## 4. Concept Explanation
+### 4. Concept Explanation
 
 <LangBlock>
 <template #cn>
 
-### 中文讲解
+#### 中文讲解
 
 **Data type（数据类型）** 表示变量可以存储什么类型的数据。
 
@@ -426,7 +436,7 @@ String name = "Alice";
 
 <template #en>
 
-### English Explanation
+#### English Explanation
 
 A **data type** describes what kind of data a variable can store.
 
@@ -467,9 +477,9 @@ Whether a student passed can be stored as a `boolean` because it is either true 
 
 ---
 
-## 5. Real-life Example
+### 5. Real-life Example
 
-### Example: Student Record
+#### Example: Student Record
 
 A program stores information about a student.
 
@@ -487,9 +497,9 @@ Choosing suitable data types makes the program more reliable and easier to under
 
 ---
 
-## 6. IB Pseudocode Data Types vs Java Data Types
+### 6. Learning Pseudocode Data Types vs Java Data Types
 
-| Concept | IB Pseudocode | Java |
+| Concept | Learning Pseudocode | Java |
 |---|---|---|
 | Whole number | `INTEGER` | `int` |
 | Decimal number | `REAL` | `double` |
@@ -497,7 +507,7 @@ Choosing suitable data types makes the program more reliable and easier to under
 | Single character | `CHARACTER` | `char` |
 | Text | `STRING` | `String` |
 
-### Example in IB Pseudocode
+#### Example in Learning Pseudocode
 
 ```text
 DECLARE age : INTEGER
@@ -507,7 +517,7 @@ DECLARE grade : CHARACTER
 DECLARE name : STRING
 ```
 
-### Example in Java
+#### Example in Java
 
 ```java
 int age = 16;
@@ -519,9 +529,9 @@ String name = "Alice";
 
 ---
 
-## 7. Integer: `int`
+### 7. Integer: `int`
 
-## 7.1 What is `int`?
+#### 7.1 What is `int`?
 
 `int` stores whole numbers.
 
@@ -533,7 +543,7 @@ int numberOfStudents = 24;
 int score = 90;
 ```
 
-### Suitable for
+##### Suitable for
 
 | Data | Why |
 |---|---|
@@ -542,7 +552,7 @@ int score = 90;
 | Score out of 100 | Usually whole number |
 | Array index | Whole number position |
 
-### Not suitable for
+##### Not suitable for
 
 ```java
 int price = 12.5; // wrong
@@ -552,9 +562,9 @@ int price = 12.5; // wrong
 
 ---
 
-## 8. Real Number: `double`
+### 8. Real Number: `double`
 
-## 8.1 What is `double`?
+#### 8.1 What is `double`?
 
 `double` stores numbers that may have decimals.
 
@@ -566,7 +576,7 @@ double average = 76.75;
 double height = 1.82;
 ```
 
-### Suitable for
+##### Suitable for
 
 | Data | Why |
 |---|---|
@@ -575,7 +585,7 @@ double height = 1.82;
 | Height | Often decimal |
 | Measurement | May need precision |
 
-### Example
+##### Example
 
 ```java
 int total = 155;
@@ -590,9 +600,9 @@ Output value:
 
 ---
 
-## 9. Boolean: `boolean`
+### 9. Boolean: `boolean`
 
-## 9.1 What is `boolean`?
+#### 9.1 What is `boolean`?
 
 `boolean` stores either:
 
@@ -609,7 +619,7 @@ boolean passed = true;
 boolean loggedIn = false;
 ```
 
-### Suitable for
+##### Suitable for
 
 | Data | Example |
 |---|---|
@@ -618,7 +628,7 @@ boolean loggedIn = false;
 | Whether login is successful | `loggedIn = true` |
 | Whether input is valid | `valid = age >= 0` |
 
-### Example with Selection
+##### Example with Selection
 
 ```java
 boolean found = true;
@@ -638,9 +648,9 @@ This works, but it is longer than needed.
 
 ---
 
-## 10. Character: `char`
+### 10. Character: `char`
 
-## 10.1 What is `char`?
+#### 10.1 What is `char`?
 
 `char` stores a single character.
 
@@ -652,7 +662,7 @@ char initial = 'J';
 char answer = 'Y';
 ```
 
-### Important Syntax
+##### Important Syntax
 
 Use single quotes for `char`:
 
@@ -670,9 +680,9 @@ Double quotes create a `String`.
 
 ---
 
-## 11. String: `String`
+### 11. String: `String`
 
-## 11.1 What is `String`?
+#### 11.1 What is `String`?
 
 `String` stores text.
 
@@ -684,7 +694,7 @@ String fullName = "Alice Chen";
 String password = "abc123";
 ```
 
-### Important Syntax
+##### Important Syntax
 
 Use double quotes for `String`:
 
@@ -692,13 +702,13 @@ Use double quotes for `String`:
 String name = "Alice";
 ```
 
-### String with Spaces
+##### String with Spaces
 
 ```java
 String fullName = "Alice Chen";
 ```
 
-### String Comparison
+##### String Comparison
 
 Use `.equals()`:
 
@@ -717,7 +727,7 @@ if (name == "Alice") {  // avoid
 
 ---
 
-## 12. `char` vs `String`
+### 12. `char` vs `String`
 
 | Feature | `char` | `String` |
 |---|---|---|
@@ -727,7 +737,7 @@ if (name == "Alice") {  // avoid
 | Java type | primitive type | class/reference type |
 | Used for | grade letter, initial | names, messages, passwords |
 
-### Examples
+#### Examples
 
 ```java
 char grade = 'A';
@@ -739,11 +749,11 @@ String gradeText = "A";
 
 ---
 
-## 13. Type Mismatch
+### 13. Type Mismatch
 
 A type mismatch happens when a value does not match the variable's data type.
 
-### Examples
+#### Examples
 
 ```java
 int age = "sixteen";      // wrong
@@ -769,9 +779,9 @@ Text values need quotes. Numeric values usually do not.
 
 ---
 
-## 14. Integer Division
+### 14. Integer Division
 
-## 14.1 The Problem
+#### 14.1 The Problem
 
 In Java:
 
@@ -792,7 +802,7 @@ Because both `5` and `2` are integers, so Java performs integer division and rem
 
 ---
 
-## 14.2 Decimal Division
+#### 14.2 Decimal Division
 
 To get a decimal result, at least one side should be `double`.
 
@@ -815,9 +825,9 @@ double result = (double) 5 / 2;
 
 ---
 
-## 15. Casting
+### 15. Casting
 
-## 15.1 What is Casting?
+#### 15.1 What is Casting?
 
 **Casting** converts a value from one data type to another.
 
@@ -852,13 +862,13 @@ With `(double)`:
 
 ---
 
-## 16. Worked Example 1: Average Mark
+### 16. Worked Example 1: Average Mark
 
-### Problem
+#### Problem
 
 Calculate the average of two integer marks.
 
-### Wrong Version
+#### Wrong Version
 
 ```java
 int mark1 = 80;
@@ -875,12 +885,12 @@ Output:
 77.0
 ```
 
-### Why?
+#### Why?
 
 `(mark1 + mark2)` is integer 155.  
 `155 / 2` uses integer division, giving 77.
 
-### Correct Version
+#### Correct Version
 
 ```java
 int mark1 = 80;
@@ -899,9 +909,9 @@ Output:
 
 ---
 
-## 17. Worked Example 2: Choosing Data Types
+### 17. Worked Example 2: Choosing Data Types
 
-### Scenario
+#### Scenario
 
 A program stores product information.
 
@@ -913,7 +923,7 @@ A program stores product information.
 | In stock? | `true` | `boolean` | True or false |
 | Category code | `'A'` | `char` | Single letter code |
 
-### Java Code
+#### Java Code
 
 ```java
 String productName = "Keyboard";
@@ -925,7 +935,7 @@ char categoryCode = 'A';
 
 ---
 
-## 18. Worked Example 3: Boolean from a Condition
+### 18. Worked Example 3: Boolean from a Condition
 
 A Boolean value can store the result of a condition.
 
@@ -958,7 +968,7 @@ if (passed) {
 
 ---
 
-## 19. Worked Example 4: Input and Data Types
+### 19. Worked Example 4: Input and Data Types
 
 ```java
 import java.util.Scanner;
@@ -987,7 +997,7 @@ public class StudentInput {
 }
 ```
 
-### Variable Table
+#### Variable Table
 
 | Variable | Type | Reason |
 |---|---|---|
@@ -998,7 +1008,7 @@ public class StudentInput {
 
 ---
 
-## 20. Choosing Suitable Data Types
+### 20. Choosing Suitable Data Types
 
 | Data | Suitable Type | Reason |
 |---|---|---|
@@ -1227,7 +1237,7 @@ String initial = 'J';
 
 ### Question 7
 
-Write IB pseudocode declarations for:
+Write learning pseudocode declarations for:
 
 ```text
 age, name, average, passed

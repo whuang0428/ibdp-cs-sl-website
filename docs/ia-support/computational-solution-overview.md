@@ -1,5 +1,20 @@
 # Computational Solution Overview
 
+
+## Assessment evidence and writing budget
+
+| Criterion | Marks | Recommended words | Evidence to prioritize |
+|---|---|---|---|
+| A: Problem specification | 4 | 300 | Defined problem, computational context and measurable criteria |
+| B: Planning | 4 | 150 | Problem decomposition and a plan covering success criteria |
+| C: System overview | 6 | 150 | System model, algorithms and a viable testing strategy |
+| D: Development | 12 | 1000 | Explained code decisions and evidence that the product works correctly and effectively |
+| E: Evaluation | 4 | 400 | Judgement against success criteria and justified improvements |
+
+The total is 30 marks. These word allocations are recommendations, not separate limits or a guarantee of marks. The report limit is 2000 words. Use the latest guide and clarifications provided by your school when counting words and packaging evidence.
+
+Submit the main documentation as one PDF with A–E sections and the total word count on its first page. Submit a separate video of no more than five minutes and one appendix PDF containing the full source code and referred-to resources. The appendix is required but is not assessed evidence: place the code excerpts and explanations needed for marks in the report. OOP is not mandatory for the IA; choose an approach suited to your problem.
+
 ## 1. What Is a Computational Solution?
 
 A computational solution is a software-based solution created to solve a specific problem. It should use computer science ideas such as programming, data, algorithms, logic, testing, and evaluation.
@@ -47,7 +62,7 @@ The goal is not to make the biggest possible product. The goal is to make a suit
 | IA process stage | Related criterion | What students should focus on |
 |---|---|---|
 | Understand the problem | Criterion A: Problem specification | Define the problem, context, and need for a computational solution |
-| Plan the solution | Criterion B: Planning | Success criteria, resources, timeline, and plan |
+| Plan the solution | Criterion B: Planning | Decomposition and a chronological plan linked to success criteria |
 | Explain the system | Criterion C: System overview | Structure, algorithms, data model, and testing strategy |
 | Build the product | Criterion D: Development | Programming techniques and development evidence |
 | Judge the product | Criterion E: Evaluation | Success criteria, limitations, and improvements |

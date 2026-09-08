@@ -1,4 +1,8 @@
-﻿# Searching and Sorting Extension
+---
+outline: [2, 2]
+---
+
+# Searching and Sorting Extension
 
 ::: warning Extension / enrichment content
 This page is for extension learning or HL-related enrichment. It is not a required SL core topic unless your teacher tells you to study it.
@@ -955,7 +959,7 @@ Binary search repeatedly compares the target with the middle item of a sorted li
 Binary search uses the order of the data to decide which half to discard, so it only works correctly if the data is sorted.
 ```
 
-### If Asked: “Compare linear and binary search”
+### If Asked: “Compare and contrast linear and binary search”
 
 ```text
 Linear search works on unsorted data but may check every item. Binary search is more efficient for large sorted lists because it halves the search space each step.
@@ -976,6 +980,8 @@ Sorting arranges data into a defined order, making it easier to read, compare, s
 ---
 
 ## 31. Exam-style Questions
+
+<a id="review-8769aa7e91"></a>
 
 ### Question 1 [2 marks]
 
@@ -1005,7 +1011,7 @@ Binary search compares the target with the middle item and uses the sorted order
 
 ### Question 3 [4 marks]
 
-Compare linear search and binary search.
+Compare and contrast linear search and binary search.
 
 <details>
 <summary>Mark Scheme Style Answer</summary>
@@ -1197,9 +1203,11 @@ The smallest or largest remaining item, depending on sort order.
 
 ## 33. Independent Practice
 
-### Question 1
+### Question 1 (Review)
 
-Define linear search.
+[Review: Define linear search](#review-8769aa7e91). Attempt the linked question again from memory before checking the explanation. This returns to the original exercise rather than introducing a new question.
+
+---
 
 ### Question 2
 

@@ -1,11 +1,19 @@
-﻿# Variables
+---
+outline: [2, 2]
+---
+
+# Variables
+
+::: info Programming practice
+Pseudocode tasks on this page are algorithm-planning drills. Paper 2 programming questions use your chosen Java or Python option. After planning an answer, implement it in that language; use the [integrated practice set](../exam-practice/paper-2-integrated-practice) for paired Java/Python questions.
+:::
 
 ## Page map
 
-- [Lesson goals](#1-lesson-goals)
-- [Syllabus mapping](#2-syllabus-mapping)
+- [Lesson goals](#_1-lesson-goals)
+- [Syllabus mapping](#_2-syllabus-mapping)
 - [Core checklist](#core-checklist)
-- [Key terms and detailed lesson](#3-key-terms)
+- [Key terms and detailed lesson](#_3-key-terms)
 
 ---
 
@@ -15,7 +23,7 @@ By the end of this lesson, students should be able to:
 
 - explain what a variable is and why variables are used
 - identify variable name, value, and data type
-- write variable assignment in IB pseudocode and Java
+- write variable assignment in learning pseudocode and Java
 - distinguish assignment from comparison
 - trace variable values as a program runs
 - update variable values correctly
@@ -35,7 +43,7 @@ By the end of this lesson, students should be able to:
 | Label | SL Core |
 | Main skill | Storing, updating, and tracing values |
 | Connected topics | Input/output, data types, selection, loops, arrays, searching, sorting |
-| Programming language focus | IB pseudocode + Java |
+| Programming language focus | learning pseudocode + Java |
 | Exam relevance | Trace tables, assignment, output prediction, algorithm writing, debugging |
 
 ::: tip Learning Focus
@@ -45,6 +53,8 @@ Variables are the memory of a program. Most programming mistakes happen because 
 ---
 
 ## Start here: variables store changing values
+
+[Detailed explanations](#detailed-explanations-and-worked-examples) · [Find the syllabus skill](../course-overview/syllabus-checklist)
 
 A **variable** is a named place in memory that stores a value while a program runs. Variables let a program remember input, store calculated results, update totals, count events, and produce output.
 
@@ -390,7 +400,17 @@ Meaningful variable names such as `studentMark`, `passMark`, and `passCount` mak
 
 ---
 
-## 3. Key Terms
+## Scope across subprograms
+
+Study [local variables, class/module state and return values](./strings-functions) alongside assignment. Trace values separately for each function call; the same name can refer to different local variables.
+
+---
+
+## Detailed explanations and worked examples
+
+Use these sections when you need another explanation or a different example. For a first pass, complete the core route above and then attempt the practice below.
+
+### 3. Key Terms
 
 | English Term | 中文解释 | Exam-style meaning |
 |---|---|---|
@@ -408,12 +428,12 @@ Meaningful variable names such as `studentMark`, `passMark`, and `passCount` mak
 
 ---
 
-## 4. Concept Explanation
+### 4. Concept Explanation
 
 <LangBlock>
 <template #cn>
 
-### 中文讲解
+#### 中文讲解
 
 **Variable（变量）** 是程序中用来存储数据的“有名字的位置”。
 
@@ -458,7 +478,7 @@ score = 90;
 
 <template #en>
 
-### English Explanation
+#### English Explanation
 
 A **variable** is a named storage location used to store data in a program.
 
@@ -504,9 +524,9 @@ The key ideas for variables are:
 
 ---
 
-## 5. Real-life Example
+### 5. Real-life Example
 
-### Example: Score in a Game
+#### Example: Score in a Game
 
 A game stores the player's score.
 
@@ -540,9 +560,9 @@ The variable `score` stores the current state of the game. Each assignment updat
 
 ---
 
-## 6. Variables in IB Pseudocode
+### 6. Variables in Learning Pseudocode
 
-### 6.1 Assignment
+#### 6.1 Assignment
 
 ```text
 score = 85
@@ -552,7 +572,7 @@ passed = true
 
 In pseudocode, assignment usually uses `=`.
 
-### 6.2 Updating a Variable
+#### 6.2 Updating a Variable
 
 ```text
 score = score + 5
@@ -572,9 +592,9 @@ score = 15
 
 ---
 
-## 7. Variables in Java
+### 7. Variables in Java
 
-## 7.1 Declaring and Initializing
+#### 7.1 Declaring and Initializing
 
 ```java
 int score = 85;
@@ -587,7 +607,7 @@ This line does two things:
 | Declaration | creates the variable `score` |
 | Initialization | gives it the starting value `85` |
 
-## 7.2 Declaration First, Assignment Later
+#### 7.2 Declaration First, Assignment Later
 
 ```java
 int score;
@@ -596,7 +616,7 @@ score = 85;
 
 This is also allowed, but the variable should be assigned a value before being used.
 
-## 7.3 Multiple Examples
+#### 7.3 Multiple Examples
 
 ```java
 int age = 16;
@@ -608,7 +628,7 @@ String name = "Alice";
 
 ---
 
-## 8. Assignment vs Comparison
+### 8. Assignment vs Comparison
 
 This is a very important difference.
 
@@ -617,7 +637,7 @@ This is a very important difference.
 | `=` | assignment | `score = 80;` |
 | `==` | comparison | `score == 80` |
 
-### Assignment
+#### Assignment
 
 ```java
 score = 80;
@@ -625,7 +645,7 @@ score = 80;
 
 This stores 80 in `score`.
 
-### Comparison
+#### Comparison
 
 ```java
 if (score == 80) {
@@ -641,9 +661,9 @@ Do not write `if (score = 80)` in Java. Use `==` for comparison.
 
 ---
 
-## 9. Tracing Variable Reassignment
+### 9. Tracing Variable Reassignment
 
-### Java Code
+#### Java Code
 
 ```java
 int x = 5;
@@ -653,7 +673,7 @@ x = x + 2;
 System.out.println(x);
 ```
 
-### Trace Table
+#### Trace Table
 
 | Step | Code | x |
 |---:|---|---:|
@@ -668,13 +688,13 @@ Output:
 10
 ```
 
-### Explanation
+#### Explanation
 
 The value of `x` changes over time. The program does not remember old values unless they are stored somewhere else.
 
 ---
 
-## 10. Important Pattern: `x = x + 1`
+### 10. Important Pattern: `x = x + 1`
 
 Students often find this confusing.
 
@@ -714,11 +734,11 @@ x = x + 1;
 
 ---
 
-## 11. Counter Variables
+### 11. Counter Variables
 
 A **counter** counts how many times something happens.
 
-### Java Example
+#### Java Example
 
 ```java
 int count = 0;
@@ -736,7 +756,7 @@ Output:
 3
 ```
 
-### In a Loop
+#### In a Loop
 
 ```java
 int passCount = 0;
@@ -755,11 +775,11 @@ System.out.println(passCount);
 
 ---
 
-## 12. Accumulator Variables
+### 12. Accumulator Variables
 
 An **accumulator** builds up a total.
 
-### Java Example
+#### Java Example
 
 ```java
 int total = 0;
@@ -777,7 +797,7 @@ Output:
 60
 ```
 
-### In a Loop
+#### In a Loop
 
 ```java
 int total = 0;
@@ -806,9 +826,9 @@ Output:
 
 ---
 
-## 13. Swapping Two Variables
+### 13. Swapping Two Variables
 
-### 13.1 Problem
+#### 13.1 Problem
 
 Suppose:
 
@@ -824,7 +844,7 @@ a = 9
 b = 5
 ```
 
-### 13.2 Wrong Swap
+#### 13.2 Wrong Swap
 
 ```java
 a = b;
@@ -841,7 +861,7 @@ Trace:
 
 The original value of `a` is lost.
 
-### 13.3 Correct Swap
+#### 13.3 Correct Swap
 
 ```java
 int temp = a;
@@ -871,7 +891,7 @@ Swapping is used in sorting algorithms such as bubble sort.
 
 ---
 
-## 14. Constants
+### 14. Constants
 
 A **constant** is a value that should not change.
 
@@ -884,7 +904,7 @@ final int MAX_MARK = 100;
 
 If a value should remain fixed, a constant makes the code clearer and safer.
 
-### Example
+#### Example
 
 ```java
 final int PASS_MARK = 50;
@@ -898,9 +918,9 @@ This is clearer than writing `50` many times.
 
 ---
 
-## 15. Variable Naming Rules and Style
+### 15. Variable Naming Rules and Style
 
-## 15.1 Java Naming Rules
+#### 15.1 Java Naming Rules
 
 Variable names:
 
@@ -917,7 +937,7 @@ Variable names:
 | `totalMarks` | `class` | `class` is a Java keyword |
 | `mark1` | `mark-1` | hyphen not allowed |
 
-## 15.2 Good Naming Style
+#### 15.2 Good Naming Style
 
 Use meaningful names.
 
@@ -938,13 +958,13 @@ passCount
 
 ---
 
-## 16. Worked Example 1: Input and Variable Update
+### 16. Worked Example 1: Input and Variable Update
 
-### Problem
+#### Problem
 
 Input a mark, add 5 bonus marks, output final mark.
 
-### Java Code
+#### Java Code
 
 ```java
 import java.util.Scanner;
@@ -965,7 +985,7 @@ public class BonusMark {
 }
 ```
 
-### Trace Example
+#### Trace Example
 
 | Input mark | Code | mark |
 |---:|---|---:|
@@ -975,9 +995,9 @@ public class BonusMark {
 
 ---
 
-## 17. Worked Example 2: Calculate Area
+### 17. Worked Example 2: Calculate Area
 
-### IB Pseudocode
+#### Learning Pseudocode
 
 ```text
 INPUT length
@@ -988,7 +1008,7 @@ area = length * width
 OUTPUT area
 ```
 
-### Java Code
+#### Java Code
 
 ```java
 import java.util.Scanner;
@@ -1012,7 +1032,7 @@ public class RectangleArea {
 }
 ```
 
-### Variable Roles
+#### Variable Roles
 
 | Variable | Role |
 |---|---|
@@ -1206,7 +1226,7 @@ System.out.println(number);
 
 ### Question 3
 
-Write IB pseudocode that inputs `price`, calculates `tax = price * 0.1`, and outputs `tax`.
+Write learning pseudocode that inputs `price`, calculates `tax = price * 0.1`, and outputs `tax`.
 
 ### Question 4
 
@@ -1301,6 +1321,8 @@ A variable is a named storage location used to store a value in a program. The v
 </details>
 
 ---
+
+<a id="review-cf781484ae"></a>
 
 ### Question 3 [5 marks]
 

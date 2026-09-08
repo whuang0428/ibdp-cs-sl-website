@@ -1,4 +1,8 @@
-﻿# B1 Practice
+# B1 Practice
+
+::: tip Choose a practice mode
+This collection mixes new exercises with explicit Review links for retrieval practice. It is not a single timed paper. For a self-contained test, use the [original mock bank](./mini-mock-exam-bank) or the [Paper 2 integrated set](./paper-2-integrated-practice).
+:::
 
 ## 1. Page Purpose
 
@@ -172,6 +176,8 @@ record output only when OUTPUT runs
 
 ## 6. Practice Set 1: Core Definitions
 
+<a id="review-cda8d6bb57"></a>
+
 ### Question 1 [2 marks]
 
 Define decomposition.
@@ -184,6 +190,8 @@ Decomposition is breaking a complex problem into smaller, more manageable sub-pr
 </details>
 
 ---
+
+<a id="review-fd7c9290eb"></a>
 
 ### Question 2 [2 marks]
 
@@ -198,6 +206,8 @@ Abstraction is focusing on the important details of a problem and ignoring unnec
 
 ---
 
+<a id="review-45554e829d"></a>
+
 ### Question 3 [2 marks]
 
 Define algorithm.
@@ -211,6 +221,8 @@ An algorithm is a finite sequence of clear, ordered instructions used to solve a
 
 ---
 
+<a id="review-9946369995"></a>
+
 ### Question 4 [2 marks]
 
 Define trace table.
@@ -223,6 +235,8 @@ A trace table records the values of variables as an algorithm runs. It helps pre
 </details>
 
 ---
+
+<a id="review-3110bc0f79"></a>
 
 ### Question 5 [2 marks]
 
@@ -486,6 +500,8 @@ Iteration is useful because the same input and processing steps must be repeated
 ---
 
 ## 11. Practice Set 6: Algorithm Writing
+
+<a id="review-4e317a73e1"></a>
 
 ### Question 1 [4 marks]
 
@@ -1015,7 +1031,7 @@ The flowchart starts with Start, then sets `total ← 0`. It inputs `price`, the
 
 ---
 
-## 16. Mini Mock: B1 Computational Thinking
+## 16. Mixed Topic Review: B1 Computational Thinking
 
 ### Instructions
 
@@ -1025,16 +1041,9 @@ Total: 30 marks.
 
 ---
 
-### Question 1 [2 marks]
+### Question 1 (Review)
 
-Define abstraction.
-
-<details>
-<summary>Mark Scheme Style Answer</summary>
-
-Abstraction is focusing on the important details of a problem and ignoring unnecessary details.
-
-</details>
+[Review: Define abstraction](#review-fd7c9290eb). Attempt the linked question again from memory before checking the explanation. This returns to the original exercise rather than introducing a new question.
 
 ---
 

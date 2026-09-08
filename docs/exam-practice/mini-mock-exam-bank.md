@@ -1,17 +1,21 @@
-﻿# Mini Mock Exam Bank
+---
+outline: [2, 2]
+---
+
+# Mini Mock Exam Bank
 
 ## Page map
 
-- [Page purpose](#1-page-purpose)
-- [How to use this bank](#2-how-to-use-this-bank)
-- [Answer formula](#3-common-exam-answer-formula)
-- [Mini mock index](#4-mini-mock-index)
+- [Page purpose](#_1-page-purpose)
+- [How to use this bank](#_2-how-to-use-this-bank)
+- [Answer formula](#_3-common-exam-answer-formula)
+- [Mini mock index](#_4-mini-mock-index)
 
 ---
 
 ## 1. Page Purpose
 
-This page provides a bank of short mixed-topic mock exams for IBDP Computer Science SL.
+This page provides original topic checks and one full-length SL Paper 1 practice. Topic checks are not replicas of the paper structure. Programming fragments use Java, with Python alternatives for the programming tasks; use the [Paper 2 integrated set](./paper-2-integrated-practice) for a connected 50-mark language practice.
 
 The purpose is to help students practise:
 
@@ -125,12 +129,11 @@ Suggested time: 25 minutes.
 
 ### Question 1 [2 marks]
 
-Define decomposition.
+A booking task includes checking identity, reserving a seat and sending a receipt. Explain how this illustrates decomposition.
 
-<details>
-<summary>Mark Scheme Style Answer</summary>
+<details><summary>Suggested answer and marking points</summary>
 
-Decomposition is breaking a complex problem into smaller, more manageable sub-problems. This makes the problem easier to understand, solve, test, and maintain.
+The overall booking problem is split into component tasks [1], each of which can be developed or checked separately before integration [1].
 
 </details>
 
@@ -164,12 +167,11 @@ Award marks for clear quiz-related sub-problems.
 
 ### Question 3 [3 marks]
 
-Distinguish between decomposition and abstraction.
+A route planner separates route calculation from display and stores road distances but ignores building colours. Identify the two computational-thinking ideas and connect each to this example.
 
-<details>
-<summary>Mark Scheme Style Answer</summary>
+<details><summary>Suggested answer and marking points</summary>
 
-Decomposition breaks a complex problem into smaller sub-problems. Abstraction focuses on important details and ignores unnecessary details. For example, decomposition splits a login system into input, checking, and output, while abstraction ignores button colour because it does not affect login logic.
+Separating calculation and display is decomposition [1]. Keeping relevant distances and ignoring irrelevant colours is abstraction [1]. The first manages component problems; the second limits the information represented [1].
 
 </details>
 
@@ -177,20 +179,11 @@ Decomposition breaks a complex problem into smaller sub-problems. Abstraction fo
 
 ### Question 4 [4 marks]
 
-Write an algorithm to input a mark and output `Pass` if the mark is 50 or above, otherwise output `Fail`.
+Describe an algorithm that reads a numeric mark and displays Pass for a mark of at least 50, otherwise Fail. Use clear steps.
 
-<details>
-<summary>Mark Scheme Style Answer</summary>
+<details><summary>Suggested answer and marking points</summary>
 
-```text
-INPUT mark
-
-IF mark >= 50 THEN
-    OUTPUT "Pass"
-ELSE
-    OUTPUT "Fail"
-ENDIF
-```
+Read the mark [1]; test whether it is at least 50 [1]; display Pass on the true path [1] and Fail on the other path [1].
 
 </details>
 
@@ -198,35 +191,11 @@ ENDIF
 
 ### Question 5 [5 marks]
 
-Trace the following algorithm with inputs `3`, `4`, and `5`.
+Trace this sequence with inputs 3, 4 and 5: initialize total to zero; repeat three times, reading a number and adding it to total; then output total. Record the initial total, each updated total and the final output.
 
-```text
-total ← 0
+<details><summary>Suggested answer and marking points</summary>
 
-FOR i ← 1 TO 3
-    INPUT number
-    total ← total + number
-ENDFOR
-
-OUTPUT total
-```
-
-<details>
-<summary>Mark Scheme Style Answer</summary>
-
-| Iteration | i | number | total | Output |
-|---:|---:|---:|---:|---|
-| Start |  |  | 0 |  |
-| 1 | 1 | 3 | 3 |  |
-| 2 | 2 | 4 | 7 |  |
-| 3 | 3 | 5 | 12 |  |
-| End |  |  | 12 | 12 |
-
-Final output:
-
-```text
-12
-```
+Initial total: 0 [1]. Updated totals: 3, 7, 12 [one mark each]. Final output: 12 [1].
 
 </details>
 
@@ -234,27 +203,19 @@ Final output:
 
 ### Question 6 [3 marks]
 
-The following loop should output numbers from 1 to 5, but it does not.
+This Java fragment should print 1 through 5. Identify and correct the error, and state the currently missing output.
 
-```text
-count ← 1
-
-WHILE count < 5
-    OUTPUT count
-    count ← count + 1
-ENDWHILE
+```java
+int count = 1;
+while (count < 5) {
+    System.out.println(count);
+    count++;
+}
 ```
 
-Identify the error and correct it.
+<details><summary>Suggested answer and marking points</summary>
 
-<details>
-<summary>Mark Scheme Style Answer</summary>
-
-The condition `count < 5` stops the loop before outputting 5. This is an off-by-one error. The condition should be changed to:
-
-```text
-count <= 5
-```
+The loop condition excludes 5 [1]. Change it to `count <= 5` [1]. The missing output is 5 [1].
 
 </details>
 
@@ -267,12 +228,11 @@ Suggested time: 25 minutes.
 
 ### Question 1 [2 marks]
 
-Define variable.
+A program sets `int available = 12;` and later executes `available = available - 1;`. Explain the role of `available` and state its new value.
 
-<details>
-<summary>Mark Scheme Style Answer</summary>
+<details><summary>Suggested answer and marking points</summary>
 
-A variable is a named storage location used to store a value that may change during program execution.
+It is a named variable storing the current integer value [1]; after the update its value is 11 [1].
 
 </details>
 
@@ -280,26 +240,11 @@ A variable is a named storage location used to store a value that may change dur
 
 ### Question 2 [3 marks]
 
-Choose a suitable data type for each value.
+Choose an appropriate Java type for each value: `"Yuki"`, `17`, `12.75`.
 
-```text
-"Yuki"
-17
-12.75
-true
-```
+<details><summary>Suggested answer and marking points</summary>
 
-<details>
-<summary>Mark Scheme Style Answer</summary>
-
-```text
-"Yuki" = string
-17 = integer
-12.75 = real / float
-true = Boolean
-```
-
-Award up to 3 marks depending on marking allocation.
+String, int, double respectively [one mark each].
 
 </details>
 
@@ -320,21 +265,33 @@ Validation checks whether input data is sensible, reasonable, or allowed before 
 
 ### Question 4 [5 marks]
 
-Write pseudocode to input 5 prices and output the total.
+Write Java or Python code to read five numeric prices and output their total. Assume all inputs are valid numbers.
 
-<details>
-<summary>Mark Scheme Style Answer</summary>
+<details><summary>Suggested answer and marking points</summary>
 
-```text
-total ← 0
+::: code-group
 
-FOR count ← 1 TO 5
-    INPUT price
-    total ← total + price
-ENDFOR
-
-OUTPUT total
+```java
+java.util.Scanner input = new java.util.Scanner(System.in);
+double total = 0;
+for (int count = 0; count < 5; count++) {
+    double price = input.nextDouble();
+    total += price;
+}
+System.out.println(total);
 ```
+
+```python
+total = 0
+for count in range(5):
+    price = float(input())
+    total += price
+print(total)
+```
+
+:::
+
+Award one mark each for initializing a numeric total, exactly five iterations, numeric input, accumulation and output after the loop.
 
 </details>
 
@@ -342,24 +299,31 @@ OUTPUT total
 
 ### Question 5 [6 marks]
 
-Write pseudocode to count how many values in array `scores` are at least 50.
+Write Java or Python code to count values at least 50 in `scores`, then output the count. Explain why the counter must not increase for every iteration.
 
-<details>
-<summary>Mark Scheme Style Answer</summary>
+<details><summary>Suggested answer and marking points</summary>
 
-```text
-passCount ← 0
+::: code-group
 
-FOR index ← 0 TO length(scores) - 1
-    IF scores[index] >= 50 THEN
-        passCount ← passCount + 1
-    ENDIF
-ENDFOR
-
-OUTPUT passCount
+```java
+int passCount = 0;
+for (int score : scores) {
+    if (score >= 50) passCount++;
+}
+System.out.println(passCount);
 ```
 
-Accept 1-based indexing if consistent.
+```python
+pass_count = 0
+for score in scores:
+    if score >= 50:
+        pass_count += 1
+print(pass_count)
+```
+
+:::
+
+Initialization, traversal, correct comparison, conditional increment and output [5]. Incrementing every time counts all values rather than only qualifying values [1].
 
 </details>
 
@@ -372,12 +336,11 @@ Suggested time: 25 minutes.
 
 ### Question 1 [2 marks]
 
-Define class.
+A class `Parcel` declares fields for destination and weight and methods for updating them. Explain what this class defines.
 
-<details>
-<summary>Mark Scheme Style Answer</summary>
+<details><summary>Suggested answer and marking points</summary>
 
-A class is a blueprint or template that defines the attributes and methods that objects of that type will have.
+It defines the structure/state [1] and available behaviour [1] of Parcel objects. It is not one particular parcel record.
 
 </details>
 
@@ -385,12 +348,11 @@ A class is a blueprint or template that defines the attributes and methods that 
 
 ### Question 2 [2 marks]
 
-Define object.
+The program executes `Parcel first = new Parcel();`. Explain what `new Parcel()` creates and what `first` holds.
 
-<details>
-<summary>Mark Scheme Style Answer</summary>
+<details><summary>Suggested answer and marking points</summary>
 
-An object is an instance of a class with its own attribute values and access to the class methods.
+It creates an instance of Parcel [1]; first holds a reference to that object [1].
 
 </details>
 
@@ -398,12 +360,11 @@ An object is an instance of a class with its own attribute values and access to 
 
 ### Question 3 [4 marks]
 
-Distinguish between an attribute and a method.
+A Thermometer object stores `temperature` and provides `readTemperature()`. Distinguish the roles of these two members and identify which represents state.
 
-<details>
-<summary>Mark Scheme Style Answer</summary>
+<details><summary>Suggested answer and marking points</summary>
 
-An attribute stores data about an object, such as a student's name or score. A method is a procedure or function belonging to a class that represents behaviour, such as `setScore()` or `displayDetails()`.
+temperature is an attribute holding a value [1] and represents state [1]. readTemperature() is a method providing behaviour [1], such as returning the stored reading without exposing its representation [1].
 
 </details>
 
@@ -482,19 +443,11 @@ Suggested time: 25 minutes.
 
 ### Question 1 [2 marks]
 
-State two components of the CPU.
+A CPU must add two integers and coordinate a memory read. Name the unit primarily responsible for each task.
 
-<details>
-<summary>Mark Scheme Style Answer</summary>
+<details><summary>Suggested answer and marking points</summary>
 
-Possible answers:
-
-```text
-ALU
-control unit
-registers
-cache
-```
+ALU for the arithmetic [1]; control unit for coordinating the read [1].
 
 </details>
 
@@ -502,12 +455,11 @@ cache
 
 ### Question 2 [3 marks]
 
-Describe the role of the program counter.
+During an ordinary instruction fetch, explain what PC supplies and how execution can continue with the following instruction.
 
-<details>
-<summary>Mark Scheme Style Answer</summary>
+<details><summary>Suggested answer and marking points</summary>
 
-The program counter stores the memory address of the next instruction to be fetched. It is updated during the fetch-decode-execute cycle so the CPU can fetch the next instruction in sequence, unless a branch changes the flow.
+PC holds the next instruction address [1], which is used for the fetch [1]. It is advanced for the subsequent instruction; a branch may later replace it [1].
 
 </details>
 
@@ -537,17 +489,11 @@ Answer:
 
 ### Question 4 [4 marks]
 
-Construct a truth table for `A AND NOT B`.
+Construct the truth table for `(NOT A) AND B`, including a column for NOT A.
 
-<details>
-<summary>Mark Scheme Style Answer</summary>
+<details><summary>Suggested answer and marking points</summary>
 
-| A | B | NOT B | A AND NOT B |
-|---|---|---|---|
-| 0 | 0 | 1 | 0 |
-| 0 | 1 | 0 | 0 |
-| 1 | 0 | 1 | 1 |
-| 1 | 1 | 0 | 0 |
+Rows `(A,B,NOT A,output)` are `(0,0,1,0)`, `(0,1,1,1)`, `(1,0,0,0)`, `(1,1,0,0)` [one mark per correct row].
 
 </details>
 
@@ -568,12 +514,11 @@ RAM is volatile primary memory used to store data and instructions currently in 
 
 ### Question 6 [4 marks]
 
-Explain two functions of an operating system.
+A student opens a file while a print job is running. Explain one file-management function and one device-management function involved.
 
-<details>
-<summary>Mark Scheme Style Answer</summary>
+<details><summary>Suggested answer and marking points</summary>
 
-An operating system manages memory by allocating memory to running programs and freeing memory when no longer needed. It also manages files by storing, retrieving, organizing, and controlling access to files. Other valid answers include process management, device management, security, user interface, and resource accounting.
+The OS locates/opens the file and manages access permissions or its stored organization [2 for role and relevant detail]. It coordinates printer I/O through the device interface/driver, allowing the application to use a common service [2].
 
 </details>
 
@@ -586,12 +531,11 @@ Suggested time: 25 minutes.
 
 ### Question 1 [2 marks]
 
-Define LAN.
+A set of computers shares resources inside one school building. Identify the network type and one characteristic that supports your answer.
 
-<details>
-<summary>Mark Scheme Style Answer</summary>
+<details><summary>Suggested answer and marking points</summary>
 
-A LAN is a network that connects devices over a small geographical area, such as a home, school, or office.
+LAN [1]; it serves a limited local site under local management [1]. Wireless connections do not make it a WAN.
 
 </details>
 
@@ -612,12 +556,11 @@ A router forwards packets between different networks using IP addresses. A switc
 
 ### Question 3 [4 marks]
 
-Describe packet switching.
+A message is divided into three packets that arrive in the order 2, 1, 3. Explain how packet switching supports its delivery and reconstruction.
 
-<details>
-<summary>Mark Scheme Style Answer</summary>
+<details><summary>Suggested answer and marking points</summary>
 
-Packet switching splits data into smaller packets before transmission. Each packet includes addressing or control information and may travel independently across the network. Packets may take different routes and are reassembled at the destination.
+Data is divided into packets [1] with addressing/control information [1]. Routers forward packets across shared links [1]; ordering information allows the receiver to reconstruct the original sequence [1].
 
 </details>
 
@@ -625,12 +568,11 @@ Packet switching splits data into smaller packets before transmission. Each pack
 
 ### Question 4 [3 marks]
 
-Explain why DNS is used when accessing a website.
+A browser knows a website domain but needs its network address. Name the service used and describe its input and result.
 
-<details>
-<summary>Mark Scheme Style Answer</summary>
+<details><summary>Suggested answer and marking points</summary>
 
-DNS translates a human-readable domain name into an IP address. The browser needs the IP address to send the request to the correct web server.
+DNS [1] receives the domain-name lookup [1] and returns an appropriate address record/result, if resolution succeeds [1].
 
 </details>
 
@@ -638,12 +580,11 @@ DNS translates a human-readable domain name into an IP address. The browser need
 
 ### Question 5 [4 marks]
 
-Explain how encryption protects data sent across a network.
+A captured network message contains ciphertext instead of readable pupil names. Explain what encryption has changed and what authorized recovery requires.
 
-<details>
-<summary>Mark Scheme Style Answer</summary>
+<details><summary>Suggested answer and marking points</summary>
 
-Encryption converts data into unreadable ciphertext using a key. If the data is intercepted during transmission, an attacker cannot understand it without the correct decryption key.
+The plaintext has been transformed using an encryption algorithm and key [2]. Authorized recovery uses the appropriate decryption process and key [2]. Capturing the ciphertext does not by itself reveal the names.
 
 </details>
 
@@ -651,12 +592,11 @@ Encryption converts data into unreadable ciphertext using a key. If the data is 
 
 ### Question 6 [4 marks]
 
-Explain why a VPN may be used by remote workers.
+A technician must reach a school-only service from home. Explain how an authenticated VPN connection can support this task.
 
-<details>
-<summary>Mark Scheme Style Answer</summary>
+<details><summary>Suggested answer and marking points</summary>
 
-A VPN creates an encrypted tunnel between the remote worker's device and the organization's network. This protects data from interception over the internet and allows remote workers to access internal resources more securely.
+It establishes a protected tunnel to the school network [1], encrypts traffic across the intervening network [1], authenticates the connecting user/device as required [1] and allows permitted internal-service access according to policy [1].
 
 </details>
 
@@ -669,12 +609,11 @@ Suggested time: 25 minutes.
 
 ### Question 1 [2 marks]
 
-Define primary key.
+The Student table gives each row a unique, non-null StudentID. Identify the key role and explain why duplicate IDs must be rejected.
 
-<details>
-<summary>Mark Scheme Style Answer</summary>
+<details><summary>Suggested answer and marking points</summary>
 
-A primary key is a field or combination of fields that uniquely identifies each record in a table.
+StudentID is the primary key [1]; duplicates would prevent it from uniquely identifying a student record [1].
 
 </details>
 
@@ -682,12 +621,11 @@ A primary key is a field or combination of fields that uniquely identifies each 
 
 ### Question 2 [3 marks]
 
-Distinguish between a record and a field.
+In `Member(MemberID, Name, YearGroup)`, explain the difference between one complete stored member and the YearGroup column.
 
-<details>
-<summary>Mark Scheme Style Answer</summary>
+<details><summary>Suggested answer and marking points</summary>
 
-A record is one row in a table and represents one instance of an entity. A field is one column in a table and represents one attribute.
+The complete member is a record/row [1]. YearGroup is a field/column representing one attribute [1], with a value for each applicable record [1].
 
 </details>
 
@@ -719,12 +657,11 @@ ENROLMENT.CourseID references COURSE.CourseID
 
 ### Question 4 [4 marks]
 
-Explain why normalization is useful.
+A shop repeats each supplier telephone number in every product row. Explain how normalization could address an update problem here.
 
-<details>
-<summary>Mark Scheme Style Answer</summary>
+<details><summary>Suggested answer and marking points</summary>
 
-Normalization reduces data redundancy by organizing data into related tables. This helps avoid update, insertion, and deletion anomalies and improves consistency because data is not unnecessarily repeated.
+Store supplier details once in a Supplier table [1] and link products using SupplierID [1]. A telephone change then updates one supplier record [1], reducing inconsistent copies [1].
 
 </details>
 
@@ -773,12 +710,11 @@ Suggested time: 25 minutes.
 
 ### Question 1 [2 marks]
 
-Define machine learning.
+A system learns to recognize bird images from example data rather than receiving a rule for every visual pattern. Identify the approach and explain the distinguishing feature.
 
-<details>
-<summary>Mark Scheme Style Answer</summary>
+<details><summary>Suggested answer and marking points</summary>
 
-Machine learning is a technique where a system learns patterns from data and uses a trained model to make predictions or decisions on new data.
+Machine learning [1]: its model learns patterns from examples instead of requiring an explicit rule for every case [1].
 
 </details>
 
@@ -828,12 +764,11 @@ spam / not spam
 
 ### Question 4 [3 marks]
 
-Distinguish between classification and regression.
+One model assigns a fruit variety; another predicts a harvest weight. Name the output type of each and explain the distinction.
 
-<details>
-<summary>Mark Scheme Style Answer</summary>
+<details><summary>Suggested answer and marking points</summary>
 
-Classification predicts a category or class, such as spam/not spam. Regression predicts a numerical value, such as house price or delivery time.
+The first is classification [1]; the second is regression [1]. A variety is a category, while weight is a numeric quantity [1].
 
 </details>
 
@@ -841,12 +776,11 @@ Classification predicts a category or class, such as spam/not spam. Regression p
 
 ### Question 5 [4 marks]
 
-Explain why testing data should be separate from training data.
+A battery-powered camera with unreliable internet must identify animals immediately. Explain two reasons to consider inference on an edge device.
 
-<details>
-<summary>Mark Scheme Style Answer</summary>
+<details><summary>Suggested answer and marking points</summary>
 
-Testing data should be separate so the model is evaluated on examples it has not seen during training. This gives a more reliable estimate of performance on new data. If the same data is used for training and testing, the model may appear accurate because it memorized the training examples.
+Local processing can give a response without waiting for an unreliable remote connection [2: mechanism and consequence]. Sending only selected results reduces transmission and associated energy/data use [2]. The model must still fit the device and meet the accuracy need.
 
 </details>
 
@@ -854,12 +788,11 @@ Testing data should be separate so the model is evaluated on examples it has not
 
 ### Question 6 [5 marks]
 
-A model has 98% training accuracy and 60% testing accuracy. Explain the likely problem and one possible solution.
+A museum proposes AR glasses that identify objects and record everything visitors see. Discuss a benefit, a privacy concern and a condition for an acceptable deployment.
 
-<details>
-<summary>Mark Scheme Style Answer</summary>
+<details><summary>Suggested answer and marking points</summary>
 
-The model is likely overfitting because it performs very well on training data but poorly on unseen testing data. It may have learned the training examples too specifically, including noise. A possible solution is to use a simpler model, collect more representative data, reduce unnecessary features, or use validation data/regularization to tune the model.
+Identification can make exhibits easier to understand [1]. Continuous capture can include bystanders or sensitive behaviour [1], creating exposure beyond the wearer’s intended use [1]. Minimize/limit capture and explain retention and access [1]; justify deployment only if the learning benefit and safeguards fit the affected people [1].
 
 </details>
 
@@ -929,12 +862,11 @@ CA
 
 ### Question 4 [4 marks]
 
-Explain the role of a firewall.
+A firewall allows access to a public catalogue but blocks attempts to reach staff records. Explain how its rules contribute to this policy and give one limitation.
 
-<details>
-<summary>Mark Scheme Style Answer</summary>
+<details><summary>Suggested answer and marking points</summary>
 
-A firewall filters incoming and outgoing network traffic based on security rules. It can block unauthorized or suspicious traffic, reducing the risk of attackers accessing internal systems.
+It inspects relevant traffic information [1] and permits or denies connections according to configured rules [1]. This limits unauthorized routes to staff services [1]. It cannot guarantee that an allowed application is free of malicious content or that a permitted user behaves safely [1].
 
 </details>
 
@@ -965,12 +897,11 @@ WHERE Price > 100;
 
 ### Question 6 [4 marks]
 
-Distinguish between supervised and unsupervised learning.
+A retailer has labelled fraud examples and a separate unlabelled customer dataset. Explain which learning approach suits fraud classification and which can discover customer groups.
 
-<details>
-<summary>Mark Scheme Style Answer</summary>
+<details><summary>Suggested answer and marking points</summary>
 
-Supervised learning uses labelled data where each training example has a known correct output. Unsupervised learning uses unlabelled data and finds patterns, groups, or anomalies without being given correct labels.
+Supervised learning uses the labelled fraud examples [1] to learn a mapping to the known category [1]. Unsupervised learning can group similar unlabelled customers [1] without provided target categories [1].
 
 </details>
 
@@ -978,22 +909,11 @@ Supervised learning uses labelled data where each training example has a known c
 
 ### Question 7 [5 marks]
 
-Write an algorithm to input 5 marks and output their average.
+A campus has several room-level switched stars and redundant connections between its core switches. Identify the overall topology and explain two design trade-offs.
 
-<details>
-<summary>Mark Scheme Style Answer</summary>
+<details><summary>Suggested answer and marking points</summary>
 
-```text
-total ← 0
-
-FOR count ← 1 TO 5
-    INPUT mark
-    total ← total + mark
-ENDFOR
-
-average ← total / 5
-OUTPUT average
-```
+Hybrid topology [1]. Room stars are straightforward to extend, but a room switch is a failure point for its connected devices [2]. Redundant core paths improve resilience, but add equipment and management cost [2].
 
 </details>
 
@@ -1013,6 +933,10 @@ Access control should restrict student records to authorized staff only, reducin
 ---
 
 ## 13. Mini Mock 9: Scenario-Based Security and Ethics
+
+::: info Mixed-level enrichment
+This set applies SL cloud and ML ethics concepts with additional security controls such as mobile device management. Those control catalogues extend beyond the SL firewall/encryption requirements. Use Mock 10 for a complete SL Paper 1 practice attempt.
+:::
 
 **Total: 30 marks**  
 Suggested time: 40 minutes.
@@ -1135,262 +1059,112 @@ Overall, personal devices may be acceptable only if strict security controls are
 ## 14. Mini Mock 10: Full SL Paper 1 Style Mini Mock
 
 **Total: 50 marks**  
-Suggested time: 75 minutes.
+Suggested time: 75 minutes. Section A is 38 marks and Section B is 12 marks. This is original practice, not an official IB paper. Use your actual examination-session case study for official preparation.
 
----
+### Practice case study to read before the timed attempt
 
-### Section A
+Harbour Wildlife Centre uses remote cameras to identify animals near a visitor trail. Camera connections sometimes fail. The centre wants rapid alerts, stores visitor bookings in a relational database and is considering an AR guide. Some camera images may contain visitors or staff.
 
-Answer all questions.
+Research prompts: How could local and remote processing support reliable wildlife monitoring? How should the centre balance useful data collection with the privacy of people on the trail? Prepare short notes before attempting the questions, then put the notes away for the timed practice.
 
----
+### Section A — 38 marks
 
-### Question 1 [4 marks]
+### Question 1 [6 marks]
 
-A CPU uses registers during the fetch-decode-execute cycle.
+During instruction processing, distinguish the values held by PC and MAR **[2]**. Explain a cache hit **[2]**. Explain one reason round robin can improve responsiveness compared with FCFS when interactive tasks arrive behind long-running work **[2]**.
 
-Describe the role of the program counter and memory address register.
+<details><summary>Suggested marking points</summary>
 
-<details>
-<summary>Mark Scheme Style Answer</summary>
-
-The program counter stores the memory address of the next instruction to be fetched. It is updated after fetching unless a branch changes the flow. The memory address register stores the address of the memory location that is being accessed, such as the address of the instruction or data to be fetched from memory.
+PC holds the next instruction address [1]; MAR holds the address of the memory location currently being accessed [1]. A cache hit finds the requested item in the cache being checked [1], avoiding a slower access at another level for that request [1]. Round robin gives ready processes repeated time slices [1], so a short interactive task need not wait for an earlier long process to finish [1].
 
 </details>
 
----
+### Question 2 [8 marks]
 
-### Question 2 [3 marks]
+Convert hexadecimal `6E` to eight-bit binary and decimal, showing working **[3]**. Give the four outputs of `A XNOR B` for inputs `00, 01, 10, 11` **[2]**. A three-input function is 1 for `000, 001, 100, 101` only. Construct its Karnaugh map and simplify the output **[3]**.
 
-Convert hexadecimal `5D` to binary.
+<details><summary>Suggested marking points</summary>
 
-<details>
-<summary>Mark Scheme Style Answer</summary>
+`6E = 0110 1110` [1]; `6 × 16 + 14` [1] gives 110 [1]. XNOR outputs `1,0,0,1` [2: one per correct pair]. The map is:
 
-```text
-5 = 0101
-D = 1101
-```
+| A / BC | 00 | 01 | 11 | 10 |
+|---|---|---|---|---|
+| 0 | 1 | 1 | 0 | 0 |
+| 1 | 1 | 1 | 0 | 0 |
 
-Answer:
-
-```text
-01011101
-```
+Correct mapping [1], one group of four in columns 00/01 [1], giving `NOT B` [1].
 
 </details>
 
----
+### Question 3 [8 marks]
 
-### Question 3 [4 marks]
+Recommend a topology for a small wired office and justify it using expansion and a failure risk **[3]**. Explain how VLANs, subnets and access rules can separate guests from staff **[3]**. Explain what a digital certificate helps establish during a secure connection **[2]**.
 
-Construct a truth table for `A OR NOT B`.
+<details><summary>Suggested marking points</summary>
 
-<details>
-<summary>Mark Scheme Style Answer</summary>
-
-| A | B | NOT B | A OR NOT B |
-|---|---|---|---|
-| 0 | 0 | 1 | 1 |
-| 0 | 1 | 0 | 0 |
-| 1 | 0 | 1 | 1 |
-| 1 | 1 | 0 | 1 |
+A switched star is suitable [1]; spare ports make adding devices straightforward [1], while central-switch failure affects its attached devices [1]. VLANs separate logical LAN/broadcast groups [1]; subnets provide separate IP networks requiring routing [1]; access rules restrict permitted traffic between them [1]. A certificate binds a public key to an identity [1]; checks of its signature/trust and identity support authentication [1]. It does not certify content accuracy.
 
 </details>
 
----
+### Question 4 [10 marks]
 
-### Question 4 [4 marks]
+The centre stores `Visitor(VisitorID, VisitorName)` and `Booking(BookingID, VisitorID, Places)`. Write SQL that lists visitor names and booked places for bookings with 2 through 4 places inclusive, sorted by visitor name **[6]**. Evaluate storing a copied VisitorName in every Booking row to speed a frequently used report **[4]**.
 
-Explain why packet switching is used in networks.
-
-<details>
-<summary>Mark Scheme Style Answer</summary>
-
-Packet switching splits data into smaller packets that can travel independently across the network. This allows network links to be shared efficiently by different communications. Packets may also use alternative routes if part of the network is unavailable and are reassembled at the destination.
-
-</details>
-
----
-
-### Question 5 [4 marks]
-
-Distinguish between authentication and authorization.
-
-<details>
-<summary>Mark Scheme Style Answer</summary>
-
-Authentication verifies the identity of a user or device, for example by checking a password or biometric factor. Authorization determines what an authenticated user is allowed to access or do, such as reading or editing certain files.
-
-</details>
-
----
-
-### Question 6 [5 marks]
-
-Write an SQL query to list each category once from the table below, sorted alphabetically.
-
-```text
-PRODUCT(ProductID, ProductName, Category, Price)
-```
-
-<details>
-<summary>Mark Scheme Style Answer</summary>
+<details><summary>Suggested marking points</summary>
 
 ```sql
-SELECT DISTINCT Category
-FROM PRODUCT
-ORDER BY Category ASC;
+SELECT Visitor.VisitorName, Booking.Places
+FROM Visitor
+JOIN Booking ON Visitor.VisitorID = Booking.VisitorID
+WHERE Booking.Places BETWEEN 2 AND 4
+ORDER BY Visitor.VisitorName ASC;
 ```
+
+Required projected fields [1], source tables [1], join [1], correct matching keys [1], inclusive condition [1], ordering [1]. Copying the name may avoid a join for that report [1], but adds redundant values [1] that may disagree after a name change [1]. Justify it only if measured performance warrants the consistency/storage cost and updates are controlled; otherwise keep the normalized design [1].
 
 </details>
 
----
+### Question 5 [6 marks]
+
+The centre has only a small labelled collection of local-animal photographs. Explain how transfer learning could help and identify a limitation **[3]**. Explain why a GPU could be useful for suitable training work and why the finished model might run on different hardware **[3]**.
+
+<details><summary>Suggested marking points</summary>
+
+Adapt a model trained on related data [1], reusing learned representations instead of learning everything from the small collection [1]. Different species/conditions or inherited bias can limit suitability [1]. A GPU can process many suitable operations in parallel [1]. Inference may need fewer resources than training [1], so a compact trained model may fit an edge device subject to memory, latency and power needs [1].
+
+</details>
+
+### Section B — 12 marks
+
+Use the Harbour Wildlife Centre case study above. These are short-response practice questions linked to that scenario.
+
+### Question 6 [4 marks]
+
+Explain one privacy risk from the wildlife cameras and a proportionate safeguard.
+
+<details><summary>Suggested marking points</summary>
+
+Images may identify visitors or reveal their movements [1], exposing personal information beyond wildlife monitoring [1]. Minimize collection or process/filter locally and retain only necessary material [1], reducing the amount of identifiable data stored or shared [1]. Accept another developed risk/safeguard pair grounded in the scenario.
+
+</details>
 
 ### Question 7 [4 marks]
 
-Explain why testing data should be separate from training data in machine learning.
+Explain how local inference and a remote service could work together when camera connections fail intermittently.
 
-<details>
-<summary>Mark Scheme Style Answer</summary>
+<details><summary>Suggested marking points</summary>
 
-Testing data should be separate so the model is evaluated on examples it has not seen during training. This gives a more reliable estimate of performance on new data. If the model is tested on training data, it may appear accurate because it memorized the examples, which does not show good generalization.
-
-</details>
-
----
-
-### Question 8 [5 marks]
-
-Trace the algorithm with inputs `6`, `3`, and `9`.
-
-```text
-largest ← 0
-
-FOR count ← 1 TO 3
-    INPUT number
-    IF number > largest THEN
-        largest ← number
-    ENDIF
-ENDFOR
-
-OUTPUT largest
-```
-
-<details>
-<summary>Mark Scheme Style Answer</summary>
-
-| Iteration | count | number | number > largest? | largest | Output |
-|---:|---:|---:|---|---:|---|
-| Start |  |  |  | 0 |  |
-| 1 | 1 | 6 | true | 6 |  |
-| 2 | 2 | 3 | false | 6 |  |
-| 3 | 3 | 9 | true | 9 |  |
-| End |  |  |  | 9 | 9 |
-
-Final output:
-
-```text
-9
-```
+A local model can continue identifying events without a live connection [1] and provide immediate local alerts [1]. Necessary results can be queued for upload when connectivity returns [1], while the remote service supports later analysis or model updates [1]. Avoid claiming that an offline camera can immediately deliver a remote internet alert.
 
 </details>
 
----
+### Question 8 [4 marks]
 
-### Section B
+The AR guide begins recording visitor movements to personalize recommendations. Explain why the centre should reassess its original data-use policy and identify a suitable response.
 
-Answer all questions.
+<details><summary>Suggested marking points</summary>
 
----
-
-### Scenario
-
-A school stores student records in a database. It also uses a machine learning system to identify students who may need academic support. Teachers access the system through the school network and sometimes from home.
-
----
-
-### Question 9 [4 marks]
-
-Explain how primary and foreign keys could be used in the school's database.
-
-<details>
-<summary>Mark Scheme Style Answer</summary>
-
-A primary key such as `StudentID` can uniquely identify each student record. A foreign key can link related tables, such as using `StudentID` in an attendance or grade table to refer to the matching student. This allows related data to be stored in separate tables while maintaining referential integrity.
-
-</details>
-
----
-
-### Question 10 [4 marks]
-
-Explain two security controls that should be used when teachers access the system from home.
-
-<details>
-<summary>Mark Scheme Style Answer</summary>
-
-A VPN can create an encrypted tunnel between the teacher's device and the school network, reducing the risk that data is intercepted over the internet. Multi-factor authentication can require a password and a second verification method, reducing unauthorized access if a password is stolen. Other valid answers include access control, encryption, device management, and monitoring.
-
-</details>
-
----
-
-### Question 11 [4 marks]
-
-For the ML system, identify two possible features and the label.
-
-<details>
-<summary>Mark Scheme Style Answer</summary>
-
-Possible features:
-
-```text
-attendance
-previous grades
-assignment completion
-assignment submission
-learning platform activity
-```
-
-Label:
-
-```text
-at risk / not at risk
-or needs support / does not need support
-```
-
-</details>
-
----
-
-### Question 12 [5 marks]
-
-Explain one benefit and one risk of using the ML system to identify students needing support.
-
-<details>
-<summary>Mark Scheme Style Answer</summary>
-
-One benefit is that the system may identify students needing support earlier by analysing patterns in attendance, grades, or assignment completion. This could help teachers provide intervention before final exams. One risk is that the model may make incorrect or biased predictions, such as falsely labelling a student as at risk, which could affect teacher expectations or student confidence.
-
-</details>
-
----
-
-### Question 13 [9 marks]
-
-Evaluate whether the school should use the ML system for academic support decisions.
-
-<details>
-<summary>Mark Scheme Style Answer</summary>
-
-The ML system could be useful because it can analyse large amounts of student data, such as attendance, previous grades, and assignment completion, to identify students who may need support earlier. This may help teachers provide targeted help before students fail.
-
-However, the system may make incorrect predictions. A false positive could unfairly label a student as at risk, while a false negative could miss a student who needs help. The model may also be biased if the training data is unrepresentative or reflects past unfairness.
-
-Privacy is also important because the system processes sensitive student data. The school should use data minimization, access control, transparency, fairness testing, and human oversight. Teachers should review predictions and use them to support students rather than punish them.
-
-Overall, the system could be suitable as a decision-support tool, but it should not automatically make important decisions without teacher judgement, privacy safeguards, and regular monitoring.
+Movement tracking is a new purpose/data exposure beyond object identification [1] and may affect people who did not expect continuous profiling [1]. Explain the purpose and choices clearly, minimize collection, or provide an untracked alternative [1], linking the response to a justified balance between learning benefits and privacy/access needs [1].
 
 </details>
 

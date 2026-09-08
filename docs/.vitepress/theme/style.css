@@ -68,6 +68,12 @@
   margin-top: 28px;
 }
 
+/* Keep native fragment jumps readable before the client router is ready. */
+.VPDoc :is(h2, h3, h4, h5, h6)[id],
+.VPDoc a[id] {
+  scroll-margin-top: calc(var(--vp-nav-height) + 64px);
+}
+
 .VPDoc p,
 .VPDoc li {
   font-size: 16px;

@@ -1,11 +1,15 @@
-﻿# Operating Systems
+---
+outline: [2, 2]
+---
+
+# Operating Systems
 
 ## Page map
 
-- [Lesson goals](#1-lesson-goals)
-- [Syllabus mapping](#2-syllabus-mapping)
+- [Lesson goals](#_1-lesson-goals)
+- [Syllabus mapping](#_2-syllabus-mapping)
 - [Core checklist](#core-checklist)
-- [Key terms and detailed lesson](#3-key-terms)
+- [Key terms and detailed lesson](#_3-key-terms)
 
 ---
 
@@ -46,6 +50,8 @@ An operating system is not just the desktop screen. It is system software that m
 ---
 
 ## Start here: the OS manages the computer system
+
+[Detailed explanations](#detailed-explanations-and-worked-examples) · [Find the syllabus skill](../course-overview/syllabus-checklist)
 
 An **operating system** is **system software** that manages the computer's hardware and software resources. It acts as an interface between the **user**, **application software**, **hardware**, and system resources.
 
@@ -303,7 +309,7 @@ An operating system manages memory by allocating RAM to running programs and fre
 
 ### Question B [6 marks]
 
-Compare system software and application software.
+Compare and contrast system software and application software.
 
 <details>
 <summary>Mark Scheme Style Answer</summary>
@@ -327,7 +333,53 @@ The OS manages processor scheduling by allocating CPU time to each running proce
 
 ---
 
-## 3. Key Terms
+## Scheduling and event handling
+
+**SL focus: A1.3.1–A1.3.4.** The OS abstracts hardware through services such as files and device interfaces. Alongside memory, files, devices and security, its functions include **accounting** (tracking resource use), **virtualization** (supporting isolated virtual environments) and networking. Detailed deadlock and multitasking analysis is HL extension.
+
+### Choosing a scheduling approach
+
+| Approach | How CPU time is allocated | Useful feature | Limitation |
+|---|---|---|---|
+| First-come first-served (FCFS) | Run ready processes in arrival order; a running process keeps the CPU until it finishes or waits for I/O | Simple and predictable arrival order | A long process delays short ones behind it |
+| Round robin | Give each ready process a time slice, then move an unfinished process to the back of the queue | Regular turns suit interactive users | Frequent switching has overhead; a very long slice reduces responsiveness |
+| Priority | Select a ready process according to its priority | Urgent work can run sooner | Low-priority work may starve; aging can gradually raise its priority |
+| Multilevel queue | Put process types into separate queues, each with a scheduling policy, and schedule between queues | Separate interactive work from background work | Lower-priority queues may wait too long |
+
+**Trace example:** P, Q and R arrive together in that order and need 5, 2 and 1 CPU units. Ignore context-switch costs and I/O. FCFS runs `P: 0–5`, `Q: 5–7`, `R: 7–8`. Round robin with a 2-unit slice runs `P: 0–2`, `Q: 2–4`, `R: 4–5`, `P: 5–7`, `P: 7–8`. Q and R finish sooner with round robin, although the total work is unchanged.
+
+For a comparison question, identify the requested similarities or differences explicitly. For a recommendation, link response time, fairness or overhead to the scenario.
+
+### Polling and interrupts
+
+| Polling | Interrupt handling |
+|---|---|
+| CPU checks a device's status repeatedly or at intervals | Device signals that an event needs attention |
+| Regular checks can give a known maximum checking interval | Saves repeated checks when events are infrequent |
+| Checks consume processing time and energy even when nothing happens | Handling and switching have overhead; many interrupts can overload the CPU |
+| An event may wait until the next check | Response depends on priority, masking and current work; it is not always instantaneous |
+
+A battery-powered device receiving occasional button presses can save energy by waiting for interrupts. A device sampled at a fixed interval may use polling to keep sampling predictable. For very frequent traffic, batching or polling may reduce interrupt overhead. Neither approach alone guarantees a real-time deadline or prevents malicious event floods.
+
+### Practice: make a justified choice
+
+1. Explain why FCFS may give a poor experience when a short interactive task arrives behind a long calculation.
+2. A sensor sends rare alerts while a battery device sleeps. Recommend an event-handling approach and give one limitation.
+
+<details><summary>Answers</summary>
+
+1. The short task waits for the earlier calculation to release the CPU, so the user sees a long delay even though little processing is needed.
+2. Interrupt handling can wake the device when an alert arrives, avoiding continuous checks and saving energy. Interrupt latency and priority still need to be considered; a large number of alerts adds overhead.
+
+</details>
+
+---
+
+## Detailed explanations and worked examples
+
+Use these sections when you need another explanation or a different example. For a first pass, complete the core route above and then attempt the practice below.
+
+### 3. Key Terms
 
 | English Term | 中文解释 | Exam-style meaning |
 |---|---|---|
@@ -350,12 +402,12 @@ The OS manages processor scheduling by allocating CPU time to each running proce
 
 ---
 
-## 4. Concept Explanation
+### 4. Concept Explanation
 
 <LangBlock>
 <template #cn>
 
-### 中文讲解
+#### 中文讲解
 
 **Operating system（操作系统）** 是一种 system software。  
 它的主要作用是管理计算机的硬件和软件资源，并为用户和应用程序提供一个可用的环境。
@@ -403,7 +455,7 @@ operating system = manager of the computer system
 
 <template #en>
 
-### English Explanation
+#### English Explanation
 
 An **operating system** is a type of system software.  
 Its main role is to manage the computer's hardware and software resources and provide a usable environment for users and applications.
@@ -452,7 +504,7 @@ operating system = manager of the computer system
 
 ---
 
-## 5. What Is an Operating System?
+### 5. What Is an Operating System?
 
 An operating system is system software that manages a computer system.
 
@@ -464,7 +516,7 @@ application software
 hardware
 ```
 
-### Simple Diagram
+#### Simple Diagram
 
 ```mermaid
 flowchart TD
@@ -475,7 +527,7 @@ flowchart TD
     OS --> A
 ```
 
-### Examples of Operating Systems
+#### Examples of Operating Systems
 
 ```text
 Windows
@@ -486,7 +538,7 @@ Android
 iOS
 ```
 
-### Important
+#### Important
 
 An operating system is required for most general-purpose computers because users and applications need a controlled way to use hardware resources.
 
@@ -496,7 +548,7 @@ An operating system is system software that manages hardware and software resour
 
 ---
 
-## 6. Why a Computer Needs an Operating System
+### 6. Why a Computer Needs an Operating System
 
 Without an operating system, the user and application programs would have to control hardware directly.
 
@@ -513,7 +565,7 @@ network communication
 running programs
 ```
 
-### Example
+#### Example
 
 When you open a document, the operating system helps to:
 
@@ -530,9 +582,9 @@ The user does not need to manually control the CPU, RAM, SSD, and screen.
 
 ---
 
-## 7. System Software vs Application Software
+### 7. System Software vs Application Software
 
-### System Software
+#### System Software
 
 System software manages or supports the computer system.
 
@@ -545,7 +597,7 @@ utility software
 firmware
 ```
 
-### Application Software
+#### Application Software
 
 Application software helps users perform tasks.
 
@@ -560,7 +612,7 @@ programming IDE
 media player
 ```
 
-### Comparison Table
+#### Comparison Table
 
 | System Software | Application Software |
 |---|---|
@@ -572,7 +624,7 @@ media player
 
 ---
 
-## 8. Main Functions of an Operating System
+### 8. Main Functions of an Operating System
 
 Common operating system functions include:
 
@@ -588,7 +640,7 @@ network management
 error handling
 ```
 
-### Overview Table
+#### Overview Table
 
 | Function | Purpose |
 |---|---|
@@ -603,7 +655,7 @@ error handling
 
 ---
 
-## 9. User Interface
+### 9. User Interface
 
 The user interface lets the user interact with the computer.
 
@@ -614,7 +666,7 @@ GUI
 CLI
 ```
 
-### GUI
+#### GUI
 
 GUI stands for Graphical User Interface.
 
@@ -637,7 +689,7 @@ macOS Finder
 phone home screen
 ```
 
-### CLI
+#### CLI
 
 CLI stands for Command Line Interface.
 
@@ -654,7 +706,7 @@ Linux shell
 
 ---
 
-## 10. GUI vs CLI
+### 10. GUI vs CLI
 
 | Feature | GUI | CLI |
 |---|---|---|
@@ -665,14 +717,14 @@ Linux shell
 | Automation | possible but less direct | strong for scripts |
 | Example | desktop interface | terminal |
 
-### Balanced View
+#### Balanced View
 
 GUI is usually easier for general users.  
 CLI can be powerful for advanced users, programmers, and system administrators.
 
 ---
 
-## 11. File Management
+### 11. File Management
 
 The operating system manages files and folders.
 
@@ -691,11 +743,11 @@ search for files
 set file permissions
 ```
 
-### Example
+#### Example
 
 When you save a Word document or Java file, the OS handles where and how it is stored on the storage device.
 
-### File Metadata
+#### File Metadata
 
 The OS may store metadata such as:
 
@@ -711,7 +763,7 @@ location/path
 
 ---
 
-## 12. Memory Management
+### 12. Memory Management
 
 The OS manages RAM.
 
@@ -726,7 +778,7 @@ when to use virtual memory
 what to do when memory is full
 ```
 
-### Example
+#### Example
 
 If you open:
 
@@ -739,7 +791,7 @@ music player
 
 the OS allocates memory to each running program.
 
-### Why Memory Management Matters
+#### Why Memory Management Matters
 
 Without memory management:
 
@@ -752,7 +804,7 @@ large programs may not run properly
 
 ---
 
-## 13. Process Management
+### 13. Process Management
 
 A process is a running program.
 
@@ -768,7 +820,7 @@ handling crashed programs
 supporting multitasking
 ```
 
-### Example
+#### Example
 
 You may have many tasks open:
 
@@ -784,11 +836,11 @@ The CPU can switch quickly between processes, making it seem like several progra
 
 ---
 
-## 14. Multitasking
+### 14. Multitasking
 
 Multitasking means the OS allows multiple tasks to run or appear to run at the same time.
 
-### How It Works
+#### How It Works
 
 The OS can divide CPU time between processes.
 
@@ -803,14 +855,14 @@ then browser gets CPU time again
 
 This switching happens very quickly.
 
-### Important
+#### Important
 
 On multi-core CPUs, some tasks can truly run in parallel.  
 On a single core, the OS can still switch quickly between tasks.
 
 ---
 
-## 15. Device Management
+### 15. Device Management
 
 The OS manages hardware devices.
 
@@ -828,7 +880,7 @@ network adapter
 storage drive
 ```
 
-### Device Driver
+#### Device Driver
 
 A device driver is software that allows the OS to communicate with a hardware device.
 
@@ -838,14 +890,14 @@ Example:
 printer hardware + printer driver software = OS can send print jobs correctly
 ```
 
-### Why Drivers Are Needed
+#### Why Drivers Are Needed
 
 Different devices may use different commands and features.  
 Drivers translate OS requests into instructions the device can understand.
 
 ---
 
-## 16. Security Management
+### 16. Security Management
 
 The OS helps protect the system.
 
@@ -863,7 +915,7 @@ software updates
 malware protection support
 ```
 
-### Example
+#### Example
 
 A student account may be allowed to:
 
@@ -884,11 +936,11 @@ view another student's files
 
 ---
 
-## 17. User Accounts and Permissions
+### 17. User Accounts and Permissions
 
 Operating systems can manage different user accounts.
 
-### Example Roles
+#### Example Roles
 
 | User Type | Possible Permissions |
 |---|---|
@@ -897,7 +949,7 @@ Operating systems can manage different user accounts.
 | Administrator | install software and change settings |
 | Parent/teacher account | manage child/student settings |
 
-### Why Permissions Matter
+#### Why Permissions Matter
 
 Permissions protect:
 
@@ -910,7 +962,7 @@ shared devices
 
 ---
 
-## 18. Resource Management
+### 18. Resource Management
 
 The OS manages limited resources.
 
@@ -925,7 +977,7 @@ network access
 battery power
 ```
 
-### Example
+#### Example
 
 If a program uses too much CPU or RAM, the OS may:
 
@@ -937,7 +989,7 @@ use virtual memory
 allow user to close it
 ```
 
-### Task Manager / Activity Monitor
+#### Task Manager / Activity Monitor
 
 Tools such as Task Manager or Activity Monitor show:
 
@@ -951,7 +1003,7 @@ running processes
 
 ---
 
-## 19. Network Management
+### 19. Network Management
 
 The OS helps manage network connections.
 
@@ -967,13 +1019,13 @@ sharing files or printers
 firewall settings
 ```
 
-### Example
+#### Example
 
 When opening a website, the OS helps the browser use the network adapter to send and receive data.
 
 ---
 
-## 20. Booting the Computer
+### 20. Booting the Computer
 
 Booting is the process of starting a computer and loading the operating system.
 
@@ -988,13 +1040,13 @@ Simplified steps:
 6. Login screen or desktop appears.
 ```
 
-### Important
+#### Important
 
 The OS is stored in secondary storage but must be loaded into RAM to run.
 
 ---
 
-## 21. Worked Example: Opening a Program
+### 21. Worked Example: Opening a Program
 
 A student opens a programming IDE.
 
@@ -1022,7 +1074,7 @@ user interface
 
 ---
 
-## 22. Worked Example: Printing a Document
+### 22. Worked Example: Printing a Document
 
 When printing a document:
 
@@ -1046,7 +1098,7 @@ output hardware
 
 ---
 
-## 23. Worked Example: Running Many Apps
+### 23. Worked Example: Running Many Apps
 
 A student runs:
 
@@ -1074,7 +1126,7 @@ If RAM becomes low, the OS may use virtual memory.
 
 ---
 
-## 24. Operating Systems on Different Devices
+### 24. Operating Systems on Different Devices
 
 Operating systems exist on many types of devices.
 
@@ -1088,7 +1140,7 @@ Operating systems exist on many types of devices.
 | Smart watch | watchOS or embedded OS |
 | Router | embedded OS / firmware |
 
-### Key Idea
+#### Key Idea
 
 Different devices may use different operating systems depending on purpose, hardware, security, and user needs.
 
@@ -1196,21 +1248,27 @@ CLI is often better because commands can be scripted and repeated efficiently.
 
 ## 27. Independent Practice
 
-### Question 1
+### Question 1 (Review)
 
-Define operating system.
+[Review: Define operating system](../exam-practice/a1-a2-practice#review-86c94b02e8). Attempt the linked question again from memory before checking the explanation. This returns to the original exercise rather than introducing a new question.
+
+---
 
 ### Question 2
 
 Explain why a computer needs an operating system.
 
-### Question 3
+### Question 3 (Review)
 
-Distinguish between system software and application software.
+[Review: Distinguish between system software and application software](#review-d16b44bc1f). Attempt the linked question again from memory before checking the explanation. This returns to the original exercise rather than introducing a new question.
 
-### Question 4
+---
 
-Compare GUI and CLI.
+### Question 4 (Review)
+
+[Review: Compare and contrast GUI and CLI](#review-22b68c665e). Attempt the linked question again from memory before checking the explanation. This returns to the original exercise rather than introducing a new question.
+
+---
 
 ### Question 5
 
@@ -1253,6 +1311,8 @@ An operating system is system software that manages hardware and software resour
 
 ---
 
+<a id="review-d16b44bc1f"></a>
+
 ### Question 2 [5 marks]
 
 Distinguish between system software and application software.
@@ -1279,9 +1339,11 @@ The operating system manages memory by allocating RAM to running programs, track
 
 ---
 
+<a id="review-22b68c665e"></a>
+
 ### Question 4 [5 marks]
 
-Compare GUI and CLI.
+Compare and contrast GUI and CLI.
 
 <details>
 <summary>Mark Scheme Style Answer</summary>

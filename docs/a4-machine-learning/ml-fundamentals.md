@@ -1,11 +1,15 @@
-﻿# Machine Learning Fundamentals
+---
+outline: [2, 2]
+---
+
+# Machine Learning Fundamentals
 
 ## Page map
 
-- [Lesson goals](#1-lesson-goals)
-- [Syllabus mapping](#2-syllabus-mapping)
+- [Lesson goals](#_1-lesson-goals)
+- [Syllabus mapping](#_2-syllabus-mapping)
 - [Core checklist](#core-checklist)
-- [Key terms and detailed lesson](#3-key-terms)
+- [Key terms and detailed lesson](#_3-key-terms)
 
 ---
 
@@ -47,6 +51,8 @@ Machine learning is about systems learning patterns from data. A model is traine
 ---
 
 ## Start here: machine learning learns patterns from data
+
+[Detailed explanations](#detailed-explanations-and-worked-examples) · [Find the syllabus skill](../course-overview/syllabus-checklist)
 
 **Machine learning** is a way for a computer system to learn patterns from data and use those patterns to make a prediction.
 
@@ -158,7 +164,7 @@ flowchart LR
 | Outline | Give the main idea with one example | For 3 marks, add a short scenario link |
 | Describe | Give several key features | For 4 marks, include data, model, training, and prediction where relevant |
 | Explain | Link process and reason | For 5-6 marks, show how data is used to train/evaluate a model and why this matters |
-| Compare | Give clear similarities and differences | Compare traditional programming vs ML, or classification vs regression |
+| Compare and contrast | Give clear similarities and differences | Compare traditional programming vs ML, or classification vs regression |
 
 Avoid vague answers such as:
 
@@ -201,7 +207,43 @@ Machine learning uses training data to train a model to identify patterns and ma
 
 ---
 
-## 3. Key Terms
+## SL learning types and applications
+
+**A4.1.1:** describe what each approach learns and give a suitable use. The categories overlap: deep learning describes a family of models, while supervised learning describes a way to learn from labelled examples.
+
+| Approach | How learning happens | Application | Limitation to explain |
+|---|---|---|---|
+| Supervised learning | Learn from inputs paired with target labels or values | Classify labelled messages or predict a numeric demand value | Needs suitable labelled examples; errors in labels affect learning |
+| Unsupervised learning | Find structure in data without supplied target labels | Group similar shopping behaviour | A discovered group may not have a useful real-world meaning |
+| Reinforcement learning | An agent learns through actions and reward feedback from an environment | Learn navigation choices in a simulated robot task | Poor rewards can encourage unwanted behaviour; trials may be costly or unsafe |
+| Deep learning | Use neural networks with multiple processing layers to learn representations | Recognize patterns in images, sound or language | Can require substantial data and computing resources; decisions can be hard to explain |
+| Transfer learning | Adapt knowledge from a previously trained model to a related task | Adapt an image model to identify local plant species | Differences between the original and new data may reduce accuracy or transfer bias |
+
+For SL, explain these principles and applications. Detailed neural-network architecture, named model algorithms, preprocessing techniques and metric calculations belong to the separately labelled HL/further-study material.
+
+### Worked example: choosing an approach
+
+A wildlife club has a small labelled collection of local animal photographs. Transfer learning may let it adapt an existing image model instead of training a large model from the start. A separate unseen test set can reveal whether it works on local photographs. The model may still fail with unfamiliar species or lighting, so the club should record uncertainty and allow review.
+
+### Practice
+
+A warehouse robot receives a reward for completing a safe route. Identify the learning approach and explain why rewarding speed alone could be a poor design.
+
+<details><summary>Answer</summary>
+
+This is reinforcement learning: actions lead to feedback from the environment. A speed-only reward might encourage unsafe shortcuts. The task and reward need to reflect both successful completion and safety constraints.
+
+</details>
+
+Continue with [ML hardware and deployment](./ml-hardware-deployment), then [ethical decisions](./bias-ethics-privacy).
+
+---
+
+## Detailed explanations and worked examples
+
+Use these sections when you need another explanation or a different example. For a first pass, complete the core route above and then attempt the practice below.
+
+### 3. Key Terms
 
 | English Term | 中文解释 | Exam-style meaning |
 |---|---|---|
@@ -230,12 +272,12 @@ Machine learning uses training data to train a model to identify patterns and ma
 
 ---
 
-## 4. Concept Explanation
+### 4. Concept Explanation
 
 <LangBlock>
 <template #cn>
 
-### 中文讲解
+#### 中文讲解
 
 **Machine learning（机器学习）** 是一种让计算机从 data 中学习 patterns 的方法。  
 传统程序通常是人写好 rules，然后 computer 按规则执行。
@@ -291,7 +333,7 @@ prediction = model's output
 
 <template #en>
 
-### English Explanation
+#### English Explanation
 
 **Machine learning** is a way for computers to learn patterns from data.  
 In a traditional program, humans usually write clear rules and the computer follows them.
@@ -348,17 +390,17 @@ prediction = model's output
 
 ---
 
-## 5. What Is Machine Learning?
+### 5. What Is Machine Learning?
 
 Machine learning is a method where a computer system learns patterns from data and uses those patterns to make predictions, classifications, recommendations, or decisions.
 
-### Simple Definition
+#### Simple Definition
 
 ```text
 Machine learning allows a system to improve its performance on a task by learning from data.
 ```
 
-### Example
+#### Example
 
 A spam filter can learn from many examples of emails.
 
@@ -369,7 +411,7 @@ model learns patterns
 new email is classified as spam or not spam
 ```
 
-### Important
+#### Important
 
 Machine learning does not mean the computer understands like a human.  
 It means the system uses statistical or mathematical patterns learned from data.
@@ -380,7 +422,7 @@ Machine learning is a technique where a system learns patterns from data and use
 
 ---
 
-## 6. Artificial Intelligence vs Machine Learning
+### 6. Artificial Intelligence vs Machine Learning
 
 Artificial intelligence and machine learning are related but not identical.
 
@@ -389,20 +431,20 @@ Artificial intelligence and machine learning are related but not identical.
 | Artificial intelligence | broad field of systems performing tasks requiring human-like intelligence | planning, reasoning, natural language, vision |
 | Machine learning | part of AI where systems learn from data | spam filter, image classifier, recommendation model |
 
-### Relationship
+#### Relationship
 
 ```text
 Machine learning is a part of artificial intelligence.
 ```
 
-### Simple Analogy
+#### Simple Analogy
 
 ```text
 AI = whole field
 ML = one important method inside AI
 ```
 
-### Common Mistake
+#### Common Mistake
 
 Do not say:
 
@@ -418,9 +460,9 @@ Machine learning is one approach used to build AI systems.
 
 ---
 
-## 7. Traditional Programming vs Machine Learning
+### 7. Traditional Programming vs Machine Learning
 
-### Traditional Programming
+#### Traditional Programming
 
 Humans write the rules.
 
@@ -435,7 +477,7 @@ if temperature > 38:
     alert = "fever"
 ```
 
-### Machine Learning
+#### Machine Learning
 
 The system learns patterns from examples.
 
@@ -444,7 +486,7 @@ data + labels + algorithm → model
 model + new data → prediction
 ```
 
-### Comparison
+#### Comparison
 
 | Traditional Programming | Machine Learning |
 |---|---|
@@ -453,14 +495,14 @@ model + new data → prediction
 | easier to explain in simple cases | may be harder to interpret |
 | output follows explicit logic | output depends on training data and model |
 
-### Example
+#### Example
 
 Recognizing cats in images is hard to program with simple rules.  
 Machine learning can learn patterns from many labelled images.
 
 ---
 
-## 8. Why Machine Learning Is Used
+### 8. Why Machine Learning Is Used
 
 Machine learning is useful when:
 
@@ -474,7 +516,7 @@ recommendations are needed
 systems need to adapt over time
 ```
 
-### Examples
+#### Examples
 
 ```text
 spam detection
@@ -490,14 +532,14 @@ game matchmaking
 customer support chatbots
 ```
 
-### Key Idea
+#### Key Idea
 
 Machine learning is not always needed.  
 If rules are simple and clear, traditional programming may be better.
 
 ---
 
-## 9. Basic Machine Learning Process
+### 9. Basic Machine Learning Process
 
 A simple ML process can be shown as:
 
@@ -513,7 +555,7 @@ A simple ML process can be shown as:
 9. Monitor and improve the model.
 ```
 
-### Diagram
+#### Diagram
 
 ```mermaid
 flowchart LR
@@ -525,7 +567,7 @@ flowchart LR
     F --> G[Monitor and Improve]
 ```
 
-### Example
+#### Example
 
 For spam detection:
 
@@ -540,11 +582,11 @@ prediction = new email category
 
 ---
 
-## 10. Data
+### 10. Data
 
 Data is the examples used by the machine learning system.
 
-### Examples of Data
+#### Examples of Data
 
 | Application | Data Examples |
 |---|---|
@@ -556,7 +598,7 @@ Data is the examples used by the machine learning system.
 | medical diagnosis support | symptoms, scans, test results |
 | game matchmaking | player skill, win rate, role preference |
 
-### Data Quality Matters
+#### Data Quality Matters
 
 Poor data can produce poor models.
 
@@ -574,17 +616,17 @@ unbalanced categories
 privacy-sensitive data
 ```
 
-### Exam Phrase
+#### Exam Phrase
 
 The quality and representativeness of training data strongly affects the performance and fairness of the model.
 
 ---
 
-## 11. Dataset
+### 11. Dataset
 
 A dataset is a collection of data examples.
 
-### Example: Student Performance Dataset
+#### Example: Student Performance Dataset
 
 | StudyHours | AttendanceRate | PreviousScore | FinalResult |
 |---:|---:|---:|---|
@@ -600,7 +642,7 @@ features = StudyHours, AttendanceRate, PreviousScore
 label = FinalResult
 ```
 
-### Dataset Use
+#### Dataset Use
 
 A dataset may be split into:
 
@@ -614,11 +656,11 @@ These are covered in more detail later.
 
 ---
 
-## 12. Features
+### 12. Features
 
 Features are the input variables used by a model.
 
-### Example: House Price Prediction
+#### Example: House Price Prediction
 
 Features might include:
 
@@ -631,7 +673,7 @@ age of building
 nearby school rating
 ```
 
-### Example: Email Spam Detection
+#### Example: Email Spam Detection
 
 Features might include:
 
@@ -644,7 +686,7 @@ message length
 suspicious phrases
 ```
 
-### Good Features
+#### Good Features
 
 Good features should be:
 
@@ -658,11 +700,11 @@ not strongly biased in harmful ways
 
 ---
 
-## 13. Labels
+### 13. Labels
 
 A label is the correct output used in supervised learning.
 
-### Examples
+#### Examples
 
 | Task | Label |
 |---|---|
@@ -673,7 +715,7 @@ A label is the correct output used in supervised learning.
 | exam result prediction | pass / fail |
 | sentiment analysis | positive / negative |
 
-### Labelled Data
+#### Labelled Data
 
 Labelled data means each example includes the correct answer.
 
@@ -684,29 +726,29 @@ Example:
 | "Win money now!" | Spam |
 | "Meeting at 3pm" | Not spam |
 
-### Key Idea
+#### Key Idea
 
 Supervised learning needs labelled examples.
 
 ---
 
-## 14. Model
+### 14. Model
 
 A model is the trained system that uses patterns learned from data.
 
-### Before Training
+#### Before Training
 
 ```text
 algorithm + data = not yet useful model
 ```
 
-### After Training
+#### After Training
 
 ```text
 trained model can make predictions on new data
 ```
 
-### Example
+#### Example
 
 A trained spam model can take a new email and output:
 
@@ -720,18 +762,18 @@ or:
 Not spam
 ```
 
-### Model Is Not the Dataset
+#### Model Is Not the Dataset
 
 The dataset is the examples.  
 The model is the learned pattern or system created from those examples.
 
 ---
 
-## 15. Algorithm
+### 15. Algorithm
 
 An algorithm is a method or procedure used to train or use a model.
 
-### Examples of ML Algorithms
+#### Examples of ML Algorithms
 
 ```text
 decision tree
@@ -742,7 +784,7 @@ neural network
 clustering algorithm
 ```
 
-### Student-Level Understanding
+#### Student-Level Understanding
 
 You do not need to deeply calculate these algorithms here.  
 You should understand:
@@ -752,7 +794,7 @@ algorithm = method used for learning
 model = result after training
 ```
 
-### Common Mistake
+#### Common Mistake
 
 Do not say:
 
@@ -768,11 +810,11 @@ An algorithm is used to train a model; the trained model is then used for predic
 
 ---
 
-## 16. Training
+### 16. Training
 
 Training is the process of using data to build or improve a model.
 
-### During Training
+#### During Training
 
 The system looks for patterns between:
 
@@ -783,7 +825,7 @@ and labels
 
 in supervised learning.
 
-### Example
+#### Example
 
 Training a house price model:
 
@@ -793,17 +835,17 @@ label = actual sale price
 model learns relationship
 ```
 
-### Result
+#### Result
 
 After training, the model can predict the price of a new house based on its features.
 
 ---
 
-## 17. Prediction
+### 17. Prediction
 
 A prediction is the output produced by a trained model when it receives new input data.
 
-### Example: Spam Detection
+#### Example: Spam Detection
 
 Input:
 
@@ -817,7 +859,7 @@ Model output:
 Spam
 ```
 
-### Example: House Price
+#### Example: House Price
 
 Input:
 
@@ -833,14 +875,14 @@ Model output:
 predicted price = 800000
 ```
 
-### Important
+#### Important
 
 A prediction may be wrong.  
 Machine learning usually gives likely outputs, not guaranteed truth.
 
 ---
 
-## 18. Training vs Using a Model
+### 18. Training vs Using a Model
 
 These are different stages.
 
@@ -849,7 +891,7 @@ These are different stages.
 | Training | model learns patterns from training data |
 | Using/inference | trained model makes predictions on new data |
 
-### Example
+#### Example
 
 Spam filter:
 
@@ -858,7 +900,7 @@ training = learn from many labelled emails
 using = classify one new incoming email
 ```
 
-### Simple Pattern
+#### Simple Pattern
 
 ```text
 training data → training process → trained model
@@ -867,18 +909,18 @@ new data → trained model → prediction
 
 ---
 
-## 19. Supervised Learning Preview
+### 19. Supervised Learning Preview
 
 Supervised learning uses labelled data.
 
-### Pattern
+#### Pattern
 
 ```text
 features + label → train model
 new features → prediction
 ```
 
-### Examples
+#### Examples
 
 ```text
 email → spam/not spam
@@ -888,7 +930,7 @@ student data → pass/fail prediction
 transaction data → fraud/not fraud
 ```
 
-### Two Common Types
+#### Two Common Types
 
 ```text
 classification = predict category
@@ -899,17 +941,17 @@ These are covered in more detail in later pages.
 
 ---
 
-## 20. Unsupervised Learning Preview
+### 20. Unsupervised Learning Preview
 
 Unsupervised learning uses unlabelled data.
 
-### Pattern
+#### Pattern
 
 ```text
 data without labels → find patterns/groups
 ```
 
-### Examples
+#### Examples
 
 ```text
 group customers by shopping behaviour
@@ -919,16 +961,16 @@ group students by learning pattern
 detect unusual transactions
 ```
 
-### Key Difference
+#### Key Difference
 
 Supervised learning has correct labels.  
 Unsupervised learning does not have given correct answers.
 
 ---
 
-## 21. Classification and Regression Preview
+### 21. Classification and Regression Preview
 
-### Classification
+#### Classification
 
 Classification predicts a category.
 
@@ -942,7 +984,7 @@ low/medium/high risk
 fraud or not fraud
 ```
 
-### Regression
+#### Regression
 
 Regression predicts a number.
 
@@ -956,7 +998,7 @@ exam score
 stock demand
 ```
 
-### Quick Memory
+#### Quick Memory
 
 ```text
 classification = category
@@ -965,23 +1007,23 @@ regression = number
 
 ---
 
-## 22. Training, Testing and Validation Preview
+### 22. Training, Testing and Validation Preview
 
 A dataset is often split into different parts.
 
-### Training Data
+#### Training Data
 
 Used to train the model.
 
-### Validation Data
+#### Validation Data
 
 Used to tune or choose model settings.
 
-### Testing Data
+#### Testing Data
 
 Used to evaluate the final model on unseen data.
 
-### Why Split Data?
+#### Why Split Data?
 
 If a model is only tested on data it already saw during training, the result may be misleading.
 
@@ -989,11 +1031,11 @@ More detail is covered in the training/testing/validation page.
 
 ---
 
-## 23. Model Evaluation Preview
+### 23. Model Evaluation Preview
 
 A model must be evaluated to check how well it performs.
 
-### Possible Measures
+#### Possible Measures
 
 ```text
 accuracy
@@ -1004,7 +1046,7 @@ mean absolute error
 confusion matrix
 ```
 
-### Student-Level Idea
+#### Student-Level Idea
 
 Evaluation asks:
 
@@ -1015,15 +1057,15 @@ Is it good enough for this use?
 Is it fair and safe?
 ```
 
-### Important
+#### Important
 
 High accuracy does not always mean the model is safe or fair.
 
 ---
 
-## 24. Overfitting and Underfitting Preview
+### 24. Overfitting and Underfitting Preview
 
-### Overfitting
+#### Overfitting
 
 The model learns the training data too specifically.
 
@@ -1034,7 +1076,7 @@ good on training data
 poor on new data
 ```
 
-### Underfitting
+#### Underfitting
 
 The model is too simple to learn useful patterns.
 
@@ -1045,13 +1087,13 @@ poor on training data
 poor on new data
 ```
 
-### Goal
+#### Goal
 
 A good model should generalize well to new unseen data.
 
 ---
 
-## 25. ML Applications
+### 25. ML Applications
 
 Machine learning is used in many areas.
 
@@ -1068,17 +1110,17 @@ Machine learning is used in many areas.
 | Games | matchmaking and NPC behaviour |
 | Language | translation and speech recognition |
 
-### Important
+#### Important
 
 ML can support decisions, but in high-risk areas humans may still need to review results.
 
 ---
 
-## 26. ML Limitations
+### 26. ML Limitations
 
 Machine learning has limitations.
 
-### Common Limitations
+#### Common Limitations
 
 ```text
 needs suitable data
@@ -1092,23 +1134,23 @@ may be expensive to train or run
 may be misused
 ```
 
-### Example
+#### Example
 
 A model trained on old customer data may perform poorly if customer behaviour changes.
 
-### Key Exam Phrase
+#### Key Exam Phrase
 
 Machine learning models depend heavily on training data, so biased, incomplete, or unrepresentative data can lead to poor or unfair predictions.
 
 ---
 
-## 27. Data Quality and Bias
+### 27. Data Quality and Bias
 
 Machine learning models learn from data.
 
 If the data is biased, the model may learn biased patterns.
 
-### Data Problems
+#### Data Problems
 
 ```text
 some groups underrepresented
@@ -1119,11 +1161,11 @@ important features are missing
 data was collected from only one context
 ```
 
-### Example
+#### Example
 
 If a hiring model is trained on past hiring data that favored one group, the model may repeat that unfair pattern.
 
-### Protection
+#### Protection
 
 ```text
 check data sources
@@ -1136,11 +1178,11 @@ follow ethical guidelines
 
 ---
 
-## 28. Privacy and ML
+### 28. Privacy and ML
 
 ML often needs large amounts of data, which may include personal data.
 
-### Privacy Risks
+#### Privacy Risks
 
 ```text
 collecting too much data
@@ -1151,7 +1193,7 @@ using sensitive attributes unfairly
 keeping data too long
 ```
 
-### Privacy Controls
+#### Privacy Controls
 
 ```text
 data minimization
@@ -1163,13 +1205,13 @@ retention limits
 privacy impact assessment
 ```
 
-### Connection to A3
+#### Connection to A3
 
 Database privacy and ML privacy are connected because ML datasets are often stored and managed in databases.
 
 ---
 
-## 29. Human Oversight
+### 29. Human Oversight
 
 Machine learning predictions may affect people.
 
@@ -1184,7 +1226,7 @@ policing risk prediction
 insurance pricing
 ```
 
-### Why Human Oversight Matters
+#### Why Human Oversight Matters
 
 Humans may need to:
 
@@ -1197,25 +1239,25 @@ correct errors
 take responsibility
 ```
 
-### Key Idea
+#### Key Idea
 
 ML should not automatically replace human judgment in high-stakes contexts.
 
 ---
 
-## 30. Worked Example: Spam Filter
+### 30. Worked Example: Spam Filter
 
-### Problem
+#### Problem
 
 Classify emails as spam or not spam.
 
-### Data
+#### Data
 
 ```text
 past emails
 ```
 
-### Features
+#### Features
 
 ```text
 sender
@@ -1226,32 +1268,32 @@ message length
 suspicious phrases
 ```
 
-### Label
+#### Label
 
 ```text
 spam
 not spam
 ```
 
-### Model Output
+#### Model Output
 
 ```text
 new email → spam or not spam
 ```
 
-### Possible Issue
+#### Possible Issue
 
 Some normal emails may be incorrectly classified as spam.
 
 ---
 
-## 31. Worked Example: House Price Prediction
+### 31. Worked Example: House Price Prediction
 
-### Problem
+#### Problem
 
 Predict house price.
 
-### Features
+#### Features
 
 ```text
 size
@@ -1261,31 +1303,31 @@ age of property
 distance to city
 ```
 
-### Label
+#### Label
 
 ```text
 actual sale price
 ```
 
-### Model Output
+#### Model Output
 
 ```text
 predicted price
 ```
 
-### Type
+#### Type
 
 This is regression because the output is numerical.
 
 ---
 
-## 32. Worked Example: Product Recommendation
+### 32. Worked Example: Product Recommendation
 
-### Problem
+#### Problem
 
 Recommend products to customers.
 
-### Data
+#### Data
 
 ```text
 purchase history
@@ -1295,25 +1337,25 @@ similar users' behaviour
 product categories
 ```
 
-### Output
+#### Output
 
 ```text
 recommended products
 ```
 
-### Possible Issue
+#### Possible Issue
 
 Recommendations may trap users in a narrow range of content or products.
 
 ---
 
-## 33. Worked Example: Medical Image Support
+### 33. Worked Example: Medical Image Support
 
-### Problem
+#### Problem
 
 Support doctors by identifying possible disease signs in images.
 
-### Data
+#### Data
 
 ```text
 medical images
@@ -1321,25 +1363,25 @@ doctor-provided labels
 patient metadata if appropriate
 ```
 
-### Output
+#### Output
 
 ```text
 possible risk / classification
 ```
 
-### Important Limitation
+#### Important Limitation
 
 The model may be wrong and should be reviewed by qualified medical professionals, especially in high-risk decisions.
 
 ---
 
-## 34. Worked Example: Game Matchmaking
+### 34. Worked Example: Game Matchmaking
 
-### Problem
+#### Problem
 
 Match players into fair games.
 
-### Features
+#### Features
 
 ```text
 player rank
@@ -1350,21 +1392,21 @@ party size
 past performance
 ```
 
-### Output
+#### Output
 
 ```text
 match assignment
 ```
 
-### Possible Issue
+#### Possible Issue
 
 If the model or rules use poor features, matches may feel unfair.
 
 ---
 
-## 35. Scenario Answer Bank
+### 35. Scenario Answer Bank
 
-### If Asked: “Define machine learning”
+#### If Asked: “Define machine learning”
 
 Use this structure:
 
@@ -1372,7 +1414,7 @@ Use this structure:
 Machine learning is a technique where a system learns patterns from data and uses a trained model to make predictions or decisions on new data.
 ```
 
-### If Asked: “Explain the ML process”
+#### If Asked: “Explain the ML process”
 
 Use this structure:
 
@@ -1380,7 +1422,7 @@ Use this structure:
 Data is collected and prepared. Features and labels are identified. A model is trained using training data. The model is tested or evaluated using unseen data. After training, the model can make predictions on new data.
 ```
 
-### If Asked: “Explain features and labels”
+#### If Asked: “Explain features and labels”
 
 Use this structure:
 
@@ -1388,7 +1430,7 @@ Use this structure:
 Features are input variables used by the model. A label is the correct output or target value used in supervised learning.
 ```
 
-### If Asked: “Explain a limitation”
+#### If Asked: “Explain a limitation”
 
 Use this structure:
 
@@ -1398,7 +1440,7 @@ A limitation is that the model depends on training data. If the data is biased, 
 
 ---
 
-## 36. Detailed misconception table
+### 36. Detailed misconception table
 
 | Mistake | Why it is wrong | Better understanding |
 |---|---|---|
@@ -1507,9 +1549,11 @@ The model may learn biased patterns from the data and make unfair or inaccurate 
 
 ## 38. Independent Practice
 
-### Question 1
+### Question 1 (Review)
 
-Define machine learning.
+[Review: Define machine learning](../exam-practice/a3-a4-practice#review-450434afea). Attempt the linked question again from memory before checking the explanation. This returns to the original exercise rather than introducing a new question.
+
+---
 
 ### Question 2
 
@@ -1531,13 +1575,17 @@ Give one example of supervised learning and identify the features and label.
 
 Give one example of unsupervised learning.
 
-### Question 7
+### Question 7 (Review)
 
-Explain the difference between classification and regression.
+[Review: Explain the difference between classification and regression](./classification-regression#review-59ed919533). Attempt the linked question again from memory before checking the explanation. This returns to the original exercise rather than introducing a new question.
 
-### Question 8
+---
 
-Explain why data quality affects model performance.
+### Question 8 (Review)
+
+[Review: Explain why data quality affects model performance](./data-features-labels#review-73a60c4385). Attempt the linked question again from memory before checking the explanation. This returns to the original exercise rather than introducing a new question.
+
+---
 
 ### Question 9
 
@@ -1631,7 +1679,7 @@ Relevant email data is collected, such as past email text, senders, links, and a
 
 ### Question 7 [6 marks]
 
-Compare traditional programming and machine learning using a student pass/fail example.
+Compare and contrast traditional programming and machine learning using a student pass/fail example.
 
 <details>
 <summary>Mark Scheme Style Answer</summary>

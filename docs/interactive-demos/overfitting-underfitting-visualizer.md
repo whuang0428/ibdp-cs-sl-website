@@ -1,4 +1,4 @@
-﻿---
+---
 aside: false
 ---
 
@@ -7,6 +7,10 @@ import OverfittingUnderfittingVisualizer from '../.vitepress/components/demos/Ov
 </script>
 
 # Overfitting vs Underfitting Visualizer
+
+::: info Study scope
+HL model-fitting detail (A4.3.3). This demo is optional for SL.
+:::
 
 ## Learning Goals
 

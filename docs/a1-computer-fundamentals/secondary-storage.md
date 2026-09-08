@@ -1,4 +1,8 @@
-﻿# Secondary Storage
+---
+outline: [2, 2]
+---
+
+# Secondary Storage
 
 ## 1. Lesson Goals
 
@@ -37,11 +41,13 @@ Secondary storage stores data and programs long term. It is usually non-volatile
 
 ## Start here: storage keeps data long term
 
+[Detailed explanations](#detailed-explanations-and-worked-examples) · [Find the syllabus skill](../course-overview/syllabus-checklist)
+
 Secondary storage keeps data even when the power is off.
 
 It is different from primary memory, which is mainly used while programs are running.
 
-Compare storage methods by capacity, speed, cost, portability, durability, and access needs. In exam questions, the key skill is choosing a suitable storage method for a scenario and justifying the choice.
+Compare and contrast storage methods by capacity, speed, cost, portability, durability, and access needs. In exam questions, the key skill is choosing a suitable storage method for a scenario and justifying the choice.
 
 ---
 
@@ -117,7 +123,29 @@ When you meet a storage choice question, use this order:
 
 ---
 
-## 3. Key Terms
+## Internal, removable and network storage
+
+**SL focus: A1.1.7.** Internal and external describe a device's connection and location, not whether it is magnetic or solid-state. Both HDDs and SSDs can be internal or external.
+
+| Storage | Suitable use | Limitation to consider |
+|---|---|---|
+| eMMC (embedded MultiMediaCard) | Low-cost flash storage soldered into a compact device | Usually difficult to upgrade; typically less capable than a modern SSD under heavy workloads |
+| Memory card | Removable storage for a camera or small device | Small and easy to lose; performance depends on the card and interface |
+| USB flash drive | Portable transfer between compatible computers | Loss, damage and limited write endurance |
+| NAS (network-attached storage) | Shared file storage reached over a network | Depends on network availability, access controls and the NAS device |
+| External SSD/HDD or optical drive | Portable storage, distribution or a separate backup copy | Interface speed, physical damage, capacity and media compatibility |
+
+NAS is a storage device or system on a network; cloud storage is a service delivered by a provider. Shared storage is not automatically a backup: a separate recoverable copy is still needed.
+
+**Quick check:** A team needs centrally shared project files. NAS supports shared access and permissions, but a network outage may prevent access. An external SSD suits an individual needing fast portable storage without a network connection.
+
+---
+
+## Detailed explanations and worked examples
+
+Use these sections when you need another explanation or a different example. For a first pass, complete the core route above and then attempt the practice below.
+
+### 3. Key Terms
 
 | English Term | 中文解释 | Exam-style meaning |
 |---|---|---|
@@ -140,12 +168,12 @@ When you meet a storage choice question, use this order:
 
 ---
 
-## 4. Concept Explanation
+### 4. Concept Explanation
 
 <LangBlock>
 <template #cn>
 
-### 中文讲解
+#### 中文讲解
 
 **Secondary storage（辅助存储）** 用来长期保存数据、文件和程序。  
 它和 RAM 不一样。RAM 是程序运行时的临时工作区域，而 secondary storage 是长期保存数据的地方。
@@ -192,7 +220,7 @@ security
 
 <template #en>
 
-### English Explanation
+#### English Explanation
 
 **Secondary storage** is used to store data, files, and programs long term.  
 It is different from RAM. RAM is the temporary working area used while programs are running, while secondary storage keeps data for later use.
@@ -240,7 +268,7 @@ security
 
 ---
 
-## 5. What Is Secondary Storage?
+### 5. What Is Secondary Storage?
 
 Secondary storage is long-term storage used to keep data and programs even when the computer is turned off.
 
@@ -259,7 +287,7 @@ game files
 programming projects
 ```
 
-### Key Properties
+#### Key Properties
 
 | Property | Explanation |
 |---|---|
@@ -271,7 +299,7 @@ programming projects
 
 ---
 
-## 6. Why Secondary Storage Is Needed
+### 6. Why Secondary Storage Is Needed
 
 Computers need secondary storage because RAM is temporary.
 
@@ -285,7 +313,7 @@ users could not save work
 backups could not be stored
 ```
 
-### Example
+#### Example
 
 Scenario choice example: saved code files need secondary storage so they remain after power is off.
 
@@ -304,7 +332,7 @@ Secondary storage is needed to store data and programs permanently because RAM i
 
 ---
 
-## 7. Secondary Storage vs Primary Memory
+### 7. Secondary Storage vs Primary Memory
 
 | Feature | Primary Memory | Secondary Storage |
 |---|---|---|
@@ -316,7 +344,7 @@ Secondary storage is needed to store data and programs permanently because RAM i
 | Cost per GB | higher | lower |
 | Examples | RAM, ROM, cache | SSD, HDD, USB, cloud |
 
-### Simple Memory
+#### Simple Memory
 
 ```text
 Primary memory = working area
@@ -325,7 +353,7 @@ Secondary storage = long-term library
 
 ---
 
-## 8. Main Types of Secondary Storage
+### 8. Main Types of Secondary Storage
 
 Common types include:
 
@@ -339,7 +367,7 @@ magnetic tape
 cloud storage
 ```
 
-### Overview Table
+#### Overview Table
 
 | Type | Main Strength | Main Weakness |
 |---|---|---|
@@ -353,13 +381,13 @@ cloud storage
 
 ---
 
-## 9. Solid-State Drive: SSD
+### 9. Solid-State Drive: SSD
 
 SSD example: use this when fast startup, fast loading, and shock resistance matter.
 
 An SSD uses flash memory and has no moving mechanical parts.
 
-### Advantages
+#### Advantages
 
 ```text
 fast read/write speed
@@ -370,7 +398,7 @@ low power use
 small and light
 ```
 
-### Disadvantages
+#### Disadvantages
 
 ```text
 more expensive per GB than HDD
@@ -378,7 +406,7 @@ limited write cycles, although modern SSDs are reliable
 data recovery can be difficult after failure
 ```
 
-### Common Uses
+#### Common Uses
 
 ```text
 laptops
@@ -389,7 +417,7 @@ operating system drive
 programming workstations
 ```
 
-### Example
+#### Example
 
 Using an SSD can make:
 
@@ -402,13 +430,13 @@ games load faster
 
 ---
 
-## 10. Hard Disk Drive: HDD
+### 10. Hard Disk Drive: HDD
 
 HDD example: use this when large capacity and low cost per GB matter more than speed.
 
 An HDD uses spinning magnetic disks and a read/write head.
 
-### Advantages
+#### Advantages
 
 ```text
 large capacity
@@ -417,7 +445,7 @@ suitable for large backups and media libraries
 widely available
 ```
 
-### Disadvantages
+#### Disadvantages
 
 ```text
 slower than SSD
@@ -427,7 +455,7 @@ uses more power
 slower random access
 ```
 
-### Common Uses
+#### Common Uses
 
 ```text
 large file storage
@@ -437,7 +465,7 @@ media archives
 low-cost high-capacity storage
 ```
 
-### Example
+#### Example
 
 An HDD may be suitable for storing:
 
@@ -452,7 +480,7 @@ but less ideal for fast program loading compared with SSD.
 
 ---
 
-## 11. SSD vs HDD
+### 11. SSD vs HDD
 
 | Feature | SSD | HDD |
 |---|---|---|
@@ -466,13 +494,13 @@ but less ideal for fast program loading compared with SSD.
 | Capacity for price | lower | higher |
 | Best for | OS, apps, fast access | large storage, backups |
 
-### Exam-style Comparison
+#### Exam-style Comparison
 
 An SSD is usually faster and more durable because it has no moving parts, while an HDD is usually cheaper per GB and can provide large capacity at lower cost.
 
 ---
 
-## 12. Flash Storage
+### 12. Flash Storage
 
 Flash storage uses non-volatile electronic memory.
 
@@ -485,7 +513,7 @@ microSD card
 SSD
 ```
 
-### USB Flash Drive
+#### USB Flash Drive
 
 Advantages:
 
@@ -506,7 +534,7 @@ security risk if lost
 limited write endurance
 ```
 
-### SD Card
+#### SD Card
 
 Common in:
 
@@ -520,7 +548,7 @@ single-board computers
 
 ---
 
-## 13. Optical Storage
+### 13. Optical Storage
 
 Archive example: optical storage can be useful for cheap offline distribution or long-term storage.
 
@@ -534,7 +562,7 @@ DVD
 Blu-ray
 ```
 
-### Advantages
+#### Advantages
 
 ```text
 cheap for distribution
@@ -542,7 +570,7 @@ can be useful for offline archive
 some types are read-only, reducing accidental changes
 ```
 
-### Disadvantages
+#### Disadvantages
 
 ```text
 lower capacity than modern drives
@@ -551,7 +579,7 @@ can be scratched
 many modern devices no longer include optical drives
 ```
 
-### Common Uses
+#### Common Uses
 
 ```text
 software/media distribution in older systems
@@ -561,11 +589,11 @@ movies/music discs
 
 ---
 
-## 14. Magnetic Tape
+### 14. Magnetic Tape
 
 Magnetic tape is mainly used for large-scale backup and archiving.
 
-### Advantages
+#### Advantages
 
 ```text
 very low cost per GB/TB
@@ -574,7 +602,7 @@ good for long-term archive
 can be stored offline
 ```
 
-### Disadvantages
+#### Disadvantages
 
 ```text
 slow access
@@ -583,7 +611,7 @@ requires tape drives
 not convenient for everyday use
 ```
 
-### Common Uses
+#### Common Uses
 
 ```text
 large organization backups
@@ -597,7 +625,7 @@ Students usually only need basic awareness that magnetic tape is useful for larg
 
 ---
 
-## 15. Cloud Storage
+### 15. Cloud Storage
 
 Cloud storage example: cloud storage is useful when files must be accessed or shared from different devices.
 
@@ -614,7 +642,7 @@ school cloud storage
 company cloud backup
 ```
 
-### Advantages
+#### Advantages
 
 ```text
 access files from different devices
@@ -625,7 +653,7 @@ scalable capacity
 off-site storage
 ```
 
-### Disadvantages
+#### Disadvantages
 
 ```text
 requires internet access
@@ -636,13 +664,13 @@ provider outage can affect access
 user may lose access to account
 ```
 
-### Important
+#### Important
 
 Cloud storage is still stored on physical storage devices somewhere, but the user accesses it remotely.
 
 ---
 
-## 16. Local Storage vs Cloud Storage
+### 16. Local Storage vs Cloud Storage
 
 | Feature | Local Storage | Cloud Storage |
 |---|---|---|
@@ -654,13 +682,13 @@ Cloud storage is still stored on physical storage devices somewhere, but the use
 | Risk | device loss/damage | account/provider/network issues |
 | Privacy | depends on device security | depends on provider and settings |
 
-### Balanced View
+#### Balanced View
 
 Cloud storage is convenient, but it does not remove the need for security and backup planning.
 
 ---
 
-## 17. Storage Characteristics
+### 17. Storage Characteristics
 
 When comparing storage, consider:
 
@@ -676,7 +704,7 @@ power use
 physical size
 ```
 
-### Explanation Table
+#### Explanation Table
 
 | Characteristic | Question to Ask |
 |---|---|
@@ -691,11 +719,11 @@ physical size
 
 ---
 
-## 18. Choosing Suitable Storage
+### 18. Choosing Suitable Storage
 
 Scenario choice example: choose storage by matching device strengths to the user's situation.
 
-### Scenario Table
+#### Scenario Table
 
 | Scenario | Suitable Storage | Reason |
 |---|---|---|
@@ -708,7 +736,7 @@ Scenario choice example: choose storage by matching device strengths to the user
 | School shared documents | cloud storage | access from multiple devices |
 | Long-term offline archive | tape or external drive | can be stored separately |
 
-### Key Skill
+#### Key Skill
 
 Always justify the choice using the scenario.
 
@@ -726,7 +754,7 @@ SSD is suitable because it has fast read/write speed, which helps the operating 
 
 ---
 
-## 19. Backup and Storage
+### 19. Backup and Storage
 
 Backup example: a backup is a recovery copy, not the original working file.
 
@@ -743,7 +771,7 @@ device theft
 natural disaster
 ```
 
-### Good Backup Practice
+#### Good Backup Practice
 
 ```text
 make backups regularly
@@ -754,7 +782,7 @@ keep more than one backup version
 use off-site backup when needed
 ```
 
-### Example
+#### Example
 
 A school may keep:
 
@@ -765,7 +793,7 @@ cloud/off-site backup for disaster recovery
 
 ---
 
-## 20. Archive Storage
+### 20. Archive Storage
 
 Archive example: archive storage keeps rarely used data for long-term retention.
 
@@ -781,7 +809,7 @@ research data
 old project versions
 ```
 
-### Backup vs Archive
+#### Backup vs Archive
 
 | Backup | Archive |
 |---|---|
@@ -792,11 +820,11 @@ old project versions
 
 ---
 
-## 21. Storage and Performance
+### 21. Storage and Performance
 
 Storage affects performance when the system needs to read or write data.
 
-### Examples
+#### Examples
 
 | Situation | Storage Impact |
 |---|---|
@@ -807,14 +835,14 @@ Storage affects performance when the system needs to read or write data.
 | Using virtual memory | slow storage makes swapping slower |
 | Database queries | faster storage can improve access to large datasets |
 
-### Important
+#### Important
 
 Storage speed is only one performance factor.  
 CPU, RAM, GPU, network, and software design also matter.
 
 ---
 
-## 22. Storage Security
+### 22. Storage Security
 
 Storage devices can contain sensitive data.
 
@@ -839,13 +867,13 @@ safe disposal or wiping
 multi-factor authentication for cloud accounts
 ```
 
-### Example
+#### Example
 
 A lost USB drive with student records can cause a data breach if it is not encrypted.
 
 ---
 
-## 23. Worked Example: Student Laptop
+### 23. Worked Example: Student Laptop
 
 Scenario choice example: a student laptop may combine fast local storage, cloud sync, and separate backup.
 
@@ -858,7 +886,7 @@ USB drive for moving files
 external HDD for backup
 ```
 
-### Why SSD?
+#### Why SSD?
 
 ```text
 fast startup
@@ -867,7 +895,7 @@ more durable for a portable laptop
 lower power use than HDD
 ```
 
-### Why Cloud?
+#### Why Cloud?
 
 ```text
 access from different devices
@@ -875,7 +903,7 @@ automatic sync
 easier sharing
 ```
 
-### Why External Backup?
+#### Why External Backup?
 
 ```text
 protects against laptop failure or accidental deletion
@@ -883,7 +911,7 @@ protects against laptop failure or accidental deletion
 
 ---
 
-## 24. Worked Example: School Server
+### 24. Worked Example: School Server
 
 Scenario choice example: a school server needs capacity, speed, security, reliability, and backup planning.
 
@@ -1014,13 +1042,17 @@ Define secondary storage.
 
 Explain why secondary storage is needed.
 
-### Question 3
+### Question 3 (Review)
 
-Compare RAM and secondary storage.
+[Review: Compare and contrast RAM and secondary storage](./primary-memory#review-a7b50cc4f9). Attempt the linked question again from memory before checking the explanation. This returns to the original exercise rather than introducing a new question.
 
-### Question 4
+---
 
-Compare SSD and HDD.
+### Question 4 (Review)
+
+[Review: Compare and contrast SSD and HDD](#review-3cf3dba2e3). Attempt the linked question again from memory before checking the explanation. This returns to the original exercise rather than introducing a new question.
+
+---
 
 ### Question 5
 
@@ -1076,9 +1108,11 @@ Primary memory is directly accessed by the CPU and stores data and instructions 
 
 ---
 
+<a id="review-3cf3dba2e3"></a>
+
 ### Question 3 [6 marks]
 
-Compare SSD and HDD.
+Compare and contrast SSD and HDD.
 
 <details>
 <summary>Mark Scheme Style Answer</summary>

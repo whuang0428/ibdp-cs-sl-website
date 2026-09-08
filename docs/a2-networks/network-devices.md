@@ -1,11 +1,15 @@
-﻿# Network Devices
+---
+outline: [2, 2]
+---
+
+# Network Devices
 
 ## Page map
 
-- [Lesson goals](#1-lesson-goals)
-- [Syllabus mapping](#2-syllabus-mapping)
+- [Lesson goals](#_1-lesson-goals)
+- [Syllabus mapping](#_2-syllabus-mapping)
 - [Core checklist](#core-checklist)
-- [Key terms and detailed lesson](#3-key-terms)
+- [Key terms and detailed lesson](#_3-key-terms)
 
 ---
 
@@ -46,6 +50,8 @@ Students often mix up routers, switches, modems, and wireless access points. The
 ---
 
 ## Start here: each device has a network job
+
+[Detailed explanations](#detailed-explanations-and-worked-examples) · [Find the syllabus skill](../course-overview/syllabus-checklist)
 
 Network devices move, direct, connect, or protect data in a network.
 
@@ -177,7 +183,42 @@ A router connects different networks, such as a school LAN and the internet, and
 
 ---
 
-## 3. Key Terms
+## Devices, layers and DHCP
+
+**SL focus: A2.1.3–A2.1.4.** Use a device's job to explain its layer association. A physical product may combine several jobs.
+
+| Device or function | Main TCP/IP association | Reason |
+|---|---|---|
+| NIC, access point, ordinary Ethernet switch, modem | Network interface | Connect to the transmission medium and/or move local frames; a modem adapts signals for a link |
+| Router or default gateway | Internet | Forward packets between IP networks |
+| Packet-filtering firewall | Internet and transport | Rules can inspect addresses, protocols and ports |
+| Application gateway or application-aware firewall | Application, sometimes across several layers | Interpret application messages or translate between services |
+
+“Gateway” may mean the router used to leave a subnet or a device translating between systems. State the function you mean. A switch with routing capabilities also operates at the internet layer.
+
+**DHCP** is an application protocol that supplies network configuration. In a typical IPv4 exchange, a client discovers servers, receives an offer, requests a lease and receives acknowledgement. Configuration can include its address, subnet mask, default gateway and DNS server. DHCP does not resolve domain names; that is DNS's role.
+
+The SL task is to connect devices and protocols to their roles. The [full TCP/IP encapsulation walkthrough](./tcp-ip-model) is marked separately as HL depth.
+
+---
+
+## Detailed explanations and worked examples
+
+Use these sections when you need another explanation or a different example. For a first pass, complete the core route above and then attempt the practice below.
+
+## Protocol roles for SL
+
+| Protocol | Main role | Typical choice |
+|---|---|---|
+| TCP | Connection-oriented transport with ordered, reliable delivery through sequencing, acknowledgements and retransmission | A file download where missing data must be recovered |
+| UDP | Connectionless transport without built-in delivery or order guarantees | A live stream where late data may be less useful than continuing promptly |
+| HTTP | Application protocol for web requests and responses | Exchanging web resources |
+| HTTPS | HTTP protected using TLS encryption and server authentication | Protecting login or personal data in transit |
+| DHCP | Assigns IP configuration, commonly an address lease, gateway and DNS server information | Connecting a device without manually entering all address settings |
+
+TCP/UDP operate at transport level; HTTP/HTTPS and DHCP are application-level protocols. A protocol is a set of communication rules, while a device implements particular network functions.
+
+### 3. Key Terms
 
 | English Term | 中文解释 | Exam-style meaning |
 |---|---|---|
@@ -205,12 +246,12 @@ A router connects different networks, such as a school LAN and the internet, and
 
 ---
 
-## 4. Concept Explanation
+### 4. Concept Explanation
 
 <LangBlock>
 <template #cn>
 
-### 中文讲解
+#### 中文讲解
 
 网络中的设备需要通过不同的 **network devices（网络设备）** 连接起来。  
 这些设备的作用不是完全一样的。
@@ -263,7 +304,7 @@ NIC = lets a device join the network
 
 <template #en>
 
-### English Explanation
+#### English Explanation
 
 Devices in a network are connected using different **network devices**.  
 These devices do not all do the same job.
@@ -317,7 +358,7 @@ NIC = lets a device join the network
 
 ---
 
-## 5. Big Picture: Devices in a Network
+### 5. Big Picture: Devices in a Network
 
 A small network may include:
 
@@ -333,7 +374,7 @@ servers
 printers
 ```
 
-### Simple Home Network
+#### Simple Home Network
 
 ```mermaid
 flowchart LR
@@ -346,7 +387,7 @@ flowchart LR
     M --> ISP[ISP / Internet]
 ```
 
-### Simple School Network
+#### Simple School Network
 
 ```mermaid
 flowchart LR
@@ -360,7 +401,7 @@ flowchart LR
     FS[File Server] --> SW1
 ```
 
-### Exam network diagram
+#### Exam network diagram
 
 ```mermaid
 flowchart LR
@@ -384,7 +425,7 @@ In this diagram, client devices and the server are inside the LAN. The WAP lets 
 
 ---
 
-## 6. Network Interface Card: NIC
+### 6. Network Interface Card: NIC
 
 A **Network Interface Card**, or **NIC**, allows a device to connect to a network.
 
@@ -397,7 +438,7 @@ Bluetooth
 mobile network
 ```
 
-### Role
+#### Role
 
 A NIC:
 
@@ -408,7 +449,7 @@ has a MAC address
 converts data into signals and signals back into data
 ```
 
-### Examples
+#### Examples
 
 ```text
 Ethernet port in desktop computer
@@ -423,7 +464,7 @@ A NIC is hardware that allows a device to connect to a network and send or recei
 
 ---
 
-## 7. MAC Address
+### 7. MAC Address
 
 A NIC usually has a MAC address.
 
@@ -435,13 +476,13 @@ Example format:
 A4:5E:60:12:9F:22
 ```
 
-### Why It Matters
+#### Why It Matters
 
 On a LAN, devices need to know which local device should receive a frame.
 
 A switch can use MAC addresses to forward data to the correct port.
 
-### MAC vs IP Preview
+#### MAC vs IP Preview
 
 | MAC Address | IP Address |
 |---|---|
@@ -452,11 +493,11 @@ A switch can use MAC addresses to forward data to the correct port.
 
 ---
 
-## 8. Switch
+### 8. Switch
 
 A switch connects devices within a LAN.
 
-### Role
+#### Role
 
 A switch:
 
@@ -468,7 +509,7 @@ reduces unnecessary traffic compared with a hub
 helps build a LAN
 ```
 
-### Switch example
+#### Switch example
 
 In a school computer lab:
 
@@ -486,11 +527,11 @@ A switch connects devices within a LAN and forwards data to the correct device u
 
 ---
 
-## 9. Switch vs Hub
+### 9. Switch vs Hub
 
 A hub is an older/basic device.
 
-### Hub
+#### Hub
 
 A hub broadcasts data to all connected devices.
 
@@ -499,7 +540,7 @@ data comes in
 hub sends it out to every port
 ```
 
-### Switch
+#### Switch
 
 A switch forwards data only to the correct destination port where possible.
 
@@ -509,7 +550,7 @@ switch checks destination MAC address
 switch sends it to the correct port
 ```
 
-### Comparison
+#### Comparison
 
 | Hub | Switch |
 |---|---|
@@ -520,11 +561,11 @@ switch sends it to the correct port
 
 ---
 
-## 10. Router
+### 10. Router
 
 A router connects different networks together.
 
-### Role
+#### Role
 
 A router:
 
@@ -537,7 +578,7 @@ may perform NAT in home networks
 may include firewall functions
 ```
 
-### Router example
+#### Router example
 
 A home router connects:
 
@@ -561,7 +602,7 @@ A router forwards data between different networks using IP addresses.
 
 ---
 
-## 11. Switch vs Router
+### 11. Switch vs Router
 
 | Feature | Switch | Router |
 |---|---|---|
@@ -571,7 +612,7 @@ A router forwards data between different networks using IP addresses.
 | Example | connects PCs to school LAN | connects school LAN to internet |
 | Data unit idea | frame | packet |
 
-### Quick Memory
+#### Quick Memory
 
 ```text
 switch = inside LAN
@@ -580,11 +621,11 @@ router = between networks
 
 ---
 
-## 12. Wireless Access Point
+### 12. Wireless Access Point
 
 A wireless access point, or WAP/AP, allows wireless devices to connect to a wired network.
 
-### Role
+#### Role
 
 A wireless access point:
 
@@ -595,7 +636,7 @@ communicates with wireless clients
 passes traffic to wired network
 ```
 
-### Wireless access point example
+#### Wireless access point example
 
 In a school:
 
@@ -605,7 +646,7 @@ access points connect to switches
 switches connect to the rest of the school network
 ```
 
-### Important
+#### Important
 
 A wireless access point is not always the same as a router.
 
@@ -620,7 +661,7 @@ But in larger networks, access points and routers are often separate devices.
 
 ---
 
-## 13. Modem
+### 13. Modem
 
 A modem connects a local network to an internet service line.
 
@@ -639,7 +680,7 @@ fibre terminal / ONT in some setups
 mobile broadband
 ```
 
-### Role
+#### Role
 
 A modem:
 
@@ -649,13 +690,13 @@ converts signals where needed
 allows local router/network to access ISP service
 ```
 
-### Modem example: Home Example
+#### Modem example: Home Example
 
 ```text
 laptop → router → modem → ISP → internet
 ```
 
-### Important
+#### Important
 
 Some home devices combine:
 
@@ -667,7 +708,7 @@ in one box.
 
 ---
 
-## 14. Router vs Modem
+### 14. Router vs Modem
 
 | Feature | Router | Modem |
 |---|---|---|
@@ -677,7 +718,7 @@ in one box.
 | Home setup | may share internet to many devices | connects home to ISP |
 | Combined device? | often combined in home gateway | often combined in home gateway |
 
-### Quick Memory
+#### Quick Memory
 
 ```text
 modem = connects to ISP line
@@ -686,7 +727,7 @@ router = shares/routes connection between networks
 
 ---
 
-## 15. Firewall
+### 15. Firewall
 
 A firewall filters network traffic based on rules.
 
@@ -698,7 +739,7 @@ software
 or both
 ```
 
-### Role
+#### Role
 
 A firewall can:
 
@@ -720,7 +761,7 @@ network security
 traffic logging
 ```
 
-### Firewall example
+#### Firewall example
 
 A school firewall may block:
 
@@ -746,7 +787,7 @@ A firewall monitors and filters incoming and outgoing network traffic based on s
 
 ---
 
-## 16. Hardware Firewall vs Software Firewall
+### 16. Hardware Firewall vs Software Firewall
 
 | Hardware Firewall | Software Firewall |
 |---|---|
@@ -755,14 +796,14 @@ A firewall monitors and filters incoming and outgoing network traffic based on s
 | often used in schools/companies | common on laptops/desktops |
 | managed by IT/network admin | managed by user or OS |
 
-### Firewall example
+#### Firewall example
 
 A school may use a hardware firewall at the network boundary.  
 A student laptop may also have a software firewall in the operating system.
 
 ---
 
-## 17. NAT: Network Address Translation
+### 17. NAT: Network Address Translation
 
 NAT translates private internal IP addresses to a public IP address.
 
@@ -775,7 +816,7 @@ In many home or school networks, many devices use private addresses inside the L
 
 When these devices access the internet, NAT allows them to share one public IP address.
 
-### Why NAT Is Used
+#### Why NAT Is Used
 
 ```text
 allows many LAN devices to share one public IP address
@@ -790,7 +831,7 @@ NAT translates private IP addresses used inside a LAN to a public IP address use
 
 ---
 
-## 18. Servers in a Network
+### 18. Servers in a Network
 
 A server provides a service or resource to client devices.
 
@@ -808,11 +849,11 @@ A server is a role: it provides a service to client devices. It may be a physica
 
 ---
 
-## 19. Repeater
+### 19. Repeater
 
 A repeater regenerates or boosts a signal so it can travel further.
 
-### Role
+#### Role
 
 A repeater:
 
@@ -822,23 +863,23 @@ regenerates signal
 forwards it onward
 ```
 
-### Example
+#### Example
 
 A Wi-Fi range extender is a type of repeater-like device that extends wireless coverage.
 
-### Limitation
+#### Limitation
 
 Repeaters can extend range, but they do not necessarily improve bandwidth or reduce congestion.
 
 ---
 
-## 20. Bridge
+### 20. Bridge
 
 A bridge connects two network segments.
 
 It can reduce traffic by separating parts of a LAN and forwarding traffic only when needed.
 
-### Simple Example
+#### Simple Example
 
 ```text
 Segment A ---- Bridge ---- Segment B
@@ -848,11 +889,11 @@ In modern networks, switches have largely replaced many traditional bridge funct
 
 ---
 
-## 21. Gateway
+### 21. Gateway
 
 A gateway connects networks or systems that may use different protocols or environments.
 
-### Example Uses
+#### Example Uses
 
 ```text
 connecting local network to external network
@@ -861,7 +902,7 @@ connecting IoT network to internet
 connecting internal system to cloud service
 ```
 
-### Simple Understanding
+#### Simple Understanding
 
 A gateway is a connection point between different network systems.
 
@@ -871,11 +912,11 @@ Gateway can mean different things depending on context. In many home networks, t
 
 ---
 
-## 22. Network Devices in a Home Network
+### 22. Network Devices in a Home Network
 
 A home network may use one physical box that combines many roles.
 
-### Home Gateway May Include
+#### Home Gateway May Include
 
 ```text
 router
@@ -885,7 +926,7 @@ firewall
 sometimes modem
 ```
 
-### Troubleshooting example: Example Path
+#### Troubleshooting example: Example Path
 
 When a phone opens a website:
 
@@ -899,17 +940,17 @@ phone Wi-Fi NIC
 → web server
 ```
 
-### Why This Confuses Students
+#### Why This Confuses Students
 
 Because the box is often called "the router", but it may perform several functions.
 
 ---
 
-## 23. Network Devices in a School Network
+### 23. Network Devices in a School Network
 
 A school network usually separates roles more clearly.
 
-### Possible Devices
+#### Possible Devices
 
 ```text
 switches in classrooms
@@ -921,7 +962,7 @@ internet connection equipment
 network printers
 ```
 
-### Example
+#### Example
 
 When a student accesses a local file server:
 
@@ -944,7 +985,7 @@ student PC
 
 ---
 
-## 24. Network Devices in Cloud Access
+### 24. Network Devices in Cloud Access
 
 When a user accesses cloud storage:
 
@@ -971,9 +1012,9 @@ security systems
 
 ---
 
-## 25. Choosing Network Devices
+### 25. Choosing Network Devices
 
-### Scenario Table
+#### Scenario Table
 
 | Scenario | Suitable Device | Reason |
 |---|---|---|
@@ -987,7 +1028,7 @@ security systems
 
 ---
 
-## 26. Performance Considerations
+### 26. Performance Considerations
 
 Network device choice can affect performance.
 
@@ -1005,17 +1046,17 @@ cable quality
 placement of access points
 ```
 
-### Example
+#### Example
 
 A slow switch or overloaded access point can reduce network performance even if the internet connection is fast.
 
 ---
 
-## 27. Security Considerations
+### 27. Security Considerations
 
 Network devices can improve or weaken security.
 
-### Good Practices
+#### Good Practices
 
 ```text
 change default admin passwords
@@ -1028,13 +1069,13 @@ monitor unusual traffic
 physically secure network equipment
 ```
 
-### Example
+#### Example
 
 If a school leaves a router with default password, attackers may change settings or access the network.
 
 ---
 
-## 28. Troubleshooting example: Using Device Roles
+### 28. Troubleshooting example: Using Device Roles
 
 Understanding device roles helps identify problems.
 
@@ -1172,13 +1213,24 @@ Explain the difference between a router and a modem.
 
 Explain the role of a wireless access point.
 
+<a id="review-402f76db43"></a>
+
 ### Question 6
 
 Explain the role of a firewall.
 
+<details>
+<summary>Check your answer</summary>
+
+A firewall checks network traffic against configured rules and allows or blocks it. For example, it can block unsolicited inbound connections while permitting an approved web service. It reduces unauthorized network access but cannot prevent every attack.
+
+</details>
+
+---
+
 ### Question 7
 
-Compare a hub and a switch.
+Compare and contrast a hub and a switch.
 
 ### Question 8
 

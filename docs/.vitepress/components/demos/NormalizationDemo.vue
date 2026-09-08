@@ -360,7 +360,7 @@ function currency(value) {
 }
 
 function displayRawEmail(row) {
-  if (!showUpdateProblem || row.customerName !== 'Amelia') {
+  if (!showUpdateProblem.value || row.customerName !== 'Amelia') {
     return row.customerEmail
   }
 
@@ -372,7 +372,7 @@ function displayRawEmail(row) {
 }
 
 function updatedEmail(customer) {
-  if (showUpdateProblem && customer.customerName === 'Amelia') {
+  if (showUpdateProblem.value && customer.customerName === 'Amelia') {
     return 'amelia.new@school.example'
   }
 

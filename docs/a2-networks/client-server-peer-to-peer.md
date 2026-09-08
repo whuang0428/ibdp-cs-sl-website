@@ -1,4 +1,8 @@
-﻿# Client-Server and Peer-to-Peer
+---
+outline: [2, 2]
+---
+
+# Client-Server and Peer-to-Peer
 
 ## 1. Lesson Goals
 
@@ -38,6 +42,8 @@ Client-server and peer-to-peer describe how roles are organized in a network. In
 ---
 
 ## Start here: choose the network model by scenario
+
+[Detailed explanations](#detailed-explanations-and-worked-examples) · [Find the syllabus skill](../course-overview/syllabus-checklist)
 
 Network model questions often ask students to compare how devices share resources and responsibilities.
 
@@ -116,7 +122,11 @@ When answering a client-server / peer-to-peer question, use this order:
 
 ---
 
-## 3. Key Terms
+## Detailed explanations and worked examples
+
+Use these sections when you need another explanation or a different example. For a first pass, complete the core route above and then attempt the practice below.
+
+### 3. Key Terms
 
 | English Term | 中文解释 | Exam-style meaning |
 |---|---|---|
@@ -139,12 +149,12 @@ When answering a client-server / peer-to-peer question, use this order:
 
 ---
 
-## 4. Concept Explanation
+### 4. Concept Explanation
 
 <LangBlock>
 <template #cn>
 
-### 中文讲解
+#### 中文讲解
 
 网络中设备之间可以用不同方式组织角色。  
 最常见的两种模型是：
@@ -210,7 +220,7 @@ type of service
 
 <template #en>
 
-### English Explanation
+#### English Explanation
 
 Devices in a network can organize their roles in different ways.  
 The two common models are:
@@ -277,11 +287,11 @@ type of service
 
 ---
 
-## 5. What Is the Client-Server Model?
+### 5. What Is the Client-Server Model?
 
 The client-server model is a network model where clients request services from one or more servers.
 
-### Basic Pattern
+#### Basic Pattern
 
 ```text
 client sends request
@@ -289,7 +299,7 @@ server processes request
 server sends response
 ```
 
-### Diagram
+#### Diagram
 
 ```mermaid
 flowchart LR
@@ -301,7 +311,7 @@ flowchart LR
     S --> C3
 ```
 
-### Examples
+#### Examples
 
 ```text
 web browser requesting webpage from web server
@@ -318,9 +328,9 @@ In a client-server network, client devices request services or resources from a 
 
 ---
 
-## 6. Client and Server Roles
+### 6. Client and Server Roles
 
-### Client
+#### Client
 
 A client is a device or program that requests a service.
 
@@ -335,7 +345,7 @@ mobile banking app
 database front-end
 ```
 
-### Server
+#### Server
 
 A server is a device or program that provides a service.
 
@@ -351,7 +361,7 @@ game server
 print server
 ```
 
-### Important
+#### Important
 
 A server can be:
 
@@ -372,11 +382,11 @@ a browser tab
 
 ---
 
-## 7. Request and Response
+### 7. Request and Response
 
 Client-server communication often uses a request-response pattern.
 
-### Client-server example: Website
+#### Client-server example: Website
 
 ```text
 1. User enters URL in browser.
@@ -386,7 +396,7 @@ Client-server communication often uses a request-response pattern.
 5. Browser displays page.
 ```
 
-### Simple Diagram
+#### Simple Diagram
 
 ```mermaid
 sequenceDiagram
@@ -396,7 +406,7 @@ sequenceDiagram
     S->>C: Response with webpage data
 ```
 
-### Client-server example: School File Server
+#### Client-server example: School File Server
 
 ```text
 1. Student logs in.
@@ -407,7 +417,7 @@ sequenceDiagram
 
 ---
 
-## 8. Types of Servers
+### 8. Types of Servers
 
 | Server Type | Service Provided |
 |---|---|
@@ -421,13 +431,13 @@ sequenceDiagram
 | DNS server | resolves domain names to IP addresses |
 | Application server | runs application logic |
 
-### Key Idea
+#### Key Idea
 
 A server is defined by the service it provides, not only by the physical machine.
 
 ---
 
-## 9. Advantages of Client-Server
+### 9. Advantages of Client-Server
 
 | Advantage | Explanation |
 |---|---|
@@ -439,13 +449,13 @@ A server is defined by the service it provides, not only by the physical machine
 | Consistency | all clients can access same central data |
 | Easier maintenance | updates can be applied to server-side services |
 
-### Centralized control example
+#### Centralized control example
 
 A school file server allows student files to be stored centrally, backed up, and protected by permissions.
 
 ---
 
-## 10. Disadvantages of Client-Server
+### 10. Disadvantages of Client-Server
 
 | Disadvantage | Explanation |
 |---|---|
@@ -456,7 +466,7 @@ A school file server allows student files to be stored centrally, backed up, and
 | Administration needed | requires setup, security, updates, monitoring |
 | Target for attacks | central server may be attractive to attackers |
 
-### Single Point of Failure
+#### Single Point of Failure
 
 If there is only one server and it fails:
 
@@ -479,7 +489,7 @@ monitoring
 
 ---
 
-## 11. What Is Peer-to-Peer?
+### 11. What Is Peer-to-Peer?
 
 In a peer-to-peer, or P2P, model, devices communicate and share resources directly with each other.
 
@@ -492,7 +502,7 @@ client when requesting data
 server when providing data
 ```
 
-### Diagram
+#### Diagram
 
 ```mermaid
 flowchart LR
@@ -503,7 +513,7 @@ flowchart LR
     P1 <--> P3
 ```
 
-### Examples
+#### Examples
 
 ```text
 two laptops sharing files directly
@@ -520,7 +530,7 @@ In a peer-to-peer network, each device can share resources directly and may act 
 
 ---
 
-## 12. Peer Roles
+### 12. Peer Roles
 
 In P2P, there is usually no dedicated central server for all services.
 
@@ -534,7 +544,7 @@ provide processing or data
 communicate directly with peers
 ```
 
-### Decentralized sharing example
+#### Decentralized sharing example
 
 Computer A shares a folder.  
 Computer B requests a file from that folder.
@@ -550,7 +560,7 @@ Later, Computer B might share a file, reversing roles.
 
 ---
 
-## 13. Advantages of Peer-to-Peer
+### 13. Advantages of Peer-to-Peer
 
 | Advantage | Explanation |
 |---|---|
@@ -561,13 +571,13 @@ Later, Computer B might share a file, reversing roles.
 | Distributed resources | storage or workload can be spread across peers |
 | Can be resilient in some designs | if one peer leaves, others may still communicate |
 
-### Example
+#### Example
 
 In a small group project, students may share files directly between laptops without setting up a server.
 
 ---
 
-## 14. Disadvantages of Peer-to-Peer
+### 14. Disadvantages of Peer-to-Peer
 
 | Disadvantage | Explanation |
 |---|---|
@@ -579,13 +589,13 @@ In a small group project, students may share files directly between laptops with
 | Hard to scale | becomes difficult with many users/devices |
 | Version conflicts | users may have different copies of files |
 
-### Example
+#### Example
 
 If a file is stored only on one peer and that peer is turned off, other peers cannot access it.
 
 ---
 
-## 15. Client-Server vs Peer-to-Peer
+### 15. Client-Server vs Peer-to-Peer
 
 | Feature | Client-Server | Peer-to-Peer |
 |---|---|---|
@@ -601,9 +611,9 @@ If a file is stored only on one peer and that peer is turned off, other peers ca
 
 ---
 
-## 16. Centralized vs Decentralized
+### 16. Centralized vs Decentralized
 
-### Centralized
+#### Centralized
 
 A centralized system has a central point of control or service.
 
@@ -630,7 +640,7 @@ central attack target
 higher server cost
 ```
 
-### Decentralized
+#### Decentralized
 
 A decentralized system spreads control or resources across multiple devices.
 
@@ -658,7 +668,7 @@ availability depends on peers
 
 ---
 
-## 17. Client-server example: Opening a Website
+### 17. Client-server example: Opening a Website
 
 This is a client-server example.
 
@@ -669,7 +679,7 @@ This is a client-server example.
 | Request | browser asks for webpage |
 | Response | server sends HTML/CSS/JS/images |
 
-### Process
+#### Process
 
 ```text
 1. User enters URL.
@@ -692,18 +702,18 @@ network security
 
 ---
 
-## 18. Centralized control example: School File Server
+### 18. Centralized control example: School File Server
 
 A school stores student work on a file server.
 
-### Client-Server Roles
+#### Client-Server Roles
 
 ```text
 student computer = client
 file server = server
 ```
 
-### Process
+#### Process
 
 ```text
 1. Student logs in.
@@ -713,7 +723,7 @@ file server = server
 5. Student saves changes back to server.
 ```
 
-### Benefits
+#### Benefits
 
 ```text
 central backup
@@ -722,7 +732,7 @@ access from different school computers
 easier management by IT staff
 ```
 
-### Risks
+#### Risks
 
 ```text
 server failure affects many users
@@ -732,18 +742,18 @@ network access required
 
 ---
 
-## 19. Worked Example: Online Game
+### 19. Worked Example: Online Game
 
 Many online games use client-server.
 
-### Roles
+#### Roles
 
 ```text
 player device = client
 game server = server
 ```
 
-### Server May Handle
+#### Server May Handle
 
 ```text
 matchmaking
@@ -755,7 +765,7 @@ chat
 world state
 ```
 
-### Why Use Server?
+#### Why Use Server?
 
 ```text
 keeps shared game state consistent
@@ -763,7 +773,7 @@ reduces cheating compared with trusting each client
 allows players from different locations to connect
 ```
 
-### Disadvantage
+#### Disadvantage
 
 ```text
 server outage or high latency can affect gameplay
@@ -771,13 +781,13 @@ server outage or high latency can affect gameplay
 
 ---
 
-## 20. Peer-to-peer example: Direct File Sharing
+### 20. Peer-to-peer example: Direct File Sharing
 
 Two computers share files directly.
 
 This can be P2P.
 
-### Process
+#### Process
 
 ```text
 1. Computer A shares a folder.
@@ -786,7 +796,7 @@ This can be P2P.
 4. Later Computer B may share files with Computer A.
 ```
 
-### Benefits
+#### Benefits
 
 ```text
 simple
@@ -794,7 +804,7 @@ no dedicated server needed
 direct sharing
 ```
 
-### Risks
+#### Risks
 
 ```text
 file unavailable when peer is off
@@ -804,11 +814,11 @@ harder to manage permissions centrally
 
 ---
 
-## 21. Peer-to-peer example: P2P File Distribution
+### 21. Peer-to-peer example: P2P File Distribution
 
 Some P2P systems distribute a file by allowing many peers to share pieces of it.
 
-### Basic Idea
+#### Basic Idea
 
 ```text
 file is split into pieces
@@ -816,7 +826,7 @@ peers download pieces from different peers
 peers also upload pieces to others
 ```
 
-### Potential Advantages
+#### Potential Advantages
 
 ```text
 reduces load on one central server
@@ -824,7 +834,7 @@ can use upload capacity of many peers
 may continue even if some peers leave
 ```
 
-### Potential Risks
+#### Potential Risks
 
 ```text
 malware distribution
@@ -836,11 +846,11 @@ untrusted peers
 
 ---
 
-## 22. Hybrid Systems
+### 22. Hybrid Systems
 
 Some systems combine client-server and peer-to-peer ideas.
 
-### Example
+#### Example
 
 A service may use a central server for:
 
@@ -854,11 +864,11 @@ security
 
 but peers may exchange some data directly.
 
-### Example: Communication App
+#### Example: Communication App
 
 A communication app may use central servers to help users connect, but some media data may travel peer-to-peer when possible.
 
-### Why Hybrid?
+#### Why Hybrid?
 
 Hybrid models can balance:
 
@@ -872,9 +882,9 @@ cost
 
 ---
 
-## 23. Model choice example: Choosing the Right Model
+### 23. Model choice example: Choosing the Right Model
 
-### Use Client-Server When
+#### Use Client-Server When
 
 ```text
 central management is needed
@@ -885,7 +895,7 @@ services must be available even when clients are off
 organization can manage server cost
 ```
 
-### Use Peer-to-Peer When
+#### Use Peer-to-Peer When
 
 ```text
 network is small
@@ -896,7 +906,7 @@ cost should be low
 resources can be distributed
 ```
 
-### Scenario Table
+#### Scenario Table
 
 | Scenario | Better Model | Reason |
 |---|---|---|
@@ -909,9 +919,9 @@ resources can be distributed
 
 ---
 
-## 24. Security Considerations
+### 24. Security Considerations
 
-### Client-Server Security
+#### Client-Server Security
 
 Common controls:
 
@@ -934,7 +944,7 @@ misconfigured permissions
 single point of failure
 ```
 
-### Peer-to-Peer Security
+#### Peer-to-Peer Security
 
 Common risks:
 
@@ -958,9 +968,9 @@ encryption where possible
 
 ---
 
-## 25. Performance Considerations
+### 25. Performance Considerations
 
-### Client-Server
+#### Client-Server
 
 Performance depends on:
 
@@ -974,7 +984,7 @@ database performance
 load balancing
 ```
 
-### Peer-to-Peer
+#### Peer-to-Peer
 
 Performance depends on:
 
@@ -986,7 +996,7 @@ network conditions
 device performance
 ```
 
-### Example
+#### Example
 
 A powerful server can handle many clients, but if too many clients connect and the server is not scaled, it may become a bottleneck.
 
@@ -1100,7 +1110,7 @@ Give two examples of peer-to-peer systems.
 
 ### Question 6
 
-Compare client-server and peer-to-peer in terms of management, cost, security, and availability.
+Compare and contrast client-server and peer-to-peer in terms of management, cost, security, and availability.
 
 ### Question 7
 
@@ -1148,9 +1158,11 @@ A peer-to-peer network model is a model where devices communicate and share reso
 
 ---
 
+<a id="review-c1ecde445d"></a>
+
 ### Question 3 [6 marks]
 
-Compare client-server and peer-to-peer networks.
+Compare and contrast client-server and peer-to-peer networks.
 
 <details>
 <summary>Mark Scheme Style Answer</summary>

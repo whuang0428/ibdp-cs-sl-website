@@ -72,7 +72,7 @@ After studying this page, you should be able to:
 | Accessor | getter / 访问器 | Method that returns private data |
 | Mutator | setter / 修改器 | Method that changes private data |
 | Return type | 返回类型 | The type of value returned by a method |
-| Parameter | 参数 | A value passed into a method or constructor |
+| Parameter | 参数 | A named variable in a method or constructor definition that receives an argument |
 
 ---
 

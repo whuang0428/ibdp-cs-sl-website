@@ -1,4 +1,4 @@
-﻿---
+---
 aside: false
 ---
 
@@ -7,6 +7,10 @@ import KNNClassifierDemo from '../.vitepress/components/demos/KNNClassifierDemo.
 </script>
 
 # k-Nearest Neighbour Classifier Demo
+
+::: info Study scope
+HL named-model detail (A4.3.2). This demo is optional for SL.
+:::
 
 ## Learning Goals
 

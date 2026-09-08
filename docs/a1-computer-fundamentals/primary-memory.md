@@ -1,4 +1,8 @@
-﻿# Primary Memory
+---
+outline: [2, 2]
+---
+
+# Primary Memory
 
 ## 1. Lesson Goals
 
@@ -37,6 +41,8 @@ Students often confuse memory and storage. Primary memory is used directly by th
 ---
 
 ## Start here: memory is temporary working space
+
+[Detailed explanations](#detailed-explanations-and-worked-examples) · [Find the syllabus skill](../course-overview/syllabus-checklist)
 
 Primary memory is directly accessible by the CPU.
 
@@ -100,7 +106,27 @@ When answering a memory scenario question, use this order:
 
 ---
 
-## 3. Key Terms
+## Cache levels, hits and misses
+
+**SL focus: A1.1.4.** Cache keeps copies of instructions and data likely to be needed soon. A **cache hit** means the requested item is found in the cache being checked. A **cache miss** means it must be sought at another level or in RAM, adding delay.
+
+| Level | Typical relationship | Trade-off |
+|---|---|---|
+| L1 | Closest to an individual CPU core | Smallest and usually fastest |
+| L2 | Larger than L1, often associated with a core | More capacity, usually more delay than L1 |
+| L3 | Often shared by several cores | Larger, usually slower than L1/L2 but faster than RAM |
+
+Exact sizes and sharing arrangements vary by processor. Cache contains copies; it does not replace RAM or permanent storage. When a loop repeatedly reads the same small region, many reads may hit the cache. A larger, less predictable working set may cause more misses. A miss is a normal event, not an error or proof that data is lost.
+
+**Quick check:** Why can two programs with the same number of instructions run at different speeds? Their memory access patterns may produce different cache hit rates, so one spends more time waiting for data.
+
+---
+
+## Detailed explanations and worked examples
+
+Use these sections when you need another explanation or a different example. For a first pass, complete the core route above and then attempt the practice below.
+
+### 3. Key Terms
 
 | English Term | 中文解释 | Exam-style meaning |
 |---|---|---|
@@ -122,12 +148,12 @@ When answering a memory scenario question, use this order:
 
 ---
 
-## 4. Concept Explanation
+### 4. Concept Explanation
 
 <LangBlock>
 <template #cn>
 
-### 中文讲解
+#### 中文讲解
 
 **Primary memory（主存储器）** 是 CPU 可以直接快速访问的内存。  
 它主要包括：
@@ -182,7 +208,7 @@ secondary storage = long-term files and programs
 
 <template #en>
 
-### English Explanation
+#### English Explanation
 
 **Primary memory** is memory that the CPU can access directly and quickly.  
 It mainly includes:
@@ -238,7 +264,7 @@ secondary storage = long-term files and programs
 
 ---
 
-## 5. What Is Primary Memory?
+### 5. What Is Primary Memory?
 
 Primary memory is memory that the CPU can access directly during processing.
 
@@ -253,7 +279,7 @@ startup instructions
 frequently used data
 ```
 
-### Main Types
+#### Main Types
 
 | Type | Main Role |
 |---|---|
@@ -261,13 +287,13 @@ frequently used data
 | ROM | stores firmware/startup instructions |
 | Cache | stores frequently used data/instructions close to CPU |
 
-### Important
+#### Important
 
 Primary memory is generally faster than secondary storage, but it is usually smaller and more expensive per unit.
 
 ---
 
-## 6. Primary Memory vs Secondary Storage
+### 6. Primary Memory vs Secondary Storage
 
 | Feature | Primary Memory | Secondary Storage |
 |---|---|---|
@@ -279,7 +305,7 @@ Primary memory is generally faster than secondary storage, but it is usually sma
 | Examples | RAM, ROM, cache | SSD, HDD, USB drive |
 | Use case | running programs | saved files and installed apps |
 
-### RAM example
+#### RAM example
 
 When a Java project is saved:
 
@@ -300,7 +326,7 @@ Primary memory is directly accessible by the CPU and holds data/instructions cur
 
 ---
 
-## 7. RAM
+### 7. RAM
 
 RAM stands for **Random Access Memory**.
 
@@ -316,7 +342,7 @@ data waiting to be processed
 instructions used by the CPU
 ```
 
-### RAM example
+#### RAM example
 
 If you are using:
 
@@ -329,14 +355,14 @@ PDF viewer
 
 parts of these running programs and their data are stored in RAM.
 
-### Why RAM Is Needed
+#### Why RAM Is Needed
 
 The CPU needs fast access to instructions and data.  
 Secondary storage is too slow for active processing, so data is loaded into RAM first.
 
 ---
 
-## 8. RAM Is Volatile
+### 8. RAM Is Volatile
 
 RAM is usually volatile.
 
@@ -346,7 +372,7 @@ This means:
 data in RAM is lost when power is turned off
 ```
 
-### RAM example
+#### RAM example
 
 If you type an essay but do not save it:
 
@@ -361,7 +387,7 @@ When you save the file:
 the file is written to secondary storage
 ```
 
-### Key Difference
+#### Key Difference
 
 | RAM | SSD/HDD |
 |---|---|
@@ -370,7 +396,7 @@ the file is written to secondary storage
 
 ---
 
-## 9. Why More RAM Can Help
+### 9. Why More RAM Can Help
 
 More RAM can improve performance when:
 
@@ -381,7 +407,7 @@ a program needs a lot of working data
 the system avoids using virtual memory too often
 ```
 
-### Example
+#### Example
 
 A student opens:
 
@@ -395,7 +421,7 @@ music player
 
 If RAM is too small, the computer may slow down because it cannot keep all active data in RAM.
 
-### But More RAM Is Not Always Enough
+#### But More RAM Is Not Always Enough
 
 More RAM does not automatically make every task faster.
 
@@ -411,7 +437,7 @@ network speed
 
 ---
 
-## 10. ROM
+### 10. ROM
 
 ROM stands for **Read Only Memory**.
 
@@ -419,7 +445,7 @@ ROM is usually non-volatile memory.
 
 It stores important instructions that should remain even when power is turned off.
 
-### ROM example: Common Use
+#### ROM example: Common Use
 
 ROM or firmware may store startup instructions needed when the computer first turns on.
 
@@ -431,7 +457,7 @@ UEFI firmware
 device firmware
 ```
 
-### Why ROM Is Needed
+#### Why ROM Is Needed
 
 When a computer is first turned on:
 
@@ -445,7 +471,7 @@ Firmware stored in non-volatile memory helps the system start and load the opera
 
 ---
 
-## 11. RAM vs ROM
+### 11. RAM vs ROM
 
 | Feature | RAM | ROM |
 |---|---|---|
@@ -456,14 +482,14 @@ Firmware stored in non-volatile memory helps the system start and load the opera
 | Contents after power off | lost | retained |
 | Example | open browser data | BIOS/UEFI firmware |
 
-### Common Exam Answer
+#### Common Exam Answer
 
 RAM stores programs and data currently in use and is volatile.  
 ROM stores firmware/startup instructions and is non-volatile.
 
 ---
 
-## 12. Cache Memory
+### 12. Cache Memory
 
 Cache is small, very fast memory close to or inside the CPU.
 
@@ -475,14 +501,14 @@ recently used instructions
 data likely to be needed soon
 ```
 
-### Why Cache Helps
+#### Why Cache Helps
 
 The CPU is very fast.  
 Accessing RAM can still be slower than the CPU needs.
 
 Cache reduces waiting time by keeping useful data close to the CPU.
 
-### Cache example
+#### Cache example
 
 If a loop repeatedly uses the same instruction or data:
 
@@ -493,7 +519,7 @@ CPU can access it faster than going to RAM each time
 
 ---
 
-## 13. Cache vs RAM
+### 13. Cache vs RAM
 
 | Feature | Cache | RAM |
 |---|---|---|
@@ -503,14 +529,14 @@ CPU can access it faster than going to RAM each time
 | Cost per unit | higher | lower |
 | Purpose | speed up CPU access | hold active programs/data |
 
-### Key Idea
+#### Key Idea
 
 Cache is not long-term storage.  
 It is temporary, fast memory used to improve CPU performance.
 
 ---
 
-## 14. Register example: Registers vs Cache vs RAM
+### 14. Register example: Registers vs Cache vs RAM
 
 | Feature | Registers | Cache | RAM |
 |---|---|---|---|
@@ -520,7 +546,7 @@ It is temporary, fast memory used to improve CPU performance.
 | Use | current instruction/data/address | frequently used data/instructions | active programs/data |
 | Example | PC, MAR, MDR, CIR | L1/L2/L3 cache | running IDE and browser |
 
-### Memory Hierarchy
+#### Memory Hierarchy
 
 ```text
 Registers
@@ -541,7 +567,7 @@ lower = slower, larger, cheaper
 
 ---
 
-## 15. Memory Hierarchy Diagram
+### 15. Memory Hierarchy Diagram
 
 ```mermaid
 flowchart TD
@@ -550,7 +576,7 @@ flowchart TD
     RAM --> S[Secondary Storage<br/>slower, largest]
 ```
 
-### Explanation
+#### Explanation
 
 The CPU tries to access data from the fastest available place.  
 If the data is not in registers or cache, it may need to access RAM.  
@@ -558,7 +584,7 @@ If it is not in RAM, it may need to be loaded from secondary storage.
 
 ---
 
-## 16. CPU, RAM, and Storage Working Together
+### 16. CPU, RAM, and Storage Working Together
 
 When opening a program:
 
@@ -572,7 +598,7 @@ When opening a program:
 7. Results may be stored in RAM, output, or saved to SSD.
 ```
 
-### Diagram
+#### Diagram
 
 ```mermaid
 flowchart LR
@@ -585,23 +611,23 @@ flowchart LR
 
 ---
 
-## 17. Virtual memory example: Virtual Memory Preview
+### 17. Virtual memory example: Virtual Memory Preview
 
 Virtual memory is used when RAM is not enough.
 
 The operating system uses part of secondary storage as if it were extra memory.
 
-### Why It Helps
+#### Why It Helps
 
 Virtual memory allows the system to keep running more programs than would fit in RAM alone.
 
-### Why It Can Be Slow
+#### Why It Can Be Slow
 
 Secondary storage is slower than RAM.
 
 If the system uses virtual memory too often, performance may drop.
 
-### Simple Example
+#### Simple Example
 
 If RAM is full:
 
@@ -619,7 +645,7 @@ Virtual memory is included as a helpful preview. Teach it deeply only if your sy
 
 ---
 
-## 18. Primary Memory and the Operating System
+### 18. Primary Memory and the Operating System
 
 The operating system manages memory.
 
@@ -633,7 +659,7 @@ when virtual memory is used
 what happens when memory is full
 ```
 
-### Example
+#### Example
 
 If a student opens a browser and an IDE:
 
@@ -647,11 +673,11 @@ Operating systems will be covered in more detail later.
 
 ---
 
-## 19. Worked Example: Opening a Browser
+### 19. Worked Example: Opening a Browser
 
 A student clicks a browser icon.
 
-### What Happens?
+#### What Happens?
 
 ```text
 1. Browser program is stored on SSD.
@@ -662,7 +688,7 @@ A student clicks a browser icon.
 6. Screen displays the browser window.
 ```
 
-### If Power Is Turned Off
+#### If Power Is Turned Off
 
 ```text
 RAM contents are lost
@@ -673,7 +699,7 @@ saved files remain on SSD
 
 ---
 
-## 20. Worked Example: Running Java Code
+### 20. Worked Example: Running Java Code
 
 A student runs a Java program.
 
@@ -692,13 +718,13 @@ During execution:
 | Registers | hold current instruction/data/address |
 | Screen | displays output |
 
-### Key Idea
+#### Key Idea
 
 The source file may be saved on SSD, but the running program uses RAM and CPU.
 
 ---
 
-## 21. Worked Example: Game Loading
+### 21. Worked Example: Game Loading
 
 A game is installed on SSD.
 
@@ -712,7 +738,7 @@ cache speeds up repeated access
 screen displays output
 ```
 
-### Why More RAM May Help
+#### Why More RAM May Help
 
 More RAM can allow:
 
@@ -734,14 +760,14 @@ software optimization
 
 ---
 
-## 22. Common exam trap: Volatile and Non-volatile Memory
+### 22. Common exam trap: Volatile and Non-volatile Memory
 
 | Type | Meaning | Example |
 |---|---|---|
 | Volatile | contents lost when power is off | RAM, cache, registers |
 | Non-volatile | contents remain when power is off | ROM, SSD, HDD |
 
-### Important
+#### Important
 
 ROM is primary memory but non-volatile.  
 SSD is non-volatile but secondary storage.
@@ -866,9 +892,20 @@ Explain the role of cache memory.
 
 Distinguish between volatile and non-volatile memory.
 
+<a id="review-a7b50cc4f9"></a>
+
 ### Question 6
 
-Compare RAM and secondary storage.
+Compare and contrast RAM and secondary storage.
+
+<details>
+<summary>Check your answer</summary>
+
+Both store data and instructions. RAM holds the active working data for processing and is volatile; secondary storage keeps files without power. RAM normally provides faster access and a smaller capacity than secondary storage in the same computer.
+
+</details>
+
+---
 
 ### Question 7
 
@@ -909,6 +946,8 @@ Primary memory is memory that is directly accessible by the CPU and is used to s
 </details>
 
 ---
+
+<a id="review-356b4f58ca"></a>
 
 ### Question 2 [5 marks]
 

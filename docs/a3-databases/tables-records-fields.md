@@ -1,4 +1,8 @@
-﻿# Tables, Records, and Fields
+---
+outline: [2, 2]
+---
+
+# Tables, Records, and Fields
 
 ## 1. Lesson Goals
 
@@ -36,6 +40,8 @@ Most database mistakes start with weak understanding of table structure. Student
 
 ## Start here: table, record, field, value
 
+[Detailed explanations](#detailed-explanations-and-worked-examples) · [Find the syllabus skill](../course-overview/syllabus-checklist)
+
 Use one fixed pattern:
 
 ```text
@@ -59,7 +65,11 @@ After studying this page, you should be able to:
 
 ---
 
-## 3. Key Terms
+## Detailed explanations and worked examples
+
+Use these sections when you need another explanation or a different example. For a first pass, complete the core route above and then attempt the practice below.
+
+### 3. Key Terms
 
 | English Term | 中文解释 | Exam-style meaning |
 |---|---|---|
@@ -80,12 +90,12 @@ After studying this page, you should be able to:
 
 ---
 
-## 4. Concept Explanation
+### 4. Concept Explanation
 
 <LangBlock>
 <template #cn>
 
-### 中文讲解
+#### 中文讲解
 
 数据库中的数据通常放在 **tables（表）** 里面。
 
@@ -138,7 +148,7 @@ value 是单元格里的一个数据
 
 <template #en>
 
-### English Explanation
+#### English Explanation
 
 Data in a database is usually stored in **tables**.
 
@@ -192,9 +202,9 @@ value is one item in a cell
 
 ---
 
-## 5. Visual Structure of a Table
+### 5. Visual Structure of a Table
 
-### Student Table
+#### Student Table
 
 | studentId | name | yearGroup |
 |---|---|---:|
@@ -202,7 +212,7 @@ value is one item in a cell
 | S002 | Ben | 12 |
 | S003 | Clara | 13 |
 
-### Table Parts
+#### Table Parts
 
 ```text
 Whole table = Student table
@@ -227,7 +237,7 @@ A table is like a structured grid. But in a database, each field should have a c
 
 ---
 
-## 6. Table
+### 6. Table
 
 A **table** stores data about one type of entity.
 
@@ -243,7 +253,7 @@ Examples:
 | `Customer` | customers |
 | `Order` | orders |
 
-### Good Table Rule
+#### Good Table Rule
 
 A table should usually store one type of thing.
 
@@ -265,13 +275,13 @@ A huge mixed table can cause repeated data and confusion.
 
 ---
 
-## 7. Record
+### 7. Record
 
 A **record** is one row in a table.
 
 It contains a complete set of data about one item.
 
-### Example
+#### Example
 
 | studentId | name | yearGroup |
 |---|---|---:|
@@ -287,7 +297,7 @@ name = Alice
 yearGroup = 12
 ```
 
-### Count Records
+#### Count Records
 
 In this table:
 
@@ -307,13 +317,13 @@ because there are 3 rows of student data.
 
 ---
 
-## 8. Field
+### 8. Field
 
 A **field** is one column in a table.
 
 It stores one category of data.
 
-### Example Fields
+#### Example Fields
 
 In the Student table:
 
@@ -330,7 +340,7 @@ name
 yearGroup
 ```
 
-### Count Fields
+#### Count Fields
 
 There are:
 
@@ -340,7 +350,7 @@ There are:
 
 because there are 3 columns.
 
-### Field Meaning
+#### Field Meaning
 
 | Field | Meaning |
 |---|---|
@@ -350,7 +360,7 @@ because there are 3 columns.
 
 ---
 
-## 9. Value
+### 9. Value
 
 A **value** is one single data item in a cell.
 
@@ -371,7 +381,7 @@ S002
 Ben
 ```
 
-### Field vs Value
+#### Field vs Value
 
 | Field | Example Values |
 |---|---|
@@ -384,7 +394,7 @@ The value is the actual data in one record.
 
 ---
 
-## 10. Entity and Attribute
+### 10. Entity and Attribute
 
 Database terms connect closely to OOP terms.
 
@@ -396,7 +406,7 @@ Database terms connect closely to OOP terms.
 | Record | One entity instance | Similar to one object |
 | Field | One attribute/category | Similar to an attribute name |
 
-### Example
+#### Example
 
 Entity:
 
@@ -427,7 +437,7 @@ In B3, a `Student` object has attributes. In A3, a Student table has fields. The
 
 ---
 
-## 11. Field Data Types
+### 11. Field Data Types
 
 Each field should store a suitable type of data.
 
@@ -441,7 +451,7 @@ Each field should store a suitable type of data.
 | `dateOfBirth` | 2008-04-12 | Date |
 | `price` | 49.99 | Currency/Decimal |
 
-### Important
+#### Important
 
 Not every number-looking field should be numeric.
 
@@ -463,11 +473,11 @@ They may contain letters or leading zeros.
 
 ---
 
-## 12. Choosing Suitable Fields
+### 12. Choosing Suitable Fields
 
 A good table includes fields that describe the entity clearly.
 
-### Student Table
+#### Student Table
 
 Suitable fields:
 
@@ -492,7 +502,7 @@ Why?
 
 Those fields belong better in Teacher or Course tables.
 
-### Good Design Principle
+#### Good Design Principle
 
 ```text
 A table should store fields directly related to its entity.
@@ -502,9 +512,9 @@ If a field describes another entity, it may belong in another table.
 
 ---
 
-## 13. Worked Example 1: Reading a Student Table
+### 13. Worked Example 1: Reading a Student Table
 
-### Student Table
+#### Student Table
 
 | studentId | name | yearGroup | email |
 |---|---|---:|---|
@@ -512,7 +522,7 @@ If a field describes another entity, it may belong in another table.
 | S002 | Ben | 12 | ben@school.edu |
 | S003 | Clara | 13 | clara@school.edu |
 
-### Questions
+#### Questions
 
 | Question | Answer |
 |---|---|
@@ -526,9 +536,9 @@ If a field describes another entity, it may belong in another table.
 
 ---
 
-## 14. Worked Example 2: Reading a Product Table
+### 14. Worked Example 2: Reading a Product Table
 
-### Product Table
+#### Product Table
 
 | productId | productName | price | stock |
 |---|---|---:|---:|
@@ -536,7 +546,7 @@ If a field describes another entity, it may belong in another table.
 | P002 | Mouse | 19.99 | 30 |
 | P003 | Monitor | 159.99 | 5 |
 
-### Interpretation
+#### Interpretation
 
 | Item | Answer |
 |---|---|
@@ -551,11 +561,11 @@ If a field describes another entity, it may belong in another table.
 
 ---
 
-## 15. Table Design: One Entity per Table
+### 15. Table Design: One Entity per Table
 
 A table should usually represent one entity type.
 
-### Good Design
+#### Good Design
 
 Student table:
 
@@ -571,7 +581,7 @@ Course table:
 | C001 | Computer Science |
 | C002 | Mathematics |
 
-### Poor Design
+#### Poor Design
 
 Mixed table:
 
@@ -593,11 +603,11 @@ inconsistency can happen
 
 ---
 
-## 16. Repeated Data Problem
+### 16. Repeated Data Problem
 
 Repeated data can cause several issues.
 
-### Example
+#### Example
 
 | studentId | studentName | courseName |
 |---|---|---|
@@ -613,7 +623,7 @@ Is the student's name Alice or Alicia?
 
 This is an inconsistency caused by repeated data.
 
-### Better Design
+#### Better Design
 
 Store student name once in Student table:
 
@@ -629,11 +639,11 @@ Keys and relationships will solve many repeated data problems. They will be cove
 
 ---
 
-## 17. Table Schema
+### 17. Table Schema
 
 A **schema** describes the structure of a table.
 
-### Student Schema
+#### Student Schema
 
 ```text
 Student(studentId, name, yearGroup, email)
@@ -650,7 +660,7 @@ Student(
 )
 ```
 
-### Why Schema Matters
+#### Why Schema Matters
 
 A schema tells us:
 
@@ -664,7 +674,7 @@ The schema is the design; the records are the actual data.
 
 ---
 
-## 18. Field Naming Conventions
+### 18. Field Naming Conventions
 
 Good field names should be clear and consistent.
 
@@ -676,7 +686,7 @@ Good field names should be clear and consistent.
 | `mail` | `email` |
 | `DOB` | `dateOfBirth` |
 
-### Good Field Names
+#### Good Field Names
 
 Good field names should:
 
@@ -698,7 +708,7 @@ productPrice
 
 ---
 
-## 19. Null or Missing Values
+### 19. Null or Missing Values
 
 Sometimes a field value may be missing.
 
@@ -718,7 +728,7 @@ NULL
 
 or a blank value, depending on the database system.
 
-### Why Missing Values Matter
+#### Why Missing Values Matter
 
 Missing values can cause problems:
 

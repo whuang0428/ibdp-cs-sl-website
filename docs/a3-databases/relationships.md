@@ -1,4 +1,8 @@
-﻿# Relationships
+---
+outline: [2, 2]
+---
+
+# Relationships
 
 ## 1. Lesson Goals
 
@@ -38,6 +42,8 @@ A relationship connects records in different tables. In a relational database, r
 
 ## Start here: identify the entities before the relationship
 
+[Detailed explanations](#detailed-explanations-and-worked-examples) · [Find the syllabus skill](../course-overview/syllabus-checklist)
+
 First identify the real-world entities, then decide how many records on each side may be connected. Use a **primary key** to identify a record and a **foreign key** to store the reference in the related table.
 
 A many-to-many relationship normally needs a linking table so that each connection is stored as its own record.
@@ -54,7 +60,11 @@ After studying this page, you should be able to:
 
 ---
 
-## 3. Key Terms
+## Detailed explanations and worked examples
+
+Use these sections when you need another explanation or a different example. For a first pass, complete the core route above and then attempt the practice below.
+
+### 3. Key Terms
 
 | English Term | 中文解释 | Exam-style meaning |
 |---|---|---|
@@ -78,12 +88,12 @@ After studying this page, you should be able to:
 
 ---
 
-## 4. Concept Explanation
+### 4. Concept Explanation
 
 <LangBlock>
 <template #cn>
 
-### 中文讲解
+#### 中文讲解
 
 在 relational database 中，数据通常不会全部放在一张大表里。  
 我们会把不同类型的数据放在不同的 tables 中，然后用 **relationships（关系）** 把它们连接起来。
@@ -150,7 +160,7 @@ linking table = handles many-to-many
 
 <template #en>
 
-### English Explanation
+#### English Explanation
 
 In a relational database, data is usually not placed in one huge table.  
 Different types of data are stored in different tables, and **relationships** connect those tables.
@@ -218,13 +228,13 @@ linking table = handles many-to-many
 
 ---
 
-## 5. What Is a Database Relationship?
+### 5. What Is a Database Relationship?
 
 A relationship is a connection between tables in a relational database.
 
 It shows how records in one table are related to records in another table.
 
-### Example
+#### Example
 
 Student table:
 
@@ -255,11 +265,11 @@ A relationship links records in different tables, usually by using a foreign key
 
 ---
 
-## 6. Why Relationships Are Used
+### 6. Why Relationships Are Used
 
 Relationships are used to organize data correctly and avoid unnecessary duplication.
 
-### Without Relationships
+#### Without Relationships
 
 A database may repeat data many times.
 
@@ -273,7 +283,7 @@ Example:
 
 Teacher data is repeated.
 
-### With Relationships
+#### With Relationships
 
 Use separate tables:
 
@@ -286,7 +296,7 @@ Enrollment(StudentID, CourseID)
 
 Now the database can link data using keys instead of repeating full details.
 
-### Benefits
+#### Benefits
 
 ```text
 reduced redundancy
@@ -299,7 +309,7 @@ supports queries across tables
 
 ---
 
-## 7. Relationship Types Overview
+### 7. Relationship Types Overview
 
 There are three main relationship types.
 
@@ -309,7 +319,7 @@ There are three main relationship types.
 | One-to-many | one record relates to many records | one customer places many orders |
 | Many-to-many | many records relate to many records | students take many courses |
 
-### Quick Memory
+#### Quick Memory
 
 ```text
 1:1 = one to one
@@ -319,11 +329,11 @@ M:N = many to many
 
 ---
 
-## 8. One-to-One Relationship
+### 8. One-to-One Relationship
 
 A one-to-one relationship means one record in Table A is related to one record in Table B.
 
-### Example
+#### Example
 
 ```text
 Person → Passport
@@ -332,20 +342,20 @@ Person → Passport
 One person has one passport.  
 One passport belongs to one person.
 
-### Possible Tables
+#### Possible Tables
 
 ```text
 Person(PersonID, Name, DateOfBirth)
 Passport(PassportID, PersonID, PassportNumber, ExpiryDate)
 ```
 
-### Diagram
+#### Diagram
 
 ```text
 Person 1 ─── 1 Passport
 ```
 
-### When Used
+#### When Used
 
 One-to-one relationships are less common than one-to-many.
 
@@ -360,11 +370,11 @@ storing different security/access levels
 
 ---
 
-## 9. One-to-Many Relationship
+### 9. One-to-Many Relationship
 
 A one-to-many relationship means one record in Table A can relate to many records in Table B.
 
-### Example
+#### Example
 
 ```text
 Customer → Order
@@ -373,20 +383,20 @@ Customer → Order
 One customer can place many orders.  
 Each order belongs to one customer.
 
-### Tables
+#### Tables
 
 ```text
 Customer(CustomerID, CustomerName)
-Order(OrderID, CustomerID, OrderDate)
+Orders(OrderID, CustomerID, OrderDate)
 ```
 
-### Key Link
+#### Key Link
 
 ```text
 Order.CustomerID → Customer.CustomerID
 ```
 
-### Diagram
+#### Diagram
 
 ```text
 Customer 1 ─── many Orders
@@ -398,11 +408,11 @@ In a one-to-many relationship, the foreign key is normally placed in the table o
 
 ---
 
-## 10. Many-to-Many Relationship
+### 10. Many-to-Many Relationship
 
 A many-to-many relationship means many records in Table A can relate to many records in Table B.
 
-### Example
+#### Example
 
 ```text
 Student ↔ Course
@@ -411,11 +421,11 @@ Student ↔ Course
 One student can take many courses.  
 One course can have many students.
 
-### Problem
+#### Problem
 
 A direct many-to-many relationship is hard to store correctly in relational tables.
 
-### Solution
+#### Solution
 
 Use a linking table.
 
@@ -425,14 +435,14 @@ Course(CourseID, CourseName)
 Enrollment(EnrollmentID, StudentID, CourseID)
 ```
 
-### Links
+#### Links
 
 ```text
 Enrollment.StudentID → Student.StudentID
 Enrollment.CourseID → Course.CourseID
 ```
 
-### Diagram
+#### Diagram
 
 ```text
 Student 1 ─── many Enrollment many ─── 1 Course
@@ -440,7 +450,7 @@ Student 1 ─── many Enrollment many ─── 1 Course
 
 ---
 
-## 11. Linking Table
+### 11. Linking Table
 
 A linking table is used to resolve a many-to-many relationship.
 
@@ -452,7 +462,7 @@ associative table
 bridge table
 ```
 
-### Example: Student and Course
+#### Example: Student and Course
 
 ```text
 Student(StudentID, StudentName)
@@ -460,7 +470,7 @@ Course(CourseID, CourseName)
 Enrollment(EnrollmentID, StudentID, CourseID, EnrollDate)
 ```
 
-### Why Enrollment Exists
+#### Why Enrollment Exists
 
 Enrollment records the fact that:
 
@@ -476,17 +486,17 @@ FinalGrade
 Status
 ```
 
-### Important
+#### Important
 
 The linking table usually contains foreign keys to both related tables.
 
 ---
 
-## 12. Cardinality
+### 12. Cardinality
 
 Cardinality describes how many records can be related.
 
-### Common Cardinalities
+#### Common Cardinalities
 
 ```text
 1:1
@@ -494,7 +504,7 @@ Cardinality describes how many records can be related.
 M:N
 ```
 
-### Examples
+#### Examples
 
 | Relationship | Cardinality |
 |---|---|
@@ -505,17 +515,17 @@ M:N
 | order contains products | M:N |
 | doctor sees patients | M:N |
 
-### Exam Use
+#### Exam Use
 
 You may be asked to identify whether a relationship is one-to-one, one-to-many, or many-to-many.
 
 ---
 
-## 13. Optional and Mandatory Relationships
+### 13. Optional and Mandatory Relationships
 
 A relationship may be optional or mandatory.
 
-### Optional
+#### Optional
 
 A record may exist without a related record.
 
@@ -525,7 +535,7 @@ Example:
 A student may or may not have a school locker.
 ```
 
-### Mandatory
+#### Mandatory
 
 A record must have a related record.
 
@@ -535,20 +545,20 @@ Example:
 An order must belong to a customer.
 ```
 
-### Simple Explanation
+#### Simple Explanation
 
 ```text
 optional = may exist
 mandatory = must exist
 ```
 
-### Level Control
+#### Level Control
 
 At SL level, focus mainly on relationship type and key placement. Optional/mandatory details help with ERDs but should not distract from the core.
 
 ---
 
-## 14. Parent and Child Tables
+### 14. Parent and Child Tables
 
 In a one-to-many relationship:
 
@@ -557,11 +567,11 @@ parent table = one side
 child table = many side
 ```
 
-### Example
+#### Example
 
 ```text
 Customer(CustomerID, CustomerName)
-Order(OrderID, CustomerID, OrderDate)
+Orders(OrderID, CustomerID, OrderDate)
 ```
 
 Here:
@@ -572,18 +582,18 @@ Order = child table
 Order.CustomerID = foreign key
 ```
 
-### Why?
+#### Why?
 
 One customer can have many orders.  
 Each order references one customer.
 
 ---
 
-## 15. Foreign Key Placement
+### 15. Foreign Key Placement
 
 Foreign key placement depends on relationship type.
 
-### One-to-Many
+#### One-to-Many
 
 Place the foreign key in the many-side table.
 
@@ -599,7 +609,7 @@ Foreign key:
 Order.CustomerID
 ```
 
-### Many-to-Many
+#### Many-to-Many
 
 Create a linking table with foreign keys to both tables.
 
@@ -615,17 +625,17 @@ Linking table:
 Enrollment(StudentID, CourseID)
 ```
 
-### One-to-One
+#### One-to-One
 
 A foreign key can be placed in one of the tables, depending on design.
 
 ---
 
-## 16. Referential Integrity in Relationships
+### 16. Referential Integrity in Relationships
 
 Referential integrity ensures foreign key values refer to existing primary key values.
 
-### Example
+#### Example
 
 Customer table:
 
@@ -649,7 +659,7 @@ CustomerID 9 does not exist
 
 This breaks referential integrity.
 
-### Why It Matters
+#### Why It Matters
 
 It prevents:
 
@@ -662,11 +672,11 @@ loan records without valid books
 
 ---
 
-## 17. Relationship and Redundancy
+### 17. Relationship and Redundancy
 
 Relationships reduce redundancy by storing each type of data once.
 
-### Poor Design
+#### Poor Design
 
 | OrderID | CustomerName | CustomerEmail | ProductName | Price |
 |---:|---|---|---|---:|
@@ -675,11 +685,11 @@ Relationships reduce redundancy by storing each type of data once.
 
 Customer data is repeated.
 
-### Better Design
+#### Better Design
 
 ```text
 Customer(CustomerID, CustomerName, CustomerEmail)
-Order(OrderID, CustomerID, OrderDate)
+Orders(OrderID, CustomerID, OrderDate)
 Product(ProductID, ProductName, Price)
 OrderItem(OrderID, ProductID, Quantity)
 ```
@@ -688,27 +698,27 @@ Now customer details are stored once and linked by `CustomerID`.
 
 ---
 
-## 18. Relationship and SQL Joins Preview
+### 18. Relationship and SQL Joins
 
 Relationships allow SQL queries to combine data from different tables.
 
-### Example Tables
+#### Example Tables
 
 ```text
 Customer(CustomerID, CustomerName)
-Order(OrderID, CustomerID, OrderDate)
+Orders(OrderID, CustomerID, OrderDate)
 ```
 
-### Query Idea
+#### Query Idea
 
 ```sql
-SELECT Customer.CustomerName, Order.OrderDate
+SELECT Customer.CustomerName, Orders.OrderDate
 FROM Customer
-JOIN Order
-ON Customer.CustomerID = Order.CustomerID;
+JOIN Orders
+ON Customer.CustomerID = Orders.CustomerID;
 ```
 
-### Meaning
+#### Meaning
 
 The query matches:
 
@@ -728,7 +738,7 @@ SQL joins will be developed later, but the relationship is the reason the join w
 
 ---
 
-## 19. Relationship and ERD Preview
+### 19. Relationship and ERD Preview
 
 An ERD shows entities and relationships visually.
 
@@ -745,7 +755,7 @@ one customer can place many orders
 each order belongs to one customer
 ```
 
-### ERD Basics
+#### ERD Basics
 
 In ERDs, you may see:
 
@@ -762,16 +772,16 @@ ERD basics are covered in the next page.
 
 ---
 
-## 20. Worked Example: School Enrollment
+### 20. Worked Example: School Enrollment
 
-### Scenario
+#### Scenario
 
 Students can take many courses.  
 Courses can have many students.
 
 This is many-to-many.
 
-### Tables
+#### Tables
 
 ```text
 Student(StudentID, StudentName)
@@ -779,7 +789,7 @@ Course(CourseID, CourseName)
 Enrollment(EnrollmentID, StudentID, CourseID, EnrollDate)
 ```
 
-### Keys
+#### Keys
 
 ```text
 Student.StudentID = primary key
@@ -789,21 +799,21 @@ Enrollment.StudentID = foreign key
 Enrollment.CourseID = foreign key
 ```
 
-### Explanation
+#### Explanation
 
 The Enrollment table resolves the many-to-many relationship between Student and Course.
 
 ---
 
-## 21. Worked Example: Library Loans
+### 21. Worked Example: Library Loans
 
-### Scenario
+#### Scenario
 
 A member can make many loans.  
 A book can appear in many loan records over time.  
 Each loan refers to one member and one book.
 
-### Tables
+#### Tables
 
 ```text
 Member(MemberID, MemberName)
@@ -811,14 +821,14 @@ Book(BookID, Title)
 Loan(LoanID, MemberID, BookID, LoanDate, ReturnDate)
 ```
 
-### Relationships
+#### Relationships
 
 ```text
 Member 1 ─── many Loan
 Book 1 ─── many Loan
 ```
 
-### Keys
+#### Keys
 
 ```text
 Loan.MemberID → Member.MemberID
@@ -827,24 +837,24 @@ Loan.BookID → Book.BookID
 
 ---
 
-## 22. Worked Example: Online Shop
+### 22. Worked Example: Online Shop
 
-### Scenario
+#### Scenario
 
 A customer can place many orders.  
 An order can contain many products.  
 A product can appear in many orders.
 
-### Tables
+#### Tables
 
 ```text
 Customer(CustomerID, CustomerName)
-Order(OrderID, CustomerID, OrderDate)
+Orders(OrderID, CustomerID, OrderDate)
 Product(ProductID, ProductName, Price)
 OrderItem(OrderItemID, OrderID, ProductID, Quantity)
 ```
 
-### Relationships
+#### Relationships
 
 ```text
 Customer 1 ─── many Order
@@ -852,7 +862,7 @@ Order 1 ─── many OrderItem
 Product 1 ─── many OrderItem
 ```
 
-### Many-to-Many Resolved
+#### Many-to-Many Resolved
 
 The many-to-many relationship between Order and Product is resolved using:
 
@@ -862,15 +872,15 @@ OrderItem
 
 ---
 
-## 23. Worked Example: Hospital Appointments
+### 23. Worked Example: Hospital Appointments
 
-### Scenario
+#### Scenario
 
 A patient can have many appointments.  
 A doctor can have many appointments.  
 Each appointment is with one patient and one doctor.
 
-### Tables
+#### Tables
 
 ```text
 Patient(PatientID, PatientName)
@@ -878,29 +888,29 @@ Doctor(DoctorID, DoctorName)
 Appointment(AppointmentID, PatientID, DoctorID, AppointmentDate, AppointmentTime)
 ```
 
-### Relationships
+#### Relationships
 
 ```text
 Patient 1 ─── many Appointment
 Doctor 1 ─── many Appointment
 ```
 
-### Explanation
+#### Explanation
 
 Appointment acts like a linking table between Patient and Doctor, and it also stores appointment details.
 
 ---
 
-## 24. Worked Example: Game Matches
+### 24. Worked Example: Game Matches
 
-### Scenario
+#### Scenario
 
 Players can join many matches.  
 Each match contains many players.
 
 This is many-to-many.
 
-### Tables
+#### Tables
 
 ```text
 Player(PlayerID, Username)
@@ -908,42 +918,42 @@ Match(MatchID, MatchDate, MapName)
 MatchPlayer(MatchID, PlayerID, Score, Result)
 ```
 
-### Relationships
+#### Relationships
 
 ```text
 Player 1 ─── many MatchPlayer
 Match 1 ─── many MatchPlayer
 ```
 
-### Explanation
+#### Explanation
 
 `MatchPlayer` links players to matches and stores relationship-specific data such as score and result.
 
 ---
 
-## 25. Worked Example: Teacher and Course
+### 25. Worked Example: Teacher and Course
 
-### Scenario
+#### Scenario
 
 One teacher can teach many courses.  
 Each course has one main teacher.
 
 This is one-to-many.
 
-### Tables
+#### Tables
 
 ```text
 Teacher(TeacherID, TeacherName)
 Course(CourseID, CourseName, TeacherID)
 ```
 
-### Relationship
+#### Relationship
 
 ```text
 Teacher 1 ─── many Course
 ```
 
-### Foreign Key
+#### Foreign Key
 
 ```text
 Course.TeacherID → Teacher.TeacherID
@@ -951,19 +961,19 @@ Course.TeacherID → Teacher.TeacherID
 
 ---
 
-## 26. Identifying Relationship Type
+### 26. Identifying Relationship Type
 
 Ask these questions:
 
-### Step 1
+#### Step 1
 
 Can one A relate to many B?
 
-### Step 2
+#### Step 2
 
 Can one B relate to many A?
 
-### Results
+#### Results
 
 | Answer | Relationship |
 |---|---|
@@ -971,7 +981,7 @@ Can one B relate to many A?
 | yes and no | one-to-many |
 | yes and yes | many-to-many |
 
-### Example
+#### Example
 
 Question:
 
@@ -988,7 +998,7 @@ many-to-many
 
 ---
 
-## 27. Designing Relationships
+### 27. Designing Relationships
 
 When designing relationships:
 
@@ -1003,7 +1013,7 @@ When designing relationships:
 8. Avoid unnecessary duplicated data.
 ```
 
-### Example
+#### Example
 
 Scenario:
 
@@ -1015,7 +1025,7 @@ Design:
 
 ```text
 Customer(CustomerID, CustomerName)
-Order(OrderID, CustomerID, OrderDate)
+Orders(OrderID, CustomerID, OrderDate)
 ```
 
 Relationship:
@@ -1026,15 +1036,15 @@ Customer 1 ─── many Order
 
 ---
 
-## 28. Poor Relationship Design Example
+### 28. Poor Relationship Design Example
 
-### Poor Table
+#### Poor Table
 
 | StudentID | StudentName | Course1 | Course2 | Course3 |
 |---:|---|---|---|---|
 | 101 | Amy | CS | Math | English |
 
-### Problems
+#### Problems
 
 ```text
 limits number of courses
@@ -1044,7 +1054,7 @@ repeating groups
 not flexible
 ```
 
-### Better Design
+#### Better Design
 
 ```text
 Student(StudentID, StudentName)
@@ -1056,15 +1066,15 @@ Now a student can take any number of courses.
 
 ---
 
-## 29. Another Poor Design Example
+### 29. Another Poor Design Example
 
-### Poor Table
+#### Poor Table
 
 | OrderID | Product1 | Product2 | Product3 |
 |---:|---|---|---|
 | 1001 | Keyboard | Mouse | Monitor |
 
-### Problems
+#### Problems
 
 ```text
 limits products per order
@@ -1073,19 +1083,19 @@ hard to calculate totals
 hard to query all orders containing a product
 ```
 
-### Better Design
+#### Better Design
 
 ```text
-Order(OrderID, CustomerID, OrderDate)
+Orders(OrderID, CustomerID, OrderDate)
 Product(ProductID, ProductName, Price)
 OrderItem(OrderID, ProductID, Quantity)
 ```
 
 ---
 
-## 30. Relationship Design Pattern
+### 30. Relationship Design Pattern
 
-### One-to-Many Pattern
+#### One-to-Many Pattern
 
 ```text
 Parent(ParentID, ...)
@@ -1096,10 +1106,10 @@ Example:
 
 ```text
 Customer(CustomerID, CustomerName)
-Order(OrderID, CustomerID, OrderDate)
+Orders(OrderID, CustomerID, OrderDate)
 ```
 
-### Many-to-Many Pattern
+#### Many-to-Many Pattern
 
 ```text
 A(AID, ...)
@@ -1115,7 +1125,7 @@ Course(CourseID, CourseName)
 Enrollment(StudentID, CourseID, EnrollDate)
 ```
 
-### One-to-One Pattern
+#### One-to-One Pattern
 
 ```text
 A(AID, ...)
@@ -1131,9 +1141,9 @@ Passport(PassportID, PersonID, PassportNumber)
 
 ---
 
-## 31. Relationship Scenario Answer Bank
+### 31. Relationship Scenario Answer Bank
 
-### If Asked: “Identify relationship type”
+#### If Asked: “Identify relationship type”
 
 Use this structure:
 
@@ -1141,7 +1151,7 @@ Use this structure:
 This is a [one-to-many / many-to-many / one-to-one] relationship because one [A] can be linked to [number] [B], and one [B] can be linked to [number] [A].
 ```
 
-### If Asked: “Explain why a linking table is needed”
+#### If Asked: “Explain why a linking table is needed”
 
 Use this structure:
 
@@ -1149,7 +1159,7 @@ Use this structure:
 A linking table is needed because the relationship is many-to-many. One [A] can relate to many [B], and one [B] can relate to many [A]. The linking table stores the foreign keys from both tables and represents each relationship instance.
 ```
 
-### If Asked: “Design related tables”
+#### If Asked: “Design related tables”
 
 Use this structure:
 
@@ -1337,7 +1347,7 @@ Given these tables, identify the relationship and explain the foreign key.
 
 ```text
 Customer(CustomerID, CustomerName)
-Order(OrderID, CustomerID, OrderDate)
+Orders(OrderID, CustomerID, OrderDate)
 ```
 
 <details>

@@ -1,11 +1,25 @@
-﻿# A3 and A4 Practice
+---
+outline: [2, 2]
+---
+
+# A3 and A4 Practice
+
+::: tip Choose a practice mode
+This collection mixes new exercises with explicit Review links for retrieval practice. It is not a single timed paper. For a self-contained test, use the [original mock bank](./mini-mock-exam-bank) or the [Paper 2 integrated set](./paper-2-integrated-practice).
+:::
+
+## SL practice route
+
+For SL, focus on relational design, 3NF/denormalization, SQL operations, the five ML learning approaches, ML hardware, ethics and emerging technology. The collection also retains clearly marked further study. For new core scenarios use the relational SQL and ML hardware lessons linked below.
+
+[SL syllabus checklist](../course-overview/syllabus-checklist) · [Relational SQL practice](../a3-databases/sql-relational-operations) · [ML hardware practice](../a4-machine-learning/ml-hardware-deployment)
 
 ## Page map
 
-- [Page purpose](#1-page-purpose)
-- [Practice targets](#2-a3-and-a4-practice-targets)
-- [Quick revision map](#4-quick-revision-map)
-- [Exam technique](#5-exam-technique-for-a3-and-a4)
+- [Page purpose](#_1-page-purpose)
+- [Practice targets](#_2-a3-and-a4-practice-targets)
+- [Quick revision map](#_4-quick-revision-map)
+- [Exam technique](#_5-exam-technique-for-a3-and-a4)
 
 ---
 
@@ -201,6 +215,8 @@ In a student risk model, attendance and past scores may be features, while at-ri
 
 ## 6. Practice Set 1: Database Fundamentals
 
+<a id="review-8550012ff1"></a>
+
 ### Question 1 [2 marks]
 
 Define database.
@@ -213,6 +229,8 @@ A database is an organized collection of related data that can be stored, search
 </details>
 
 ---
+
+<a id="review-12108abacb"></a>
 
 ### Question 2 [3 marks]
 
@@ -252,20 +270,15 @@ S001, Ali Chen, 2009-04-12, 10A
 
 ---
 
-### Question 4 [4 marks]
+### Question 4 (Review)
 
-Explain two advantages of using a database instead of separate files.
-
-<details>
-<summary>Mark Scheme Style Answer</summary>
-
-A database can reduce data duplication because related data can be stored once and linked through keys. It can also improve data integrity because validation rules, constraints, and relationships can reduce inconsistent or invalid data. Other valid answers include easier querying, better security/access control, and easier sharing of data.
-
-</details>
+[Review: Explain two advantages of using a database instead of separate files](../a3-databases/database-fundamentals#review-bf986a73e8). Attempt the linked question again from memory before checking the explanation. This returns to the original exercise rather than introducing a new question.
 
 ---
 
 ## 7. Practice Set 2: Primary and Foreign Keys
+
+<a id="review-4965107fd2"></a>
 
 ### Question 1 [2 marks]
 
@@ -279,6 +292,8 @@ A primary key is a field or combination of fields that uniquely identifies each 
 </details>
 
 ---
+
+<a id="review-aae789470d"></a>
 
 ### Question 2 [2 marks]
 
@@ -405,6 +420,8 @@ An ERD shows the entities, attributes, and relationships in a database. It helps
 ---
 
 ## 9. Practice Set 4: Normalization
+
+<a id="review-e5e80c4534"></a>
 
 ### Question 1 [3 marks]
 
@@ -686,6 +703,12 @@ Access control should be used so only authorized staff can view or change patien
 
 ## 13. Practice Set 8: Transactions and Recovery
 
+::: info Study scope
+HL extension (A3.3.6): transactions and ACID.
+:::
+
+<a id="review-4858601949"></a>
+
 ### Question 1 [2 marks]
 
 Define transaction.
@@ -740,6 +763,8 @@ Atomicity is important because both the debit from Account A and the credit to A
 
 ## 14. Practice Set 9: ML Fundamentals
 
+<a id="review-450434afea"></a>
+
 ### Question 1 [2 marks]
 
 Define machine learning.
@@ -793,6 +818,8 @@ Machine learning models learn patterns from training data. If the data is inaccu
 ---
 
 ## 15. Practice Set 10: Data, Features and Labels
+
+<a id="review-dd818e7cac"></a>
 
 ### Question 1 [2 marks]
 
@@ -881,6 +908,8 @@ house price
 
 ## 16. Practice Set 11: Supervised and Unsupervised Learning
 
+<a id="review-3fb6b04ba2"></a>
+
 ### Question 1 [3 marks]
 
 Define supervised learning.
@@ -893,6 +922,8 @@ Supervised learning trains a model using labelled examples, where each example h
 </details>
 
 ---
+
+<a id="review-306ee0acaf"></a>
 
 ### Question 2 [3 marks]
 
@@ -947,6 +978,8 @@ Clustering can group similar data items without labels. For example, customers c
 
 ## 17. Practice Set 12: Classification and Regression
 
+<a id="review-8fcb9e8dbc"></a>
+
 ### Question 1 [2 marks]
 
 Define classification.
@@ -959,6 +992,8 @@ Classification is a supervised learning task where the model predicts a category
 </details>
 
 ---
+
+<a id="review-cf2ddd686a"></a>
 
 ### Question 2 [2 marks]
 
@@ -1013,6 +1048,10 @@ It is classification because the model predicts a category, such as disease/no d
 
 ## 18. Practice Set 13: Training, Validation and Testing
 
+::: info Study scope
+Further study supporting the HL training and evaluation content.
+:::
+
 ### Question 1 [3 marks]
 
 Distinguish between training data and testing data.
@@ -1038,6 +1077,8 @@ Validation data is used to tune model settings, compare model versions, or selec
 </details>
 
 ---
+
+<a id="review-bfad7d4577"></a>
 
 ### Question 3 [4 marks]
 
@@ -1066,6 +1107,10 @@ Data leakage happens when information from outside the training process, such as
 ---
 
 ## 19. Practice Set 14: Model Evaluation
+
+::: info Study scope
+HL extension (A4.3): metrics and confusion matrices.
+:::
 
 ### Question 1 [2 marks]
 
@@ -1134,6 +1179,12 @@ A false positive occurs when the model predicts that a patient has the condition
 
 ## 20. Practice Set 15: Overfitting and Underfitting
 
+::: info Study scope
+HL extension: detailed model fitting and evaluation.
+:::
+
+<a id="review-ce14af711f"></a>
+
 ### Question 1 [3 marks]
 
 Define overfitting.
@@ -1146,6 +1197,8 @@ Overfitting occurs when a model learns the training data too specifically, inclu
 </details>
 
 ---
+
+<a id="review-926a8f361c"></a>
 
 ### Question 2 [3 marks]
 
@@ -1375,6 +1428,10 @@ ORDER BY DateOfBirth ASC;
 
 ## 24. Practice Set 19: Mixed A4 Exam Questions
 
+::: info Study scope
+Mixed-level review. Detailed training/test separation and fitting questions are further study.
+:::
+
 ### Question 1 [4 marks]
 
 A model predicts whether a loan application should be approved.
@@ -1444,7 +1501,7 @@ ML can help process many medical images quickly and may identify patterns that s
 
 ---
 
-## 25. Mini Mock: A3 Databases
+## 25. Mixed Topic Review: A3 Databases
 
 ### Instructions
 
@@ -1454,31 +1511,19 @@ Total: 30 marks.
 
 ---
 
-### Question 1 [2 marks]
+### Question 1 (Review)
 
-Define foreign key.
-
-<details>
-<summary>Mark Scheme Style Answer</summary>
-
-A foreign key is a field in one table that refers to the primary key in another table, creating a relationship between the tables.
-
-</details>
+[Review: Define foreign key](#review-aae789470d). Attempt the linked question again from memory before checking the explanation. This returns to the original exercise rather than introducing a new question.
 
 ---
 
-### Question 2 [4 marks]
+### Question 2 (Review)
 
-Distinguish between a record and a field.
-
-<details>
-<summary>Mark Scheme Style Answer</summary>
-
-A record is one row in a table and represents one instance of an entity. A field is one column in a table and stores one attribute for each record.
-
-</details>
+[Review: Distinguish between a record and a field](#review-12108abacb). Attempt the linked question again from memory before checking the explanation. This returns to the original exercise rather than introducing a new question.
 
 ---
+
+<a id="review-ad2e9f61a5"></a>
 
 ### Question 3 [5 marks]
 
@@ -1542,7 +1587,11 @@ Access control should restrict student records to authorized staff only, such as
 
 ---
 
-## 26. Mini Mock: A4 Machine Learning
+## 26. Mixed Topic Review: A4 Machine Learning
+
+::: info Study scope
+Mixed-level review. Model metrics and overfitting are further study; choose Mock 7 or Mock 10 in the mock bank for an SL attempt.
+:::
 
 ### Instructions
 
@@ -1552,29 +1601,15 @@ Total: 30 marks.
 
 ---
 
-### Question 1 [2 marks]
+### Question 1 (Review)
 
-Define feature.
-
-<details>
-<summary>Mark Scheme Style Answer</summary>
-
-A feature is an input variable used by a machine learning model to make a prediction.
-
-</details>
+[Review: Define feature](#review-dd818e7cac). Attempt the linked question again from memory before checking the explanation. This returns to the original exercise rather than introducing a new question.
 
 ---
 
-### Question 2 [3 marks]
+### Question 2 (Review)
 
-Distinguish between classification and regression.
-
-<details>
-<summary>Mark Scheme Style Answer</summary>
-
-Classification predicts a category or class, such as spam/not spam. Regression predicts a numerical value, such as house price or delivery time.
-
-</details>
+[Review: Distinguish between classification and regression](../a4-machine-learning/classification-regression#review-bdcc558698). Attempt the linked question again from memory before checking the explanation. This returns to the original exercise rather than introducing a new question.
 
 ---
 
@@ -1613,16 +1648,9 @@ final exam score
 
 ---
 
-### Question 4 [5 marks]
+### Question 4 (Review)
 
-Explain why testing data should be separate from training data.
-
-<details>
-<summary>Mark Scheme Style Answer</summary>
-
-Testing data should be separate so the model is evaluated on examples it has not seen during training. This gives a more realistic estimate of how well the model generalizes to new data. If the same data is used for training and testing, the model may appear accurate because it memorized the training examples.
-
-</details>
+[Review: Explain why testing data should be separate from training data](#review-bfad7d4577). Attempt the linked question again from memory before checking the explanation. This returns to the original exercise rather than introducing a new question.
 
 ---
 

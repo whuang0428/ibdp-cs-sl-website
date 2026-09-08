@@ -1,11 +1,15 @@
-﻿# Encryption, VPN and NAT
+---
+outline: [2, 2]
+---
+
+# Encryption, VPN and NAT
 
 ## Page map
 
-- [Lesson goals](#1-lesson-goals)
-- [Syllabus mapping](#2-syllabus-mapping)
+- [Lesson goals](#_1-lesson-goals)
+- [Syllabus mapping](#_2-syllabus-mapping)
 - [Core checklist](#core-checklist)
-- [Key terms and detailed lesson](#3-key-terms)
+- [Key terms and detailed lesson](#_3-key-terms)
 
 ---
 
@@ -46,6 +50,8 @@ Encryption protects the content of data. A VPN creates an encrypted tunnel throu
 ---
 
 ## Start here: protect data, connect securely, translate addresses
+
+[Detailed explanations](#detailed-explanations-and-worked-examples) · [Find the syllabus skill](../course-overview/syllabus-checklist)
 
 This page focuses on two common network needs: protecting data during communication and managing internal/private addresses.
 
@@ -320,7 +326,31 @@ The laptop, phone, and tablet use private IP addresses inside the LAN. When a de
 
 ---
 
-## 3. Key Terms
+## Digital certificates and key management
+
+**SL focus: A2.4.4.** A digital certificate associates a public key with an identity, such as a domain name. A certificate authority signs it. The signature lets a client check the certificate's issuer and whether its contents have been altered; the certificate also has a validity period.
+
+For an HTTPS connection, the browser checks the certificate's trust chain, domain name and validity, and uses the handshake to authenticate the server and establish shared session keys. Modern TLS commonly uses asymmetric techniques for authentication/key agreement and symmetric encryption for the data. A certificate is not itself the secret encryption key and does not prove that a website's advice or business is trustworthy.
+
+Keep the **private key secret**. A public key may be distributed in a certificate. Use suitable key generation, restrict access to secret keys, renew certificates, replace compromised keys and revoke certificates where appropriate. If the server's private key is stolen, the attacker may be able to impersonate it even though the certificate looks familiar.
+
+### Practice: distinguish the protections
+
+A student says, “The website has a certificate, so its information must be correct.” Explain the error and state what the certificate helps establish.
+
+<details><summary>Answer</summary>
+
+The certificate helps associate a public key with the named server and supports authenticated encrypted communication. It does not check whether the content is accurate, fair or safe to rely on.
+
+</details>
+
+---
+
+## Detailed explanations and worked examples
+
+Use these sections when you need another explanation or a different example. For a first pass, complete the core route above and then attempt the practice below.
+
+### 3. Key Terms
 
 | English Term | 中文解释 | Exam-style meaning |
 |---|---|---|
@@ -346,12 +376,12 @@ The laptop, phone, and tablet use private IP addresses inside the LAN. When a de
 
 ---
 
-## 4. Concept Explanation
+### 4. Concept Explanation
 
 <LangBlock>
 <template #cn>
 
-### 中文讲解
+#### 中文讲解
 
 这一页有三个核心概念：
 
@@ -394,7 +424,7 @@ NAT = translate private IP to public IP
 
 <template #en>
 
-### English Explanation
+#### English Explanation
 
 This page has three core concepts:
 
@@ -438,18 +468,18 @@ NAT = translate private IP to public IP
 
 ---
 
-## 5. Encryption Overview
+### 5. Encryption Overview
 
 Encryption converts readable data into unreadable data.
 
-### Simple Pattern
+#### Simple Pattern
 
 ```text
 plaintext + key + encryption algorithm = ciphertext
 ciphertext + key + decryption algorithm = plaintext
 ```
 
-### Example
+#### Example
 
 Plaintext:
 
@@ -471,7 +501,7 @@ Encryption converts plaintext into ciphertext using an algorithm and key, so una
 
 ---
 
-## 6. Why Encryption Is Used
+### 6. Why Encryption Is Used
 
 Encryption helps protect confidentiality.
 
@@ -488,7 +518,7 @@ cloud files
 login sessions
 ```
 
-### Network Example
+#### Network Example
 
 When a user logs into an online learning platform using HTTPS:
 
@@ -498,13 +528,13 @@ data travels across the network
 attackers cannot easily read the login details
 ```
 
-### Important
+#### Important
 
 Encryption does not stop every attack. It mainly protects data from being read if it is intercepted or accessed without permission.
 
 ---
 
-## 7. Plaintext and Ciphertext
+### 7. Plaintext and Ciphertext
 
 | Term | Meaning | Example |
 |---|---|---|
@@ -517,11 +547,11 @@ If ciphertext is intercepted, the attacker still needs the correct key to decryp
 
 ---
 
-## 8. Encryption Keys
+### 8. Encryption Keys
 
 A key is a value used by an encryption algorithm.
 
-### Why Keys Matter
+#### Why Keys Matter
 
 The algorithm may be known, but the key must be protected.
 
@@ -529,7 +559,7 @@ The algorithm may be known, but the key must be protected.
 same algorithm + different key = different ciphertext
 ```
 
-### Good Key Practice
+#### Good Key Practice
 
 ```text
 use long and random keys
@@ -539,7 +569,7 @@ replace keys if compromised
 store keys securely
 ```
 
-### Poor Key Management
+#### Poor Key Management
 
 Encryption can fail if:
 
@@ -553,7 +583,7 @@ old key is not replaced after compromise
 
 ---
 
-## 9. Symmetric Encryption
+### 9. Symmetric Encryption
 
 Symmetric encryption uses the same key for encryption and decryption.
 
@@ -570,7 +600,7 @@ flowchart LR
     D --> P2[Plaintext]
 ```
 
-### Advantages
+#### Advantages
 
 ```text
 fast
@@ -578,7 +608,7 @@ efficient for large amounts of data
 commonly used after a secure connection is established
 ```
 
-### Disadvantages
+#### Disadvantages
 
 ```text
 both sides need the same secret key
@@ -588,7 +618,7 @@ if key is stolen, data can be decrypted
 
 ---
 
-## 10. Asymmetric Encryption
+### 10. Asymmetric Encryption
 
 Asymmetric encryption uses a pair of keys:
 
@@ -599,7 +629,7 @@ private key
 
 The public key can be shared. The private key must be kept secret.
 
-### Advantages
+#### Advantages
 
 ```text
 helps solve the key exchange problem
@@ -607,7 +637,7 @@ supports secure communication with unknown servers
 can support authentication/digital signatures
 ```
 
-### Disadvantages
+#### Disadvantages
 
 ```text
 slower than symmetric encryption
@@ -617,7 +647,7 @@ private key must be protected carefully
 
 ---
 
-## 11. Symmetric vs Asymmetric Encryption
+### 11. Symmetric vs Asymmetric Encryption
 
 | Feature | Symmetric Encryption | Asymmetric Encryption |
 |---|---|---|
@@ -627,7 +657,7 @@ private key must be protected carefully
 | Common use | encrypting large data after setup | key exchange and authentication |
 | Main risk | shared key stolen | private key stolen |
 
-### Simple Memory
+#### Simple Memory
 
 ```text
 symmetric = same secret key
@@ -636,18 +666,18 @@ asymmetric = public/private key pair
 
 ---
 
-## 12. Encryption and HTTPS
+### 12. Encryption and HTTPS
 
 HTTPS uses encryption to protect web communication.
 
-### HTTP
+#### HTTP
 
 ```text
 data sent without default encryption
 easier for attackers to read or modify if intercepted
 ```
 
-### HTTPS
+#### HTTPS
 
 ```text
 uses TLS to encrypt data
@@ -655,7 +685,7 @@ protects communication between browser and web server
 helps authenticate the server using certificates
 ```
 
-### Example
+#### Example
 
 When logging into a website:
 
@@ -671,7 +701,7 @@ HTTPS protects web traffic by encrypting data between the browser and server, he
 
 ---
 
-## 13. What HTTPS Protects
+### 13. What HTTPS Protects
 
 HTTPS helps protect:
 
@@ -684,7 +714,7 @@ form submissions
 page content from tampering
 ```
 
-### HTTPS Does Not Guarantee
+#### HTTPS Does Not Guarantee
 
 HTTPS does not guarantee that:
 
@@ -700,7 +730,7 @@ A fake website can still use HTTPS. Users must also check the domain name carefu
 
 ---
 
-## 14. Data in Transit and Data at Rest
+### 14. Data in Transit and Data at Rest
 
 Encryption can protect data in different states.
 
@@ -713,11 +743,11 @@ A school may use HTTPS to protect student login data during transmission and enc
 
 ---
 
-## 15. Encryption Limitations
+### 15. Encryption Limitations
 
 Encryption is powerful, but it does not solve every security problem.
 
-### Limitations
+#### Limitations
 
 ```text
 does not stop phishing
@@ -731,7 +761,7 @@ may add processing overhead
 
 ---
 
-## 16. VPN Overview
+### 16. VPN Overview
 
 VPN stands for **Virtual Private Network**.
 
@@ -750,7 +780,7 @@ A VPN creates an encrypted tunnel across a network, allowing a user or site to c
 
 ---
 
-## 17. Why VPNs Are Used
+### 17. Why VPNs Are Used
 
 VPNs are used for:
 
@@ -763,7 +793,7 @@ adding privacy from local network observers
 encrypting traffic through an untrusted network
 ```
 
-### Example
+#### Example
 
 A teacher working from home connects to the school VPN to access internal staff files.
 
@@ -773,7 +803,7 @@ teacher laptop → VPN tunnel → school network
 
 ---
 
-## 18. VPN on Public Wi-Fi
+### 18. VPN on Public Wi-Fi
 
 Public Wi-Fi may be risky because attackers may try to intercept traffic.
 
@@ -785,17 +815,17 @@ hiding traffic contents from local Wi-Fi observers
 protecting data on untrusted networks
 ```
 
-### Important
+#### Important
 
 A VPN does not make unsafe websites safe. HTTPS and user caution are still needed.
 
 ---
 
-## 19. Remote Access VPN
+### 19. Remote Access VPN
 
 A remote access VPN allows a user outside an organization to connect securely to the organization's network.
 
-### Benefits
+#### Benefits
 
 ```text
 secure remote access
@@ -804,7 +834,7 @@ access to internal resources
 better control than exposing internal systems publicly
 ```
 
-### Risks
+#### Risks
 
 ```text
 stolen VPN credentials
@@ -815,17 +845,17 @@ VPN server becomes an attack target
 
 ---
 
-## 20. Site-to-Site VPN
+### 20. Site-to-Site VPN
 
 A site-to-site VPN connects two networks securely.
 
-### Example
+#### Example
 
 ```text
 Office A LAN ↔ encrypted VPN tunnel ↔ Office B LAN
 ```
 
-### Common Use
+#### Common Use
 
 ```text
 company branch networks
@@ -836,7 +866,7 @@ remote data centre connection
 
 ---
 
-## 21. VPN Advantages
+### 21. VPN Advantages
 
 | Advantage | Explanation |
 |---|---|
@@ -849,7 +879,7 @@ remote data centre connection
 
 ---
 
-## 22. VPN Limitations
+### 22. VPN Limitations
 
 | Limitation | Explanation |
 |---|---|
@@ -864,7 +894,7 @@ remote data centre connection
 
 ---
 
-## 23. VPN and HTTPS
+### 23. VPN and HTTPS
 
 VPN and HTTPS can work together.
 
@@ -875,7 +905,7 @@ VPN and HTTPS can work together.
 | Endpoint | browser to website server | device to VPN server |
 | Still useful together? | yes | yes |
 
-### Example
+#### Example
 
 On public Wi-Fi, a user may use:
 
@@ -886,13 +916,13 @@ HTTPS to protect web session between browser and website
 
 ---
 
-## 24. NAT Overview
+### 24. NAT Overview
 
 NAT stands for **Network Address Translation**.
 
 NAT translates IP addresses between a private local network and the public internet.
 
-### Home Example
+#### Home Example
 
 Inside the home LAN:
 
@@ -916,9 +946,9 @@ NAT translates private IP addresses used inside a local network into a public IP
 
 ---
 
-## 25. Private and Public IP Addresses
+### 25. Private and Public IP Addresses
 
-### Private IP Address
+#### Private IP Address
 
 Used inside local networks.
 
@@ -932,7 +962,7 @@ Common private ranges include:
 
 Private IP addresses are not directly routed on the public internet.
 
-### Public IP Address
+#### Public IP Address
 
 Used on the internet. A public IP address must be unique on the public internet.
 
@@ -945,7 +975,7 @@ Used on the internet. A public IP address must be unique on the public internet.
 
 ---
 
-## 26. Why NAT Is Needed
+### 26. Why NAT Is Needed
 
 NAT is used because:
 
@@ -957,13 +987,13 @@ router can translate addresses
 one public IP can be shared by many private devices
 ```
 
-### Example
+#### Example
 
 A school may have hundreds of internal devices but only a smaller number of public IP addresses. NAT allows these devices to access the internet.
 
 ---
 
-## 27. How NAT Works
+### 27. How NAT Works
 
 When an internal device sends data to the internet:
 
@@ -990,7 +1020,7 @@ sequenceDiagram
 
 ---
 
-## 28. NAT Table
+### 28. NAT Table
 
 A NAT table records which internal device made which connection.
 
@@ -1004,7 +1034,7 @@ Ports help the router know which internal device should receive each reply.
 
 ---
 
-## 29. NAT Advantages
+### 29. NAT Advantages
 
 | Advantage | Explanation |
 |---|---|
@@ -1014,13 +1044,13 @@ Ports help the router know which internal device should receive each reply.
 | Hides internal addresses | external servers see router public IP |
 | Common in homes/schools | simple way to connect LAN to internet |
 
-### Security Note
+#### Security Note
 
 NAT can make internal devices less directly reachable from the internet by default. However, NAT is not a replacement for a firewall.
 
 ---
 
-## 30. NAT Limitations
+### 30. NAT Limitations
 
 | Limitation | Explanation |
 |---|---|
@@ -1041,11 +1071,11 @@ NAT changes address information. Encryption protects data content.
 
 ---
 
-## 31. Port Forwarding Preview
+### 31. Port Forwarding Preview
 
 Port forwarding allows external traffic to reach a specific internal device/service.
 
-### Example
+#### Example
 
 A student hosts a game server on:
 
@@ -1055,7 +1085,7 @@ A student hosts a game server on:
 
 The router can forward traffic from a public port to that internal device.
 
-### Risk
+#### Risk
 
 Port forwarding exposes an internal service to the internet.
 
@@ -1071,9 +1101,9 @@ monitoring
 
 ---
 
-## 32. NAT in Home and School Networks
+### 32. NAT in Home and School Networks
 
-### Home Network
+#### Home Network
 
 A home router usually performs NAT.
 
@@ -1084,7 +1114,7 @@ router → public IP from ISP
 
 All devices can access the internet using the router's public IP address.
 
-### School Network
+#### School Network
 
 A school may have:
 
@@ -1113,7 +1143,7 @@ updates
 
 ---
 
-## 33. NAT vs VPN vs Encryption
+### 33. NAT vs VPN vs Encryption
 
 | Concept | Main Purpose | Protects Data Content? | Example |
 |---|---|---|---|
@@ -1121,7 +1151,7 @@ updates
 | VPN | creates encrypted tunnel | yes, through tunnel | remote access to school network |
 | NAT | translates IP addresses | no | home devices share public IP |
 
-### Quick Memory
+#### Quick Memory
 
 ```text
 Encryption = protect meaning
@@ -1131,7 +1161,7 @@ NAT = translate address
 
 ---
 
-## 34. Worked Example: HTTPS Login
+### 34. Worked Example: HTTPS Login
 
 A student logs into a school LMS.
 
@@ -1147,7 +1177,7 @@ If someone intercepts the packets, they cannot easily read the password because 
 
 ---
 
-## 35. Worked Example: VPN on Café Wi-Fi
+### 35. Worked Example: VPN on Café Wi-Fi
 
 A student uses public café Wi-Fi.
 
@@ -1166,7 +1196,7 @@ local Wi-Fi sees encrypted VPN traffic
 VPN server forwards traffic onward
 ```
 
-### Limitations
+#### Limitations
 
 ```text
 VPN provider must be trusted
@@ -1177,7 +1207,7 @@ malware still dangerous
 
 ---
 
-## 36. Worked Example: NAT at Home
+### 36. Worked Example: NAT at Home
 
 A laptop opens a website.
 
@@ -1194,7 +1224,7 @@ The web server usually sees the router's public IP, not the laptop's private IP.
 
 ---
 
-## 37. Worked Example: Online Game and NAT
+### 37. Worked Example: Online Game and NAT
 
 Online games may need to receive incoming connections or communicate peer-to-peer.
 
@@ -1218,9 +1248,9 @@ Opening ports can increase risk, so only necessary ports should be opened.
 
 ---
 
-## 38. Security Connections
+### 38. Security Connections
 
-### Encryption Helps With
+#### Encryption Helps With
 
 ```text
 confidentiality
@@ -1228,7 +1258,7 @@ reducing impact of interception
 protecting passwords and sensitive data
 ```
 
-### VPN Helps With
+#### VPN Helps With
 
 ```text
 secure remote access
@@ -1236,7 +1266,7 @@ protecting traffic on untrusted networks
 encrypted connection to private network
 ```
 
-### NAT Helps With
+#### NAT Helps With
 
 ```text
 address sharing
@@ -1380,9 +1410,9 @@ Explain the difference between private and public IP addresses.
 
 Explain how NAT allows several home devices to share one public IP address.
 
-### Question 10
+### Question 10 (Review)
 
-Compare encryption, VPN and NAT.
+[Review: Compare and contrast encryption, VPN and NAT](#review-7496177897). Attempt the linked question again from memory before checking the explanation. This returns to the original exercise rather than introducing a new question.
 
 ---
 
@@ -1440,9 +1470,11 @@ Devices inside the home network use private IP addresses. When an internal devic
 
 ---
 
+<a id="review-7496177897"></a>
+
 ### Question 5 [6 marks]
 
-Compare encryption, VPN and NAT.
+Compare and contrast encryption, VPN and NAT.
 
 <details>
 <summary>Mark Scheme Style Answer</summary>

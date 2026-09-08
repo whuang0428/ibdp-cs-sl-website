@@ -1,11 +1,19 @@
-﻿# Network Security
+---
+outline: [2, 2]
+---
+
+# Network Security
+
+::: info Study scope
+For SL, focus on firewall rules, effectiveness and limitations (A2.4.1), plus [encryption and certificates](./encryption-vpn-nat) (A2.4.4). The extended vulnerability and countermeasure catalogues below support HL A2.4.2–A2.4.3 or project study.
+:::
 
 ## Page map
 
-- [Lesson goals](#1-lesson-goals)
-- [Syllabus mapping](#2-syllabus-mapping)
-- [Core checklist](#core-checklist)
-- [Key terms and detailed lesson](#3-key-terms)
+- [Lesson goals](#_1-lesson-goals)
+- [Syllabus mapping](#_2-syllabus-mapping)
+- [Core checklist](#study-checklist)
+- [Key terms and detailed lesson](#_3-key-terms)
 
 ---
 
@@ -30,6 +38,8 @@ By the end of this lesson, students should be able to:
 
 ## Start here: core exam focus
 
+[Detailed explanations](#detailed-explanations-and-worked-examples) · [Find the syllabus skill](../course-overview/syllabus-checklist)
+
 This page belongs to **A2 Networks**. In Paper 1, network security often appears as a **scenario question**: a school, business, hospital, website, or cloud system has a risk, and you must explain how to reduce it.
 
 Do not try to memorize every security term first. Start with this exam pattern:
@@ -43,7 +53,7 @@ Do not try to memorize every security term first. Start with this exam pattern:
 Strong answers connect a threat to a specific scenario. For example, do not only write "use a firewall"; explain what traffic or access the firewall helps control in that network.
 :::
 
-## Core checklist
+## Study checklist
 
 After studying this page, you should be able to:
 
@@ -87,7 +97,7 @@ Phishing could trick school staff into revealing login details, allowing attacke
 | Item | Detail |
 |---|---|
 | Unit | A2 Networks |
-| Label | SL Core |
+| Label | SL firewall evaluation; optional HL security detail |
 | Main skill | Understanding threats to networks and how systems can be protected |
 | Connected topics | Network fundamentals, LAN/WAN, network devices, TCP/IP, DNS and web access, encryption, VPN, NAT, cloud computing |
 | Practical focus | Choosing suitable security measures for different network scenarios |
@@ -99,7 +109,11 @@ Network security is not one single tool. It is a combination of people, policies
 
 ---
 
-## 3. Key Terms
+## Detailed explanations and worked examples
+
+Use these sections when you need another explanation or a different example. For a first pass, complete the core route above and then attempt the practice below.
+
+### 3. Key Terms
 
 | English Term | 中文解释 | Exam-style meaning |
 |---|---|---|
@@ -128,12 +142,12 @@ Network security is not one single tool. It is a combination of people, policies
 
 ---
 
-## 4. Concept Explanation
+### 4. Concept Explanation
 
 <LangBlock>
 <template #cn>
 
-### 中文讲解
+#### 中文讲解
 
 **Network security（网络安全）** 是保护网络中的数据、设备和服务不被破坏、盗取、篡改或非法访问。
 
@@ -182,7 +196,7 @@ network security = protect data, devices, users, and services in a network
 
 <template #en>
 
-### English Explanation
+#### English Explanation
 
 **Network security** is the protection of data, devices, and services in a network from damage, theft, modification, or unauthorized access.
 
@@ -232,7 +246,7 @@ network security = protect data, devices, users, and services in a network
 
 ---
 
-## 5. What Is Network Security?
+### 5. What Is Network Security?
 
 Network security refers to the measures used to protect a network and the data moving through it.
 
@@ -250,7 +264,7 @@ cloud services
 applications
 ```
 
-### Main Security Goals
+#### Main Security Goals
 
 | Goal | Meaning |
 |---|---|
@@ -272,11 +286,11 @@ Network security protects networked systems and data from unauthorized access, d
 
 ---
 
-## 6. Why Networks Need Security
+### 6. Why Networks Need Security
 
 Networks need security because connected systems are exposed to more risks.
 
-### Risks Increase Because
+#### Risks Increase Because
 
 ```text
 devices can communicate with many other devices
@@ -288,7 +302,7 @@ malware can spread between connected devices
 cloud services store data outside local control
 ```
 
-### Example: School Network
+#### Example: School Network
 
 A school network may contain:
 
@@ -306,7 +320,7 @@ If security is weak, this data may be accessed, stolen, modified, or deleted.
 
 ---
 
-## 7. Threats, Vulnerabilities, and Attacks
+### 7. Threats, Vulnerabilities, and Attacks
 
 These three terms are related but different.
 
@@ -316,7 +330,7 @@ These three terms are related but different.
 | Vulnerability | weakness | weak password, unpatched software |
 | Attack | action exploiting weakness | phishing login theft, malware infection |
 
-### Example
+#### Example
 
 ```text
 Threat: attacker wants to steal login details
@@ -324,7 +338,7 @@ Vulnerability: users have weak passwords
 Attack: attacker guesses password or uses phishing
 ```
 
-### Strong Answer Pattern
+#### Strong Answer Pattern
 
 When explaining security, try to include:
 
@@ -337,7 +351,7 @@ limitation
 
 ---
 
-## 8. Common Network Threats Overview
+### 8. Common Network Threats Overview
 
 The threats below are useful examples. For SL exam preparation, focus first on the must-know threats in the table near the top of this page, then use the extra examples to build stronger scenario answers.
 
@@ -357,11 +371,11 @@ The threats below are useful examples. For SL exam preparation, focus first on t
 
 ---
 
-## 9. Unauthorized Access
+### 9. Unauthorized Access
 
 Unauthorized access means someone accesses a network, account, file, or system without permission.
 
-### Causes
+#### Causes
 
 ```text
 weak passwords
@@ -374,7 +388,7 @@ unpatched vulnerabilities
 default admin passwords
 ```
 
-### Impacts
+#### Impacts
 
 ```text
 data theft
@@ -386,7 +400,7 @@ reputation damage
 legal consequences
 ```
 
-### Protection
+#### Protection
 
 ```text
 strong passwords
@@ -401,11 +415,11 @@ secure Wi-Fi
 
 ---
 
-## 10. Malware
+### 10. Malware
 
 Malware is malicious software designed to harm, disrupt, steal, or gain unauthorized access.
 
-### Common Types
+#### Common Types
 
 | Malware Type | Description |
 |---|---|
@@ -418,7 +432,7 @@ Malware is malicious software designed to harm, disrupt, steal, or gain unauthor
 | Adware | displays unwanted advertising or tracks user activity |
 | Botnet malware | turns devices into remotely controlled bots |
 
-### Network Risk
+#### Network Risk
 
 Malware can spread through:
 
@@ -431,7 +445,7 @@ weak remote access
 unpatched services
 ```
 
-### Protection
+#### Protection
 
 ```text
 anti-malware software
@@ -446,11 +460,11 @@ disable unauthorized installations
 
 ---
 
-## 11. Ransomware
+### 11. Ransomware
 
 Ransomware is malware that locks or encrypts files and demands payment.
 
-### How It Can Enter
+#### How It Can Enter
 
 ```text
 phishing email attachment
@@ -460,7 +474,7 @@ weak remote desktop access
 unpatched vulnerability
 ```
 
-### Impact
+#### Impact
 
 ```text
 files unavailable
@@ -471,7 +485,7 @@ privacy breach
 downtime
 ```
 
-### Protection
+#### Protection
 
 ```text
 regular offline/cloud backups
@@ -484,17 +498,17 @@ network segmentation
 incident response plan
 ```
 
-### Important
+#### Important
 
 Backups are essential because ransomware attacks availability and may make files unusable.
 
 ---
 
-## 12. Phishing
+### 12. Phishing
 
 Phishing tricks users into revealing sensitive information or installing malware.
 
-### Common Targets
+#### Common Targets
 
 ```text
 usernames and passwords
@@ -505,7 +519,7 @@ MFA codes
 personal information
 ```
 
-### Examples
+#### Examples
 
 ```text
 fake login page
@@ -515,7 +529,7 @@ fake invoice attachment
 fake delivery notification
 ```
 
-### Warning Signs
+#### Warning Signs
 
 ```text
 urgent pressure
@@ -527,7 +541,7 @@ asks for password or code
 too-good-to-be-true offer
 ```
 
-### Protection
+#### Protection
 
 ```text
 user education
@@ -541,11 +555,11 @@ secure email gateway
 
 ---
 
-## 13. Social Engineering
+### 13. Social Engineering
 
 Social engineering means manipulating people to break security procedures.
 
-### Examples
+#### Examples
 
 ```text
 pretending to be IT support
@@ -555,7 +569,7 @@ tricking users into installing software
 pretending to be a trusted teacher or manager
 ```
 
-### Why It Works
+#### Why It Works
 
 Humans may:
 
@@ -567,7 +581,7 @@ fear consequences
 not check identity
 ```
 
-### Protection
+#### Protection
 
 ```text
 staff/student training
@@ -580,17 +594,17 @@ no password sharing policy
 
 ---
 
-## 14. DoS and DDoS Attacks
+### 14. DoS and DDoS Attacks
 
 A Denial-of-Service attack tries to make a service unavailable.
 
-### DoS
+#### DoS
 
 ```text
 one attacker floods a service with traffic or requests
 ```
 
-### DDoS
+#### DDoS
 
 ```text
 many devices attack at the same time
@@ -598,7 +612,7 @@ many devices attack at the same time
 
 The attacking devices may be part of a botnet.
 
-### Impact
+#### Impact
 
 ```text
 website unavailable
@@ -608,7 +622,7 @@ business services disrupted
 lost revenue
 ```
 
-### Protection
+#### Protection
 
 ```text
 traffic filtering
@@ -626,13 +640,13 @@ A DDoS attack uses many devices to overwhelm a server or network with traffic, r
 
 ---
 
-## 15. Interception and Man-in-the-Middle
+### 15. Interception and Man-in-the-Middle
 
 Interception means capturing data while it is being transmitted.
 
 A man-in-the-middle attack happens when an attacker secretly intercepts or changes communication between two parties.
 
-### Risk Examples
+#### Risk Examples
 
 ```text
 public Wi-Fi attacker captures unencrypted traffic
@@ -641,7 +655,7 @@ attacker changes data in transit
 login details sent over HTTP are captured
 ```
 
-### Protection
+#### Protection
 
 ```text
 HTTPS
@@ -653,17 +667,17 @@ secure protocols
 end-to-end encryption where appropriate
 ```
 
-### Important
+#### Important
 
 Encryption helps protect confidentiality even if data is intercepted.
 
 ---
 
-## 16. Weak Passwords
+### 16. Weak Passwords
 
 Weak passwords are a major security risk.
 
-### Weak Password Examples
+#### Weak Password Examples
 
 ```text
 123456
@@ -674,7 +688,7 @@ name + birthday
 same password on many sites
 ```
 
-### Attacks
+#### Attacks
 
 ```text
 guessing
@@ -685,7 +699,7 @@ phishing
 password reuse after data breach
 ```
 
-### Good Password Practice
+#### Good Password Practice
 
 ```text
 use long passwords or passphrases
@@ -698,7 +712,7 @@ never share passwords
 
 ---
 
-## 17. Insider Threats
+### 17. Insider Threats
 
 An insider threat comes from someone who already has some level of access.
 
@@ -712,7 +726,7 @@ user accidentally shares sensitive files
 admin misuses permissions
 ```
 
-### Protection
+#### Protection
 
 ```text
 least privilege
@@ -725,13 +739,13 @@ clear policies
 monitoring unusual behaviour
 ```
 
-### Key Idea
+#### Key Idea
 
 Not all threats come from outside the network.
 
 ---
 
-## 18. Misconfiguration
+### 18. Misconfiguration
 
 Misconfiguration means incorrect settings that create security weaknesses.
 
@@ -747,7 +761,7 @@ database exposed to internet
 unused services left enabled
 ```
 
-### Protection
+#### Protection
 
 ```text
 configuration review
@@ -761,11 +775,11 @@ test permissions
 
 ---
 
-## 19. Physical Security
+### 19. Physical Security
 
 Network security also includes physical protection.
 
-### Risks
+#### Risks
 
 ```text
 unauthorized person enters server room
@@ -776,7 +790,7 @@ USB device is plugged into school computer
 printer output is taken by wrong person
 ```
 
-### Protection
+#### Protection
 
 ```text
 locked server rooms
@@ -789,13 +803,13 @@ screen locks
 safe disposal of old devices
 ```
 
-### Key Idea
+#### Key Idea
 
 If attackers can physically access network equipment, technical security can be weakened.
 
 ---
 
-## 20. Security Controls Overview
+### 20. Security Controls Overview
 
 Start with the must-know controls: authentication, access control, firewalls, encryption, and backup / recovery. Other controls in this section are useful extra examples when a scenario needs more detail.
 
@@ -813,7 +827,7 @@ recovery
 | Detection | identify attacks or unusual activity | logs, monitoring, intrusion detection, alerts |
 | Recovery | restore after incident | backups, disaster recovery, incident response |
 
-### Strong Security
+#### Strong Security
 
 Good security uses all three.
 
@@ -827,7 +841,7 @@ recover using backups
 
 ---
 
-## 21. Authentication
+### 21. Authentication
 
 Authentication checks identity.
 
@@ -837,7 +851,7 @@ It answers:
 Who are you?
 ```
 
-### Common Methods
+#### Common Methods
 
 ```text
 password
@@ -848,7 +862,7 @@ biometrics
 multi-factor authentication
 ```
 
-### Multi-factor Authentication
+#### Multi-factor Authentication
 
 MFA uses more than one factor.
 
@@ -860,13 +874,13 @@ something you have = phone/token/card
 something you are = fingerprint/face
 ```
 
-### Benefit
+#### Benefit
 
 Even if a password is stolen, MFA can make unauthorized login harder.
 
 ---
 
-## 22. Authorization and Permissions
+### 22. Authorization and Permissions
 
 Authorization decides what an authenticated user can access.
 
@@ -876,7 +890,7 @@ It answers:
 What are you allowed to do?
 ```
 
-### Examples
+#### Examples
 
 A student may be allowed to:
 
@@ -896,7 +910,7 @@ change firewall settings
 delete system files
 ```
 
-### Least Privilege
+#### Least Privilege
 
 Least privilege means users should only have the access needed for their role.
 
@@ -906,7 +920,7 @@ Authentication verifies identity, while authorization controls what the user is 
 
 ---
 
-## 23. Firewalls
+### 23. Firewalls
 
 A firewall filters network traffic based on rules.
 
@@ -918,7 +932,7 @@ software
 cloud-based
 ```
 
-### Firewall Rules May Use
+#### Firewall Rules May Use
 
 ```text
 IP address
@@ -929,7 +943,7 @@ direction of traffic
 source/destination
 ```
 
-### What Firewalls Can Do
+#### What Firewalls Can Do
 
 ```text
 block unauthorized inbound traffic
@@ -940,7 +954,7 @@ reduce attack surface
 protect internal network
 ```
 
-### Limitation
+#### Limitation
 
 A firewall cannot stop every threat.
 
@@ -954,17 +968,17 @@ insider may misuse valid access
 
 ---
 
-## 24. Encryption
+### 24. Encryption
 
 Encryption converts readable data into unreadable form using a key.
 
-### Purpose
+#### Purpose
 
 Encryption protects confidentiality.
 
 If encrypted data is intercepted, unauthorized users cannot easily read it.
 
-### Examples
+#### Examples
 
 ```text
 HTTPS encrypts web traffic
@@ -974,24 +988,24 @@ full-disk encryption protects stolen laptops
 encrypted backups protect stored copies
 ```
 
-### Simple Pattern
+#### Simple Pattern
 
 ```text
 plaintext → encryption → ciphertext
 ciphertext → decryption → plaintext
 ```
 
-### Important
+#### Important
 
 Encryption protects data, but it does not replace authentication, backups, or user education.
 
 ---
 
-## 25. Anti-malware
+### 25. Anti-malware
 
 Anti-malware software helps detect, block, and remove malicious software.
 
-### Functions
+#### Functions
 
 ```text
 scan files
@@ -1002,7 +1016,7 @@ block malicious downloads
 update threat definitions
 ```
 
-### Limitations
+#### Limitations
 
 ```text
 new malware may not be detected immediately
@@ -1011,7 +1025,7 @@ misconfiguration can reduce protection
 anti-malware must be kept updated
 ```
 
-### Best Use
+#### Best Use
 
 Anti-malware should be combined with:
 
@@ -1026,11 +1040,11 @@ user education
 
 ---
 
-## 26. Software Updates and Patches
+### 26. Software Updates and Patches
 
 Updates and patches fix bugs and security vulnerabilities.
 
-### Why Important
+#### Why Important
 
 Attackers often exploit known vulnerabilities in outdated software.
 
@@ -1047,11 +1061,11 @@ plugins
 firmware
 ```
 
-### Example
+#### Example
 
 If a school server is not patched, attackers may exploit a known vulnerability to access data.
 
-### Good Practice
+#### Good Practice
 
 ```text
 apply security updates regularly
@@ -1062,11 +1076,11 @@ update firmware on network devices
 
 ---
 
-## 27. Backups and Recovery
+### 27. Backups and Recovery
 
 Backups are copies of data used for recovery.
 
-### Why Backups Matter
+#### Why Backups Matter
 
 Backups help recover from:
 
@@ -1079,7 +1093,7 @@ natural disaster
 malicious deletion
 ```
 
-### Good Backup Practice
+#### Good Backup Practice
 
 ```text
 backup regularly
@@ -1090,7 +1104,7 @@ test restore process
 keep multiple versions
 ```
 
-### Important
+#### Important
 
 A backup is only useful if it can be restored.
 
@@ -1102,13 +1116,13 @@ The remaining controls and scenarios are useful for deeper answers, but students
 
 ---
 
-## 28. Network Monitoring and Logs
+### 28. Network Monitoring and Logs
 
 Monitoring checks network activity.
 
 Logs record events.
 
-### What Can Be Logged
+#### What Can Be Logged
 
 ```text
 login attempts
@@ -1121,7 +1135,7 @@ server errors
 malware alerts
 ```
 
-### Why Useful
+#### Why Useful
 
 Monitoring and logs help:
 
@@ -1133,13 +1147,13 @@ prove what happened
 improve future security
 ```
 
-### Privacy Note
+#### Privacy Note
 
 Monitoring should follow school/company rules and relevant laws.
 
 ---
 
-## 29. User Education
+### 29. User Education
 
 Users are often part of security.
 
@@ -1154,7 +1168,7 @@ social engineering
 use of unknown USB devices
 ```
 
-### Good Training Topics
+#### Good Training Topics
 
 ```text
 recognizing phishing
@@ -1166,17 +1180,17 @@ safe use of public Wi-Fi
 data privacy rules
 ```
 
-### Key Idea
+#### Key Idea
 
 Technical controls are important, but users must also understand safe behavior.
 
 ---
 
-## 30. Network Segmentation
+### 30. Network Segmentation
 
 Network segmentation separates a network into smaller parts.
 
-### Examples
+#### Examples
 
 ```text
 student network separate from teacher/admin network
@@ -1185,7 +1199,7 @@ server network separate from classroom devices
 IoT devices separate from main network
 ```
 
-### Benefits
+#### Benefits
 
 ```text
 limits spread of malware
@@ -1195,17 +1209,17 @@ protects sensitive systems
 makes monitoring easier
 ```
 
-### Example
+#### Example
 
 If a student's device is infected, segmentation can help prevent it from reaching teacher/admin systems.
 
 ---
 
-## 31. Secure Wi-Fi
+### 31. Secure Wi-Fi
 
 Wireless networks need secure configuration.
 
-### Good Practice
+#### Good Practice
 
 ```text
 use WPA2 or WPA3
@@ -1219,14 +1233,14 @@ place access points carefully
 monitor unknown devices
 ```
 
-### Why This Matters
+#### Why This Matters
 
 Wireless signals may extend beyond the building.  
 Without strong protection, unauthorized users may connect from nearby areas.
 
 ---
 
-## 32. Home Network Security Example
+### 32. Home Network Security Example
 
 A home network may include:
 
@@ -1240,7 +1254,7 @@ IoT devices
 gaming PC
 ```
 
-### Risks
+#### Risks
 
 ```text
 weak Wi-Fi password
@@ -1251,7 +1265,7 @@ phishing on family devices
 malware on downloads
 ```
 
-### Protection
+#### Protection
 
 ```text
 strong Wi-Fi password
@@ -1265,7 +1279,7 @@ safe browsing habits
 
 ---
 
-## 33. School Network Security Example
+### 33. School Network Security Example
 
 A school network may contain:
 
@@ -1282,7 +1296,7 @@ Wi-Fi
 LMS access
 ```
 
-### Risks
+#### Risks
 
 ```text
 students accessing unauthorized files
@@ -1293,7 +1307,7 @@ weak shared passwords
 guest Wi-Fi reaching internal systems
 ```
 
-### Protection
+#### Protection
 
 ```text
 role-based permissions
@@ -1310,7 +1324,7 @@ software updates
 
 ---
 
-## 34. Business Network Security Example
+### 34. Business Network Security Example
 
 A business may need to protect:
 
@@ -1324,7 +1338,7 @@ databases
 internal applications
 ```
 
-### Risks
+#### Risks
 
 ```text
 data breach
@@ -1336,7 +1350,7 @@ cloud misconfiguration
 unpatched servers
 ```
 
-### Protection
+#### Protection
 
 ```text
 security policies
@@ -1353,11 +1367,11 @@ incident response plan
 
 ---
 
-## 35. Cloud Network Security Example
+### 35. Cloud Network Security Example
 
 Cloud services create shared responsibility.
 
-### Cloud Provider May Handle
+#### Cloud Provider May Handle
 
 ```text
 physical data centre security
@@ -1367,7 +1381,7 @@ availability features
 platform updates depending on service
 ```
 
-### User / Organization Must Handle
+#### User / Organization Must Handle
 
 ```text
 account security
@@ -1380,13 +1394,13 @@ data classification
 monitoring cloud logs
 ```
 
-### Common Risk
+#### Common Risk
 
 ```text
 public cloud folder accidentally shared with everyone
 ```
 
-### Protection
+#### Protection
 
 ```text
 review sharing permissions
@@ -1398,7 +1412,7 @@ encrypt sensitive data
 
 ---
 
-## 36. Balancing Security and Usability
+### 36. Balancing Security and Usability
 
 Stronger security can sometimes reduce convenience.
 
@@ -1414,7 +1428,7 @@ Examples:
 | frequent updates | possible downtime |
 | network segmentation | more complex setup |
 
-### Key Idea
+#### Key Idea
 
 Security decisions should balance:
 
@@ -1429,11 +1443,11 @@ data sensitivity
 
 ---
 
-## 37. Incident Response
+### 37. Incident Response
 
 Incident response is how an organization handles a security incident.
 
-### Basic Steps
+#### Basic Steps
 
 ```text
 1. Detect the incident.
@@ -1444,7 +1458,7 @@ Incident response is how an organization handles a security incident.
 6. Improve security controls.
 ```
 
-### Example: Malware Infection
+#### Example: Malware Infection
 
 ```text
 disconnect infected device
@@ -1575,13 +1589,17 @@ Describe three common network threats.
 
 Explain how phishing can lead to unauthorized access.
 
-### Question 5
+### Question 5 (Review)
 
-Explain the role of a firewall.
+[Review: Explain the role of a firewall](./network-devices#review-402f76db43). Attempt the linked question again from memory before checking the explanation. This returns to the original exercise rather than introducing a new question.
 
-### Question 6
+---
 
-Distinguish between authentication and authorization.
+### Question 6 (Review)
+
+[Review: Distinguish between authentication and authorization](../exam-practice/a1-a2-practice#review-74cb27133c). Attempt the linked question again from memory before checking the explanation. This returns to the original exercise rather than introducing a new question.
+
+---
 
 ### Question 7
 

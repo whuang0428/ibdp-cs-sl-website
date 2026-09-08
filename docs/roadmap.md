@@ -1,207 +1,50 @@
-﻿# Course Roadmap
+# Course Roadmap
 
-The roadmap is the website's recommended learning route. It starts with computational thinking and programming because these topics help students understand later theory and IA work.
+Use the [SL syllabus checklist](./course-overview/syllabus-checklist) to track required knowledge and find the lesson for each syllabus statement. The sidebar follows the official Theme A → Theme B order.
 
-The official syllabus structure is still Theme A and Theme B. Students should use the roadmap together with the official course structure.
+## Official order and learning order
 
-| Official syllabus area | Suggested learning use |
+The official syllabus groups content as A1, A2, A3, A4, B1, B2 and B3. It does not prescribe the order in which every lesson must be learned. A beginner can build programming confidence first, using the route below, while revisiting Theme A alongside practical work.
+
+| Suggested stage | Study | Finish when you can… |
+|---|---|---|
+| 1 | [B1 Computational thinking](./b1-computational-thinking/) | Specify a problem, decompose it, recognise patterns, abstract details and draw a flowchart |
+| 2 | [B2 Programming](./b2-programming/) | Trace and write code using strings, functions, selection, loops, arrays, lists, files and exception handling; explain stack/queue operations and algorithm efficiency |
+| 3 | [B3 OOP](./b3-oop/) | Design and implement a single class, explain instance/static members and encapsulation, and explain inheritance and polymorphism principles |
+| 4 | [A3 Databases](./a3-databases/) | Design a relational schema, normalize to 3NF, judge denormalization and use SQL to query and change data |
+| 5 | [A1 Computer fundamentals](./a1-computer-fundamentals/) | Explain CPU/memory/storage, compression, number representation, Boolean logic, OS scheduling and cloud computing |
+| 6 | [A2 Networks](./a2-networks/) | Explain network types, topology, addressing, devices, protocols, transmission, packet switching, firewalls and encryption |
+| 7 | [A4 Machine learning](./a4-machine-learning/) | Distinguish five learning approaches, choose suitable hardware, and evaluate ethical issues and emerging uses |
+
+Within each module, use its learning order and syllabus table. Pages marked **HL** or **optional** provide further study. Control systems, full TCP/IP layer-model analysis, database transactions and detailed ML model evaluation are outside this SL core route.
+
+## A study session
+
+1. Choose one skill from the syllabus checklist.
+2. Read the lesson's **Start here** and checklist before the detailed examples.
+3. Work through one example yourself. Use a demo when the topic involves a changing state or process.
+4. Attempt a fresh scenario question before opening its answer.
+5. Record the error you made and revisit that skill later. A **Review** link returns to an existing question for deliberate retrieval practice.
+
+## Programming route
+
+**Java is the main coding route on this website.** Selected lessons and the integrated Paper 2 set include equivalent Python examples. These comparisons support learning; they do not constitute a complete separate Python course.
+
+Paper 2 offers **Option A: Java** and **Option B: Python**. Use the option studied by your class throughout the paper. Pseudocode on lesson pages is a planning/tracing aid, not the language requested in Paper 2 programming answers. Use the [Paper 2 skills route](./exam-practice/paper-2-theme-b-skills) and [50-mark integrated practice](./exam-practice/paper-2-integrated-practice) for language-based preparation.
+
+## Assessment and practical work throughout the course
+
+| Need | Route |
 |---|---|
-| Theme A | Understand computer systems, networks, databases, and machine learning |
-| Theme B | Build problem-solving and programming skills |
-| Assessment | Practise Paper 1, Paper 2, and IA skills throughout the course |
-| Practical programme | Complete the IA computational solution and collaborative sciences project according to your school's schedule |
+| Understand timings and weighting | [Assessment overview](./assessment/) |
+| Apply Theme A knowledge and case-study reasoning | [Paper 1 practice](./exam-practice/paper-1-overview) and [original mock bank](./exam-practice/mini-mock-exam-bank) |
+| Apply Theme B and write code | [Paper 2 skills](./exam-practice/paper-2-theme-b-skills) |
+| Develop an individual computational solution | [IA support](./ia-support/), organised by Criteria A–E |
+| Check exam wording | [Command terms](./glossary/command-terms) |
+| Visualise a process | [Interactive demos](./interactive-demos/) |
 
-::: tip Core first
-For SL exam preparation, complete Theme A and Theme B before spending major time on optional extension pages. Extension pages can support stronger programming and IA-style project habits, but they should not replace the SL core route.
-:::
+Begin the IA according to your school's timetable; do not wait to finish every lesson. The practical programme allocates **35 hours** to the computational solution and **10 hours** to the collaborative sciences project. The latter is collaborative science work, separate from your individual IA.
 
-## 1. Course Structure
+For enrichment after the SL core, use [HL programming](./extension-hl-programming/) or [practical software engineering](./extension-software-engineering/).
 
-This website keeps the official IBDP Computer Science SL areas visible while using a recommended learning sequence designed for students. The sequence is not prescribed by the IB.
-
-| Order | Module | Main Role in Course | Website Path |
-|---:|---|---|---|
-| 1 | B1 Computational Thinking | Build problem-solving foundation | `/b1-computational-thinking/` |
-| 2 | B2 Programming | Build programming fluency using algorithmic thinking and Java or Python | `/b2-programming/` |
-| 3 | B3 Object-Oriented Programming | Learn core OOP design and class/object relationships | `/b3-oop/` |
-| 4 | A3 Databases | Learn data organisation, SQL, and relational design | `/a3-databases/` |
-| 5 | A1 Computer Fundamentals | Learn how hardware, CPU, memory, storage, operating systems, and control systems work | `/a1-computer-fundamentals/` |
-| 6 | A2 Networks | Learn how networks communicate and how data can be protected | `/a2-networks/` |
-| 7 | A4 Machine Learning | Learn the ML workflow, evaluation, ethics, and limitations | `/a4-machine-learning/` |
-| Throughout | Exam practice and IA | Connect learning to Paper 1, Paper 2, the case study, and the computational solution | `/exam-practice/`, `/ia-support/` |
-| School schedule | Collaborative sciences project | Complete the 10-hour collaborative practical project | Follow school instructions |
-| After SL core | Optional extensions | Use HL programming and software engineering pages for enrichment | `/extension-hl-programming/`, `/extension-software-engineering/` |
-
----
-
-## 2. Recommended Learning Path
-
-```text
-B1 Computational Thinking
-        ↓
-B2 Programming
-        ↓
-B3 Object-Oriented Programming
-        ↓
-A3 Databases
-        ↓
-A1 Computer Fundamentals
-        ↓
-A2 Networks
-        ↓
-A4 Machine Learning
-        ↓
-Optional extension after SL core topics
-```
-
-Use Exam Practice throughout this path. Begin the IA and complete the collaborative sciences project according to your school's timetable rather than waiting until every topic page is finished.
-
-This order is designed to let you first build algorithmic thinking and programming confidence, then move into databases, systems, networks, and machine learning. Extension pages should be used after the SL core topics or when your teacher asks you to study them.
-
-::: info Official reference
-The course components on this roadmap were checked on **22 July 2026** against the [IB Computer Science subject brief for first assessment 2027](https://www.ibo.org/globalassets/new-structure/university-admission/pdfs/dp_comp_sci_subjectbrief_en.pdf). The path above is this website's learning recommendation, not an IB-prescribed order.
-:::
-
----
-
-## 3. Module-by-module Learning Goals
-
-### B1 Computational Thinking
-
-Students should be able to:
-
-- break problems into smaller parts
-- identify patterns
-- remove unnecessary detail
-- design algorithms
-- use flowcharts
-- trace variable changes
-
-Recommended outcome:
-
-```text
-Students can explain and trace an algorithm before writing code.
-```
-
----
-
-### B2 Programming
-
-Students should be able to:
-
-- use variables and data types
-- write input/output code
-- use selection and loops
-- process arrays
-- search and sort data
-- test and debug programs
-- understand basic file processing
-
-Recommended outcome:
-
-```text
-Students can write and trace small programs in the language studied by their class and connect the logic to pseudocode.
-```
-
----
-
-### B3 Object-Oriented Programming
-
-Students should be able to:
-
-- explain classes and objects
-- use attributes and methods
-- write constructors
-- apply encapsulation
-- use accessors and mutators
-- interpret UML class diagrams
-- distinguish SL core OOP from optional multiple-class extension material
-
-Recommended outcome:
-
-```text
-Students can design simple class-based programs and explain OOP vocabulary.
-```
-
----
-
-### A3 Databases
-
-Students should be able to:
-
-- explain table, record, field, primary key, and foreign key
-- identify relationships
-- understand ERD basics
-- reduce redundancy through normalization
-- write SQL SELECT queries
-- explain database security, transactions, and recovery
-
-Recommended outcome:
-
-```text
-Students can design a small relational database and write simple SQL queries.
-```
-
----
-
-### A1 Computer Fundamentals
-
-Students should be able to:
-
-- identify hardware components
-- explain CPU components
-- describe the fetch-decode-execute cycle
-- compare memory and storage
-- explain data representation
-- use basic logic gates
-- explain operating systems
-- describe control systems and cloud computing
-
-Recommended outcome:
-
-```text
-Students can explain how a computer system processes, stores, and manages data.
-```
-
----
-
-### A2 Networks
-
-Students should be able to:
-
-- explain LAN and WAN
-- identify network devices
-- compare client-server and peer-to-peer
-- explain TCP/IP model
-- describe packet switching
-- explain DNS and web access
-- compare wired and wireless transmission
-- explain network security, encryption, VPN, and NAT
-
-Recommended outcome:
-
-```text
-Students can explain how data moves across networks and how communication can be protected.
-```
-
----
-
-### A4 Machine Learning
-
-Students should be able to:
-
-- define machine learning
-- identify features and labels
-- distinguish supervised and unsupervised learning
-- explain training, validation, and testing
-- distinguish classification and regression
-- interpret simple evaluation metrics
-- explain overfitting, underfitting, bias, privacy, and ethics
-
-Recommended outcome:
-
-```text
-Students can explain the ML workflow and evaluate whether ML is suitable in a scenario.
-```
-
----
+Course structure reference: [IB Computer Science subject brief, first assessment 2027](https://ibo.org/globalassets/new-structure/university-admission/pdfs/dp_comp_sci_subjectbrief_en.pdf).

@@ -1,4 +1,8 @@
-﻿# Linked Lists
+---
+outline: [2, 2]
+---
+
+# Linked Lists
 
 ::: warning Extension / enrichment content
 This page is for extension learning or HL-related enrichment. It is not a required SL core topic unless your teacher tells you to study it.
@@ -978,7 +982,7 @@ The head is a reference to the first node in a linked list.
 Start at the head and repeatedly follow each node's next reference until null is reached.
 ```
 
-### If Asked: “Compare linked list and array”
+### If Asked: “Compare and contrast linked list and array”
 
 ```text
 An array allows direct access using an index, while a linked list must be traversed from the head. A linked list can grow and shrink dynamically, while arrays are often fixed size.
@@ -1011,6 +1015,8 @@ A linked list is suitable when frequent insertions or deletions are needed and t
 
 ## 33. Exam-style Questions
 
+<a id="review-cf8861e377"></a>
+
 ### Question 1 [2 marks]
 
 Define linked list.
@@ -1023,6 +1029,8 @@ A linked list is a dynamic data structure made of nodes, where each node stores 
 </details>
 
 ---
+
+<a id="review-198a08ec0d"></a>
 
 ### Question 2 [2 marks]
 
@@ -1039,7 +1047,7 @@ A node is an element in a linked list that stores data and a reference to anothe
 
 ### Question 3 [4 marks]
 
-Compare an array and a linked list.
+Compare and contrast an array and a linked list.
 
 <details>
 <summary>Mark Scheme Style Answer</summary>
@@ -1171,13 +1179,17 @@ Set the new node's next reference to the current head, then update head to the n
 
 ## 35. Independent Practice
 
-### Question 1
+### Question 1 (Review)
 
-Define linked list.
+[Review: Define linked list](#review-cf8861e377). Attempt the linked question again from memory before checking the explanation. This returns to the original exercise rather than introducing a new question.
 
-### Question 2
+---
 
-Define node.
+### Question 2 (Review)
+
+[Review: Define node](#review-198a08ec0d). Attempt the linked question again from memory before checking the explanation. This returns to the original exercise rather than introducing a new question.
+
+---
 
 ### Question 3
 
@@ -1205,11 +1217,11 @@ Explain how to delete a node from the middle of a linked list.
 
 ### Question 9
 
-Compare a singly linked list and a doubly linked list.
+Compare and contrast a singly linked list and a doubly linked list.
 
 ### Question 10
 
-Compare linked lists and arrays.
+Compare and contrast linked lists and arrays.
 
 ---
 

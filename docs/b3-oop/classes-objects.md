@@ -1,4 +1,8 @@
-﻿# Classes and Objects
+---
+outline: [2, 2]
+---
+
+# Classes and Objects
 
 ## 1. Lesson Goals
 
@@ -35,6 +39,8 @@ If students confuse **class** and **object**, every later OOP topic becomes diff
 ---
 
 ## Start here: class is the blueprint, object is the thing
+
+[Detailed explanations](#detailed-explanations-and-worked-examples) · [Find the syllabus skill](../course-overview/syllabus-checklist)
 
 A class describes what objects of that type should have and do.
 
@@ -116,7 +122,33 @@ When reading OOP code, use this order:
 
 ---
 
-## 3. Key Terms
+## OOP principles and the SL boundary
+
+**B3.1.1 — SL core.** Understand classes, objects, encapsulation, inheritance and polymorphism, and evaluate when OOP helps. SL programming questions require at most a single class; understanding a multi-class example does not make full inheritance implementation an SL coding requirement.
+
+- **Inheritance:** a specialized class can reuse and extend a more general class. An ElectricBike can be a kind of Vehicle.
+- **Polymorphism:** the same operation can produce behaviour appropriate to the actual object. Calling `move()` on a Bike and a Boat can use different implementations.
+- **Encapsulation:** group state and behaviour and control how state changes, for example checking a withdrawal before changing a balance.
+
+Consider an existing program with Vehicle objects referring to Bike and Boat instances. Both provide `move()`, but the bike moves along a path and the boat moves across water. A caller can request movement through the common operation without choosing the implementation itself. Recognizing this is the SL conceptual task; writing the hierarchy is [optional HL implementation practice](../extension-hl-programming/inheritance-polymorphism).
+
+OOP can help when a program has many entities with their own state and behaviour. It can support reuse, maintainability and controlled updates. For a short one-off calculation, classes may add unnecessary structure. Inheritance also couples a subclass to its parent, so a poorly chosen hierarchy can make later changes harder.
+
+**Practice:** Evaluate using OOP for a library system that tracks many book copies, and contrast it with a short script converting one temperature.
+
+<details><summary>Answer</summary>
+
+Book-copy objects can keep each copy's identifier and loan state separate, with methods controlling valid changes. This fits repeated entities and ongoing maintenance. A small temperature conversion can be clearer as a simple function; a hierarchy is unlikely to add useful behaviour. The choice depends on the task, not on OOP always being superior.
+
+</details>
+
+---
+
+## Detailed explanations and worked examples
+
+Use these sections when you need another explanation or a different example. For a first pass, complete the core route above and then attempt the practice below.
+
+### 3. Key Terms
 
 | English Term | 中文解释 | Exam-style meaning |
 |---|---|---|
@@ -135,12 +167,12 @@ When reading OOP code, use this order:
 
 ---
 
-## 4. Concept Explanation
+### 4. Concept Explanation
 
 <LangBlock>
 <template #cn>
 
-### 中文讲解
+#### 中文讲解
 
 **Class（类）** 是创建对象的蓝图或模板。  
 **Object（对象）** 是根据 class 创建出来的具体实例。
@@ -194,7 +226,7 @@ Clara: name = "Clara", mark = 90
 
 <template #en>
 
-### English Explanation
+#### English Explanation
 
 A **class** is a blueprint or template used to create objects.  
 An **object** is a specific instance created from a class.
@@ -249,7 +281,7 @@ The key ideas are:
 
 ---
 
-## 5. Real-life Analogy: Blueprint and Houses
+### 5. Real-life Analogy: Blueprint and Houses
 
 A class is like a house blueprint.
 
@@ -282,7 +314,7 @@ The blueprint does not live in the house. It describes how houses should be buil
 
 ---
 
-## 6. Class vs Object
+### 6. Class vs Object
 
 | Class | Object |
 |---|---|
@@ -292,7 +324,7 @@ The blueprint does not live in the house. It describes how houses should be buil
 | Written once | Can be created many times |
 | Example: `Student` | Example: Alice as a Student object |
 
-### Class example
+#### Class example
 
 ```text
 Class: Student
@@ -301,17 +333,17 @@ Object 2: Ben
 Object 3: Clara
 ```
 
-### Exam-friendly sentence
+#### Exam-friendly sentence
 
 A class is a blueprint that defines the attributes and methods of objects. An object is an instance of a class with its own attribute values.
 
 ---
 
-## 7. First Java Class Example
+### 7. First Java Class Example
 
 A Java class can describe a Student.
 
-### Student.java
+#### Student.java
 
 ```java
 public class Student {
@@ -324,7 +356,7 @@ public class Student {
 }
 ```
 
-### Explanation
+#### Explanation
 
 | Code | Meaning |
 |---|---|
@@ -337,11 +369,11 @@ At this stage, the attributes are not private yet. Encapsulation will be improve
 
 ---
 
-## 8. Object example: Creating Objects from a Class
+### 8. Object example: Creating Objects from a Class
 
 A class alone is only the blueprint. To create an object, Java uses `new`.
 
-### Main Program
+#### Main Program
 
 ```java
 public class TestStudent {
@@ -356,13 +388,13 @@ public class TestStudent {
 }
 ```
 
-### Output
+#### Output
 
 ```text
 Alice scored 85
 ```
 
-### Explanation
+#### Explanation
 
 | Code | Meaning |
 |---|---|
@@ -374,11 +406,11 @@ Alice scored 85
 
 ---
 
-## 9. State change example: Object State Table
+### 9. State change example: Object State Table
 
 The **state** of an object means the current values of its attributes.
 
-### Code
+#### Code
 
 ```java
 Student s1 = new Student();
@@ -387,7 +419,7 @@ s1.name = "Alice";
 s1.mark = 85;
 ```
 
-### Object State
+#### Object State
 
 | Object | name | mark |
 |---|---|---:|
@@ -411,11 +443,11 @@ In OOP, students should trace object state, not only local variable values.
 
 ---
 
-## 10. Object example: Creating Multiple Objects
+### 10. Object example: Creating Multiple Objects
 
 One class can create many objects.
 
-### Java Code
+#### Java Code
 
 ```java
 public class TestStudents {
@@ -435,14 +467,14 @@ public class TestStudents {
 }
 ```
 
-### Output
+#### Output
 
 ```text
 Alice scored 85
 Ben scored 42
 ```
 
-### Object State Table
+#### Object State Table
 
 | Object | name | mark |
 |---|---|---:|
@@ -453,7 +485,7 @@ Although `s1` and `s2` are both Student objects, they store different values.
 
 ---
 
-## 11. Attributes and Methods Preview
+### 11. Attributes and Methods Preview
 
 A class usually contains:
 
@@ -461,7 +493,7 @@ A class usually contains:
 attributes + methods
 ```
 
-### Attribute example
+#### Attribute example
 
 Attributes store data about an object.
 
@@ -474,7 +506,7 @@ int mark;
 
 These describe the student's state.
 
-### Method example
+#### Method example
 
 Methods describe what an object can do.
 
@@ -486,7 +518,7 @@ public void displayInfo() {
 
 This method outputs information about the object.
 
-### Simple Summary
+#### Simple Summary
 
 | Part | Question Answered | Example |
 |---|---|---|
@@ -495,7 +527,7 @@ This method outputs information about the object.
 
 ---
 
-## 12. Improved Student Example with Constructor Preview
+### 12. Improved Student Example with Constructor Preview
 
 Later, students will learn constructors in detail. For now, preview this idea:
 
@@ -522,7 +554,7 @@ Student s1 = new Student("Alice", 85);
 Student s2 = new Student("Ben", 42);
 ```
 
-### Object State Table
+#### Object State Table
 
 | Object | name | mark |
 |---|---|---:|
@@ -535,7 +567,7 @@ The constructor will be explained fully in the Constructors page. Here, students
 
 ---
 
-## 13. Dot Notation
+### 13. Dot Notation
 
 Java uses dot notation to access an object's attributes or methods.
 
@@ -550,7 +582,7 @@ s1.displayInfo();
 | `s1.mark` | Access the `mark` attribute of object `s1` |
 | `s1.displayInfo()` | Call the `displayInfo` method of object `s1` |
 
-### Dot notation example
+#### Dot notation example
 
 ```java
 s1.displayInfo();
@@ -572,9 +604,9 @@ uses the state of `s2`, not `s1`.
 
 ---
 
-## 14. State change example: Method Uses Object State
+### 14. State change example: Method Uses Object State
 
-### Code
+#### Code
 
 ```java
 Student s1 = new Student();
@@ -590,7 +622,7 @@ s1.displayInfo();
 s2.displayInfo();
 ```
 
-### Why Are Outputs Different?
+#### Why Are Outputs Different?
 
 The same method `displayInfo()` is defined in the class, but each object has its own attribute values.
 
@@ -601,7 +633,7 @@ The same method `displayInfo()` is defined in the class, but each object has its
 
 ---
 
-## 15. Object Reference Variables
+### 15. Object Reference Variables
 
 When Java creates an object:
 
@@ -857,6 +889,8 @@ s1.displayInfo();
 ---
 
 ## 19. Exam-style Questions
+
+<a id="review-39d594ff3c"></a>
 
 ### Question 1 [4 marks]
 

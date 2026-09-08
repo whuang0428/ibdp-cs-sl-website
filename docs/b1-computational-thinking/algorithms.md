@@ -1,11 +1,19 @@
-﻿# Algorithms
+---
+outline: [2, 2]
+---
+
+# Algorithms
+
+::: info Programming practice
+Pseudocode tasks on this page are algorithm-planning drills. Paper 2 programming questions use your chosen Java or Python option. After planning an answer, implement it in that language; use the [integrated practice set](../exam-practice/paper-2-integrated-practice) for paired Java/Python questions.
+:::
 
 ## Page map
 
-- [Lesson goals](#1-lesson-goals)
-- [Syllabus mapping](#2-syllabus-mapping)
+- [Lesson goals](#_1-lesson-goals)
+- [Syllabus mapping](#_2-syllabus-mapping)
 - [Core checklist](#core-checklist)
-- [Key terms and detailed lesson](#3-key-terms)
+- [Key terms and detailed lesson](#_3-key-terms)
 
 ---
 
@@ -48,6 +56,8 @@ An algorithm is a finite sequence of clear, ordered instructions used to solve a
 ---
 
 ## Start here: algorithm problem-solving flow
+
+[Detailed explanations](#detailed-explanations-and-worked-examples) · [Find the syllabus skill](../course-overview/syllabus-checklist)
 
 When you write an algorithm, do not start by guessing code. Use this flow:
 
@@ -117,7 +127,11 @@ When you meet an algorithm or pseudocode question, use this order:
 
 ---
 
-## 3. Key Terms
+## Detailed explanations and worked examples
+
+Use these sections when you need another explanation or a different example. For a first pass, complete the core route above and then attempt the practice below.
+
+### 3. Key Terms
 
 | English Term | 中文解释 | Exam-style meaning |
 |---|---|---|
@@ -144,12 +158,12 @@ When you meet an algorithm or pseudocode question, use this order:
 
 ---
 
-## 4. Concept Explanation
+### 4. Concept Explanation
 
 <LangBlock>
 <template #cn>
 
-### 中文讲解
+#### 中文讲解
 
 **Algorithm（算法）** 是解决问题的一组清楚步骤。
 
@@ -223,7 +237,7 @@ algorithm = clear steps to solve a problem
 
 <template #en>
 
-### English Explanation
+#### English Explanation
 
 An **algorithm** is a clear set of steps for solving a problem.
 
@@ -298,17 +312,17 @@ algorithm = clear steps to solve a problem
 
 ---
 
-## 5. What Is an Algorithm?
+### 5. What Is an Algorithm?
 
 An algorithm is a finite sequence of clear, ordered instructions used to solve a problem.
 
-### Simple Definition
+#### Simple Definition
 
 ```text
 An algorithm is a step-by-step method for solving a problem.
 ```
 
-### Example
+#### Example
 
 Problem:
 
@@ -331,11 +345,11 @@ An algorithm is a finite sequence of clear, ordered instructions used to solve a
 
 ---
 
-## 6. Why Algorithms Are Important
+### 6. Why Algorithms Are Important
 
 Algorithms are important because computers need precise instructions.
 
-### Benefits
+#### Benefits
 
 | Benefit | Explanation |
 |---|---|
@@ -347,13 +361,13 @@ Algorithms are important because computers need precise instructions.
 | Reusability | algorithm ideas can be reused in similar problems |
 | Efficiency | steps can be improved to save time or memory |
 
-### Key Idea
+#### Key Idea
 
 Before writing code, students should know the algorithm.
 
 ---
 
-## 7. Properties of a Good Algorithm
+### 7. Properties of a Good Algorithm
 
 A good algorithm should be:
 
@@ -366,7 +380,7 @@ correct
 efficient enough
 ```
 
-### Explanation
+#### Explanation
 
 | Property | Meaning |
 |---|---|
@@ -377,7 +391,7 @@ efficient enough
 | Correct | produces the expected result |
 | Efficient enough | solves the problem without unnecessary work |
 
-### Poor Algorithm Example
+#### Poor Algorithm Example
 
 ```text
 do the maths
@@ -387,7 +401,7 @@ output the answer
 
 This is too vague.
 
-### Better Algorithm Example
+#### Better Algorithm Example
 
 ```text
 INPUT mark1
@@ -398,7 +412,7 @@ OUTPUT total
 
 ---
 
-## 8. Input, Process, Output
+### 8. Input, Process, Output
 
 Many algorithms can be planned using IPO:
 
@@ -406,7 +420,7 @@ Many algorithms can be planned using IPO:
 Input → Process → Output
 ```
 
-### Example: Rectangle Area
+#### Example: Rectangle Area
 
 | Part | Detail |
 |---|---|
@@ -414,7 +428,7 @@ Input → Process → Output
 | Process | area = length × width |
 | Output | area |
 
-### Example: Pass/Fail
+#### Example: Pass/Fail
 
 | Part | Detail |
 |---|---|
@@ -422,13 +436,13 @@ Input → Process → Output
 | Process | compare score with 50 |
 | Output | Pass or Fail |
 
-### Exam Tip
+#### Exam Tip
 
 Before writing an algorithm, identify the input and output first.
 
 ---
 
-## 9. Algorithm Building Blocks
+### 9. Algorithm Building Blocks
 
 Most beginner algorithms use three main structures.
 
@@ -438,17 +452,17 @@ Most beginner algorithms use three main structures.
 | Selection | decision based on condition | IF score >= 50 |
 | Iteration | repeated steps | FOR each score |
 
-### Strong Exam Phrase
+#### Strong Exam Phrase
 
 Algorithms are commonly designed using sequence, selection, and iteration.
 
 ---
 
-## 10. Sequence
+### 10. Sequence
 
 Sequence means instructions are executed in order.
 
-### Example
+#### Example
 
 ```text
 INPUT length
@@ -461,17 +475,17 @@ The order matters.
 
 If the algorithm tries to output `area` before calculating it, the result is wrong.
 
-### Key Idea
+#### Key Idea
 
 Sequence is the simplest control structure.
 
 ---
 
-## 11. Selection
+### 11. Selection
 
 Selection means the algorithm chooses between different paths based on a condition.
 
-### Example
+#### Example
 
 ```text
 INPUT score
@@ -483,7 +497,7 @@ ELSE
 ENDIF
 ```
 
-### Condition
+#### Condition
 
 ```text
 score >= 50
@@ -491,7 +505,7 @@ score >= 50
 
 This is either true or false.
 
-### Common Selection Words
+#### Common Selection Words
 
 ```text
 IF
@@ -501,17 +515,17 @@ ELSE IF
 ENDIF
 ```
 
-### Key Idea
+#### Key Idea
 
 Selection is used when the algorithm needs to make a decision.
 
 ---
 
-## 12. Iteration
+### 12. Iteration
 
 Iteration means repeating a set of instructions.
 
-### Example
+#### Example
 
 ```text
 FOR count ← 1 TO 5
@@ -529,7 +543,7 @@ This outputs:
 5
 ```
 
-### Common Loop Types
+#### Common Loop Types
 
 ```text
 FOR loop
@@ -537,17 +551,17 @@ WHILE loop
 REPEAT UNTIL loop
 ```
 
-### Key Idea
+#### Key Idea
 
 Iteration is useful when the same action must happen many times.
 
 ---
 
-## 13. Variables
+### 13. Variables
 
 A variable is a named storage location for a value.
 
-### Example
+#### Example
 
 ```text
 score ← 75
@@ -555,7 +569,7 @@ score ← 75
 
 This stores `75` in the variable `score`.
 
-### Common Uses
+#### Common Uses
 
 ```text
 store input
@@ -565,7 +579,7 @@ store running total
 store true/false flag
 ```
 
-### Examples
+#### Examples
 
 ```text
 total ← 0
@@ -576,11 +590,11 @@ largest ← firstNumber
 
 ---
 
-## 14. Assignment
+### 14. Assignment
 
 Assignment stores a value in a variable.
 
-### Symbol
+#### Symbol
 
 This site uses:
 
@@ -600,7 +614,7 @@ This means:
 new total = old total + score
 ```
 
-### Important
+#### Important
 
 Assignment is not the same as mathematical equality.
 
@@ -625,11 +639,11 @@ total = 15
 
 ---
 
-## 15. Conditions and Boolean Logic
+### 15. Conditions and Boolean Logic
 
 A condition is an expression that is true or false.
 
-### Examples
+#### Examples
 
 ```text
 score >= 50
@@ -639,7 +653,7 @@ total > 100
 found = true
 ```
 
-### Operators
+#### Operators
 
 | Operator | Meaning |
 |---|---|
@@ -653,7 +667,7 @@ found = true
 | `OR` | at least one condition true |
 | `NOT` | reverses true/false |
 
-### Example
+#### Example
 
 ```text
 IF username = storedUsername AND password = storedPassword THEN
@@ -665,11 +679,11 @@ Both conditions must be true.
 
 ---
 
-## 16. Counters
+### 16. Counters
 
 A counter is a variable used to count repetitions.
 
-### Example
+#### Example
 
 ```text
 count ← 0
@@ -680,7 +694,7 @@ WHILE count < 5
 ENDWHILE
 ```
 
-### Common Use
+#### Common Use
 
 ```text
 count number of students
@@ -689,17 +703,17 @@ count number of items
 count loop repetitions
 ```
 
-### Important
+#### Important
 
 If the counter is not updated, the loop may never end.
 
 ---
 
-## 17. Accumulators
+### 17. Accumulators
 
 An accumulator stores a running total.
 
-### Example
+#### Example
 
 ```text
 total ← 0
@@ -712,7 +726,7 @@ ENDFOR
 OUTPUT total
 ```
 
-### Common Use
+#### Common Use
 
 ```text
 total marks
@@ -721,7 +735,7 @@ total distance
 total number of points
 ```
 
-### Memory
+#### Memory
 
 ```text
 counter = counts how many
@@ -730,11 +744,11 @@ accumulator = adds up values
 
 ---
 
-## 18. Flags
+### 18. Flags
 
 A flag is a Boolean variable used to remember whether something has happened.
 
-### Example
+#### Example
 
 ```text
 found ← false
@@ -752,7 +766,7 @@ ELSE
 ENDIF
 ```
 
-### Common Use
+#### Common Use
 
 ```text
 found / not found
@@ -763,11 +777,11 @@ gameOver / not gameOver
 
 ---
 
-## 19. FOR Loops
+### 19. FOR Loops
 
 A FOR loop repeats a known number of times.
 
-### Example
+#### Example
 
 ```text
 FOR count ← 1 TO 10
@@ -775,7 +789,7 @@ FOR count ← 1 TO 10
 ENDFOR
 ```
 
-### Use FOR When
+#### Use FOR When
 
 ```text
 you know how many times to repeat
@@ -783,7 +797,7 @@ you need to process a fixed number of items
 you need a counter
 ```
 
-### Example: Input 5 Scores
+#### Example: Input 5 Scores
 
 ```text
 total ← 0
@@ -796,11 +810,11 @@ ENDFOR
 
 ---
 
-## 20. WHILE Loops
+### 20. WHILE Loops
 
 A WHILE loop repeats while a condition is true.
 
-### Example
+#### Example
 
 ```text
 INPUT password
@@ -813,7 +827,7 @@ ENDWHILE
 OUTPUT "Access granted"
 ```
 
-### Use WHILE When
+#### Use WHILE When
 
 ```text
 you do not know how many repetitions are needed
@@ -821,17 +835,17 @@ the loop may run zero times
 the condition should be checked before repeating
 ```
 
-### Important
+#### Important
 
 The loop condition must eventually become false, or the loop may be infinite.
 
 ---
 
-## 21. REPEAT UNTIL Loops
+### 21. REPEAT UNTIL Loops
 
 A REPEAT UNTIL loop repeats until a condition becomes true.
 
-### Example
+#### Example
 
 ```text
 REPEAT
@@ -841,14 +855,14 @@ UNTIL password = "secret"
 OUTPUT "Access granted"
 ```
 
-### Use REPEAT UNTIL When
+#### Use REPEAT UNTIL When
 
 ```text
 the loop must run at least once
 the condition is checked after the loop body
 ```
 
-### Difference from WHILE
+#### Difference from WHILE
 
 | WHILE | REPEAT UNTIL |
 |---|---|
@@ -857,7 +871,7 @@ the condition is checked after the loop body
 
 ---
 
-## 22. Algorithm Design Method
+### 22. Algorithm Design Method
 
 A practical method:
 
@@ -873,7 +887,7 @@ A practical method:
 9. Fix errors and improve clarity.
 ```
 
-### Helpful Questions
+#### Helpful Questions
 
 ```text
 What data is entered?
@@ -887,11 +901,11 @@ How can I test the algorithm?
 
 ---
 
-## 23. Plain English vs Pseudocode
+### 23. Plain English vs Pseudocode
 
 Algorithms can be written in plain English or pseudocode.
 
-### Plain English
+#### Plain English
 
 ```text
 Ask the user to enter a score.
@@ -899,7 +913,7 @@ If the score is at least 50, display Pass.
 Otherwise, display Fail.
 ```
 
-### Pseudocode
+#### Pseudocode
 
 ```text
 INPUT score
@@ -911,19 +925,19 @@ ELSE
 ENDIF
 ```
 
-### Key Point
+#### Key Point
 
 Both are acceptable ways to describe logic, but pseudocode is usually more precise.
 
 ---
 
-## 24. IPO example: pass or fail
+### 24. IPO example: pass or fail
 
-### Problem
+#### Problem
 
 Input a score. Output `Pass` if score is at least 50. Otherwise output `Fail`.
 
-### IPO
+#### IPO
 
 | Part | Detail |
 |---|---|
@@ -931,7 +945,7 @@ Input a score. Output `Pass` if score is at least 50. Otherwise output `Fail`.
 | Process | compare score with 50 |
 | Output | Pass or Fail |
 
-### Algorithm
+#### Algorithm
 
 ```text
 INPUT score
@@ -943,7 +957,7 @@ ELSE
 ENDIF
 ```
 
-### Structures
+#### Structures
 
 ```text
 sequence = input then decision then output
@@ -952,13 +966,13 @@ selection = IF score >= 50
 
 ---
 
-## 25. Loop example: calculate average
+### 25. Loop example: calculate average
 
-### Problem
+#### Problem
 
 Input five scores and output the average.
 
-### Algorithm
+#### Algorithm
 
 ```text
 total ← 0
@@ -972,7 +986,7 @@ average ← total / 5
 OUTPUT average
 ```
 
-### Variables
+#### Variables
 
 ```text
 total = accumulator
@@ -981,7 +995,7 @@ score = input value
 average = calculated output
 ```
 
-### Trace with Scores 10, 20, 30, 40, 50
+#### Trace with Scores 10, 20, 30, 40, 50
 
 ```text
 final total = 150
@@ -990,13 +1004,13 @@ average = 30
 
 ---
 
-## 26. Worked Example: Find Largest Number
+### 26. Worked Example: Find Largest Number
 
-### Problem
+#### Problem
 
 Input five numbers and output the largest.
 
-### Algorithm
+#### Algorithm
 
 ```text
 INPUT number
@@ -1012,24 +1026,24 @@ ENDFOR
 OUTPUT largest
 ```
 
-### Key Idea
+#### Key Idea
 
 The first number is used as the starting largest value.  
 Each new number is compared with the current largest.
 
-### Common Mistake
+#### Common Mistake
 
 Setting largest to 0 may fail if all numbers are negative.
 
 ---
 
-## 27. Worked Example: Count Passed Students
+### 27. Worked Example: Count Passed Students
 
-### Problem
+#### Problem
 
 Input 10 scores and count how many are at least 50.
 
-### Algorithm
+#### Algorithm
 
 ```text
 passCount ← 0
@@ -1044,7 +1058,7 @@ ENDFOR
 OUTPUT passCount
 ```
 
-### Variables
+#### Variables
 
 ```text
 passCount = accumulator/counter for passed students
@@ -1052,7 +1066,7 @@ count = loop counter
 score = input
 ```
 
-### Structures
+#### Structures
 
 ```text
 iteration = FOR loop
@@ -1061,13 +1075,13 @@ selection = IF score >= 50
 
 ---
 
-## 28. Worked Example: Password Attempts
+### 28. Worked Example: Password Attempts
 
-### Problem
+#### Problem
 
 Allow a user three attempts to enter the correct password.
 
-### Algorithm
+#### Algorithm
 
 ```text
 correctPassword ← "secret"
@@ -1092,7 +1106,7 @@ ELSE
 ENDIF
 ```
 
-### Key Ideas
+#### Key Ideas
 
 ```text
 attempts = counter
@@ -1102,13 +1116,13 @@ WHILE loop = repeats until success or attempts finish
 
 ---
 
-## 29. Worked Example: Linear Search
+### 29. Worked Example: Linear Search
 
-### Problem
+#### Problem
 
 Search a list for a target item.
 
-### Algorithm
+#### Algorithm
 
 ```text
 found ← false
@@ -1126,7 +1140,7 @@ ELSE
 ENDIF
 ```
 
-### Improvement
+#### Improvement
 
 The algorithm can stop early when the item is found.
 
@@ -1144,13 +1158,13 @@ ENDWHILE
 
 ---
 
-## 30. Selection example: shopping discount
+### 30. Selection example: shopping discount
 
-### Problem
+#### Problem
 
 Input total price and membership status. Members get 10% discount.
 
-### Algorithm
+#### Algorithm
 
 ```text
 INPUT totalPrice
@@ -1166,7 +1180,7 @@ finalPrice ← totalPrice - discount
 OUTPUT finalPrice
 ```
 
-### Structures
+#### Structures
 
 ```text
 input = totalPrice, isMember
@@ -1176,13 +1190,13 @@ output = finalPrice
 
 ---
 
-## 31. Worked Example: Simple Game Score
+### 31. Worked Example: Simple Game Score
 
-### Problem
+#### Problem
 
 A player gains 10 points for each coin collected. Input number of coins and output score.
 
-### Algorithm
+#### Algorithm
 
 ```text
 INPUT coins
@@ -1190,7 +1204,7 @@ score ← coins * 10
 OUTPUT score
 ```
 
-### Extended Version
+#### Extended Version
 
 If score is at least 100, output `Bonus`.
 
@@ -1206,11 +1220,11 @@ ENDIF
 
 ---
 
-## 32. Trace check example: dry running an algorithm
+### 32. Trace check example: dry running an algorithm
 
 A dry run means manually following an algorithm step by step.
 
-### Why Useful?
+#### Why Useful?
 
 ```text
 check the output
@@ -1220,7 +1234,7 @@ test loop behaviour
 prepare for trace tables
 ```
 
-### Example
+#### Example
 
 Algorithm:
 
@@ -1238,17 +1252,17 @@ x = 5
 output = 5
 ```
 
-### Link
+#### Link
 
 Dry running often uses a trace table.
 
 ---
 
-## 33. Logic Errors
+### 33. Logic Errors
 
 A logic error happens when an algorithm runs but gives the wrong result.
 
-### Example
+#### Example
 
 Problem:
 
@@ -1264,7 +1278,7 @@ average ← total / 4
 
 It runs, but the result is wrong.
 
-### Common Logic Errors
+#### Common Logic Errors
 
 ```text
 wrong comparison operator
@@ -1276,17 +1290,17 @@ output in wrong place
 condition reversed
 ```
 
-### Key Idea
+#### Key Idea
 
 Trace tables help find logic errors.
 
 ---
 
-## 34. Efficiency Preview
+### 34. Efficiency Preview
 
 Efficiency is about how much time or memory an algorithm uses.
 
-### Simple Example
+#### Simple Example
 
 Searching a list:
 
@@ -1298,22 +1312,22 @@ may do unnecessary work.
 
 A more efficient version stops when the target is found.
 
-### Student-Level Understanding
+#### Student-Level Understanding
 
 At this level, students should know that algorithms can be improved by removing unnecessary steps.
 
-### Important
+#### Important
 
 Correctness comes first.  
 An efficient wrong algorithm is still wrong.
 
 ---
 
-## 35. Algorithm to Flowchart Link
+### 35. Algorithm to Flowchart Link
 
 An algorithm can be represented as a flowchart.
 
-### Algorithm
+#### Algorithm
 
 ```text
 INPUT score
@@ -1325,7 +1339,7 @@ ELSE
 ENDIF
 ```
 
-### Flowchart Parts
+#### Flowchart Parts
 
 ```text
 Start
@@ -1336,39 +1350,39 @@ No → Output Fail
 End
 ```
 
-### Key Idea
+#### Key Idea
 
 Flowcharts visually show the same logic as the algorithm.
 
 ---
 
-## 36. Scenario Answer Bank
+### 36. Scenario Answer Bank
 
-### If Asked: “Define algorithm”
+#### If Asked: “Define algorithm”
 
 ```text
 An algorithm is a finite sequence of clear, ordered instructions used to solve a problem.
 ```
 
-### If Asked: “Describe a good algorithm”
+#### If Asked: “Describe a good algorithm”
 
 ```text
 A good algorithm should be clear, ordered, finite, unambiguous, correct, and efficient enough for the task.
 ```
 
-### If Asked: “Explain sequence, selection, and iteration”
+#### If Asked: “Explain sequence, selection, and iteration”
 
 ```text
 Sequence means steps are executed in order. Selection means a decision is made using a condition. Iteration means a set of steps is repeated.
 ```
 
-### If Asked: “Explain why dry running is useful”
+#### If Asked: “Explain why dry running is useful”
 
 ```text
 Dry running manually follows an algorithm step by step, helping predict outputs and find logic errors.
 ```
 
-### If Asked: “Write an algorithm”
+#### If Asked: “Write an algorithm”
 
 Use this pattern:
 
@@ -1380,7 +1394,7 @@ OUTPUT required result
 
 ---
 
-## 37. Common Misconceptions
+### 37. Common Misconceptions
 
 | Mistake | Why it is wrong | Better understanding |
 |---|---|---|
@@ -1482,9 +1496,11 @@ The algorithm divides by 4 instead of 5, so the average will be wrong.
 
 ## 39. Independent Practice
 
-### Question 1
+### Question 1 (Review)
 
-Define algorithm.
+[Review: Define algorithm](../exam-practice/b1-practice#review-45554e829d). Attempt the linked question again from memory before checking the explanation. This returns to the original exercise rather than introducing a new question.
+
+---
 
 ### Question 2
 
@@ -1494,9 +1510,11 @@ List four properties of a good algorithm.
 
 Explain sequence, selection, and iteration.
 
-### Question 4
+### Question 4 (Review)
 
-Write an algorithm to input two numbers and output their sum.
+[Review: Write an algorithm to input two numbers and output their sum](../exam-practice/b1-practice#review-4e317a73e1). Attempt the linked question again from memory before checking the explanation. This returns to the original exercise rather than introducing a new question.
+
+---
 
 ### Question 5
 
@@ -1510,9 +1528,11 @@ Write an algorithm to input 5 numbers and output their total.
 
 Write an algorithm to input 5 numbers and output the largest.
 
-### Question 8
+### Question 8 (Review)
 
-Explain the difference between a counter and an accumulator.
+[Review: Explain the difference between a counter and an accumulator](../b2-programming/variables#review-cf781484ae). Attempt the linked question again from memory before checking the explanation. This returns to the original exercise rather than introducing a new question.
+
+---
 
 ### Question 9
 

@@ -1,4 +1,8 @@
-﻿# Fetch-Decode-Execute Cycle
+---
+outline: [2, 2]
+---
+
+# Fetch-Decode-Execute Cycle
 
 ## 1. Lesson Goals
 
@@ -35,6 +39,8 @@ The fetch-decode-execute cycle is the repeated process the CPU uses to run progr
 ---
 
 ## Start here: the CPU instruction cycle
+
+[Detailed explanations](#detailed-explanations-and-worked-examples) · [Find the syllabus skill](../course-overview/syllabus-checklist)
 
 The fetch-decode-execute cycle is the repeated process the CPU uses to run program instructions.
 
@@ -133,7 +139,11 @@ When answering a fetch-decode-execute question, use this order:
 
 ---
 
-## 3. Key Terms
+## Detailed explanations and worked examples
+
+Use these sections when you need another explanation or a different example. For a first pass, complete the core route above and then attempt the practice below.
+
+### 3. Key Terms
 
 | English Term | 中文解释 | Exam-style meaning |
 |---|---|---|
@@ -157,12 +167,12 @@ When answering a fetch-decode-execute question, use this order:
 
 ---
 
-## 4. Concept Explanation
+### 4. Concept Explanation
 
 <LangBlock>
 <template #cn>
 
-### 中文讲解
+#### 中文讲解
 
 **Fetch-decode-execute cycle** 是 CPU 执行程序指令时不断重复的过程。
 
@@ -213,7 +223,7 @@ ALU may calculate or compare
 
 <template #en>
 
-### English Explanation
+#### English Explanation
 
 The **fetch-decode-execute cycle** is the repeated process used by the CPU to execute program instructions.
 
@@ -265,7 +275,7 @@ ALU may calculate or compare
 
 ---
 
-## 5. Big Picture
+### 5. Big Picture
 
 When a program runs:
 
@@ -278,7 +288,7 @@ When a program runs:
 6. The cycle repeats.
 ```
 
-### Simple Diagram
+#### Simple Diagram
 
 ```mermaid
 flowchart LR
@@ -287,13 +297,13 @@ flowchart LR
     C --> A
 ```
 
-### Important
+#### Important
 
 The cycle happens extremely quickly and repeatedly while programs are running.
 
 ---
 
-## 6. Why the Cycle Is Needed
+### 6. Why the Cycle Is Needed
 
 A program is made of instructions.
 
@@ -315,7 +325,7 @@ The fetch-decode-execute cycle gives the CPU a repeatable method for processing 
 
 ---
 
-## 7. CPU and Memory During the Cycle
+### 7. CPU and Memory During the Cycle
 
 The CPU works closely with main memory.
 
@@ -324,13 +334,13 @@ Main memory stores instructions and data currently in use.
 CPU fetches instructions and processes them.
 ```
 
-### Simplified Flow
+#### Simplified Flow
 
 ```text
 RAM → CPU → RAM / output / storage
 ```
 
-### Diagram
+#### Diagram
 
 ```mermaid
 flowchart LR
@@ -339,13 +349,13 @@ flowchart LR
     CPU --> OUT[Output / Storage]
 ```
 
-### Key Idea
+#### Key Idea
 
 The CPU usually fetches instructions from RAM, not directly from secondary storage.
 
 ---
 
-## 8. Registers Used in the Cycle
+### 8. Registers Used in the Cycle
 
 | Register | Full Name | Role in the Cycle |
 |---|---|---|
@@ -354,7 +364,7 @@ The CPU usually fetches instructions from RAM, not directly from secondary stora
 | MDR | Memory Data Register | stores instruction/data transferred from/to memory |
 | CIR | Current Instruction Register | stores instruction currently being decoded/executed |
 
-### Quick Memory
+#### Quick Memory
 
 ```text
 PC = next instruction address
@@ -365,11 +375,11 @@ CIR = current instruction
 
 ---
 
-## 9. Step 1: Fetch
+### 9. Step 1: Fetch
 
 The fetch step gets the next instruction from memory.
 
-### Typical Fetch Steps
+#### Typical Fetch Steps
 
 ```text
 1. PC contains the address of the next instruction.
@@ -381,7 +391,7 @@ The fetch step gets the next instruction from memory.
 7. PC is updated to point to the next instruction.
 ```
 
-### Fetch step example
+#### Fetch step example
 
 If:
 
@@ -405,7 +415,7 @@ During fetch, the address in the Program Counter is copied to the MAR, the instr
 
 ---
 
-## 10. Step 2: Decode
+### 10. Step 2: Decode
 
 The decode step interprets the instruction.
 
@@ -419,7 +429,7 @@ whether the ALU is needed
 whether memory needs to be read or written
 ```
 
-### Decode step example
+#### Decode step example
 
 Instruction:
 
@@ -435,7 +445,7 @@ operands = 5 and 3
 ALU is needed
 ```
 
-### Key Component
+#### Key Component
 
 ```text
 Control Unit
@@ -445,7 +455,7 @@ The Control Unit is responsible for decoding and coordinating execution.
 
 ---
 
-## 11. Step 3: Execute
+### 11. Step 3: Execute
 
 The execute step carries out the instruction.
 
@@ -460,7 +470,7 @@ changing the Program Counter
 sending data to output
 ```
 
-### Examples
+#### Examples
 
 | Instruction Type | Possible Execution |
 |---|---|
@@ -471,7 +481,7 @@ sending data to output
 | Jump | PC is changed to another address |
 | Output | data is sent to output device/buffer |
 
-### Execute step example
+#### Execute step example
 
 Instruction:
 
@@ -488,7 +498,7 @@ result stored in register or memory
 
 ---
 
-## 12. Step 4: Repeat
+### 12. Step 4: Repeat
 
 After executing an instruction, the CPU repeats the cycle for the next instruction.
 
@@ -509,7 +519,7 @@ error occurs
 system is turned off
 ```
 
-### Important
+#### Important
 
 The CPU can perform many cycles per second.  
 This is related to clock speed.
@@ -535,11 +545,11 @@ Execute = do instruction
 
 ---
 
-## 14. Buses in the Cycle
+### 14. Buses in the Cycle
 
 Buses carry information between CPU, memory, and other components.
 
-### Bus Types
+#### Bus Types
 
 | Bus | Carries | Example Use |
 |---|---|---|
@@ -547,7 +557,7 @@ Buses carry information between CPU, memory, and other components.
 | Data bus | data/instructions | memory sends instruction to CPU |
 | Control bus | control signals | CPU sends read or write signal |
 
-### Bus role example: During Fetch
+#### Bus role example: During Fetch
 
 ```text
 address bus carries address from MAR to memory
@@ -561,7 +571,7 @@ You usually do not need to describe every electrical detail. Focus on the role o
 
 ---
 
-## 15. Register role example: Simple Fetch Trace
+### 15. Register role example: Simple Fetch Trace
 
 Assume:
 
@@ -570,7 +580,7 @@ PC = 200
 Memory[200] = LOAD 50
 ```
 
-### Fetch Trace
+#### Fetch Trace
 
 | Step | Result |
 |---|---|
@@ -588,7 +598,7 @@ LOAD 50
 
 ---
 
-## 16. Execute step example: Add Instruction
+### 16. Execute step example: Add Instruction
 
 Assume the instruction in CIR is:
 
@@ -596,7 +606,7 @@ Assume the instruction in CIR is:
 ADD R1, R2
 ```
 
-### Decode
+#### Decode
 
 The Control Unit interprets:
 
@@ -606,7 +616,7 @@ operands = R1 and R2
 ALU is needed
 ```
 
-### Execute
+#### Execute
 
 The ALU adds the values in R1 and R2.
 
@@ -627,7 +637,7 @@ The result may be stored in a register or memory depending on the instruction.
 
 ---
 
-## 17. Common exam trap: Jump Instruction
+### 17. Common exam trap: Jump Instruction
 
 Some instructions change the normal order of execution.
 
@@ -637,7 +647,7 @@ Example:
 JUMP 500
 ```
 
-### Normal Behaviour
+#### Normal Behaviour
 
 Normally, after fetching address 200:
 
@@ -645,7 +655,7 @@ Normally, after fetching address 200:
 PC = 201
 ```
 
-### Jump Behaviour
+#### Jump Behaviour
 
 If the instruction is:
 
@@ -661,7 +671,7 @@ PC = 500
 
 The next fetch will get the instruction at address 500.
 
-### Why This Matters
+#### Why This Matters
 
 Jumps are used for:
 
@@ -676,7 +686,7 @@ This connects CPU instruction processing to programming logic.
 
 ---
 
-## 18. Fetch-Decode-Execute and Programming
+### 18. Fetch-Decode-Execute and Programming
 
 High-level code like Java:
 
@@ -697,14 +707,14 @@ jump depending on comparison result
 output text
 ```
 
-### Key Idea
+#### Key Idea
 
 The CPU does not directly understand Java source code.  
 Java code must be compiled or interpreted into instructions that can be executed by the machine.
 
 ---
 
-## 19. Clock and Cycle Timing
+### 19. Clock and Cycle Timing
 
 The CPU uses clock signals to coordinate operations.
 
@@ -720,7 +730,7 @@ means about:
 3 billion clock cycles per second
 ```
 
-### Important
+#### Important
 
 One machine instruction may take one or more clock cycles.  
 A higher clock speed can help performance, but it is not the only factor.
@@ -737,7 +747,7 @@ software efficiency
 
 ---
 
-## 20. Interrupts Preview
+### 20. Interrupts Preview
 
 Sometimes the CPU must temporarily pause its current task to respond to another event.
 
@@ -754,7 +764,7 @@ hardware error
 
 This is called an interrupt.
 
-### Simple Idea
+#### Simple Idea
 
 An interrupt tells the CPU:
 
@@ -770,7 +780,7 @@ Interrupts may be covered more deeply later with operating systems. Here, studen
 
 ---
 
-## 21. Worked Example: Running a Print Statement
+### 21. Worked Example: Running a Print Statement
 
 Java code:
 
@@ -803,7 +813,7 @@ output device
 
 ---
 
-## 22. Worked Example: Simple Calculation
+### 22. Worked Example: Simple Calculation
 
 Program:
 
@@ -989,6 +999,8 @@ The fetch-decode-execute cycle is the repeated process used by the CPU to proces
 </details>
 
 ---
+
+<a id="review-29882ccb3f"></a>
 
 ### Question 2 [6 marks]
 

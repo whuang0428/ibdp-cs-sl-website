@@ -1,6 +1,12 @@
-﻿# Decomposition
+---
+outline: [2, 2]
+---
+
+# Decomposition
 
 ## Start here
+
+[Detailed explanations](#detailed-explanations-and-worked-examples) · [Find the syllabus skill](../course-overview/syllabus-checklist)
 
 **Decomposition** means breaking a complex problem into smaller, manageable **sub-problems**. Instead of trying to solve the whole problem at once, you identify the main **tasks**, solve each part, and then combine the parts into a full solution.
 
@@ -296,10 +302,10 @@ Decomposition divides the project into smaller modules or sub-problems. Each par
 
 ## Page map
 
-- [Lesson goals](#1-lesson-goals)
-- [Syllabus mapping](#2-syllabus-mapping)
+- [Lesson goals](#_1-lesson-goals)
+- [Syllabus mapping](#_2-syllabus-mapping)
 - [Core checklist](#core-checklist)
-- [Key terms and detailed lesson](#3-key-terms)
+- [Key terms and detailed lesson](#_3-key-terms)
 
 ---
 
@@ -336,7 +342,11 @@ Decomposition means breaking a complex problem into smaller sub-problems. Each s
 
 ---
 
-## 3. Key Terms
+## Detailed explanations and worked examples
+
+Use these sections when you need another explanation or a different example. For a first pass, complete the core route above and then attempt the practice below.
+
+### 3. Key Terms
 
 | English Term | 中文解释 | Exam-style meaning |
 |---|---|---|
@@ -359,12 +369,12 @@ Decomposition means breaking a complex problem into smaller sub-problems. Each s
 
 ---
 
-## 4. Concept Explanation
+### 4. Concept Explanation
 
 <LangBlock>
 <template #cn>
 
-### 中文讲解
+#### 中文讲解
 
 **Decomposition（分解）** 是 computational thinking 中非常重要的一步。  
 它的意思是：
@@ -423,7 +433,7 @@ decomposition = break down a big problem into smaller manageable parts
 
 <template #en>
 
-### English Explanation
+#### English Explanation
 
 **Decomposition** is an important part of computational thinking.  
 It means:
@@ -483,17 +493,17 @@ decomposition = break down a big problem into smaller manageable parts
 
 ---
 
-## 5. What Is Decomposition?
+### 5. What Is Decomposition?
 
 Decomposition is the process of breaking a complex problem into smaller, more manageable sub-problems.
 
-### Simple Definition
+#### Simple Definition
 
 ```text
 Decomposition breaks a large problem into smaller parts that are easier to solve.
 ```
 
-### Example
+#### Example
 
 Problem:
 
@@ -518,11 +528,11 @@ Decomposition is breaking a complex problem into smaller sub-problems so that ea
 
 ---
 
-## 6. Why Decomposition Is Useful
+### 6. Why Decomposition Is Useful
 
 Decomposition reduces complexity.
 
-### Benefits
+#### Benefits
 
 | Benefit | Explanation |
 |---|---|
@@ -535,17 +545,17 @@ Decomposition reduces complexity.
 | Reuse | some parts can be reused in other systems |
 | Clear design | system structure becomes more organized |
 
-### Key Idea
+#### Key Idea
 
 A large problem becomes less scary when it is divided into smaller parts.
 
 ---
 
-## 7. Decomposition and Sub-problems
+### 7. Decomposition and Sub-problems
 
 A sub-problem is a smaller part of the main problem.
 
-### Good Sub-problems Should Be
+#### Good Sub-problems Should Be
 
 ```text
 clear
@@ -556,7 +566,7 @@ possible to test
 possible to combine with other parts
 ```
 
-### Example: Quiz App
+#### Example: Quiz App
 
 Main problem:
 
@@ -575,7 +585,7 @@ update score
 show final result
 ```
 
-### Poor Decomposition
+#### Poor Decomposition
 
 ```text
 make app
@@ -587,7 +597,7 @@ These are too vague.
 
 ---
 
-## 8. Decomposition vs Abstraction
+### 8. Decomposition vs Abstraction
 
 Students often confuse decomposition and abstraction.
 
@@ -596,7 +606,7 @@ Students often confuse decomposition and abstraction.
 | Decomposition | break problem into smaller parts | What smaller parts make up the problem? |
 | Abstraction | focus on important details and ignore unnecessary ones | What details are important? |
 
-### Example: Map App
+#### Example: Map App
 
 Decomposition:
 
@@ -615,7 +625,7 @@ keep roads, traffic, distance
 ignore building colour and tree shape
 ```
 
-### Quick Memory
+#### Quick Memory
 
 ```text
 decomposition = split into parts
@@ -624,13 +634,13 @@ abstraction = remove unnecessary details
 
 ---
 
-## 9. Decomposition and Algorithms
+### 9. Decomposition and Algorithms
 
 Decomposition helps design algorithms.
 
 Instead of writing one huge algorithm, we can design smaller algorithms for each sub-problem.
 
-### Example: Login System
+#### Example: Login System
 
 Sub-problems:
 
@@ -654,17 +664,17 @@ ELSE
 ENDIF
 ```
 
-### Key Idea
+#### Key Idea
 
 Each sub-problem can become part of the final algorithm.
 
 ---
 
-## 10. Decomposition and Functions
+### 10. Decomposition and Functions
 
 In programming, decomposition often leads to functions or procedures.
 
-### Example
+#### Example
 
 A program for a calculator can be decomposed into:
 
@@ -688,7 +698,7 @@ displayMenu()
 getChoice()
 ```
 
-### Why Useful?
+#### Why Useful?
 
 Functions make code:
 
@@ -700,19 +710,19 @@ easier to debug
 easier to maintain
 ```
 
-### Exam Link
+#### Exam Link
 
 Even if the question is not asking for code, decomposition supports good program design.
 
 ---
 
-## 11. Decomposition and Teamwork
+### 11. Decomposition and Teamwork
 
 Large systems are often built by teams.
 
 Decomposition allows different people to work on different parts.
 
-### Example: Game Project
+#### Example: Game Project
 
 A game can be decomposed into:
 
@@ -728,18 +738,18 @@ menu system
 
 Team members can work on different sub-problems.
 
-### Important
+#### Important
 
 The parts must still work together.  
 Teams need clear interfaces and communication.
 
 ---
 
-## 12. Decomposition and Testing
+### 12. Decomposition and Testing
 
 A decomposed problem is easier to test.
 
-### Example: Shopping Cart
+#### Example: Shopping Cart
 
 Sub-problems:
 
@@ -753,7 +763,7 @@ process payment
 
 Each part can be tested separately.
 
-### Benefit
+#### Benefit
 
 If the total price is wrong, we can test:
 
@@ -766,13 +776,13 @@ tax calculation
 
 instead of searching through the whole system at once.
 
-### Exam Phrase
+#### Exam Phrase
 
 Decomposition makes testing and debugging easier because each sub-problem can be checked separately.
 
 ---
 
-## 13. How to Decompose a Problem
+### 13. How to Decompose a Problem
 
 A practical method:
 
@@ -786,7 +796,7 @@ A practical method:
 7. Combine the sub-problems into a full solution.
 ```
 
-### Helpful Questions
+#### Helpful Questions
 
 ```text
 What must the system do first?
@@ -800,7 +810,7 @@ Can this part be tested separately?
 
 ---
 
-## 14. Input-Process-Output Decomposition
+### 14. Input-Process-Output Decomposition
 
 Many problems can be decomposed using IPO:
 
@@ -808,7 +818,7 @@ Many problems can be decomposed using IPO:
 Input → Process → Output
 ```
 
-### Example: Calculate Area
+#### Example: Calculate Area
 
 Problem:
 
@@ -835,11 +845,11 @@ IPO:
 
 ---
 
-## 15. Sequence-Based Decomposition
+### 15. Sequence-Based Decomposition
 
 Some problems can be decomposed by the order of actions.
 
-### Example: Make Tea
+#### Example: Make Tea
 
 ```text
 boil water
@@ -851,7 +861,7 @@ add milk/sugar if needed
 serve tea
 ```
 
-### Programming Example: User Registration
+#### Programming Example: User Registration
 
 ```text
 input user details
@@ -862,17 +872,17 @@ send confirmation
 display success message
 ```
 
-### Key Idea
+#### Key Idea
 
 Think about what happens first, next, and last.
 
 ---
 
-## 16. Feature-Based Decomposition
+### 16. Feature-Based Decomposition
 
 A system can be decomposed by features.
 
-### Example: School Management System
+#### Example: School Management System
 
 Features:
 
@@ -889,17 +899,17 @@ login permissions
 
 Each feature can be treated as a sub-problem.
 
-### Why Useful?
+#### Why Useful?
 
 Feature-based decomposition is useful for large systems because each feature can be developed and tested separately.
 
 ---
 
-## 17. Data-Based Decomposition
+### 17. Data-Based Decomposition
 
 A problem can also be decomposed by data.
 
-### Example: Library System
+#### Example: Library System
 
 Data groups:
 
@@ -922,17 +932,17 @@ update return data
 calculate fine
 ```
 
-### Key Idea
+#### Key Idea
 
 If a system manages different types of data, those data groups often suggest sub-problems.
 
 ---
 
-## 18. Decision-Based Decomposition
+### 18. Decision-Based Decomposition
 
 Some problems involve decisions.
 
-### Example: Discount Calculator
+#### Example: Discount Calculator
 
 Rules:
 
@@ -953,17 +963,17 @@ calculate final price
 output final price
 ```
 
-### Key Idea
+#### Key Idea
 
 Each decision can become a smaller part of the algorithm.
 
 ---
 
-## 19. Loop-Based Decomposition
+### 19. Loop-Based Decomposition
 
 Some problems involve repetition.
 
-### Example: Calculate Average Score
+#### Example: Calculate Average Score
 
 Sub-problems:
 
@@ -976,7 +986,7 @@ calculate average
 output average
 ```
 
-### Loop Part
+#### Loop Part
 
 ```text
 FOR each score
@@ -985,19 +995,19 @@ FOR each score
 ENDFOR
 ```
 
-### Key Idea
+#### Key Idea
 
 If a problem repeats the same action many times, isolate the repeated part.
 
 ---
 
-## 20. Worked Example: Login System
+### 20. Worked Example: Login System
 
-### Problem
+#### Problem
 
 Allow a user to log in with a username and password.
 
-### Decomposition
+#### Decomposition
 
 ```text
 get username
@@ -1008,20 +1018,20 @@ decide whether access is allowed
 display result
 ```
 
-### Inputs
+#### Inputs
 
 ```text
 username
 password
 ```
 
-### Output
+#### Output
 
 ```text
 Access granted / Access denied
 ```
 
-### Algorithm Structure
+#### Algorithm Structure
 
 ```text
 input
@@ -1029,19 +1039,19 @@ selection
 output
 ```
 
-### Useful Explanation
+#### Useful Explanation
 
 The login problem is decomposed into input, validation, decision, and output so each part can be designed and tested separately.
 
 ---
 
-## 21. Worked Example: Grade Calculator
+### 21. Worked Example: Grade Calculator
 
-### Problem
+#### Problem
 
 Input three test marks and output the average and grade.
 
-### Decomposition
+#### Decomposition
 
 ```text
 input mark1
@@ -1053,7 +1063,7 @@ choose grade
 output average and grade
 ```
 
-### Possible Grade Decision
+#### Possible Grade Decision
 
 ```text
 average >= 80 → A
@@ -1062,7 +1072,7 @@ average >= 50 → C
 else → Fail
 ```
 
-### Why Decomposition Helps
+#### Why Decomposition Helps
 
 If the grade is wrong, we can check:
 
@@ -1075,13 +1085,13 @@ grade boundary logic
 
 ---
 
-## 22. Worked Example: Online Shop
+### 22. Worked Example: Online Shop
 
-### Problem
+#### Problem
 
 Create an online shopping system.
 
-### High-Level Decomposition
+#### High-Level Decomposition
 
 ```text
 user account
@@ -1095,7 +1105,7 @@ order history
 customer support
 ```
 
-### More Detailed Cart Decomposition
+#### More Detailed Cart Decomposition
 
 ```text
 add item
@@ -1106,19 +1116,19 @@ apply discount
 calculate final total
 ```
 
-### Key Point
+#### Key Point
 
 Large systems often need multiple levels of decomposition.
 
 ---
 
-## 23. Worked Example: Library Loan System
+### 23. Worked Example: Library Loan System
 
-### Problem
+#### Problem
 
 Students borrow and return books.
 
-### Decomposition
+#### Decomposition
 
 ```text
 store book records
@@ -1131,7 +1141,7 @@ calculate overdue fine
 generate report
 ```
 
-### Inputs
+#### Inputs
 
 ```text
 student ID
@@ -1140,7 +1150,7 @@ borrow date
 return date
 ```
 
-### Outputs
+#### Outputs
 
 ```text
 loan confirmation
@@ -1151,13 +1161,13 @@ availability status
 
 ---
 
-## 24. Worked Example: Simple Game
+### 24. Worked Example: Simple Game
 
-### Problem
+#### Problem
 
 Create a simple score-based game.
 
-### Decomposition
+#### Decomposition
 
 ```text
 display start menu
@@ -1171,12 +1181,12 @@ display final score
 restart or exit
 ```
 
-### Why Useful?
+#### Why Useful?
 
 Game logic can become complex.  
 Decomposition makes it easier to design and test each part.
 
-### Example Testing
+#### Example Testing
 
 ```text
 test movement separately
@@ -1187,13 +1197,13 @@ test game over separately
 
 ---
 
-## 25. Worked Example: Password Strength Checker
+### 25. Worked Example: Password Strength Checker
 
-### Problem
+#### Problem
 
 Input a password and decide whether it is strong.
 
-### Decomposition
+#### Decomposition
 
 ```text
 input password
@@ -1206,7 +1216,7 @@ count passed rules
 output strength result
 ```
 
-### Possible Output
+#### Possible Output
 
 ```text
 Weak
@@ -1214,17 +1224,17 @@ Medium
 Strong
 ```
 
-### CT Link
+#### CT Link
 
 Each rule is a smaller sub-problem.
 
 ---
 
-## 26. Multi-Level Decomposition
+### 26. Multi-Level Decomposition
 
 Some sub-problems can be decomposed further.
 
-### Example: Payment System
+#### Example: Payment System
 
 High-level sub-problem:
 
@@ -1244,15 +1254,15 @@ confirm or reject payment
 record transaction
 ```
 
-### Key Idea
+#### Key Idea
 
 Decomposition can happen at different levels of detail.
 
 ---
 
-## 27. Good vs Poor Decomposition
+### 27. Good vs Poor Decomposition
 
-### Good Decomposition
+#### Good Decomposition
 
 ```text
 input scores
@@ -1264,7 +1274,7 @@ output result
 
 This is clear and testable.
 
-### Poor Decomposition
+#### Poor Decomposition
 
 ```text
 do input stuff
@@ -1274,7 +1284,7 @@ do output stuff
 
 This is too vague.
 
-### Another Poor Example
+#### Another Poor Example
 
 ```text
 make everything work
@@ -1282,17 +1292,17 @@ make everything work
 
 This is not useful.
 
-### Rule
+#### Rule
 
 Sub-problems should be specific enough to design and test.
 
 ---
 
-## 28. Decomposition in Exam Answers
+### 28. Decomposition in Exam Answers
 
 When asked to decompose a problem, do not only write one word.
 
-### Weak Answer
+#### Weak Answer
 
 ```text
 make login
@@ -1300,13 +1310,13 @@ make payment
 make delivery
 ```
 
-### Stronger Answer
+#### Stronger Answer
 
 ```text
 The online shop can be decomposed into user login, product search, shopping cart management, payment processing, delivery tracking, and order history. Each part can be designed and tested separately.
 ```
 
-### Even Better
+#### Even Better
 
 Add benefit:
 
@@ -1316,33 +1326,33 @@ This reduces complexity and makes testing/debugging easier because errors can be
 
 ---
 
-## 29. Scenario Answer Bank
+### 29. Scenario Answer Bank
 
-### If Asked: “Define decomposition”
+#### If Asked: “Define decomposition”
 
 ```text
 Decomposition is breaking a complex problem into smaller, more manageable sub-problems.
 ```
 
-### If Asked: “Why is decomposition useful?”
+#### If Asked: “Why is decomposition useful?”
 
 ```text
 Decomposition reduces complexity because each sub-problem can be understood, solved, tested, and maintained separately.
 ```
 
-### If Asked: “How does decomposition help teamwork?”
+#### If Asked: “How does decomposition help teamwork?”
 
 ```text
 Different team members can work on different sub-problems at the same time, as long as the parts are clearly defined and can be combined later.
 ```
 
-### If Asked: “How does decomposition help testing?”
+#### If Asked: “How does decomposition help testing?”
 
 ```text
 Each sub-problem can be tested separately, making it easier to find and fix errors before combining the full solution.
 ```
 
-### If Asked: “Decompose a system”
+#### If Asked: “Decompose a system”
 
 Use this pattern:
 
@@ -1352,7 +1362,7 @@ The system can be decomposed into [part 1], [part 2], [part 3], and [part 4]. Th
 
 ---
 
-## 30. Common Misconceptions
+### 30. Common Misconceptions
 
 | Mistake | Why it is wrong | Better understanding |
 |---|---|---|
@@ -1438,9 +1448,11 @@ No. It is too vague. Better sub-problems include player movement, scoring, colli
 
 ## 32. Independent Practice
 
-### Question 1
+### Question 1 (Review)
 
-Define decomposition.
+[Review: Define decomposition](../exam-practice/b1-practice#review-cda8d6bb57). Attempt the linked question again from memory before checking the explanation. This returns to the original exercise rather than introducing a new question.
+
+---
 
 ### Question 2
 

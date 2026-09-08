@@ -1,11 +1,15 @@
-﻿# Programming Basics
+---
+outline: [2, 2]
+---
+
+# Programming Basics
 
 ## Page map
 
-- [Lesson goals](#1-lesson-goals)
-- [Syllabus mapping](#2-syllabus-mapping)
+- [Lesson goals](#_1-lesson-goals)
+- [Syllabus mapping](#_2-syllabus-mapping)
 - [Core checklist](#core-checklist)
-- [Key terms and detailed lesson](#3-key-terms)
+- [Key terms and detailed lesson](#_3-key-terms)
 
 ---
 
@@ -34,7 +38,7 @@ By the end of this lesson, students should be able to:
 | Label | SL Core |
 | Main skill | Understanding how programs are written, executed, and explained |
 | Connected topics | Variables, data types, input/output, selection, loops, testing |
-| Programming language focus | IB pseudocode + Java |
+| Programming language focus | learning pseudocode + Java |
 | Exam relevance | Basic code understanding, tracing, program structure, error explanation |
 
 ::: tip Learning Focus
@@ -44,6 +48,8 @@ This page is the bridge between computational thinking and real code. Students s
 ---
 
 ## Start here: programming basics help you read and trace code
+
+[Detailed explanations](#detailed-explanations-and-worked-examples) · [Find the syllabus skill](../course-overview/syllabus-checklist)
 
 Programming basics are the foundation for **reading**, **tracing**, and **writing** code. Before writing long programs, you need to understand how statements run in order, how values are stored, how decisions and loops work, and how larger programs can be split into smaller reusable parts.
 
@@ -334,7 +340,7 @@ Better answers mention whether a value is returned, which argument is passed, an
 
 ### Question A [6 marks]
 
-Compare procedures and functions.
+Compare and contrast procedures and functions.
 
 <details>
 <summary>Mark Scheme Style Answer</summary>
@@ -388,7 +394,17 @@ Using subprograms would split the long program into smaller named parts, such as
 
 ---
 
-## 3. Key Terms
+## Functions and string processing
+
+Continue with [Strings, Functions and Scope](./strings-functions) for parameter/argument tracing, substring extraction, replacement and modularization. The Java route is the primary route in these lessons; Python comparisons show the same core operations.
+
+---
+
+## Detailed explanations and worked examples
+
+Use these sections when you need another explanation or a different example. For a first pass, complete the core route above and then attempt the practice below.
+
+### 3. Key Terms
 
 | English Term | 中文解释 | Exam-style meaning |
 |---|---|---|
@@ -408,12 +424,12 @@ Using subprograms would split the long program into smaller named parts, such as
 
 ---
 
-## 4. Concept Explanation
+### 4. Concept Explanation
 
 <LangBlock>
 <template #cn>
 
-### 中文讲解
+#### 中文讲解
 
 **Programming（编程）** 就是把解决问题的步骤写成计算机能执行的指令。
 
@@ -466,7 +482,7 @@ Input → Process → Output
 
 <template #en>
 
-### English Explanation
+#### English Explanation
 
 **Programming** means writing instructions that a computer can execute to solve a problem.
 
@@ -520,9 +536,9 @@ The focus of programming basics is not memorizing all syntax. Students should un
 
 ---
 
-## 5. From Algorithm to Program
+### 5. From Algorithm to Program
 
-### 5.1 Algorithm in Words
+#### 5.1 Algorithm in Words
 
 Problem:
 
@@ -539,7 +555,7 @@ Algorithm:
 4. Output the total
 ```
 
-### 5.2 IB Pseudocode
+#### 5.2 Learning Pseudocode
 
 ```text
 price1 = 12.5
@@ -550,7 +566,7 @@ total = price1 + price2
 OUTPUT total
 ```
 
-### 5.3 Java Code
+#### 5.3 Java Code
 
 ```java
 public class TotalPrice {
@@ -565,7 +581,7 @@ public class TotalPrice {
 }
 ```
 
-### 5.4 Explanation
+#### 5.4 Explanation
 
 | Part | Purpose |
 |---|---|
@@ -575,7 +591,7 @@ public class TotalPrice {
 
 ---
 
-## 6. Input → Process → Output Model
+### 6. Input → Process → Output Model
 
 Many programs can be understood using:
 
@@ -589,7 +605,7 @@ Input → Process → Output
 | Process | Calculation or decision | Calculate average |
 | Output | Result shown to user | Display average |
 
-### Example
+#### Example
 
 ```text
 Input: mark1 = 80, mark2 = 70
@@ -597,7 +613,7 @@ Process: average = (80 + 70) / 2
 Output: average = 75
 ```
 
-### Java Example
+#### Java Example
 
 ```java
 int mark1 = 80;
@@ -610,7 +626,7 @@ System.out.println("Average: " + average);
 
 ---
 
-## 7. Java Program Structure
+### 7. Java Program Structure
 
 A basic Java program often looks like this:
 
@@ -622,7 +638,7 @@ public class HelloWorld {
 }
 ```
 
-### Structure Table
+#### Structure Table
 
 | Code | Meaning |
 |---|---|
@@ -650,11 +666,11 @@ public class HelloWorld
 
 ---
 
-## 8. Java Runs Top to Bottom
+### 8. Java Runs Top to Bottom
 
 Java runs statements in order inside the `main` method.
 
-### Example
+#### Example
 
 ```java
 public class OrderExample {
@@ -678,7 +694,7 @@ If the order changes, the output changes.
 
 ---
 
-## 9. Statements and Semicolons
+### 9. Statements and Semicolons
 
 A Java statement usually ends with a semicolon.
 
@@ -695,7 +711,7 @@ int score = 90
 
 Java will report a syntax error.
 
-### Common Statements
+#### Common Statements
 
 | Statement | Purpose |
 |---|---|
@@ -707,7 +723,7 @@ Java will report a syntax error.
 
 ---
 
-## 10. Braces and Code Blocks
+### 10. Braces and Code Blocks
 
 Braces `{}` group statements into a block.
 
@@ -726,18 +742,18 @@ Without braces, beginners often make mistakes. For this course, students should 
 
 ---
 
-## 11. Comments
+### 11. Comments
 
 Comments are notes for humans. Java ignores them when running the program.
 
-### Single-line Comment
+#### Single-line Comment
 
 ```java
 // This stores the student's score
 int score = 90;
 ```
 
-### Multi-line Comment
+#### Multi-line Comment
 
 ```java
 /*
@@ -746,7 +762,7 @@ the average of two marks.
 */
 ```
 
-### Why Use Comments?
+#### Why Use Comments?
 
 | Benefit | Explanation |
 |---|---|
@@ -761,9 +777,9 @@ A useful comment explains why something is done, not just repeats the code.
 
 ---
 
-## 12. Worked Example 1: Hello Program
+### 12. Worked Example 1: Hello Program
 
-### Java Code
+#### Java Code
 
 ```java
 public class HelloProgram {
@@ -774,7 +790,7 @@ public class HelloProgram {
 }
 ```
 
-### Trace
+#### Trace
 
 | Step | Statement | Output |
 |---:|---|---|
@@ -790,13 +806,13 @@ Today we are learning programming basics.
 
 ---
 
-## 13. Worked Example 2: Input-Process-Output without User Input
+### 13. Worked Example 2: Input-Process-Output without User Input
 
-### Problem
+#### Problem
 
 Calculate and output the area of a rectangle.
 
-### Java Code
+#### Java Code
 
 ```java
 public class RectangleAreaBasic {
@@ -811,7 +827,7 @@ public class RectangleAreaBasic {
 }
 ```
 
-### Line-by-line Explanation
+#### Line-by-line Explanation
 
 | Code | Explanation |
 |---|---|
@@ -820,7 +836,7 @@ public class RectangleAreaBasic {
 | `double area = length * width;` | Calculates area |
 | `System.out.println(...)` | Outputs area |
 
-### Trace Table
+#### Trace Table
 
 | length | width | area |
 |---:|---:|---:|
@@ -834,13 +850,13 @@ Area: 40.0
 
 ---
 
-## 14. Worked Example 3: Full Program with Input
+### 14. Worked Example 3: Full Program with Input
 
-### Problem
+#### Problem
 
 Ask the user for two marks and output the average.
 
-### Java Code
+#### Java Code
 
 ```java
 import java.util.Scanner;
@@ -864,7 +880,7 @@ public class AverageProgram {
 }
 ```
 
-### Program Stages
+#### Program Stages
 
 | Stage | Code |
 |---|---|
@@ -872,7 +888,7 @@ public class AverageProgram {
 | Process | `average = (mark1 + mark2) / 2.0` |
 | Output | `System.out.println("Average: " + average)` |
 
-### Example Run
+#### Example Run
 
 ```text
 Enter first mark: 80
@@ -882,13 +898,13 @@ Average: 77.5
 
 ---
 
-## 15. Worked Example 4: Program with Selection
+### 15. Worked Example 4: Program with Selection
 
-### Problem
+#### Problem
 
 Output whether a student passed.
 
-### Java Code
+#### Java Code
 
 ```java
 public class PassFailBasic {
@@ -904,7 +920,7 @@ public class PassFailBasic {
 }
 ```
 
-### Trace
+#### Trace
 
 | mark | Condition `mark >= 50` | Output |
 |---:|---|---|
@@ -912,11 +928,11 @@ public class PassFailBasic {
 
 ---
 
-## 16. Basic Error Types
+### 16. Basic Error Types
 
 Programming errors are often called **bugs**.
 
-### 16.1 Syntax Error
+#### 16.1 Syntax Error
 
 The code breaks Java grammar rules.
 
@@ -940,7 +956,7 @@ System.out.println("Hello");
 
 ---
 
-### 16.2 Runtime Error
+#### 16.2 Runtime Error
 
 The program starts but crashes while running.
 
@@ -958,7 +974,7 @@ division by zero
 
 ---
 
-### 16.3 Logic Error
+#### 16.3 Logic Error
 
 The program runs but gives the wrong result.
 
@@ -984,7 +1000,7 @@ if (mark >= 50) {
 
 ---
 
-## 17. Debugging Process
+### 17. Debugging Process
 
 A simple debugging process:
 
@@ -1003,11 +1019,11 @@ Do not randomly change code. Trace first, then change one thing, then test again
 
 ---
 
-## 18. Basic Trace Tables
+### 18. Basic Trace Tables
 
 A trace table records how values change.
 
-### Example Code
+#### Example Code
 
 ```java
 int x = 3;
@@ -1020,7 +1036,7 @@ System.out.println(x);
 System.out.println(y);
 ```
 
-### Trace Table
+#### Trace Table
 
 | Step | x | y |
 |---:|---:|---:|
@@ -1041,9 +1057,9 @@ Trace tables are especially useful before loops and arrays.
 
 ---
 
-## 19. Pseudocode vs Java
+### 19. Pseudocode vs Java
 
-| Feature | IB Pseudocode | Java |
+| Feature | Learning Pseudocode | Java |
 |---|---|---|
 | Purpose | Describe algorithm clearly | Executable programming language |
 | Syntax strictness | Less strict | Very strict |
@@ -1052,9 +1068,9 @@ Trace tables are especially useful before loops and arrays.
 | Selection | `IF ... THEN` | `if (...) { ... }` |
 | Loop | `FOR ... DO` | `for (...) { ... }` |
 
-### Same Algorithm
+#### Same Algorithm
 
-#### IB Pseudocode
+##### Learning Pseudocode
 
 ```text
 mark = 75
@@ -1066,7 +1082,7 @@ ELSE
 END IF
 ```
 
-#### Java
+##### Java
 
 ```java
 int mark = 75;

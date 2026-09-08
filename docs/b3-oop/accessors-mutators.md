@@ -1,4 +1,8 @@
-﻿# Accessors and Mutators
+---
+outline: [2, 2]
+---
+
+# Accessors and Mutators
 
 ## 1. Lesson Goals
 
@@ -36,6 +40,8 @@ Accessors and mutators are the practical Java tools used to support encapsulatio
 
 ## Start here: controlled access to private state
 
+[Detailed explanations](#detailed-explanations-and-worked-examples) · [Find the syllabus skill](../course-overview/syllabus-checklist)
+
 An **accessor** or getter returns a private attribute without changing it. A **mutator** or setter requests a change and can validate the new value before updating the object's state.
 
 The point is controlled access: private data is not exposed for unrestricted direct modification.
@@ -53,7 +59,11 @@ After studying this page, you should be able to:
 
 ---
 
-## 3. Key Terms
+## Detailed explanations and worked examples
+
+Use these sections when you need another explanation or a different example. For a first pass, complete the core route above and then attempt the practice below.
+
+### 3. Key Terms
 
 | English Term | 中文解释 | Exam-style meaning |
 |---|---|---|
@@ -72,12 +82,12 @@ After studying this page, you should be able to:
 
 ---
 
-## 4. Concept Explanation
+### 4. Concept Explanation
 
 <LangBlock>
 <template #cn>
 
-### 中文讲解
+#### 中文讲解
 
 在 encapsulation 中，attributes 通常会设置为 `private`：
 
@@ -127,7 +137,7 @@ Setter 最重要的价值是可以加入 validation，避免 object 进入不合
 
 <template #en>
 
-### English Explanation
+#### English Explanation
 
 In encapsulation, attributes are usually declared as `private`:
 
@@ -178,9 +188,9 @@ The most important value of a setter is that it can include validation, preventi
 
 ---
 
-## 5. Real-life Example
+### 5. Real-life Example
 
-### Example: Student Mark
+#### Example: Student Mark
 
 A student's mark should be protected.
 
@@ -214,13 +224,13 @@ The outside program can still interact with the object, but it must follow the r
 
 ---
 
-## 6. Accessor Methods
+### 6. Accessor Methods
 
-## 6.1 What is an Accessor?
+#### 6.1 What is an Accessor?
 
 An accessor method returns the value of a private attribute.
 
-### Pattern
+##### Pattern
 
 ```java
 public DataType getAttributeName() {
@@ -228,7 +238,7 @@ public DataType getAttributeName() {
 }
 ```
 
-### Example
+##### Example
 
 ```java
 public int getMark() {
@@ -236,7 +246,7 @@ public int getMark() {
 }
 ```
 
-### Explanation
+##### Explanation
 
 | Part | Meaning |
 |---|---|
@@ -247,9 +257,9 @@ public int getMark() {
 
 ---
 
-## 7. Accessor Example
+### 7. Accessor Example
 
-### Student.java
+#### Student.java
 
 ```java
 public class Student {
@@ -271,7 +281,7 @@ public class Student {
 }
 ```
 
-### TestStudent.java
+#### TestStudent.java
 
 ```java
 public class TestStudent {
@@ -284,7 +294,7 @@ public class TestStudent {
 }
 ```
 
-### Output
+#### Output
 
 ```text
 Alice
@@ -295,13 +305,13 @@ Outside code cannot directly read `name` and `mark`, but it can use getter metho
 
 ---
 
-## 8. Mutator Methods
+### 8. Mutator Methods
 
-## 8.1 What is a Mutator?
+#### 8.1 What is a Mutator?
 
 A mutator method changes the value of a private attribute.
 
-### Pattern
+##### Pattern
 
 ```java
 public void setAttributeName(DataType newValue) {
@@ -309,7 +319,7 @@ public void setAttributeName(DataType newValue) {
 }
 ```
 
-### Example Without Validation
+##### Example Without Validation
 
 ```java
 public void setName(String name) {
@@ -317,7 +327,7 @@ public void setName(String name) {
 }
 ```
 
-### Example With Validation
+##### Example With Validation
 
 ```java
 public void setMark(int mark) {
@@ -327,7 +337,7 @@ public void setMark(int mark) {
 }
 ```
 
-### Explanation
+##### Explanation
 
 | Part | Meaning |
 |---|---|
@@ -339,9 +349,9 @@ public void setMark(int mark) {
 
 ---
 
-## 9. Mutator Example with Validation
+### 9. Mutator Example with Validation
 
-### Student.java
+#### Student.java
 
 ```java
 public class Student {
@@ -365,7 +375,7 @@ public class Student {
 }
 ```
 
-### TestStudent.java
+#### TestStudent.java
 
 ```java
 public class TestStudent {
@@ -383,7 +393,7 @@ public class TestStudent {
 }
 ```
 
-### Output
+#### Output
 
 ```text
 85
@@ -395,9 +405,9 @@ The invalid mark `150` is rejected, so the mark stays at `90`.
 
 ---
 
-## 10. Object State Trace with Setter
+### 10. Object State Trace with Setter
 
-### Code
+#### Code
 
 ```java
 Student s1 = new Student("Alice", 85);
@@ -407,7 +417,7 @@ s1.setMark(150);
 s1.setMark(72);
 ```
 
-### Trace Table
+#### Trace Table
 
 | Step | Action | Valid? | s1.mark |
 |---:|---|---|---:|
@@ -424,7 +434,7 @@ Final state:
 
 ---
 
-## 11. Why Use Getters and Setters?
+### 11. Why Use Getters and Setters?
 
 | Reason | Explanation |
 |---|---|
@@ -435,13 +445,13 @@ Final state:
 | Support read-only data | Provide getter but no setter |
 | Support safe updates | Allow changes only through approved methods |
 
-### Exam-friendly sentence
+#### Exam-friendly sentence
 
 Accessors and mutators allow controlled access to private attributes while supporting encapsulation.
 
 ---
 
-## 12. Getter Naming Convention
+### 12. Getter Naming Convention
 
 Getter methods usually start with `get`.
 
@@ -452,7 +462,7 @@ Getter methods usually start with `get`.
 | `balance` | `getBalance()` |
 | `price` | `getPrice()` |
 
-### Boolean Getter
+#### Boolean Getter
 
 For Boolean attributes, Java often uses `is`.
 
@@ -475,7 +485,7 @@ For beginners, `isActive()` is often clearer for Boolean values.
 
 ---
 
-## 13. Setter Naming Convention
+### 13. Setter Naming Convention
 
 Setter methods usually start with `set`.
 
@@ -486,7 +496,7 @@ Setter methods usually start with `set`.
 | `balance` | `setBalance(double balance)` |
 | `price` | `setPrice(double price)` |
 
-### Important
+#### Important
 
 Not every attribute should always have a setter.
 
@@ -494,11 +504,11 @@ If an attribute should not be changed after object creation, do not provide a se
 
 ---
 
-## 14. Read-only Attributes
+### 14. Read-only Attributes
 
 A read-only attribute can be read but not changed from outside the class.
 
-### Example: Student ID
+#### Example: Student ID
 
 ```java
 public class Student {
@@ -524,7 +534,7 @@ public class Student {
 }
 ```
 
-### Why No `setStudentId()`?
+#### Why No `setStudentId()`?
 
 A student ID usually should not change after the object is created.
 
@@ -535,7 +545,7 @@ A student ID usually should not change after the object is created.
 
 ---
 
-## 15. Write-only or Restricted Attributes
+### 15. Write-only or Restricted Attributes
 
 Sometimes an attribute should be changed but not read directly.
 
@@ -565,7 +575,7 @@ This is a simple teaching example. Real password handling needs hashing and stro
 
 ---
 
-## 16. Complete Student Class
+### 16. Complete Student Class
 
 ```java
 public class Student {
@@ -609,7 +619,7 @@ public class Student {
 }
 ```
 
-### Design Explanation
+#### Design Explanation
 
 | Attribute | Access Control | Reason |
 |---|---|---|
@@ -619,7 +629,7 @@ public class Student {
 
 ---
 
-## 17. Test Program
+### 17. Test Program
 
 ```java
 public class TestStudent {
@@ -644,7 +654,7 @@ public class TestStudent {
 }
 ```
 
-### Output
+#### Output
 
 ```text
 S001
@@ -660,7 +670,7 @@ The invalid mark `150` is rejected.
 
 ---
 
-## 18. `this` in Setters
+### 18. `this` in Setters
 
 Setters often use parameter names that match attribute names.
 
@@ -693,7 +703,7 @@ Use `this.attributeName` when the parameter has the same name as the attribute.
 
 ---
 
-## 19. Accessors, Mutators, and UML Preview
+### 19. Accessors, Mutators, and UML Preview
 
 UML class diagrams often show visibility:
 

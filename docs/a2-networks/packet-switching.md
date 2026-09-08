@@ -1,4 +1,8 @@
-﻿# Packet Switching
+---
+outline: [2, 2]
+---
+
+# Packet Switching
 
 ## 1. Lesson Goals
 
@@ -20,6 +24,8 @@ By the end of this lesson, students should be able to:
 ---
 
 ## Start here: packet switching is a journey
+
+[Detailed explanations](#detailed-explanations-and-worked-examples) · [Find the syllabus skill](../course-overview/syllabus-checklist)
 
 Packet switching breaks data into smaller packets before transmission.
 
@@ -128,7 +134,11 @@ Packet switching is a key idea behind internet communication. Data is split into
 
 ---
 
-## 3. Key Terms
+## Detailed explanations and worked examples
+
+Use these sections when you need another explanation or a different example. For a first pass, complete the core route above and then attempt the practice below.
+
+### 3. Key Terms
 
 | English Term | 中文解释 | Exam-style meaning |
 |---|---|---|
@@ -152,12 +162,12 @@ Packet switching is a key idea behind internet communication. Data is split into
 
 ---
 
-## 4. Concept Explanation
+### 4. Concept Explanation
 
 <LangBlock>
 <template #cn>
 
-### 中文讲解
+#### 中文讲解
 
 在网络中传输数据时，通常不会把一个完整的大文件一次性直接发送出去。  
 相反，数据会被拆分成很多小块，这些小块叫做：
@@ -210,7 +220,7 @@ large data → split into packets → route packets → receive packets → reas
 
 <template #en>
 
-### English Explanation
+#### English Explanation
 
 When data is sent across a network, a large file is usually not sent as one complete piece.  
 Instead, the data is divided into many small units called:
@@ -264,13 +274,13 @@ large data → split into packets → route packets → receive packets → reas
 
 ---
 
-## 5. What Is Packet Switching?
+### 5. What Is Packet Switching?
 
 Packet switching is a method of transmitting data across a network by splitting it into packets.
 
-### Packet journey example
+#### Packet journey example
 
-### Basic Process
+#### Basic Process
 
 ```text
 1. Data is divided into packets.
@@ -282,7 +292,7 @@ Packet switching is a method of transmitting data across a network by splitting 
 7. Packets are checked, ordered, and reassembled.
 ```
 
-### Diagram
+#### Diagram
 
 ```mermaid
 flowchart LR
@@ -298,11 +308,11 @@ Packet switching splits data into packets that are routed independently across a
 
 ---
 
-## 6. Why Split Data into Packets?
+### 6. Why Split Data into Packets?
 
 Large data is split into packets because packet switching makes network communication more flexible and efficient.
 
-### Reasons
+#### Reasons
 
 | Reason | Explanation |
 |---|---|
@@ -313,14 +323,14 @@ Large data is split into packets because packet switching makes network communic
 | Better use of capacity | routers can forward packets as links become available |
 | Resilience | packets can avoid failed or congested routes |
 
-### Example
+#### Example
 
 If a 50 MB video is sent as one huge block and an error occurs, the whole block may need to be resent.  
 If it is split into packets, only the missing or damaged packets may need to be resent.
 
 ---
 
-## 7. Packet Structure
+### 7. Packet Structure
 
 A packet usually contains:
 
@@ -330,7 +340,7 @@ payload
 sometimes trailer
 ```
 
-### Simple Packet Diagram
+#### Simple Packet Diagram
 
 ```text
 +----------------------+----------------------+----------------------+
@@ -338,7 +348,7 @@ sometimes trailer
 +----------------------+----------------------+----------------------+
 ```
 
-### Packet Parts
+#### Packet Parts
 
 | Part | Purpose |
 |---|---|
@@ -346,18 +356,18 @@ sometimes trailer
 | Payload | actual data being carried |
 | Trailer / check | error checking information in some systems |
 
-### Important
+#### Important
 
 The exact packet structure depends on the protocol and layer.  
 For exam-style understanding, focus on the idea that a packet contains data plus control information.
 
 ---
 
-## 8. Packet Header
+### 8. Packet Header
 
 The packet header contains information needed for delivery and management.
 
-### Header example
+#### Header example
 
 It may include:
 
@@ -371,7 +381,7 @@ time-to-live / hop limit
 error checking information
 ```
 
-### Header Purpose
+#### Header Purpose
 
 | Header Field | Why It Is Useful |
 |---|---|
@@ -384,7 +394,7 @@ error checking information
 
 ---
 
-## 9. Payload
+### 9. Payload
 
 The payload is the actual data carried by the packet.
 
@@ -399,7 +409,7 @@ part of a file download
 part of a game update
 ```
 
-### Important
+#### Important
 
 The payload is only part of the full original data.
 
@@ -415,13 +425,13 @@ The destination puts all payloads back together to recreate the original data.
 
 ---
 
-## 10. Sequence Numbers
+### 10. Sequence Numbers
 
 Packets may not arrive in the same order they were sent.
 
 Sequence numbers help the receiver put packets back in correct order.
 
-### Example
+#### Example
 
 Packets are sent:
 
@@ -441,7 +451,7 @@ The receiver uses sequence numbers to reorder them:
 1, 2, 3, 4
 ```
 
-### Why Order Can Change
+#### Why Order Can Change
 
 Packets may travel through:
 
@@ -454,15 +464,15 @@ delayed paths
 
 ---
 
-## 11. Routing Packets
+### 11. Routing Packets
 
 Routing means choosing paths for packets across networks.
 
 Routers use destination addresses and routing information to forward packets.
 
-### Routing example
+#### Routing example
 
-### Simplified Process
+#### Simplified Process
 
 ```text
 1. Router receives packet.
@@ -472,7 +482,7 @@ Routers use destination addresses and routing information to forward packets.
 5. Next router repeats the process.
 ```
 
-### Diagram
+#### Diagram
 
 ```mermaid
 flowchart LR
@@ -484,18 +494,18 @@ flowchart LR
     R4 --> D[Destination]
 ```
 
-### Key Idea
+#### Key Idea
 
 Routers do not need to know the whole message.  
 They forward packets toward their destination.
 
 ---
 
-## 12. Packets May Take Different Routes
+### 12. Packets May Take Different Routes
 
 In packet switching, packets from the same message may take different routes.
 
-### Example
+#### Example
 
 ```text
 Packet 1: Sender → Router A → Router B → Destination
@@ -503,7 +513,7 @@ Packet 2: Sender → Router C → Router D → Destination
 Packet 3: Sender → Router A → Router E → Destination
 ```
 
-### Why This Helps
+#### Why This Helps
 
 Different routes can help when:
 
@@ -514,7 +524,7 @@ network congestion changes
 a better route is available
 ```
 
-### But
+#### But
 
 Different routes can also mean:
 
@@ -528,11 +538,11 @@ The destination and protocols must handle this.
 
 ---
 
-## 13. Reassembly
+### 13. Reassembly
 
 Reassembly means putting packets back together to recreate the original data.
 
-### Reassembly example
+#### Reassembly example
 
 At the destination:
 
@@ -545,7 +555,7 @@ payloads are combined
 original data is rebuilt
 ```
 
-### Example
+#### Example
 
 A message is split into:
 
@@ -563,11 +573,11 @@ Hello World
 
 ---
 
-## 14. Error Checking
+### 14. Error Checking
 
 Error checking helps detect whether packet data was corrupted during transmission.
 
-### Why Errors Happen
+#### Why Errors Happen
 
 Errors can be caused by:
 
@@ -580,7 +590,7 @@ hardware faults
 noise
 ```
 
-### What Happens If Error Is Detected?
+#### What Happens If Error Is Detected?
 
 Depending on the protocol:
 
@@ -590,19 +600,19 @@ sender may retransmit the packet
 application may tolerate the loss
 ```
 
-### TCP Example
+#### TCP Example
 
 TCP can detect missing data and request retransmission, helping reliable delivery.
 
 ---
 
-## 15. Packet Loss and Retransmission
+### 15. Packet Loss and Retransmission
 
 Packet loss means a packet does not reach the destination.
 
-### Packet loss example
+#### Packet loss example
 
-### Causes
+#### Causes
 
 ```text
 network congestion
@@ -613,7 +623,7 @@ routing problems
 timeout
 ```
 
-### Retransmission
+#### Retransmission
 
 Retransmission means sending missing or damaged data again.
 
@@ -629,13 +639,13 @@ database communication
 
 because accuracy matters.
 
-### Real-time Applications
+#### Real-time Applications
 
 For video calls or games, retransmitting old packets may not always be useful because the data may arrive too late.
 
 ---
 
-## 16. Packet Switching and TCP/IP
+### 16. Packet Switching and TCP/IP
 
 Packet switching works closely with the TCP/IP model.
 
@@ -646,14 +656,14 @@ Packet switching works closely with the TCP/IP model.
 | Internet | adds IP addresses and routes packets |
 | Network Access | sends frames over local media |
 
-### Key Point
+#### Key Point
 
 Packet switching is not separate from TCP/IP.  
 It is part of how data is transmitted using layered network protocols.
 
 ---
 
-## 17. Packet Switching and Routers
+### 17. Packet Switching and Routers
 
 Routers are essential in packet switching.
 
@@ -667,7 +677,7 @@ selects next hop
 forwards packet
 ```
 
-### Example
+#### Example
 
 When accessing a website, packets may pass through:
 
@@ -683,7 +693,7 @@ Each router moves packets closer to the destination.
 
 ---
 
-## 18. Packet Switching and Web Access
+### 18. Packet Switching and Web Access
 
 When a user opens a webpage:
 
@@ -696,7 +706,7 @@ When a user opens a webpage:
 6. Browser reassembles data and displays page.
 ```
 
-### Page Resources
+#### Page Resources
 
 A webpage may include:
 
@@ -713,11 +723,11 @@ Each resource may be sent using packets.
 
 ---
 
-## 19. Packet Switching and Streaming
+### 19. Packet Switching and Streaming
 
 Streaming video/audio also uses packets.
 
-### Streaming Characteristics
+#### Streaming Characteristics
 
 ```text
 continuous flow of packets
@@ -726,7 +736,7 @@ low delay is important
 some packet loss may be tolerated
 ```
 
-### Example
+#### Example
 
 If a few video packets are lost:
 
@@ -740,7 +750,7 @@ But retransmitting every missing packet may cause too much delay for live stream
 
 ---
 
-## 20. Packet Switching and Online Games
+### 20. Packet Switching and Online Games
 
 Online games send packets for:
 
@@ -753,7 +763,7 @@ server updates
 match state
 ```
 
-### Important Factors
+#### Important Factors
 
 ```text
 latency
@@ -764,7 +774,7 @@ routing path
 network congestion
 ```
 
-### Why Packet Loss Matters
+#### Why Packet Loss Matters
 
 Packet loss can cause:
 
@@ -778,13 +788,13 @@ disconnection
 
 ---
 
-## 21. Circuit Switching Preview
+### 21. Circuit Switching Preview
 
 Circuit switching is a different communication method.
 
 In circuit switching, a dedicated path is established before communication begins.
 
-### Simple Example
+#### Simple Example
 
 Traditional telephone networks used circuit switching.
 
@@ -796,7 +806,7 @@ call ends
 path is released
 ```
 
-### Packet Switching vs Circuit Switching
+#### Packet Switching vs Circuit Switching
 
 | Packet Switching | Circuit Switching |
 |---|---|
@@ -812,7 +822,7 @@ For this course, focus mainly on packet switching. Circuit switching is included
 
 ---
 
-## 22. Advantages of Packet Switching
+### 22. Advantages of Packet Switching
 
 | Advantage | Explanation |
 |---|---|
@@ -826,7 +836,7 @@ For this course, focus mainly on packet switching. Circuit switching is included
 
 ---
 
-## 23. Disadvantages of Packet Switching
+### 23. Disadvantages of Packet Switching
 
 | Disadvantage | Explanation |
 |---|---|
@@ -840,7 +850,7 @@ For this course, focus mainly on packet switching. Circuit switching is included
 
 ---
 
-## 24. Security Considerations
+### 24. Security Considerations
 
 Packets may travel through shared or external networks.
 
@@ -867,14 +877,14 @@ authentication
 network monitoring
 ```
 
-### Key Idea
+#### Key Idea
 
 Packet switching itself does not automatically make communication private.  
 Security controls are needed to protect data.
 
 ---
 
-## 25. Worked Example: Sending a Photo
+### 25. Worked Example: Sending a Photo
 
 A student sends a photo to a friend.
 
@@ -889,14 +899,14 @@ A student sends a photo to a friend.
 8. Packets are reassembled into the photo.
 ```
 
-### Important
+#### Important
 
 The friend does not see random packet fragments.  
 The application displays the reassembled photo.
 
 ---
 
-## 26. Worked Example: Downloading a File
+### 26. Worked Example: Downloading a File
 
 A student downloads a PDF.
 
@@ -910,14 +920,14 @@ A student downloads a PDF.
 7. PDF file is saved or opened.
 ```
 
-### Why Reliability Matters
+#### Why Reliability Matters
 
 If part of the PDF is missing or corrupted, the file may not open correctly.  
 So reliable delivery is important.
 
 ---
 
-## 27. Worked Example: Video Call
+### 27. Worked Example: Video Call
 
 A video call uses packets for audio and video.
 
@@ -930,7 +940,7 @@ other device receives packets
 audio/video is played
 ```
 
-### Challenge
+#### Challenge
 
 For live communication:
 
@@ -1049,9 +1059,11 @@ They may take different routes or experience different delays due to congestion 
 
 ## 30. Independent Practice
 
-### Question 1
+### Question 1 (Review)
 
-Define packet switching.
+[Review: Define packet switching](#review-1cebddd7ad). Attempt the linked question again from memory before checking the explanation. This returns to the original exercise rather than introducing a new question.
+
+---
 
 ### Question 2
 
@@ -1092,6 +1104,8 @@ Explain why packet switching is suitable for internet communication.
 ---
 
 ## 31. Exam-style Questions
+
+<a id="review-1cebddd7ad"></a>
 
 ### Question 1 [4 marks]
 

@@ -8,8 +8,8 @@ This checklist does not replace teacher or school instructions. Always follow th
 
 The checklist is organised around the official IA criteria and main submission components.
 
-::: warning Confirm detailed submission instructions
-The public 2027 subject brief confirms that the SL computational solution is allocated 35 hours and worth 30%, but it does not publish every packaging detail. Before final submission, confirm the Criteria A-E instructions, 2000-word maximum, 5-minute video maximum, appendix contents, permitted tools, and upload format against the latest official guidance available through your school. This source boundary was reviewed on **22 July 2026**.
+::: info Submission format
+Prepare one report PDF with Criteria A–E, a separate video of no more than five minutes, and one appendix PDF containing the full source code and referred-to resources. Put the report's total word count on its first page and keep it within 2000 words. The appendix is not assessed evidence; include essential explanations in the report. Follow your school's latest upload and word-count instructions.
 :::
 
 ::: tip Evidence rehearsal
@@ -34,7 +34,7 @@ Students must follow the final submission format required by their teacher and s
 | Criterion | Name | Final check |
 |---|---|---|
 | A | Problem specification | Problem, user/context, measurable requirements, success criteria, and computational context are clear |
-| B | Planning | Development plan is specific, realistic, connected to success criteria, and includes resources, risks, and dependencies |
+| B | Planning | Problem decomposition and a chronological plan address the success criteria; relevant resources and dependencies are identified |
 | C | System overview | System model, components, algorithms, UI/data design, and testing strategy are clear |
 | D | Development | Important techniques, code excerpts, justification, testing evidence, video evidence, and appendix links are included |
 | E | Evaluation | Each success criterion is evaluated using evidence, with strengths, limitations, and justified improvements |
@@ -53,6 +53,9 @@ Students must follow the final submission format required by their teacher and s
 - [ ] I have explained the computational context.
 
 ## 5. Criterion B: Planning Checklist
+
+- [ ] I have decomposed the problem scenario into component problems.
+- [ ] The decomposition supports my plan and covers the success criteria.
 
 - [ ] I have a clear chronological development plan.
 - [ ] My plan covers planning, designing, developing, testing, and evaluating.
@@ -79,6 +82,9 @@ Students must follow the final submission format required by their teacher and s
 - [ ] My testing strategy includes valid, invalid, and extreme cases where suitable.
 
 ## 7. Criterion D: Development Checklist
+
+- [ ] I have used evidence to evaluate correctness, reliability and efficiency.
+- [ ] Assessed explanations and code excerpts are in the main report, not only in the appendix.
 
 - [ ] I have explained how the product was developed.
 - [ ] My development matches the problem specification and system overview.

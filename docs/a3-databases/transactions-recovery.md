@@ -1,4 +1,12 @@
-﻿# Transactions and Recovery
+---
+outline: [2, 2]
+---
+
+# Transactions and Recovery
+
+::: info Study scope
+Transaction commands and detailed ACID analysis are A3.3.6 (HL). For SL, recognize reliable updates as a database benefit and study [SQL data changes and indexes](./sql-relational-operations).
+:::
 
 ## 1. Lesson Goals
 
@@ -24,7 +32,7 @@ By the end of this lesson, students should be able to:
 | Item | Detail |
 |---|---|
 | Unit | A3 Databases |
-| Label | SL Core |
+| Label | HL extension |
 | Main skill | Keeping database data correct during updates and restoring data after failure |
 | Connected topics | Database fundamentals, SQL, keys, relationships, normalization, security and privacy |
 | Practical focus | Safe multi-step updates and recovery from crashes, deletion, corruption, or ransomware |
@@ -38,11 +46,13 @@ A transaction is a group of database operations treated as one unit. Either all 
 
 ## Start here: complete every step or save none
 
+[Detailed explanations](#detailed-explanations-and-worked-examples) · [Find the syllabus skill](../course-overview/syllabus-checklist)
+
 A **transaction** groups related database operations into one logical unit. If every required operation succeeds, the system **commits** the transaction. If an important operation fails, it **rolls back** the changes so the database does not keep a half-completed update.
 
 Recovery uses backups, transaction logs, and checkpoints to return the database to a valid state after a failure.
 
-## Core checklist
+## Study checklist
 
 After studying this page, you should be able to:
 
@@ -55,7 +65,11 @@ After studying this page, you should be able to:
 
 ---
 
-## 3. Key Terms
+## Detailed explanations and worked examples
+
+Use these sections when you need another explanation or a different example. For a first pass, complete the core route above and then attempt the practice below.
+
+### 3. Key Terms
 
 | English Term | 中文解释 | Exam-style meaning |
 |---|---|---|
@@ -80,12 +94,12 @@ After studying this page, you should be able to:
 
 ---
 
-## 4. Concept Explanation
+### 4. Concept Explanation
 
 <LangBlock>
 <template #cn>
 
-### 中文讲解
+#### 中文讲解
 
 数据库经常要处理多个步骤组成的操作。  
 例如 bank transfer：
@@ -133,7 +147,7 @@ recovery = restore after failure
 
 <template #en>
 
-### English Explanation
+#### English Explanation
 
 Databases often handle operations made of several steps.  
 For example, a bank transfer:
@@ -182,11 +196,11 @@ recovery = restore after failure
 
 ---
 
-## 5. What Is a Transaction?
+### 5. What Is a Transaction?
 
 A transaction is a sequence of database operations treated as one single unit.
 
-### Basic Pattern
+#### Basic Pattern
 
 ```text
 BEGIN TRANSACTION
@@ -197,7 +211,7 @@ if all succeed → COMMIT
 if something fails → ROLLBACK
 ```
 
-### Example
+#### Example
 
 An online shop order may need to:
 
@@ -217,7 +231,7 @@ A transaction is a group of database operations treated as one unit, so either a
 
 ---
 
-## 6. Why Transactions Are Needed
+### 6. Why Transactions Are Needed
 
 Transactions are needed because databases often store important data.
 
@@ -236,7 +250,7 @@ game item purchases
 
 Without transactions, a database may keep incomplete changes.
 
-### Problems Prevented by Transactions
+#### Problems Prevented by Transactions
 
 ```text
 money removed but not added
@@ -259,11 +273,11 @@ trust
 
 ---
 
-## 7. Commit
+### 7. Commit
 
 `COMMIT` means saving all successful transaction changes permanently.
 
-### Example
+#### Example
 
 ```text
 subtract money from Account A
@@ -280,17 +294,17 @@ transaction is complete
 other users can rely on the updated data
 ```
 
-### Exam Phrase
+#### Exam Phrase
 
 A commit permanently saves all changes made by a successful transaction.
 
 ---
 
-## 8. Rollback
+### 8. Rollback
 
 `ROLLBACK` means undoing transaction changes.
 
-### Example
+#### Example
 
 ```text
 subtract money from Account A
@@ -306,7 +320,7 @@ no partial transfer remains
 database returns to a consistent state
 ```
 
-### When Rollback May Happen
+#### When Rollback May Happen
 
 ```text
 operation fails
@@ -317,24 +331,24 @@ user cancels
 deadlock occurs
 ```
 
-### Exam Phrase
+#### Exam Phrase
 
 A rollback reverses changes from a failed or incomplete transaction, returning the database to a previous consistent state.
 
 ---
 
-## 9. Atomicity
+### 9. Atomicity
 
 Atomicity means all-or-nothing.
 
-### Meaning
+#### Meaning
 
 ```text
 all transaction operations complete successfully
 or none of them are applied
 ```
 
-### Example
+#### Example
 
 For a bank transfer:
 
@@ -346,7 +360,7 @@ record transfer
 
 These should not be partially saved.
 
-### Simple Memory
+#### Simple Memory
 
 ```text
 atomic = cannot be left half-done
@@ -356,7 +370,7 @@ Atomicity is one of the most important transaction ideas for student answers.
 
 ---
 
-## 10. ACID Properties Preview
+### 10. ACID Properties Preview
 
 ACID is a common way to describe reliable transactions.
 
@@ -367,7 +381,7 @@ ACID is a common way to describe reliable transactions.
 | Isolation | simultaneous transactions do not interfere incorrectly |
 | Durability | committed changes survive failure |
 
-### Level Control
+#### Level Control
 
 For most school exam answers, focus mainly on:
 
@@ -384,11 +398,11 @@ ACID helps you understand the bigger idea.
 
 ---
 
-## 11. Consistency
+### 11. Consistency
 
 Consistency means the database remains valid before and after the transaction.
 
-### Database Rules
+#### Database Rules
 
 Examples of rules:
 
@@ -402,7 +416,7 @@ foreign key must refer to an existing record
 
 If a transaction would break these rules, it should not be committed.
 
-### Strong Answer
+#### Strong Answer
 
 A transaction should move the database:
 
@@ -413,11 +427,11 @@ to another consistent state
 
 ---
 
-## 12. Isolation and Concurrency
+### 12. Isolation and Concurrency
 
 Concurrency means multiple users or transactions are working at the same time.
 
-### Example Problem: Last Seat
+#### Example Problem: Last Seat
 
 Two users try to book the last seat.
 
@@ -436,17 +450,17 @@ one transaction books or releases the seat first
 the other transaction sees the updated result
 ```
 
-### Simple Explanation
+#### Simple Explanation
 
 Isolation helps prevent simultaneous transactions from interfering with each other incorrectly.
 
 ---
 
-## 13. Locking
+### 13. Locking
 
 Locking temporarily prevents other transactions from changing the same data.
 
-### Example
+#### Example
 
 When a user is booking a seat:
 
@@ -456,7 +470,7 @@ booking transaction completes or rolls back
 lock is released
 ```
 
-### Benefits
+#### Benefits
 
 Locking can prevent:
 
@@ -467,17 +481,17 @@ incorrect stock quantities
 conflicting edits
 ```
 
-### Limitation
+#### Limitation
 
 Locking can cause waiting and may reduce performance if many users need the same data.
 
 ---
 
-## 14. Deadlock Preview
+### 14. Deadlock Preview
 
 A deadlock can happen when transactions wait for each other.
 
-### Example
+#### Example
 
 ```text
 Transaction A locks Record 1 and waits for Record 2.
@@ -486,7 +500,7 @@ Transaction B locks Record 2 and waits for Record 1.
 
 Neither can continue.
 
-### DBMS Response
+#### DBMS Response
 
 The DBMS may:
 
@@ -501,11 +515,11 @@ This is only a preview. The main focus is still commit, rollback, and recovery.
 
 ---
 
-## 15. Transaction Log
+### 15. Transaction Log
 
 A transaction log records database changes.
 
-### It May Store
+#### It May Store
 
 ```text
 transaction start
@@ -518,7 +532,7 @@ time
 user/process
 ```
 
-### Why It Is Useful
+#### Why It Is Useful
 
 Transaction logs help the DBMS:
 
@@ -536,11 +550,11 @@ A transaction log records database changes so incomplete transactions can be rol
 
 ---
 
-## 16. Database Recovery
+### 16. Database Recovery
 
 Database recovery means restoring the database to a correct state after failure.
 
-### Failure Examples
+#### Failure Examples
 
 ```text
 power failure
@@ -554,7 +568,7 @@ malware/ransomware
 natural disaster
 ```
 
-### Recovery Goals
+#### Recovery Goals
 
 ```text
 restore lost or damaged data
@@ -566,11 +580,11 @@ return database to a consistent state
 
 ---
 
-## 17. Backup
+### 17. Backup
 
 A backup is a copy of data used for recovery.
 
-### Good Backup Practice
+#### Good Backup Practice
 
 ```text
 regular backups
@@ -582,7 +596,7 @@ tested restore process
 documented backup schedule
 ```
 
-### Why Backups Matter
+#### Why Backups Matter
 
 Backups help recover from:
 
@@ -595,17 +609,17 @@ failed update
 disaster
 ```
 
-### Key Point
+#### Key Point
 
 A backup is only useful if it can be restored successfully.
 
 ---
 
-## 18. Restore
+### 18. Restore
 
 Restore means using a backup to recover data.
 
-### Example
+#### Example
 
 If a database is corrupted at 2 pm, the organization may restore:
 
@@ -616,7 +630,7 @@ plus transaction logs
 
 to recover as much recent data as possible.
 
-### Restore Questions
+#### Restore Questions
 
 ```text
 How recent is the backup?
@@ -628,7 +642,7 @@ Is the backup secure?
 
 ---
 
-## 19. Backup Types Preview
+### 19. Backup Types Preview
 
 | Backup Type | Meaning | Strength | Limitation |
 |---|---|---|---|
@@ -640,23 +654,23 @@ Is the backup secure?
 
 ---
 
-## 20. Recovery Using Logs
+### 20. Recovery Using Logs
 
 After a crash, a DBMS can use transaction logs.
 
-### If Transaction Was Not Committed
+#### If Transaction Was Not Committed
 
 ```text
 undo / rollback
 ```
 
-### If Transaction Was Committed
+#### If Transaction Was Committed
 
 ```text
 redo if needed
 ```
 
-### Simple Recovery Pattern
+#### Simple Recovery Pattern
 
 ```text
 check log
@@ -667,11 +681,11 @@ return database to consistent state
 
 ---
 
-## 21. Checkpoints
+### 21. Checkpoints
 
 A checkpoint is a saved safe point used to support recovery.
 
-### Why Checkpoints Help
+#### Why Checkpoints Help
 
 Without checkpoints, the DBMS may need to scan a very long transaction log.
 
@@ -683,7 +697,7 @@ less log needs to be checked
 recovery may be faster
 ```
 
-### Simple Memory
+#### Simple Memory
 
 ```text
 checkpoint = recovery reference point
@@ -691,9 +705,9 @@ checkpoint = recovery reference point
 
 ---
 
-## 22. Worked Example: Bank Transfer
+### 22. Worked Example: Bank Transfer
 
-### Transaction Steps
+#### Transaction Steps
 
 ```text
 BEGIN TRANSACTION
@@ -704,21 +718,21 @@ record transfer
 COMMIT
 ```
 
-### If Step Fails
+#### If Step Fails
 
 ```text
 ROLLBACK
 ```
 
-### Why
+#### Why
 
 The bank must not allow money to disappear from one account without appearing in the other.
 
 ---
 
-## 23. Worked Example: Flight Seat Booking
+### 23. Worked Example: Flight Seat Booking
 
-### Transaction Steps
+#### Transaction Steps
 
 ```text
 check seat is available
@@ -729,14 +743,14 @@ mark seat as sold
 COMMIT
 ```
 
-### If Payment Fails
+#### If Payment Fails
 
 ```text
 ROLLBACK
 release seat
 ```
 
-### Why
+#### Why
 
 This prevents:
 
@@ -748,9 +762,9 @@ seat sold without payment
 
 ---
 
-## 24. Worked Example: Library Loan
+### 24. Worked Example: Library Loan
 
-### Transaction Steps
+#### Transaction Steps
 
 ```text
 create Loan record
@@ -759,21 +773,21 @@ update Member loan count
 COMMIT
 ```
 
-### If One Step Fails
+#### If One Step Fails
 
 ```text
 ROLLBACK
 ```
 
-### Why
+#### Why
 
 The system should not show a loan record while the book is still marked as available.
 
 ---
 
-## 25. Worked Example: Online Game Purchase
+### 25. Worked Example: Online Game Purchase
 
-### Transaction Steps
+#### Transaction Steps
 
 ```text
 check player currency
@@ -783,7 +797,7 @@ record purchase history
 COMMIT
 ```
 
-### If Item Add Fails
+#### If Item Add Fails
 
 ```text
 ROLLBACK
@@ -793,9 +807,9 @@ The player should not lose currency without receiving the item.
 
 ---
 
-## 26. Worked Example: School Grade Update
+### 26. Worked Example: School Grade Update
 
-### Transaction Steps
+#### Transaction Steps
 
 ```text
 update grade
@@ -805,7 +819,7 @@ create audit log entry
 COMMIT
 ```
 
-### If Audit Log Fails
+#### If Audit Log Fails
 
 ```text
 ROLLBACK
@@ -815,13 +829,13 @@ Grade changes should be traceable and reliable.
 
 ---
 
-## 27. Recovery After Power Failure
+### 27. Recovery After Power Failure
 
-### Scenario
+#### Scenario
 
 Power fails while processing an online order.
 
-### Recovery
+#### Recovery
 
 When the system restarts, the DBMS checks the transaction log.
 
@@ -830,19 +844,19 @@ committed transaction → redo if needed
 uncommitted transaction → rollback
 ```
 
-### Result
+#### Result
 
 The database should not keep a half-created order.
 
 ---
 
-## 28. Recovery After Accidental Deletion
+### 28. Recovery After Accidental Deletion
 
-### Scenario
+#### Scenario
 
 A staff member accidentally deletes records.
 
-### Recovery Options
+#### Recovery Options
 
 ```text
 restore from backup
@@ -851,7 +865,7 @@ use audit log to identify what changed
 limit future delete permissions
 ```
 
-### Prevention
+#### Prevention
 
 ```text
 least privilege
@@ -863,13 +877,13 @@ testing dangerous updates before running them
 
 ---
 
-## 29. Recovery After Ransomware
+### 29. Recovery After Ransomware
 
-### Scenario
+#### Scenario
 
 Ransomware encrypts database files.
 
-### Recovery Needs
+#### Recovery Needs
 
 ```text
 disconnect infected systems
@@ -880,18 +894,18 @@ reset compromised credentials
 review security controls
 ```
 
-### Important
+#### Important
 
 Backups must be protected.  
 If backups are always connected and writable, ransomware may encrypt the backups too.
 
 ---
 
-## 30. Transactions, Integrity and Security
+### 30. Transactions, Integrity and Security
 
 Transactions and recovery help database integrity and security.
 
-### Integrity Links
+#### Integrity Links
 
 ```text
 rollback prevents partial updates
@@ -900,7 +914,7 @@ constraints stop invalid commits
 locking avoids conflicting updates
 ```
 
-### Security Links
+#### Security Links
 
 ```text
 audit logs show who changed data
@@ -909,34 +923,34 @@ permissions limit dangerous changes
 transaction logs help investigate incidents
 ```
 
-### Important
+#### Important
 
 Transactions are not enough by themselves.  
 Databases still need authentication, authorization, encryption, monitoring, and updates.
 
 ---
 
-## 31. Scenario Answer Bank
+### 31. Scenario Answer Bank
 
-### If Asked: “What is a transaction?”
+#### If Asked: “What is a transaction?”
 
 ```text
 A transaction is a group of database operations treated as one unit. It should either be fully completed and committed, or rolled back so that no partial update remains.
 ```
 
-### If Asked: “Why rollback?”
+#### If Asked: “Why rollback?”
 
 ```text
 Rollback is used when a transaction fails or cannot safely complete. It undoes changes made during the transaction and returns the database to a previous consistent state.
 ```
 
-### If Asked: “Why backup?”
+#### If Asked: “Why backup?”
 
 ```text
 Backups are used to restore data after data loss, corruption, accidental deletion, hardware failure, or ransomware. They should be regular, protected, and tested.
 ```
 
-### If Asked: “How does recovery use logs?”
+#### If Asked: “How does recovery use logs?”
 
 ```text
 After a crash, the DBMS uses transaction logs to identify committed and incomplete transactions. Committed transactions may be redone, while incomplete transactions are rolled back.
@@ -1030,9 +1044,11 @@ Because a backup is only useful if it can be restored successfully.
 
 ## 34. Independent Practice
 
-### Question 1
+### Question 1 (Review)
 
-Define transaction.
+[Review: Define transaction](../exam-practice/a3-a4-practice#review-4858601949). Attempt the linked question again from memory before checking the explanation. This returns to the original exercise rather than introducing a new question.
+
+---
 
 ### Question 2
 

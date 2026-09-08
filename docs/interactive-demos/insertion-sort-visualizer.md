@@ -1,4 +1,4 @@
-﻿---
+---
 aside: false
 ---
 
@@ -7,6 +7,10 @@ import InsertionSortVisualizer from '../.vitepress/components/demos/InsertionSor
 </script>
 
 # Insertion Sort Visualizer
+
+::: info Study scope
+Optional sorting comparison. The SL required sorting algorithms are bubble sort and selection sort.
+:::
 
 ## Learning Goals
 

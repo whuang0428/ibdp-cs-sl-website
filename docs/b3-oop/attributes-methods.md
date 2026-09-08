@@ -1,4 +1,8 @@
-﻿# Attributes and Methods
+---
+outline: [2, 2]
+---
+
+# Attributes and Methods
 
 ## 1. Lesson Goals
 
@@ -36,6 +40,8 @@ A class usually contains **attributes** and **methods**. Attributes describe wha
 
 ## Start here: attributes store data, methods do actions
 
+[Detailed explanations](#detailed-explanations-and-worked-examples) · [Find the syllabus skill](../course-overview/syllabus-checklist)
+
 An attribute stores data about an object.
 
 A method is an action or behaviour that an object can perform.
@@ -52,7 +58,7 @@ Learn how method calls can read or change an object's state. This means tracking
 |---|---|---|
 | Attribute | data stored inside an object | `name`, `score`, `balance` |
 | Method | action an object can perform | `setScore()`, `getBalance()`, `printDetails()` |
-| Parameter | value passed into a method | `newScore` in `setScore(newScore)` |
+| Parameter | named variable in a method definition that receives an argument | `newScore` in `void setScore(int newScore)` |
 | Return value | value sent back by a method | `getScore()` returns the score |
 | State change | change to an object's stored data | `score` changes from 70 to 85 |
 
@@ -118,7 +124,39 @@ When reading attributes and methods code, use this order:
 
 ---
 
-## 3. Key Terms
+## Static and instance members
+
+**B3.1.3 — SL core.** An instance field belongs to one object; a static field belongs to the class and is shared. An instance method acts on a particular object. A static method can be called through the class and has no implicit current object, so it cannot directly access an instance field without an object reference.
+
+```java
+class Counter {
+    private int value;
+    private static int created = 0;
+
+    public Counter(int start) {
+        value = start;
+        created++;
+    }
+
+    public void increment() { value++; }
+    public int getValue() { return value; }
+    public static int getCreated() { return created; }
+}
+```
+
+For `Counter a = new Counter(2); Counter b = new Counter(8); a.increment();`, a's value is 3, b's value is 8 and `Counter.getCreated()` is 2. Making `value` static would incorrectly share the counter value across objects.
+
+Python expresses instance state through attributes such as `self.value`; a class attribute can store shared state. A `@staticmethod` receives no automatic `self` argument. Do not assume Python enforces Java-style private access: a leading underscore is a convention, not a security boundary.
+
+**Quick check:** A shop tracks each basket's total and the number of baskets created. Use instance state for each total and class-level state for the shared count.
+
+---
+
+## Detailed explanations and worked examples
+
+Use these sections when you need another explanation or a different example. For a first pass, complete the core route above and then attempt the practice below.
+
+### 3. Key Terms
 
 | English Term | 中文解释 | Exam-style meaning |
 |---|---|---|
@@ -129,7 +167,7 @@ When reading attributes and methods code, use this order:
 | Behaviour | 行为 | What an object can do through its methods |
 | Method call | 方法调用 | Asking an object to run one of its methods |
 | Dot notation | 点符号 | Syntax such as `s1.displayInfo()` used to call a method |
-| Parameter | 参数 | A value passed into a method |
+| Parameter | 参数 | A named variable in a method definition that receives an argument |
 | Argument | 实参 | The actual value supplied when calling a method |
 | Return value | 返回值 | A value sent back by a method |
 | `void` | 无返回值 | A method return type meaning no value is returned |
@@ -138,12 +176,12 @@ When reading attributes and methods code, use this order:
 
 ---
 
-## 4. Concept Explanation
+### 4. Concept Explanation
 
 <LangBlock>
 <template #cn>
 
-### 中文讲解
+#### 中文讲解
 
 在 OOP 中，一个 object 通常有两部分：
 
@@ -196,7 +234,7 @@ methods = object does
 
 <template #en>
 
-### English Explanation
+#### English Explanation
 
 In OOP, an object usually has two main parts:
 
@@ -250,7 +288,7 @@ When learning attributes and methods, students should understand:
 
 ---
 
-## 5. Real-life Example: Student Object
+### 5. Real-life Example: Student Object
 
 Attribute example and method example: this table separates what the object stores from what it can do.
 
@@ -284,9 +322,9 @@ Attributes and methods keep related data and behaviour together inside the same 
 
 ---
 
-## 6. Attributes
+### 6. Attributes
 
-## 6.1 What is an Attribute?
+#### 6.1 What is an Attribute?
 
 Attribute example: `name` and `mark` are stored data for each `Student` object.
 
@@ -310,7 +348,7 @@ Each Student object has its own copy of these attributes.
 
 ---
 
-## 6.2 Object State
+#### 6.2 Object State
 
 State change example: two objects can have different current values even when they come from the same class.
 
@@ -338,9 +376,9 @@ Although both objects are created from the same class, their attribute values ar
 
 ---
 
-## 7. Methods
+### 7. Methods
 
-## 7.1 What is a Method?
+#### 7.1 What is a Method?
 
 Method example: `displayInfo()` uses object attributes to perform an action.
 
@@ -358,7 +396,7 @@ This method uses the object's attributes `name` and `mark`.
 
 ---
 
-## 7.2 Method Call
+#### 7.2 Method Call
 
 Code-reading example: dot notation shows which object is asked to run which method.
 
@@ -382,11 +420,11 @@ Alice scored 85
 
 ---
 
-## 8. Complete Basic Class Example
+### 8. Complete Basic Class Example
 
 Code-reading example: read the attributes first, then follow the method calls in `main`.
 
-### Student.java
+#### Student.java
 
 ```java
 public class Student {
@@ -407,7 +445,7 @@ public class Student {
 }
 ```
 
-### TestStudent.java
+#### TestStudent.java
 
 ```java
 public class TestStudent {
@@ -428,7 +466,7 @@ public class TestStudent {
 }
 ```
 
-### Output
+#### Output
 
 ```text
 Alice scored 85
@@ -438,7 +476,7 @@ Alice scored 90
 
 ---
 
-## 9. Code Explanation
+### 9. Code Explanation
 
 | Code | Explanation |
 |---|---|
@@ -453,11 +491,11 @@ Alice scored 90
 
 ---
 
-## 10. Object State Trace
+### 10. Object State Trace
 
 State change example: this trace shows how repeated method calls update `s1.mark`.
 
-### Code
+#### Code
 
 ```java
 Student s1 = new Student();
@@ -469,7 +507,7 @@ s1.increaseMark(5);
 s1.increaseMark(10);
 ```
 
-### Trace Table
+#### Trace Table
 
 | Step | Code | s1.name | s1.mark |
 |---:|---|---|---:|
@@ -485,7 +523,7 @@ For object attributes, Java may give default values such as `0` for `int` and `n
 
 ---
 
-## 11. `void` Methods
+### 11. `void` Methods
 
 Common exam trap: a `void` method can do an action, but it does not send a value back.
 
@@ -501,7 +539,7 @@ public void displayInfo() {
 
 This method outputs information, but does not send a value back.
 
-### Method Call
+#### Method Call
 
 ```java
 s1.displayInfo();
@@ -517,7 +555,7 @@ because `displayInfo()` does not return an integer.
 
 ---
 
-## 12. Methods with Return Values
+### 12. Methods with Return Values
 
 Return value example: `hasPassed()` sends a Boolean value back to the calling code.
 
@@ -533,7 +571,7 @@ public boolean hasPassed() {
 
 This method returns a Boolean value.
 
-### Method Call
+#### Method Call
 
 ```java
 boolean passed = s1.hasPassed();
@@ -547,7 +585,7 @@ if (s1.hasPassed()) {
 }
 ```
 
-### Trace Example
+#### Trace Example
 
 If:
 
@@ -569,7 +607,7 @@ true
 
 ---
 
-## 13. Parameters and Arguments
+### 13. Parameters and Arguments
 
 Parameter example: `amount` receives the argument value used by `increaseMark`.
 
@@ -598,11 +636,11 @@ Here, `5` is the argument.
 
 ---
 
-## 14. Method with Parameter Trace
+### 14. Method with Parameter Trace
 
 State change example: the parameter value is used to update the object's `mark` attribute.
 
-### Code
+#### Code
 
 ```java
 Student s1 = new Student();
@@ -613,7 +651,7 @@ s1.mark = 70;
 s1.increaseMark(10);
 ```
 
-### Method Definition
+#### Method Definition
 
 ```java
 public void increaseMark(int amount) {
@@ -621,7 +659,7 @@ public void increaseMark(int amount) {
 }
 ```
 
-### Trace
+#### Trace
 
 | Step | amount | s1.mark before | s1.mark after |
 |---|---:|---:|---:|
@@ -631,7 +669,7 @@ The argument `10` is copied into the parameter `amount`.
 
 ---
 
-## 15. Attributes vs Local Variables vs Parameters
+### 15. Attributes vs Local Variables vs Parameters
 
 This is a very common confusion.
 
@@ -641,7 +679,7 @@ This is a very common confusion.
 | Local variable | Inside a method | Only inside that method | `boolean passed = ...;` |
 | Parameter | In method header | Only inside that method | `int amount` |
 
-### Example
+#### Example
 
 ```java
 public class Student {
@@ -665,7 +703,7 @@ public class Student {
 
 ---
 
-## 16. Method that Uses Selection
+### 16. Method that Uses Selection
 
 Methods can use selection.
 
@@ -679,7 +717,7 @@ public String getResult() {
 }
 ```
 
-### Method Call
+#### Method Call
 
 ```java
 System.out.println(s1.getResult());
@@ -699,7 +737,7 @@ Fail
 
 ---
 
-## 17. Method that Changes Object State
+### 17. Method that Changes Object State
 
 State change example: this method directly changes the stored value of `mark`.
 
@@ -733,7 +771,7 @@ Some methods only return or output information. Other methods change the object'
 
 ---
 
-## 18. Method that Does Not Change Object State
+### 18. Method that Does Not Change Object State
 
 Return value example: this method reads `mark` and returns a result without changing the object.
 
@@ -761,7 +799,7 @@ The state stays the same.
 
 ---
 
-## 19. Improved Student Class with Clear Methods
+### 19. Improved Student Class with Clear Methods
 
 ```java
 public class Student {
@@ -790,7 +828,7 @@ public class Student {
 }
 ```
 
-### Method Summary
+#### Method Summary
 
 | Method | Return Type | Has Parameter? | Changes State? | Purpose |
 |---|---|---|---|---|
@@ -1025,6 +1063,8 @@ public int hasPassed() {
 ---
 
 ## 23. Exam-style Questions
+
+<a id="review-359ab6fbc3"></a>
 
 ### Question 1 [4 marks]
 

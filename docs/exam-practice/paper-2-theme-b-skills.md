@@ -1,13 +1,11 @@
 # Paper 2 Theme B Skills Guide
 
-## Page Purpose
+## Start here
 
-Paper 2 preparation should focus on **Theme B: Computational thinking and problem-solving**. This page helps you prepare for algorithmic thinking, programming logic, pseudocode / code tracing, and scenario-based problem solving.
+Prepare for **Theme B: Computational thinking and problem-solving** through problem interpretation, tracing, programming and justified decisions. Follow your school's instructions for the relevant examination session.
 
-This page replaces the old option-paper style route. Do not use it as an option overview. Always follow the latest instructions from your teacher and school for session-specific arrangements and specimen-paper practice.
-
-::: warning New syllabus focus
-The current learning route on this website treats Paper 2 as Theme B applied problem-solving. Do not prepare it as an old option-based paper.
+::: info Programming language
+Paper 2 uses Java in option A and Python in option B. Choose the option matching the language you studied and do not mix answers from both options. These are language options, not the former syllabus's topic options. Questions and required programming answers do not use pseudocode; it may be used as an optional learning aid.
 :::
 
 ## Official SL Format
@@ -15,11 +13,12 @@ The current learning route on this website treats Paper 2 as Theme B applied pro
 | Item | Detail |
 |---|---|
 | Duration | 1 hour 15 minutes |
+| Marks | 50 |
 | Weighting | 35% of the final SL grade |
 | Main focus | B1 Computational thinking, B2 Programming, and B3 Object-oriented programming |
 | Programming language | Equivalent Java and Python versions are provided for questions that require programming |
 
-These details were checked on **22 July 2026** against the [IB Computer Science subject brief for first assessment 2027](https://www.ibo.org/globalassets/new-structure/university-admission/pdfs/dp_comp_sci_subjectbrief_en.pdf).
+The [IB subject brief](https://ibo.org/globalassets/new-structure/university-admission/pdfs/dp_comp_sci_subjectbrief_en.pdf) gives the assessment outline. Use the latest guide and Paper 2 language clarifications supplied by your school for detailed instructions.
 
 ## What Paper 2 Skills Usually Need
 
@@ -28,7 +27,7 @@ Paper 2-style preparation should help you:
 - decompose a problem into inputs, processes, outputs, and decisions
 - design algorithms using sequence, selection, iteration, and subprograms
 - trace variables, arrays, loops, and object state carefully
-- read and write pseudocode or program fragments
+- read and write program fragments in your studied language
 - explain why an algorithm or data structure fits a scenario
 - test logic with normal, boundary, and invalid cases
 - justify programming decisions using precise vocabulary
@@ -40,10 +39,11 @@ Paper 2-style preparation should help you:
 |---|---|---|---|
 | 1 | B1 Computational Thinking | decomposition, abstraction, algorithms, flowcharts, trace tables | [B1 Overview](../b1-computational-thinking/) and [B1 Practice](./b1-practice) |
 | 2 | B2 Programming | variables, data types, selection, loops, arrays, file processing, testing | [B2 Overview](../b2-programming/) and [B2/B3 Practice](./b2-b3-practice) |
-| 3 | Searching and sorting | trace algorithms, compare methods, justify choices | [Searching](../b2-programming/searching), [Sorting](../b2-programming/sorting) |
-| 4 | B3 OOP | classes, objects, attributes, methods, constructors, encapsulation, UML | [B3 Overview](../b3-oop/) and [B2/B3 Practice](./b2-b3-practice) |
-| 5 | Integrated scenario | combine tracing, algorithm design, Java/Python logic, OOP, testing, and justification | [Paper 2 Integrated Practice](./paper-2-integrated-practice) |
-| 6 | Mixed practice | combine topics under time pressure | [Mini Mock Exam Bank](./mini-mock-exam-bank) |
+| 3 | [Data structures and exceptions](../b2-programming/) | 2D arrays, dynamic lists, stacks/queues, strings, scope and exception handling | [SL checklist](../course-overview/syllabus-checklist#b2-programming) |
+| 4 | Searching and sorting | trace algorithms, compare methods, justify choices | [Searching](../b2-programming/searching), [Sorting](../b2-programming/sorting) |
+| 5 | B3 OOP | classes, objects, attributes, methods, constructors, encapsulation, UML | [B3 Overview](../b3-oop/) and [B2/B3 Practice](./b2-b3-practice) |
+| 6 | Integrated scenario | combine tracing, algorithm design, Java/Python logic, OOP, testing, and justification | [Paper 2 Integrated Practice](./paper-2-integrated-practice) |
+| 7 | Mixed practice | combine topics under time pressure | [Mini Mock Exam Bank](./mini-mock-exam-bank) |
 
 ## Core Answer Pattern
 
@@ -71,10 +71,10 @@ The stronger answer links the programming idea to the problem.
 
 | Question type | What to do | Common mistake |
 |---|---|---|
-| Trace code or pseudocode | Follow each statement in order and update variables carefully | Skipping loop iterations |
+| Trace code | Follow each statement in order and update variables carefully | Skipping loop iterations |
 | Complete an algorithm | Use the given variable names and match the required output | Inventing a different solution |
 | Explain an algorithm | Describe the steps and why they solve the problem | Only naming the algorithm |
-| Compare approaches | Give clear advantage / disadvantage pairs | Saying "faster" without explaining why |
+| Compare and contrast approaches | Address both similarities and differences | Saying "faster" without explaining why |
 | Choose a data structure | Link the structure to storage, access, update, or order needs | Choosing a structure because it sounds advanced |
 | Test a program | Include normal, boundary, invalid, and edge cases where suitable | Testing only perfect input |
 | Explain OOP design | Use class, object, attribute, method, constructor, encapsulation vocabulary | Mixing up class and object |
@@ -99,7 +99,7 @@ During tracing:
 - check indexes carefully
 - do not assume what the algorithm "probably means"
 
-## Pseudocode / Programming Checklist
+## Programming Checklist
 
 When writing or completing an algorithm:
 
@@ -143,10 +143,10 @@ Use this weekly routine when preparing Paper 2 skills:
 
 | Day | Focus | Suggested task |
 |---|---|---|
-| 1 | B1 algorithms | Trace one flowchart and one pseudocode algorithm |
+| 1 | B1 algorithms | Trace one flowchart and one Java or Python algorithm |
 | 2 | B2 programming | Complete one loop / array / selection problem |
 | 3 | Testing | Write normal, boundary, invalid, and edge test data for a program |
-| 4 | B3 OOP | Explain object state changes from a short class example |
+| 5 | B3 OOP | Explain object state changes from a short class example |
 | 5 | Mixed scenario | Answer one longer scenario question using technical vocabulary |
 
 Then complete [Paper 2 Integrated Practice](./paper-2-integrated-practice) without opening its suggested answers. Use the completion checklist to identify whether tracing, algorithm design, language logic, OOP, or testing needs more revision.

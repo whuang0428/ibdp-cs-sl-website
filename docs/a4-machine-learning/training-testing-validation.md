@@ -1,11 +1,19 @@
-﻿# Training, Testing and Validation
+---
+outline: [2, 2]
+---
+
+# Training, Testing and Validation
+
+::: info Study scope
+This page develops training, validation and evaluation beyond the SL description of learning approaches. Use it as supporting project knowledge or HL preparation after the [SL route](./).
+:::
 
 ## Page map
 
-- [Lesson goals](#1-lesson-goals)
-- [Syllabus mapping](#2-syllabus-mapping)
-- [Core checklist](#core-checklist)
-- [Key terms and detailed lesson](#3-key-terms)
+- [Lesson goals](#_1-lesson-goals)
+- [Syllabus mapping](#_2-syllabus-mapping)
+- [Core checklist](#study-checklist)
+- [Key terms and detailed lesson](#_3-key-terms)
 
 ---
 
@@ -36,7 +44,7 @@ By the end of this lesson, students should be able to:
 | Item | Detail |
 |---|---|
 | Unit | A4 Machine Learning |
-| Label | SL Core |
+| Label | Further study / HL |
 | Main skill | Understanding how datasets are split to train and evaluate machine learning models fairly |
 | Connected topics | ML fundamentals, data/features/labels, supervised learning, classification/regression, model evaluation, overfitting/underfitting |
 | Practical focus | Explaining why unseen data is needed for reliable evaluation |
@@ -49,6 +57,8 @@ Training data is used to teach the model. Validation data is used to tune or cho
 ---
 
 ## Start here: why split the data?
+
+[Detailed explanations](#detailed-explanations-and-worked-examples) · [Find the syllabus skill](../course-overview/syllabus-checklist)
 
 A machine learning model should not be judged only on the data it learned from.
 
@@ -95,7 +105,7 @@ testing = final check
 
 ---
 
-## Core checklist
+## Study checklist
 
 By the end of this page, you should be able to:
 
@@ -137,7 +147,11 @@ When answering a dataset split or training/testing question, use this order:
 
 ---
 
-## 3. Key Terms
+## Detailed explanations and worked examples
+
+Use these sections when you need another explanation or a different example. For a first pass, complete the core route above and then attempt the practice below.
+
+### 3. Key Terms
 
 | English Term | 中文解释 | Exam-style meaning |
 |---|---|---|
@@ -164,12 +178,12 @@ When answering a dataset split or training/testing question, use this order:
 
 ---
 
-## 4. Concept Explanation
+### 4. Concept Explanation
 
 <LangBlock>
 <template #cn>
 
-### 中文讲解
+#### 中文讲解
 
 在 machine learning 中，我们不能只把所有 data 都拿去 train model，然后直接说这个 model 很好。  
 因为 model 可能只是记住了 training data，而不是真的学会了可以用于 new data 的 pattern。
@@ -228,7 +242,7 @@ generalization = works well on unseen data
 
 <template #en>
 
-### English Explanation
+#### English Explanation
 
 In machine learning, we should not use all data to train the model and then immediately claim the model is good.  
 The model may have only memorized the training data instead of learning patterns that work on new data.
@@ -288,11 +302,11 @@ generalization = works well on unseen data
 
 ---
 
-## 5. Why Split Data?
+### 5. Why Split Data?
 
 A machine learning model should be evaluated on data it has not seen before.
 
-### Without Splitting
+#### Without Splitting
 
 If the same data is used for both training and testing:
 
@@ -303,7 +317,7 @@ evaluation may be misleading
 real-world performance may be worse
 ```
 
-### With Splitting
+#### With Splitting
 
 The model can be checked more fairly:
 
@@ -313,7 +327,7 @@ tune on another part
 test on unseen final part
 ```
 
-### Main Goal
+#### Main Goal
 
 To estimate whether the model can generalize to new data.
 
@@ -323,11 +337,11 @@ Datasets are split so the model can be trained on one part and evaluated on unse
 
 ---
 
-## 6. Training Data
+### 6. Training Data
 
 Training data is used to train the model.
 
-### What Happens During Training?
+#### What Happens During Training?
 
 The model learns patterns between:
 
@@ -338,7 +352,7 @@ and labels
 
 in supervised learning.
 
-### Training set example: House Price Prediction
+#### Training set example: House Price Prediction
 
 Training data contains houses with known prices.
 
@@ -349,18 +363,18 @@ Training data contains houses with known prices.
 
 The model learns how features relate to the label `Price`.
 
-### Key Point
+#### Key Point
 
 Training data teaches the model.  
 It should not be used as the final proof that the model works well.
 
 ---
 
-## 7. Validation Data
+### 7. Validation Data
 
 Validation data is used to tune the model or choose between models.
 
-### Uses
+#### Uses
 
 Validation data can help choose:
 
@@ -372,7 +386,7 @@ how complex the model should be
 when to stop training
 ```
 
-### Validation set example
+#### Validation set example
 
 A teacher trains three spam detection models.
 
@@ -384,28 +398,28 @@ Model C validation accuracy = 86%
 
 The validation results may help choose Model B.
 
-### Important
+#### Important
 
 Validation data is not the final test.  
 It is used during model development.
 
 ---
 
-## 8. Testing Data
+### 8. Testing Data
 
 Testing data is used to evaluate the final model.
 
-### Important Rule
+#### Important Rule
 
 Testing data should be kept separate until the model is finalized.
 
-### Why?
+#### Why?
 
 If the test data is used repeatedly to tune the model, the model may indirectly become optimized for the test set.
 
 Then the test result is less reliable.
 
-### Test Data Purpose
+#### Test Data Purpose
 
 Testing data estimates:
 
@@ -413,13 +427,13 @@ Testing data estimates:
 how well the final model may perform on new unseen data
 ```
 
-### Exam Phrase
+#### Exam Phrase
 
 Testing data is used after training and tuning to evaluate the final model on unseen examples.
 
 ---
 
-## 9. Training vs Validation vs Testing
+### 9. Training vs Validation vs Testing
 
 | Data Split | Main Purpose | Used When? | Should Model Learn From It? |
 |---|---|---|---|
@@ -427,7 +441,7 @@ Testing data is used after training and tuning to evaluate the final model on un
 | Validation data | tune/select model | during development | indirectly |
 | Testing data | final evaluation | after model is finalized | no |
 
-### Quick Memory
+#### Quick Memory
 
 ```text
 training = learn
@@ -437,7 +451,7 @@ testing = final check
 
 ---
 
-## 10. Simple Data Split Example
+### 10. Simple Data Split Example
 
 Suppose we have 1000 labelled emails.
 
@@ -449,7 +463,7 @@ A possible split:
 150 testing examples
 ```
 
-### Process
+#### Process
 
 ```text
 train model using 700 emails
@@ -457,13 +471,13 @@ tune/choose model using 150 validation emails
 final test using 150 testing emails
 ```
 
-### Important
+#### Important
 
 The 150 testing emails should not be used to train or tune the model.
 
 ---
 
-## 11. Common Split Ratios
+### 11. Common Split Ratios
 
 Common examples include:
 
@@ -473,7 +487,7 @@ Common examples include:
 60% training, 20% validation, 20% testing
 ```
 
-### Important
+#### Important
 
 There is no single perfect split for every task.
 
@@ -487,18 +501,18 @@ need for reliable testing
 amount of labelled data
 ```
 
-### Exam Advice
+#### Exam Advice
 
 Do not memorize one ratio as always correct.  
 Focus on the purpose of each split.
 
 ---
 
-## 12. Unseen Data
+### 12. Unseen Data
 
 Unseen data is data not used during training.
 
-### Why It Matters
+#### Why It Matters
 
 A model may perform well on data it has seen before but fail on new examples.
 
@@ -510,7 +524,7 @@ real-world usefulness
 overfitting risk
 ```
 
-### Generalization example
+#### Generalization example
 
 If a student memorizes answers to practice questions, they may do well on the same questions but poorly on a new test.
 
@@ -518,18 +532,18 @@ A model can have the same problem.
 
 ---
 
-## 13. Generalization
+### 13. Generalization
 
 Generalization is the ability of a model to perform well on new unseen data.
 
-### Good Generalization
+#### Good Generalization
 
 ```text
 model performs well on training data
 model also performs well on testing data
 ```
 
-### Poor Generalization
+#### Poor Generalization
 
 ```text
 model performs very well on training data
@@ -544,22 +558,22 @@ Generalization is the ability of a model to make accurate predictions on new dat
 
 ---
 
-## 14. Overfitting Preview
+### 14. Overfitting Preview
 
 Overfitting happens when a model learns the training data too specifically.
 
-### Symptoms
+#### Symptoms
 
 ```text
 high training performance
 low testing performance
 ```
 
-### Example
+#### Example
 
 A spam model memorizes exact emails in the training set instead of learning general spam patterns.
 
-### Causes
+#### Causes
 
 ```text
 model too complex
@@ -570,28 +584,28 @@ data leakage
 irrelevant features
 ```
 
-### Problem
+#### Problem
 
 The model may fail on new data.
 
 ---
 
-## 15. Underfitting Preview
+### 15. Underfitting Preview
 
 Underfitting happens when a model is too simple to learn useful patterns.
 
-### Symptoms
+#### Symptoms
 
 ```text
 low training performance
 low testing performance
 ```
 
-### Example
+#### Example
 
 A house price model uses only `number of doors` and ignores size, location, and bedrooms.
 
-### Causes
+#### Causes
 
 ```text
 model too simple
@@ -601,13 +615,13 @@ bad data quality
 wrong algorithm
 ```
 
-### Problem
+#### Problem
 
 The model cannot capture the real pattern.
 
 ---
 
-## 16. Training and Testing Results Pattern
+### 16. Training and Testing Results Pattern
 
 | Pattern | Likely Meaning |
 |---|---|
@@ -616,7 +630,7 @@ The model cannot capture the real pattern.
 | low training score, low testing score | underfitting |
 | low training score, high testing score | unusual; check data split or metrics |
 
-### Common exam trap: high training score
+#### Common exam trap: high training score
 
 If exam question gives training and testing accuracy, compare them.
 
@@ -633,11 +647,11 @@ model is overfitting
 
 ---
 
-## 17. Data Leakage
+### 17. Data Leakage
 
 Data leakage happens when information from testing data, validation data, or future data accidentally affects training.
 
-### Data leakage example
+#### Data leakage example
 
 Task:
 
@@ -653,21 +667,21 @@ FinalExamScore
 
 This would not be available before prediction and directly reveals the answer.
 
-### Another data leakage example
+#### Another data leakage example
 
 Scaling the whole dataset before splitting may sometimes leak information from the test set into training.
 
-### Why It Is Bad
+#### Why It Is Bad
 
 The model may look better during evaluation than it will be in real use.
 
 ---
 
-## 18. Keeping Test Data Separate
+### 18. Keeping Test Data Separate
 
 The test set should be used only after the model is finalized.
 
-### Bad Practice
+#### Bad Practice
 
 ```text
 train model
@@ -680,7 +694,7 @@ test again
 
 This makes the test set part of the development process.
 
-### Better Practice
+#### Better Practice
 
 ```text
 train on training set
@@ -688,17 +702,17 @@ choose/tune using validation set
 final test once on test set
 ```
 
-### Key Idea
+#### Key Idea
 
 The test set should represent a fair final exam for the model.
 
 ---
 
-## 19. Validation and Hyperparameters
+### 19. Validation and Hyperparameters
 
 A hyperparameter is a model setting chosen before or during training, not learned directly from data.
 
-### Examples
+#### Examples
 
 Depending on model type, settings might include:
 
@@ -711,42 +725,42 @@ regularization strength
 number of clusters
 ```
 
-### Validation Use
+#### Validation Use
 
 Validation data helps choose settings that perform better on unseen-like data.
 
-### Student-Level Meaning
+#### Student-Level Meaning
 
 Validation data helps adjust model choices before the final test.
 
 ---
 
-## 20. Cross-validation Preview
+### 20. Cross-validation Preview
 
 Cross-validation is a method that uses different train/test splits to evaluate a model more reliably.
 
-### Simple Idea
+#### Simple Idea
 
 Instead of one split, the dataset is divided into several parts.
 
 The model is trained and evaluated multiple times using different parts.
 
-### Why Useful?
+#### Why Useful?
 
 It can give a more stable estimate when data is limited.
 
-### Level Control
+#### Level Control
 
 You do not need the mathematical details here.  
 Understand that cross-validation is another way to check performance using multiple splits.
 
 ---
 
-## 21. Stratified Splitting Preview
+### 21. Stratified Splitting Preview
 
 In classification, each split should ideally keep a similar class distribution.
 
-### Example
+#### Example
 
 If the full dataset has:
 
@@ -757,25 +771,25 @@ If the full dataset has:
 
 then training, validation, and testing sets should also have roughly similar proportions.
 
-### Why?
+#### Why?
 
 If the test set accidentally contains almost no spam examples, it will not properly test spam detection.
 
-### Key Idea
+#### Key Idea
 
 Splits should be representative.
 
 ---
 
-## 22. Representative Splits
+### 22. Representative Splits
 
 Training and testing data should reflect the real-world data the model will face.
 
-### Example: Speech Recognition
+#### Example: Speech Recognition
 
 If the model will be used by people with many accents, the training and testing data should include different accents.
 
-### Bad Split
+#### Bad Split
 
 Training data:
 
@@ -797,17 +811,17 @@ many accents
 
 The model may fail for many users.
 
-### Strong Answer
+#### Strong Answer
 
 A model should be trained and tested on data that represents the expected real-world use.
 
 ---
 
-## 23. Small Dataset Problems
+### 23. Small Dataset Problems
 
 If the dataset is very small, splitting becomes difficult.
 
-### Problems
+#### Problems
 
 ```text
 not enough training examples
@@ -817,7 +831,7 @@ model may overfit
 validation set may be too small
 ```
 
-### Possible Responses
+#### Possible Responses
 
 ```text
 collect more data
@@ -829,7 +843,7 @@ be careful interpreting results
 
 ---
 
-## 24. Time-based Splits
+### 24. Time-based Splits
 
 Some datasets involve time.
 
@@ -844,15 +858,15 @@ disease spread
 game player activity
 ```
 
-### Important
+#### Important
 
 For time-based prediction, training should usually use past data and testing should use later data.
 
-### Bad Practice
+#### Bad Practice
 
 Training on future data and testing on past data may be unrealistic.
 
-### Example
+#### Example
 
 To predict next month's sales:
 
@@ -864,11 +878,11 @@ test on Dec
 
 ---
 
-## 25. Data Preparation and Splitting
+### 25. Data Preparation and Splitting
 
 Data preparation should be done carefully to avoid leakage.
 
-### Common Preparation
+#### Common Preparation
 
 ```text
 clean data
@@ -879,19 +893,19 @@ remove irrelevant features
 split data
 ```
 
-### Leakage Risk
+#### Leakage Risk
 
 If preparation uses information from the whole dataset before splitting, it may leak test data information.
 
-### Safer Idea
+#### Safer Idea
 
 Learn preparation steps from training data, then apply them to validation and testing data.
 
 ---
 
-## 26. Workflow Example: Spam Detection
+### 26. Workflow Example: Spam Detection
 
-### Dataset
+#### Dataset
 
 ```text
 labelled emails
@@ -899,7 +913,7 @@ features: sender, words, links, attachments
 label: spam / not spam
 ```
 
-### Split
+#### Split
 
 ```text
 training emails
@@ -907,7 +921,7 @@ validation emails
 testing emails
 ```
 
-### Process
+#### Process
 
 ```text
 train model using training emails
@@ -915,21 +929,21 @@ choose settings using validation emails
 final test using testing emails
 ```
 
-### Goal
+#### Goal
 
 Check whether the spam filter works on new emails, not just emails it already saw.
 
 ---
 
-## 27. Workflow Example: House Price Prediction
+### 27. Workflow Example: House Price Prediction
 
-### Dataset
+#### Dataset
 
 ```text
 houses with known sale prices
 ```
 
-### Features
+#### Features
 
 ```text
 size
@@ -939,13 +953,13 @@ age
 distance to transport
 ```
 
-### Label
+#### Label
 
 ```text
 actual sale price
 ```
 
-### Split and Use
+#### Split and Use
 
 ```text
 training data → learn price patterns
@@ -953,19 +967,19 @@ validation data → choose model/settings
 testing data → estimate final price prediction error
 ```
 
-### Evaluation
+#### Evaluation
 
 Because this is regression, evaluation may use error measures such as mean absolute error.
 
 ---
 
-## 28. Workflow Example: Student Risk Prediction
+### 28. Workflow Example: Student Risk Prediction
 
-### Task
+#### Task
 
 Predict whether students are at risk of failing.
 
-### Features
+#### Features
 
 ```text
 attendance
@@ -975,49 +989,49 @@ LMS activity
 late submissions
 ```
 
-### Label
+#### Label
 
 ```text
 at risk / not at risk
 ```
 
-### Data Split Importance
+#### Data Split Importance
 
 Testing should use students not used during training, so the school can estimate whether the model works on future students.
 
-### Ethics
+#### Ethics
 
 Even if test performance is good, predictions should support students rather than unfairly label them.
 
 ---
 
-## 29. Workflow Example: Medical Image Model
+### 29. Workflow Example: Medical Image Model
 
-### Task
+#### Task
 
 Classify scans as showing possible disease signs.
 
-### Split Concerns
+#### Split Concerns
 
 The test set should contain images from patients not used in training.
 
-### Why?
+#### Why?
 
 If images from the same patient appear in both training and testing, the model may appear better than it really is.
 
-### Human Oversight
+#### Human Oversight
 
 A medical model should be evaluated carefully and reviewed by qualified professionals.
 
 ---
 
-## 30. Workflow Example: Game Match Outcome Prediction
+### 30. Workflow Example: Game Match Outcome Prediction
 
-### Task
+#### Task
 
 Predict match outcome or player skill level.
 
-### Features
+#### Features
 
 ```text
 rank
@@ -1028,7 +1042,7 @@ team composition
 recent performance
 ```
 
-### Label
+#### Label
 
 ```text
 win/loss
@@ -1036,17 +1050,17 @@ skill rating
 balanced/unbalanced match
 ```
 
-### Split Issue
+#### Split Issue
 
 If old game balance is different from current game balance, old training data may not represent current matches.
 
-### Monitoring
+#### Monitoring
 
 The model may need retraining as game updates change player behaviour.
 
 ---
 
-## 31. Why Evaluation Can Be Misleading
+### 31. Why Evaluation Can Be Misleading
 
 Even with splitting, evaluation can be misleading if:
 
@@ -1061,21 +1075,21 @@ metric is unsuitable
 real-world data changes over time
 ```
 
-### Example
+#### Example
 
 A fraud model may have high accuracy because most transactions are not fraud, but it may miss most fraud cases.
 
-### Key Idea
+#### Key Idea
 
 Good evaluation needs suitable data and suitable metrics.
 
 ---
 
-## 32. Training, Validation, Testing and Fairness
+### 32. Training, Validation, Testing and Fairness
 
 A model may perform well overall but poorly for some groups.
 
-### Example
+#### Example
 
 A speech model may have:
 
@@ -1084,23 +1098,23 @@ overall accuracy = 92%
 accuracy for one accent group = 70%
 ```
 
-### Why Check Groups?
+#### Why Check Groups?
 
 To avoid unfair or unsafe outcomes.
 
-### Good Practice
+#### Good Practice
 
 Evaluate performance across relevant groups when fairness matters.
 
 ---
 
-## 33. Monitoring After Deployment
+### 33. Monitoring After Deployment
 
 Testing before deployment is not enough.
 
 After the model is used, its performance should be monitored.
 
-### Why?
+#### Why?
 
 Real-world data may change.
 
@@ -1115,11 +1129,11 @@ economic changes
 student behaviour changes
 ```
 
-### Model Drift
+#### Model Drift
 
 Model drift happens when the model becomes less accurate because real-world data changes.
 
-### Response
+#### Response
 
 ```text
 collect new data
@@ -1130,9 +1144,9 @@ monitor fairness and errors
 
 ---
 
-## 34. Scenario Answer Bank
+### 34. Scenario Answer Bank
 
-### If Asked: “Why split data?”
+#### If Asked: “Why split data?”
 
 Use this structure:
 
@@ -1140,25 +1154,25 @@ Use this structure:
 Data is split so the model can be trained on one part and evaluated on unseen data. This gives a more reliable estimate of how well the model will perform on new real-world examples and helps detect overfitting.
 ```
 
-### If Asked: “Explain training data”
+#### If Asked: “Explain training data”
 
 ```text
 Training data is used to teach the model patterns between features and labels.
 ```
 
-### If Asked: “Explain validation data”
+#### If Asked: “Explain validation data”
 
 ```text
 Validation data is used during development to tune model settings or choose between models.
 ```
 
-### If Asked: “Explain testing data”
+#### If Asked: “Explain testing data”
 
 ```text
 Testing data is kept separate and used after training and tuning to evaluate the final model on unseen examples.
 ```
 
-### If Asked: “Explain overfitting from scores”
+#### If Asked: “Explain overfitting from scores”
 
 ```text
 The model performs much better on training data than testing data, suggesting it has learned the training examples too specifically and does not generalize well.
@@ -1272,9 +1286,11 @@ Explain why data is split before training and evaluation.
 
 Explain why testing on training data is a problem.
 
-### Question 6
+### Question 6 (Review)
 
-Explain generalization.
+[Review: Explain generalization](./overfitting-underfitting#review-8495c6c8df). Attempt the linked question again from memory before checking the explanation. This returns to the original exercise rather than introducing a new question.
+
+---
 
 ### Question 7
 

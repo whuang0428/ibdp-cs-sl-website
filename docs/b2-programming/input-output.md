@@ -1,6 +1,12 @@
-﻿# Input and Output
+---
+outline: [2, 2]
+---
+
+# Input and Output
 
 ## Start here
+
+[Detailed explanations](#detailed-explanations-and-worked-examples) · [Find the syllabus skill](../course-overview/syllabus-checklist)
 
 **Input** brings data into a program. **Output** sends information, messages, or results out of a program. A useful program often follows this pattern: ask the user for data, store the **user input** in a **variable**, process it, then **display** or **print** the result.
 
@@ -59,7 +65,7 @@ Many short programming questions follow the **input-process-output** pattern.
 | Process | Perform calculation or decision. | `total = quantity * price` |
 | Output | Display the result or message. | Output `"Total price: " + total` |
 
-IB pseudocode example:
+learning pseudocode example:
 
 ```text
 OUTPUT "Enter quantity"
@@ -382,10 +388,10 @@ A clear prompt tells the student what to enter, such as a mark from `0` to `100`
 
 ## Page map
 
-- [Lesson goals](#1-lesson-goals)
-- [Syllabus mapping](#2-syllabus-mapping)
+- [Lesson goals](#_1-lesson-goals)
+- [Syllabus mapping](#_2-syllabus-mapping)
 - [Core checklist](#core-checklist)
-- [Key terms and detailed lesson](#3-key-terms)
+- [Key terms and detailed lesson](#_3-key-terms)
 
 ---
 
@@ -394,7 +400,7 @@ A clear prompt tells the student what to enter, such as a mark from `0` to `100`
 By the end of this lesson, students should be able to:
 
 - explain the purpose of input and output in a program
-- write simple IB pseudocode using `INPUT` and `OUTPUT`
+- write simple learning pseudocode using `INPUT` and `OUTPUT`
 - use Java `Scanner` to input `int`, `double`, and `String` values
 - output text, variables, and combined messages in Java
 - explain the difference between `nextInt()`, `nextDouble()`, `next()`, and `nextLine()`
@@ -413,7 +419,7 @@ By the end of this lesson, students should be able to:
 | Label | SL Core |
 | Main skill | Reading data from the user and displaying results |
 | Connected topics | Variables, data types, selection, loops, testing, validation |
-| Programming language focus | IB pseudocode + Java |
+| Programming language focus | learning pseudocode + Java |
 | Exam relevance | Algorithm writing, code understanding, debugging, input validation |
 
 ::: tip Learning Focus
@@ -422,7 +428,11 @@ Input and output are the bridge between the user and the program. A program beco
 
 ---
 
-## 3. Key Terms
+## Detailed explanations and worked examples
+
+Use these sections when you need another explanation or a different example. For a first pass, complete the core route above and then attempt the practice below.
+
+### 3. Key Terms
 
 | English Term | 中文解释 | Exam-style meaning |
 |---|---|---|
@@ -439,12 +449,12 @@ Input and output are the bridge between the user and the program. A program beco
 
 ---
 
-## 4. Concept Explanation
+### 4. Concept Explanation
 
 <LangBlock>
 <template #cn>
 
-### 中文讲解
+#### 中文讲解
 
 大多数程序都需要和用户互动。用户给程序的数据叫 **input（输入）**，程序显示给用户的结果叫 **output（输出）**。
 
@@ -462,7 +472,7 @@ Input and output are the bridge between the user and the program. A program beco
 Input → Process → Output
 ```
 
-在 IB pseudocode 中，输入和输出通常写成：
+在 learning pseudocode 中，输入和输出通常写成：
 
 ```text
 INPUT name
@@ -493,7 +503,7 @@ Scanner input = new Scanner(System.in);
 
 <template #en>
 
-### English Explanation
+#### English Explanation
 
 Most programs need to interact with users. Data entered by the user is called **input**, and information displayed by the program is called **output**.
 
@@ -511,7 +521,7 @@ This is the classic structure:
 Input → Process → Output
 ```
 
-In IB pseudocode, input and output are often written as:
+In learning pseudocode, input and output are often written as:
 
 ```text
 INPUT name
@@ -543,9 +553,9 @@ The focus of this page is not only memorizing syntax. Students should understand
 
 ---
 
-## 5. Real-life Example
+### 5. Real-life Example
 
-### Example: Ticket Price Calculator
+#### Example: Ticket Price Calculator
 
 A cinema ticket system asks the user for their age and outputs a ticket type.
 
@@ -567,9 +577,9 @@ Input and output make a program interactive. Without input, the program always u
 
 ---
 
-## 6. IB Pseudocode: INPUT and OUTPUT
+### 6. Learning Pseudocode: INPUT and OUTPUT
 
-### 6.1 Basic Input
+#### 6.1 Basic Input
 
 ```text
 INPUT name
@@ -577,7 +587,7 @@ INPUT name
 
 This means the user enters a value and it is stored in the variable `name`.
 
-### 6.2 Basic Output
+#### 6.2 Basic Output
 
 ```text
 OUTPUT "Hello"
@@ -586,7 +596,7 @@ OUTPUT name
 
 This displays text or a variable value.
 
-### 6.3 Full Pseudocode Example
+#### 6.3 Full Pseudocode Example
 
 ```text
 OUTPUT "Enter your name"
@@ -605,9 +615,9 @@ Alice
 
 ---
 
-## 7. Java Output
+### 7. Java Output
 
-## 7.1 Output Text
+#### 7.1 Output Text
 
 ```java
 System.out.println("Hello");
@@ -619,7 +629,7 @@ Output:
 Hello
 ```
 
-## 7.2 Output a Variable
+#### 7.2 Output a Variable
 
 ```java
 int score = 90;
@@ -632,7 +642,7 @@ Output:
 90
 ```
 
-## 7.3 Output Text and Variable Together
+#### 7.3 Output Text and Variable Together
 
 ```java
 int score = 90;
@@ -649,14 +659,14 @@ The `+` joins the text and the variable. This is called **concatenation**.
 
 ---
 
-## 8. `print` vs `println`
+### 8. `print` vs `println`
 
 | Java Code | Meaning |
 |---|---|
 | `System.out.print()` | Outputs without moving to a new line |
 | `System.out.println()` | Outputs and moves to a new line |
 
-### Example
+#### Example
 
 ```java
 System.out.print("Hello ");
@@ -669,7 +679,7 @@ Output:
 Hello World
 ```
 
-### Example
+#### Example
 
 ```java
 System.out.println("Hello");
@@ -689,7 +699,7 @@ Use `print` when you want the user's input to appear on the same line as the pro
 
 ---
 
-## 9. Java Input Using Scanner
+### 9. Java Input Using Scanner
 
 To use `Scanner`, first import it:
 
@@ -724,7 +734,7 @@ public class InputExample {
 
 ---
 
-## 10. Scanner Methods
+### 10. Scanner Methods
 
 | Method | Reads | Example Input | Variable Type |
 |---|---|---|---|
@@ -735,9 +745,9 @@ public class InputExample {
 
 ---
 
-## 11. Input an Integer
+### 11. Input an Integer
 
-### Java Example
+#### Java Example
 
 ```java
 import java.util.Scanner;
@@ -756,14 +766,14 @@ public class InputInteger {
 }
 ```
 
-### Example Run
+#### Example Run
 
 ```text
 Enter your age: 16
 You are 16 years old.
 ```
 
-### Explanation
+#### Explanation
 
 | Code | Explanation |
 |---|---|
@@ -775,9 +785,9 @@ You are 16 years old.
 
 ---
 
-## 12. Input a Decimal Number
+### 12. Input a Decimal Number
 
-### Java Example
+#### Java Example
 
 ```java
 import java.util.Scanner;
@@ -796,7 +806,7 @@ public class InputDouble {
 }
 ```
 
-### Example Run
+#### Example Run
 
 ```text
 Enter price: 12.5
@@ -807,9 +817,9 @@ Use `double` when the value may contain decimals.
 
 ---
 
-## 13. Input a Single Word
+### 13. Input a Single Word
 
-### Java Example
+#### Java Example
 
 ```java
 import java.util.Scanner;
@@ -844,9 +854,9 @@ It stops at the space.
 
 ---
 
-## 14. Input a Full Line
+### 14. Input a Full Line
 
-### Java Example
+#### Java Example
 
 ```java
 import java.util.Scanner;
@@ -879,13 +889,13 @@ Alice Chen
 
 ---
 
-## 15. Worked Example 1: Input-Process-Output
+### 15. Worked Example 1: Input-Process-Output
 
-### Problem
+#### Problem
 
 Input two marks and output the average.
 
-### IB Pseudocode
+#### Learning Pseudocode
 
 ```text
 OUTPUT "Enter first mark"
@@ -899,7 +909,7 @@ average = (mark1 + mark2) / 2
 OUTPUT average
 ```
 
-### Java Code
+#### Java Code
 
 ```java
 import java.util.Scanner;
@@ -923,7 +933,7 @@ public class AverageMarks {
 }
 ```
 
-### Line-by-line Explanation
+#### Line-by-line Explanation
 
 | Code | Explanation |
 |---|---|
@@ -932,7 +942,7 @@ public class AverageMarks {
 | `(mark1 + mark2) / 2.0` | Calculates average as a decimal |
 | `System.out.println(...)` | Outputs result |
 
-### Example Trace
+#### Example Trace
 
 | mark1 | mark2 | Calculation | average |
 |---:|---:|---|---:|
@@ -946,13 +956,13 @@ Average: 77.5
 
 ---
 
-## 16. Worked Example 2: Input with Selection
+### 16. Worked Example 2: Input with Selection
 
-### Problem
+#### Problem
 
 Input a mark and output `"Pass"` if the mark is at least 50.
 
-### IB Pseudocode
+#### Learning Pseudocode
 
 ```text
 OUTPUT "Enter mark"
@@ -965,7 +975,7 @@ ELSE
 END IF
 ```
 
-### Java Code
+#### Java Code
 
 ```java
 import java.util.Scanner;
@@ -988,7 +998,7 @@ public class PassFailInput {
 }
 ```
 
-### Trace Table
+#### Trace Table
 
 | Input mark | Condition `mark >= 50` | Output |
 |---:|---|---|
@@ -998,13 +1008,13 @@ public class PassFailInput {
 
 ---
 
-## 17. Worked Example 3: Input with Validation
+### 17. Worked Example 3: Input with Validation
 
-### Problem
+#### Problem
 
 Input a mark and check whether it is valid. A valid mark is from 0 to 100 inclusive.
 
-### Java Code
+#### Java Code
 
 ```java
 import java.util.Scanner;
@@ -1027,7 +1037,7 @@ public class MarkInputValidation {
 }
 ```
 
-### Test Data
+#### Test Data
 
 | Input | Expected Output |
 |---:|---|
@@ -1043,11 +1053,11 @@ This combines input, data types, selection, Boolean operators, and testing.
 
 ---
 
-## 18. Common Scanner Problem: `nextInt()` then `nextLine()`
+### 18. Common Scanner Problem: `nextInt()` then `nextLine()`
 
 This is one of the most common Java input problems.
 
-### 18.1 Problem Code
+#### 18.1 Problem Code
 
 ```java
 import java.util.Scanner;
@@ -1070,7 +1080,7 @@ public class ScannerProblem {
 }
 ```
 
-### What Happens?
+#### What Happens?
 
 If the user enters:
 
@@ -1081,16 +1091,16 @@ Alice Chen
 
 The program may skip the full name input.
 
-### Why?
+#### Why?
 
 `nextInt()` reads the number but leaves the newline character in the input buffer.  
 Then `nextLine()` reads that leftover newline immediately.
 
 ---
 
-## 19. Fixing the `nextInt()` then `nextLine()` Problem
+### 19. Fixing the `nextInt()` then `nextLine()` Problem
 
-### Corrected Code
+#### Corrected Code
 
 ```java
 import java.util.Scanner;
@@ -1114,7 +1124,7 @@ public class ScannerFixed {
 }
 ```
 
-### Key Line
+#### Key Line
 
 ```java
 input.nextLine();
@@ -1128,9 +1138,9 @@ If your `nextLine()` seems to be skipped after `nextInt()` or `nextDouble()`, ad
 
 ---
 
-## 20. Input Mismatch Error
+### 20. Input Mismatch Error
 
-### Problem
+#### Problem
 
 If Java expects an integer but the user enters text, a runtime error may occur.
 
@@ -1152,7 +1162,7 @@ sixteen
 
 This can cause an `InputMismatchException`.
 
-### Defensive Idea
+#### Defensive Idea
 
 At this stage, students only need to understand the problem. Full exception handling can be introduced later.
 
@@ -1171,9 +1181,9 @@ System.out.print("Enter age as a whole number: ");
 
 ---
 
-## 21. Output Formatting Basics
+### 21. Output Formatting Basics
 
-### 21.1 Clear Labels
+#### 21.1 Clear Labels
 
 Weak output:
 
@@ -1187,7 +1197,7 @@ Better output:
 System.out.println("Average mark: " + average);
 ```
 
-### 21.2 Multiple Variables
+#### 21.2 Multiple Variables
 
 ```java
 String name = "Alice";
@@ -1202,7 +1212,7 @@ Output:
 Alice scored 85 marks.
 ```
 
-### 21.3 Basic Decimal Formatting
+#### 21.3 Basic Decimal Formatting
 
 For simple courses, outputting full decimals is acceptable.  
 If needed, Java can use `printf`:
@@ -1215,7 +1225,7 @@ This outputs average to 2 decimal places.
 
 ---
 
-## 22. Input Design: Good Prompts
+### 22. Input Design: Good Prompts
 
 A good prompt tells the user what to enter.
 
@@ -1404,7 +1414,7 @@ Write Java code to input a full name and age, then output both clearly.
 
 ### Question 5
 
-Write IB pseudocode for a program that inputs length and width, then outputs area.
+Write learning pseudocode for a program that inputs length and width, then outputs area.
 
 ### Question 6
 
@@ -1532,7 +1542,7 @@ A full name should use `nextLine()` because it may contain spaces. Age should us
 
 ### Question 5 [6 marks]
 
-Write IB pseudocode for a program that inputs two numbers, calculates their average, and outputs the result.
+Write learning pseudocode for a program that inputs two numbers, calculates their average, and outputs the result.
 
 <details>
 <summary>Mark Scheme Style Answer</summary>
@@ -1578,7 +1588,7 @@ Be careful if mixing `nextLine()` and `nextInt()`.
 
 ### Independent practice part B: Pseudocode
 
-Write IB pseudocode for a program that:
+Write learning pseudocode for a program that:
 
 1. inputs the number of items bought
 2. inputs the price per item

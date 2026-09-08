@@ -1,4 +1,4 @@
-﻿---
+---
 layout: home
 
 hero:
@@ -24,6 +24,10 @@ features:
   - title: Interactive Learning
     details: Explore static interactive demos for networks, databases, machine learning, algorithms, and OOP.
 ---
+
+::: tip Find your SL route
+Use the [syllabus checklist](./course-overview/syllabus-checklist) to find each required skill. Java is the main coding route here, with selected Python comparisons. Pseudocode is a planning aid; Paper 2 programming uses your studied Java or Python option.
+:::
 
 ## Choose Your Learning Path
 
@@ -103,7 +107,7 @@ For normal SL study, focus first on Theme A, Theme B, Assessment, Exam Practice,
 
 <a class="module-card" href="./a4-machine-learning/">
   <h3>A4 Machine Learning</h3>
-  <p>Training data, classification, model evaluation, bias, and overfitting.</p>
+  <p>Learning approaches, ML hardware, ethical issues, and emerging applications.</p>
 </a>
 
 <a class="module-card" href="./b1-computational-thinking/">

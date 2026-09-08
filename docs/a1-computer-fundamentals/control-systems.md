@@ -1,11 +1,19 @@
-﻿# Control Systems
+---
+outline: [2, 2]
+---
+
+# Control Systems
+
+::: info Study scope
+A1.3.6–A1.3.7 are HL topics. This page offers optional control-system examples. For SL operating-system requirements, study [Operating Systems](./operating-systems).
+:::
 
 ## Page map
 
-- [Lesson goals](#1-lesson-goals)
-- [Syllabus mapping](#2-syllabus-mapping)
-- [Core checklist](#core-checklist)
-- [Key terms and detailed lesson](#3-key-terms)
+- [Lesson goals](#_1-lesson-goals)
+- [Syllabus mapping](#_2-syllabus-mapping)
+- [Core checklist](#study-checklist)
+- [Key terms and detailed lesson](#_3-key-terms)
 
 ---
 
@@ -33,7 +41,7 @@ By the end of this lesson, students should be able to:
 | Item | Detail |
 |---|---|
 | Unit | A1 Computer Fundamentals |
-| Label | SL Core |
+| Label | HL extension |
 | Main skill | Understanding how computer systems monitor and control physical processes |
 | Connected topics | Hardware, input/output devices, embedded systems, sensors, actuators, operating systems, logic gates |
 | Practical focus | Explaining control system scenarios using input-process-output-feedback |
@@ -47,6 +55,8 @@ A control system is not just a program. It connects the digital computer system 
 
 ## Start here: sensors input, controller decides, actuator acts
 
+[Detailed explanations](#detailed-explanations-and-worked-examples) · [Find the syllabus skill](../course-overview/syllabus-checklist)
+
 A **control system** is a computer-based system that uses input data to control something in the physical world. It usually takes data from **sensors**, processes the data using a **processor/controller**, and controls output through **actuators**.
 
 The core pattern is:
@@ -59,7 +69,7 @@ If the system uses **feedback**, it checks the current result and adjusts again.
 
 ---
 
-## Core checklist
+## Study checklist
 
 By the end of this page, you should be able to:
 
@@ -266,7 +276,7 @@ A suitable sensor is a motion or proximity sensor. The input is data showing tha
 
 ### Question B [6 marks]
 
-Compare a monitoring system and a control system using a hospital example.
+Compare and contrast a monitoring system and a control system using a hospital example.
 
 <details>
 <summary>Mark Scheme Style Answer</summary>
@@ -290,7 +300,11 @@ A temperature sensor measures the current greenhouse temperature and sends the v
 
 ---
 
-## 3. Key Terms
+## Detailed explanations and worked examples
+
+Use these sections when you need another explanation or a different example. For a first pass, complete the core route above and then attempt the practice below.
+
+### 3. Key Terms
 
 | English Term | 中文解释 | Exam-style meaning |
 |---|---|---|
@@ -313,12 +327,12 @@ A temperature sensor measures the current greenhouse temperature and sends the v
 
 ---
 
-## 4. Concept Explanation
+### 4. Concept Explanation
 
 <LangBlock>
 <template #cn>
 
-### 中文讲解
+#### 中文讲解
 
 **Control system（控制系统）** 是一种用计算机或微处理器监测并控制设备或过程的系统。
 
@@ -388,7 +402,7 @@ feedback = check result and adjust
 
 <template #en>
 
-### English Explanation
+#### English Explanation
 
 A **control system** is a system that uses a computer or microprocessor to monitor and control a device or process.
 
@@ -459,11 +473,11 @@ feedback = check result and adjust
 
 ---
 
-## 5. What Is a Control System?
+### 5. What Is a Control System?
 
 A control system monitors and controls a physical process.
 
-### Common Examples
+#### Common Examples
 
 ```text
 automatic washing machine
@@ -478,7 +492,7 @@ robot arm
 street lighting system
 ```
 
-### Basic Structure
+#### Basic Structure
 
 ```text
 Input → Processing → Output
@@ -490,7 +504,7 @@ For control systems, this often becomes:
 Sensor → Controller → Actuator
 ```
 
-### Diagram
+#### Diagram
 
 ```mermaid
 flowchart LR
@@ -500,11 +514,11 @@ flowchart LR
 
 ---
 
-## 6. Sensors
+### 6. Sensors
 
 A sensor is an input device that detects a physical condition and converts it into data.
 
-### Common Sensors
+#### Common Sensors
 
 | Sensor | Detects |
 |---|---|
@@ -519,7 +533,7 @@ A sensor is an input device that detects a physical condition and converts it in
 | gas sensor | gas concentration |
 | water level sensor | liquid level |
 
-### Key Idea
+#### Key Idea
 
 A sensor does not usually perform the final physical action.  
 It provides input data for the controller.
@@ -530,11 +544,11 @@ A sensor is an input device that detects a physical quantity and sends data to t
 
 ---
 
-## 7. Actuators
+### 7. Actuators
 
 An actuator is an output device that causes a physical action.
 
-### Common Actuators
+#### Common Actuators
 
 | Actuator | Physical Action |
 |---|---|
@@ -549,7 +563,7 @@ An actuator is an output device that causes a physical action.
 | brake actuator | applies braking force |
 | lock mechanism | locks/unlocks door |
 
-### Key Idea
+#### Key Idea
 
 An actuator changes something in the physical world.
 
@@ -559,7 +573,7 @@ An actuator is an output device that receives a signal from the controller and p
 
 ---
 
-## 8. Controller / Microprocessor
+### 8. Controller / Microprocessor
 
 The controller processes input data and decides what action should happen.
 
@@ -574,7 +588,7 @@ turn actuators on or off
 adjust output gradually
 ```
 
-### Example
+#### Example
 
 A greenhouse controller may use:
 
@@ -596,13 +610,13 @@ switch on lights
 
 ---
 
-## 9. Threshold and Set Point
+### 9. Threshold and Set Point
 
 A threshold is a value used for comparison.
 
 A set point is a target value the system tries to maintain.
 
-### Example: Heating
+#### Example: Heating
 
 ```text
 set point = 22°C
@@ -628,7 +642,7 @@ Decision:
 turn heating off
 ```
 
-### Example: Alarm
+#### Example: Alarm
 
 ```text
 sound level threshold = 80 dB
@@ -643,13 +657,13 @@ sound alarm
 
 ---
 
-## 10. Open-loop Control Systems
+### 10. Open-loop Control Systems
 
 An open-loop control system does not use feedback.
 
 It does not check whether the desired result has been achieved.
 
-### Example: Timed Sprinkler
+#### Example: Timed Sprinkler
 
 ```text
 At 7:00 AM, sprinkler turns on.
@@ -665,7 +679,7 @@ rain
 plant condition
 ```
 
-### Diagram
+#### Diagram
 
 ```mermaid
 flowchart LR
@@ -674,7 +688,7 @@ flowchart LR
     A --> O[Output action]
 ```
 
-### Advantages
+#### Advantages
 
 ```text
 simple
@@ -683,7 +697,7 @@ easy to design
 fewer sensors needed
 ```
 
-### Disadvantages
+#### Disadvantages
 
 ```text
 less accurate
@@ -694,13 +708,13 @@ does not adapt to changes
 
 ---
 
-## 11. Closed-loop Control Systems
+### 11. Closed-loop Control Systems
 
 A closed-loop control system uses feedback.
 
 It checks the result and adjusts output.
 
-### Example: Thermostat
+#### Example: Thermostat
 
 ```text
 temperature sensor reads current temperature
@@ -710,7 +724,7 @@ sensor checks temperature again
 system repeats
 ```
 
-### Diagram
+#### Diagram
 
 ```mermaid
 flowchart LR
@@ -720,7 +734,7 @@ flowchart LR
     P --> S
 ```
 
-### Advantages
+#### Advantages
 
 ```text
 more accurate
@@ -729,7 +743,7 @@ adapts to changes
 can maintain target value
 ```
 
-### Disadvantages
+#### Disadvantages
 
 ```text
 more complex
@@ -740,7 +754,7 @@ may need careful tuning
 
 ---
 
-## 12. Open-loop vs Closed-loop
+### 12. Open-loop vs Closed-loop
 
 | Feature | Open-loop | Closed-loop |
 |---|---|---|
@@ -752,7 +766,7 @@ may need careful tuning
 | Example | timed sprinkler | thermostat |
 | Main weakness | cannot correct errors | needs sensors/control design |
 
-### Quick Memory
+#### Quick Memory
 
 ```text
 open-loop = no feedback
@@ -761,11 +775,11 @@ closed-loop = feedback
 
 ---
 
-## 13. Feedback
+### 13. Feedback
 
 Feedback means information about the output or current state is sent back into the system.
 
-### Why Feedback Matters
+#### Why Feedback Matters
 
 Feedback allows the system to:
 
@@ -777,7 +791,7 @@ respond to changes
 maintain stability
 ```
 
-### Example
+#### Example
 
 In a heating system:
 
@@ -792,9 +806,9 @@ The temperature reading is feedback.
 
 ---
 
-## 14. Worked Example: Automatic Heating System
+### 14. Worked Example: Automatic Heating System
 
-### Goal
+#### Goal
 
 Maintain room temperature at:
 
@@ -802,7 +816,7 @@ Maintain room temperature at:
 22°C
 ```
 
-### Components
+#### Components
 
 | Component | Example |
 |---|---|
@@ -812,7 +826,7 @@ Maintain room temperature at:
 | Set point | 22°C |
 | Output | heating on/off |
 
-### Process
+#### Process
 
 ```text
 1. Temperature sensor reads room temperature.
@@ -822,19 +836,19 @@ Maintain room temperature at:
 5. Sensor continues sending readings.
 ```
 
-### Type
+#### Type
 
 This is a closed-loop system because it uses temperature feedback.
 
 ---
 
-## 15. Worked Example: Automatic Door
+### 15. Worked Example: Automatic Door
 
-### Goal
+#### Goal
 
 Open the door when a person is nearby.
 
-### Components
+#### Components
 
 | Component | Example |
 |---|---|
@@ -843,7 +857,7 @@ Open the door when a person is nearby.
 | Actuator | door motor |
 | Output | door opens/closes |
 
-### Process
+#### Process
 
 ```text
 1. Sensor detects person near door.
@@ -853,7 +867,7 @@ Open the door when a person is nearby.
 5. After delay or no person detected, motor closes door.
 ```
 
-### Possible Feedback
+#### Possible Feedback
 
 Some doors may use feedback sensors to check:
 
@@ -865,7 +879,7 @@ person still in doorway
 
 ---
 
-## 16. Worked Example: Traffic Lights
+### 16. Worked Example: Traffic Lights
 
 A traffic light control system may use:
 
@@ -877,7 +891,7 @@ controller
 lights
 ```
 
-### Simple Timed System
+#### Simple Timed System
 
 A purely timed traffic light can be open-loop:
 
@@ -889,7 +903,7 @@ red for 60 seconds
 
 It does not check traffic conditions.
 
-### Sensor-based System
+#### Sensor-based System
 
 A sensor-based traffic light can be closed-loop:
 
@@ -903,7 +917,7 @@ This uses input from the environment.
 
 ---
 
-## 17. Worked Example: Greenhouse Control
+### 17. Worked Example: Greenhouse Control
 
 A greenhouse may need to control:
 
@@ -914,7 +928,7 @@ light
 soil moisture
 ```
 
-### Components
+#### Components
 
 | Input Sensor | Possible Actuator |
 |---|---|
@@ -923,7 +937,7 @@ soil moisture
 | light sensor | grow lights / blinds |
 | soil moisture sensor | water pump |
 
-### Example Rule
+#### Example Rule
 
 ```text
 IF soil moisture is below threshold
@@ -934,11 +948,11 @@ This connects control systems to programming conditions and logic.
 
 ---
 
-## 18. Worked Example: Washing Machine
+### 18. Worked Example: Washing Machine
 
 A washing machine contains an embedded control system.
 
-### Inputs
+#### Inputs
 
 ```text
 water level sensor
@@ -947,7 +961,7 @@ temperature sensor
 user program selection
 ```
 
-### Outputs
+#### Outputs
 
 ```text
 motor rotation
@@ -958,7 +972,7 @@ display lights
 buzzer
 ```
 
-### Process
+#### Process
 
 ```text
 1. User selects washing program.
@@ -972,7 +986,7 @@ buzzer
 
 ---
 
-## 19. Control Systems and Embedded Systems
+### 19. Control Systems and Embedded Systems
 
 Many control systems are embedded systems.
 
@@ -989,7 +1003,7 @@ traffic light controller
 robot vacuum
 ```
 
-### Connection
+#### Connection
 
 | Embedded System Idea | Control System Example |
 |---|---|
@@ -1001,7 +1015,7 @@ robot vacuum
 
 ---
 
-## 20. Real-time Response
+### 20. Real-time Response
 
 Some control systems must respond quickly.
 
@@ -1015,7 +1029,7 @@ industrial safety shutoff
 robot collision detection
 ```
 
-### Why Timing Matters
+#### Why Timing Matters
 
 If response is late:
 
@@ -1026,13 +1040,13 @@ system may fail
 damage may happen
 ```
 
-### Exam Phrase
+#### Exam Phrase
 
 A real-time control system must process inputs and produce outputs within a required time limit.
 
 ---
 
-## 21. Control System Algorithm Pattern
+### 21. Control System Algorithm Pattern
 
 Many control systems follow this pattern:
 
@@ -1045,7 +1059,7 @@ LOOP forever
 END LOOP
 ```
 
-### Example Pseudocode
+#### Example Pseudocode
 
 ```text
 REPEAT
@@ -1058,13 +1072,13 @@ REPEAT
 FOREVER
 ```
 
-### Key Idea
+#### Key Idea
 
 Control systems often continuously monitor and adjust.
 
 ---
 
-## 22. Control Systems and Logic Gates
+### 22. Control Systems and Logic Gates
 
 Control systems can use Boolean logic.
 
@@ -1096,7 +1110,7 @@ This connects control systems with logic gates and programming conditions.
 
 ---
 
-## 23. Advantages of Computer Control Systems
+### 23. Advantages of Computer Control Systems
 
 | Advantage | Explanation |
 |---|---|
@@ -1111,7 +1125,7 @@ This connects control systems with logic gates and programming conditions.
 
 ---
 
-## 24. Limitations and Risks
+### 24. Limitations and Risks
 
 | Limitation / Risk | Explanation |
 |---|---|
@@ -1124,7 +1138,7 @@ This connects control systems with logic gates and programming conditions.
 | Security risk | Connected control systems may be attacked |
 | Poor calibration | Sensor readings may be inaccurate |
 
-### Example
+#### Example
 
 If a temperature sensor gives incorrect readings, a heating system may turn heating on or off at the wrong time.
 

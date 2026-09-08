@@ -1,4 +1,12 @@
-﻿# Classification and Regression
+---
+outline: [2, 2]
+---
+
+# Classification and Regression
+
+::: info Study scope
+Recognizing categories versus numeric predictions supports SL learning approaches. Constructing or analysing particular regression/classification models is HL depth.
+:::
 
 ## 1. Lesson Goals
 
@@ -25,7 +33,7 @@ By the end of this lesson, students should be able to:
 | Item | Detail |
 |---|---|
 | Unit | A4 Machine Learning |
-| Label | SL Core |
+| Label | SL supporting concepts; optional HL model detail |
 | Main skill | Distinguishing two major supervised learning task types |
 | Connected topics | ML fundamentals, data/features/labels, supervised learning, training/testing/validation, model evaluation, overfitting/underfitting |
 | Practical focus | Identifying output type and choosing classification or regression from a scenario |
@@ -39,6 +47,8 @@ Classification predicts a category. Regression predicts a numerical value. Both 
 
 ## Start here: category or number
 
+[Detailed explanations](#detailed-explanations-and-worked-examples) · [Find the syllabus skill](../course-overview/syllabus-checklist)
+
 Look at the required output:
 
 ```text
@@ -48,7 +58,7 @@ numerical value -> regression
 
 Both tasks can use labelled training data. The scenario, features, and required output determine which task is suitable.
 
-## Core checklist
+## Study checklist
 
 After studying this page, you should be able to:
 
@@ -71,7 +81,11 @@ After studying this page, you should be able to:
 
 ---
 
-## 3. Key Terms
+## Detailed explanations and worked examples
+
+Use these sections when you need another explanation or a different example. For a first pass, complete the core route above and then attempt the practice below.
+
+### 3. Key Terms
 
 | English Term | 中文解释 | Exam-style meaning |
 |---|---|---|
@@ -99,12 +113,12 @@ After studying this page, you should be able to:
 
 ---
 
-## 4. Concept Explanation
+### 4. Concept Explanation
 
 <LangBlock>
 <template #cn>
 
-### 中文讲解
+#### 中文讲解
 
 Classification 和 regression 都属于 supervised learning。  
 它们都使用 labelled data 训练 model。
@@ -172,7 +186,7 @@ regression = how much / how many?
 
 <template #en>
 
-### English Explanation
+#### English Explanation
 
 Classification and regression are both supervised learning tasks.  
 Both use labelled data to train a model.
@@ -241,17 +255,17 @@ regression = how much / how many?
 
 ---
 
-## 5. Classification
+### 5. Classification
 
 Classification is a supervised learning task where the model predicts a category or class.
 
-### Pattern
+#### Pattern
 
 ```text
 features → trained model → predicted class
 ```
 
-### Example
+#### Example
 
 Spam detection:
 
@@ -259,7 +273,7 @@ Spam detection:
 email features → model → Spam / NotSpam
 ```
 
-### Output Type
+#### Output Type
 
 The output is a category:
 
@@ -282,11 +296,11 @@ Classification is a supervised learning task where the model predicts a discrete
 
 ---
 
-## 6. Binary Classification
+### 6. Binary Classification
 
 Binary classification has two possible classes.
 
-### Examples
+#### Examples
 
 ```text
 spam / not spam
@@ -298,7 +312,7 @@ positive / negative
 churn / not churn
 ```
 
-### Example Dataset
+#### Example Dataset
 
 | AttendanceRate | PreviousScore | Label |
 |---:|---:|---|
@@ -306,17 +320,17 @@ churn / not churn
 | 60 | 45 | Fail |
 | 88 | 76 | Pass |
 
-### Key Idea
+#### Key Idea
 
 The label has exactly two possible categories.
 
 ---
 
-## 7. Multi-class Classification
+### 7. Multi-class Classification
 
 Multi-class classification has more than two possible classes.
 
-### Examples
+#### Examples
 
 ```text
 image = cat / dog / car / bird
@@ -326,7 +340,7 @@ language = English / Chinese / Spanish / French
 game role = tank / healer / damage / support
 ```
 
-### Example Dataset
+#### Example Dataset
 
 | MessageLength | ContainsPaymentWord | ContainsBugWord | TicketType |
 |---:|---|---|---|
@@ -334,23 +348,23 @@ game role = tank / healer / damage / support
 | 80 | false | true | Technical |
 | 60 | false | false | Account |
 
-### Key Idea
+#### Key Idea
 
 The model chooses one category from several possible categories.
 
 ---
 
-## 8. Regression
+### 8. Regression
 
 Regression is a supervised learning task where the model predicts a numerical value.
 
-### Pattern
+#### Pattern
 
 ```text
 features → trained model → predicted number
 ```
 
-### Examples
+#### Examples
 
 ```text
 house features → house price
@@ -361,7 +375,7 @@ shop history → sales amount
 game data → predicted player rating
 ```
 
-### Output Type
+#### Output Type
 
 The output is a number:
 
@@ -379,7 +393,7 @@ Regression is a supervised learning task where the model predicts a numerical or
 
 ---
 
-## 9. Classification vs Regression
+### 9. Classification vs Regression
 
 | Feature | Classification | Regression |
 |---|---|---|
@@ -390,7 +404,7 @@ Regression is a supervised learning task where the model predicts a numerical or
 | Label type | discrete category | numerical value |
 | Evaluation examples | accuracy, precision, recall | mean absolute error, mean squared error |
 
-### Quick Memory
+#### Quick Memory
 
 ```text
 classification = category
@@ -399,7 +413,7 @@ regression = number
 
 ---
 
-## 10. How to Identify the Task Type
+### 10. How to Identify the Task Type
 
 Ask:
 
@@ -407,7 +421,7 @@ Ask:
 What is the model trying to output?
 ```
 
-### If the output is a category
+#### If the output is a category
 
 Use classification.
 
@@ -419,7 +433,7 @@ Is this transaction fraud? fraud/not fraud
 What kind of image is this? cat/dog/car
 ```
 
-### If the output is a number
+#### If the output is a number
 
 Use regression.
 
@@ -431,14 +445,14 @@ How many minutes will delivery take?
 What score will the student get?
 ```
 
-### Exam Tip
+#### Exam Tip
 
 Do not focus only on the input.  
 Focus on the output/label.
 
 ---
 
-## 11. Classification Dataset Example
+### 11. Classification Dataset Example
 
 Task:
 
@@ -476,7 +490,7 @@ because the label is a category.
 
 ---
 
-## 12. Regression Dataset Example
+### 12. Regression Dataset Example
 
 Task:
 
@@ -514,11 +528,11 @@ because the label is numerical.
 
 ---
 
-## 13. Classification Output Scores
+### 13. Classification Output Scores
 
 Some classification models output a score or probability before choosing a class.
 
-### Example
+#### Example
 
 A spam model may output:
 
@@ -533,11 +547,11 @@ if probability >= 0.50 → Spam
 else → NotSpam
 ```
 
-### Important
+#### Important
 
 Even if the model uses numbers internally, the final task is classification if the final output is a category.
 
-### Example
+#### Example
 
 ```text
 0.87 → Spam
@@ -547,34 +561,34 @@ is still classification.
 
 ---
 
-## 14. Thresholds
+### 14. Thresholds
 
 A threshold is a cut-off value used to decide a class.
 
-### Example: Fraud Detection
+#### Example: Fraud Detection
 
 ```text
 if fraud score >= 0.80 → flag as possible fraud
 if fraud score < 0.80 → not flagged
 ```
 
-### Threshold Trade-off
+#### Threshold Trade-off
 
 A lower threshold may catch more fraud but also create more false alarms.
 
 A higher threshold may reduce false alarms but miss more fraud.
 
-### Student-Level Idea
+#### Student-Level Idea
 
 Threshold choice affects the type and number of classification mistakes.
 
 ---
 
-## 15. Regression Output
+### 15. Regression Output
 
 Regression predicts a number.
 
-### Example: Delivery Time
+#### Example: Delivery Time
 
 Input features:
 
@@ -590,7 +604,7 @@ Model output:
 estimated delivery time = 38 minutes
 ```
 
-### Error
+#### Error
 
 If the actual delivery time is 45 minutes:
 
@@ -602,7 +616,7 @@ Regression is evaluated by how close predictions are to actual values.
 
 ---
 
-## 16. Classification Applications
+### 16. Classification Applications
 
 Classification is used in many real systems.
 
@@ -621,7 +635,7 @@ Classification is used in many real systems.
 
 ---
 
-## 17. Regression Applications
+### 17. Regression Applications
 
 Regression is used when the output is a number.
 
@@ -640,11 +654,11 @@ Regression is used when the output is a number.
 
 ---
 
-## 18. Same Scenario, Different Task Type
+### 18. Same Scenario, Different Task Type
 
 Some scenarios can be classification or regression depending on the output.
 
-### Student Performance
+#### Student Performance
 
 Classification:
 
@@ -658,7 +672,7 @@ Regression:
 predict final exam score
 ```
 
-### Medical System
+#### Medical System
 
 Classification:
 
@@ -672,7 +686,7 @@ Regression:
 predict blood glucose level
 ```
 
-### Delivery System
+#### Delivery System
 
 Classification:
 
@@ -686,31 +700,31 @@ Regression:
 predict delivery time in minutes
 ```
 
-### Key Idea
+#### Key Idea
 
 The output decides the task type.
 
 ---
 
-## 19. Features and Labels
+### 19. Features and Labels
 
 Both classification and regression use features and labels in supervised learning.
 
-### Classification Example
+#### Classification Example
 
 ```text
 features = sender, links, words
 label = Spam / NotSpam
 ```
 
-### Regression Example
+#### Regression Example
 
 ```text
 features = house size, location, rooms
 label = sale price
 ```
 
-### Exam Structure
+#### Exam Structure
 
 When answering scenario questions:
 
@@ -724,11 +738,11 @@ When answering scenario questions:
 
 ---
 
-## 20. Data Quality in Classification
+### 20. Data Quality in Classification
 
 Classification models can be damaged by poor data.
 
-### Problems
+#### Problems
 
 ```text
 incorrect class labels
@@ -740,23 +754,23 @@ ambiguous categories
 duplicate examples
 ```
 
-### Example
+#### Example
 
 A fraud dataset may contain very few fraud examples.
 
 The model may predict `not fraud` for most transactions and appear accurate but fail to catch fraud.
 
-### Key Point
+#### Key Point
 
 Accuracy alone may be misleading for unbalanced classification.
 
 ---
 
-## 21. Data Quality in Regression
+### 21. Data Quality in Regression
 
 Regression models can also be damaged by poor data.
 
-### Problems
+#### Problems
 
 ```text
 incorrect numerical labels
@@ -768,27 +782,27 @@ biased samples
 irrelevant features
 ```
 
-### Example
+#### Example
 
 If house prices are recorded in different currencies without conversion, the model may learn wrong patterns.
 
-### Key Point
+#### Key Point
 
 Regression depends on reliable numerical labels and meaningful features.
 
 ---
 
-## 22. Classification Evaluation Preview
+### 22. Classification Evaluation Preview
 
 Classification predictions are often evaluated by comparing predicted classes with true classes.
 
-### Simple Metric
+#### Simple Metric
 
 ```text
 accuracy = correct predictions / total predictions
 ```
 
-### More Detailed Metrics
+#### More Detailed Metrics
 
 ```text
 precision
@@ -797,24 +811,24 @@ F1 score
 confusion matrix
 ```
 
-### Why Accuracy May Not Be Enough
+#### Why Accuracy May Not Be Enough
 
 In fraud detection, if only 1% of transactions are fraud, predicting `not fraud` all the time gives 99% accuracy but is useless for finding fraud.
 
 ---
 
-## 23. Confusion Matrix Preview
+### 23. Confusion Matrix Preview
 
 A confusion matrix shows correct and incorrect predictions.
 
-### Binary Classification Example
+#### Binary Classification Example
 
 |  | Predicted Spam | Predicted NotSpam |
 |---|---:|---:|
 | Actual Spam | true positive | false negative |
 | Actual NotSpam | false positive | true negative |
 
-### Meaning
+#### Meaning
 
 It helps show:
 
@@ -824,17 +838,17 @@ how many real spam emails were missed
 how many normal emails were wrongly flagged
 ```
 
-### More Detail
+#### More Detail
 
 Confusion matrix, precision, and recall are covered in Model Evaluation.
 
 ---
 
-## 24. Regression Evaluation Preview
+### 24. Regression Evaluation Preview
 
 Regression is evaluated by the size of prediction errors.
 
-### Example
+#### Example
 
 | Actual Delivery Time | Predicted Delivery Time | Error |
 |---:|---:|---:|
@@ -842,7 +856,7 @@ Regression is evaluated by the size of prediction errors.
 | 50 | 60 | 10 |
 | 30 | 27 | 3 |
 
-### Common Metrics
+#### Common Metrics
 
 ```text
 mean absolute error
@@ -850,7 +864,7 @@ mean squared error
 root mean squared error
 ```
 
-### Student-Level Meaning
+#### Student-Level Meaning
 
 For regression, we ask:
 
@@ -860,26 +874,26 @@ How close are the predicted numbers to the real numbers?
 
 ---
 
-## 25. Overfitting in Classification and Regression
+### 25. Overfitting in Classification and Regression
 
 Overfitting can happen in both classification and regression.
 
-### Classification Example
+#### Classification Example
 
 A model memorizes exact training emails and fails on new spam tactics.
 
-### Regression Example
+#### Regression Example
 
 A house price model fits noise in old sale data and predicts poorly for new houses.
 
-### Symptom
+#### Symptom
 
 ```text
 high training performance
 low testing performance
 ```
 
-### Fix Ideas
+#### Fix Ideas
 
 ```text
 more representative data
@@ -891,26 +905,26 @@ proper validation
 
 ---
 
-## 26. Underfitting in Classification and Regression
+### 26. Underfitting in Classification and Regression
 
 Underfitting means the model is too simple or has poor features.
 
-### Classification Example
+#### Classification Example
 
 A spam model only checks email length and ignores words/links.
 
-### Regression Example
+#### Regression Example
 
 A house price model only uses number of doors.
 
-### Symptom
+#### Symptom
 
 ```text
 low training performance
 low testing performance
 ```
 
-### Fix Ideas
+#### Fix Ideas
 
 ```text
 better features
@@ -922,19 +936,19 @@ less overly simple assumptions
 
 ---
 
-## 27. Bias and Fairness
+### 27. Bias and Fairness
 
 Classification and regression can both produce unfair results.
 
-### Classification Bias
+#### Classification Bias
 
 A hiring classifier may unfairly reject applicants from underrepresented groups.
 
-### Regression Bias
+#### Regression Bias
 
 A loan amount prediction model may predict lower suitable loan amounts for certain groups due to biased historical data.
 
-### Causes
+#### Causes
 
 ```text
 biased training data
@@ -945,7 +959,7 @@ wrong labels
 unequal measurement quality
 ```
 
-### Protection
+#### Protection
 
 ```text
 check data sources
@@ -957,11 +971,11 @@ monitor real-world outcomes
 
 ---
 
-## 28. Privacy Concerns
+### 28. Privacy Concerns
 
 Both task types may use personal data.
 
-### Examples
+#### Examples
 
 ```text
 student records
@@ -973,7 +987,7 @@ messages
 game behaviour
 ```
 
-### Privacy Controls
+#### Privacy Controls
 
 ```text
 data minimization
@@ -985,17 +999,17 @@ retention limits
 clear purpose
 ```
 
-### Key Point
+#### Key Point
 
 Do not collect sensitive data just because it might improve performance.
 
 ---
 
-## 29. Human Oversight
+### 29. Human Oversight
 
 Human oversight is important when classification or regression affects people.
 
-### Examples
+#### Examples
 
 ```text
 medical risk classification
@@ -1006,7 +1020,7 @@ job applicant screening
 criminal risk prediction
 ```
 
-### Why?
+#### Why?
 
 Models can be wrong, biased, or hard to explain.
 
@@ -1014,13 +1028,13 @@ Human review can consider context not captured by the model.
 
 ---
 
-## 30. Worked Example: Spam Detection
+### 30. Worked Example: Spam Detection
 
-### Task
+#### Task
 
 Predict whether an email is spam.
 
-### Features
+#### Features
 
 ```text
 sender known
@@ -1030,31 +1044,31 @@ attachment presence
 message length
 ```
 
-### Label
+#### Label
 
 ```text
 Spam / NotSpam
 ```
 
-### Task Type
+#### Task Type
 
 ```text
 classification
 ```
 
-### Reason
+#### Reason
 
 The output is a category.
 
 ---
 
-## 31. Worked Example: House Price Prediction
+### 31. Worked Example: House Price Prediction
 
-### Task
+#### Task
 
 Predict house sale price.
 
-### Features
+#### Features
 
 ```text
 size
@@ -1064,27 +1078,27 @@ age
 distance to transport
 ```
 
-### Label
+#### Label
 
 ```text
 actual sale price
 ```
 
-### Task Type
+#### Task Type
 
 ```text
 regression
 ```
 
-### Reason
+#### Reason
 
 The output is a numerical value.
 
 ---
 
-## 32. Worked Example: Student Performance
+### 32. Worked Example: Student Performance
 
-### Version A
+#### Version A
 
 Task:
 
@@ -1104,7 +1118,7 @@ Reason:
 output is a category
 ```
 
-### Version B
+#### Version B
 
 Task:
 
@@ -1126,9 +1140,9 @@ output is a number
 
 ---
 
-## 33. Worked Example: Delivery System
+### 33. Worked Example: Delivery System
 
-### Version A
+#### Version A
 
 Task:
 
@@ -1148,7 +1162,7 @@ Label:
 Late / NotLate
 ```
 
-### Version B
+#### Version B
 
 Task:
 
@@ -1170,9 +1184,9 @@ number of minutes
 
 ---
 
-## 34. Worked Example: Medical Support
+### 34. Worked Example: Medical Support
 
-### Classification
+#### Classification
 
 Task:
 
@@ -1186,7 +1200,7 @@ Output:
 category
 ```
 
-### Regression
+#### Regression
 
 Task:
 
@@ -1200,15 +1214,15 @@ Output:
 number
 ```
 
-### Important
+#### Important
 
 Medical predictions require careful evaluation and human expert review.
 
 ---
 
-## 35. Worked Example: Game Matchmaking
+### 35. Worked Example: Game Matchmaking
 
-### Classification Task
+#### Classification Task
 
 ```text
 predict match outcome = win / loss
@@ -1220,7 +1234,7 @@ Type:
 classification
 ```
 
-### Regression Task
+#### Regression Task
 
 ```text
 predict player skill rating
@@ -1232,7 +1246,7 @@ Type:
 regression
 ```
 
-### Possible Features
+#### Possible Features
 
 ```text
 rank
@@ -1245,33 +1259,33 @@ team composition
 
 ---
 
-## 36. Scenario Answer Bank
+### 36. Scenario Answer Bank
 
-### If Asked: “Define classification”
+#### If Asked: “Define classification”
 
 ```text
 Classification is a supervised learning task where the model predicts a discrete class or category.
 ```
 
-### If Asked: “Define regression”
+#### If Asked: “Define regression”
 
 ```text
 Regression is a supervised learning task where the model predicts a numerical value.
 ```
 
-### If Asked: “Classification or regression?”
+#### If Asked: “Classification or regression?”
 
 ```text
 This is [classification/regression] because the model output is a [category/number].
 ```
 
-### If Asked: “Identify features and label”
+#### If Asked: “Identify features and label”
 
 ```text
 The features are [inputs] because they are used to make the prediction. The label is [output] because it is the correct value the model learns to predict.
 ```
 
-### If Asked: “Explain evaluation difference”
+#### If Asked: “Explain evaluation difference”
 
 ```text
 Classification is evaluated by comparing predicted classes with actual classes, using measures such as accuracy or a confusion matrix. Regression is evaluated by measuring how close predicted numbers are to actual numbers, using error measures such as mean absolute error.
@@ -1279,7 +1293,7 @@ Classification is evaluated by comparing predicted classes with actual classes, 
 
 ---
 
-## 37. Common Misconceptions
+### 37. Common Misconceptions
 
 | Mistake | Why it is wrong | Better understanding |
 |---|---|---|
@@ -1365,25 +1379,62 @@ Regression, because the output is a number.
 
 ## 39. Independent Practice
 
-### Question 1
+### Question 1 (Review)
 
-Define classification.
+[Review: Define classification](../exam-practice/a3-a4-practice#review-8fcb9e8dbc). Attempt the linked question again from memory before checking the explanation. This returns to the original exercise rather than introducing a new question.
 
-### Question 2
+---
 
-Define regression.
+### Question 2 (Review)
+
+[Review: Define regression](../exam-practice/a3-a4-practice#review-cf2ddd686a). Attempt the linked question again from memory before checking the explanation. This returns to the original exercise rather than introducing a new question.
+
+---
+
+<a id="review-59ed919533"></a>
 
 ### Question 3
 
 Explain the difference between classification and regression.
 
+<a id="review-49db85b787"></a>
+
+<details>
+<summary>Check your answer</summary>
+
+Classification predicts a category, such as damaged or undamaged. Regression predicts a numerical quantity, such as repair cost. The distinction concerns the target being predicted, not whether the input features are numerical.
+
+</details>
+
+---
+
 ### Question 4
 
 Give three examples of classification tasks.
 
+<a id="review-b15204c0cc"></a>
+
+<details>
+<summary>Check your answer</summary>
+
+Classifying a parcel as damaged or undamaged; assigning an email to spam or legitimate; identifying a fruit as an apple, pear or orange. Each task predicts a category.
+
+</details>
+
+---
+
 ### Question 5
 
 Give three examples of regression tasks.
+
+<details>
+<summary>Check your answer</summary>
+
+Predicting a house’s sale price; estimating tomorrow’s temperature; estimating a journey’s duration. Each task predicts a numerical quantity.
+
+</details>
+
+---
 
 ### Question 6
 
@@ -1408,6 +1459,8 @@ Explain one ethical risk of using classification or regression in high-stakes de
 ---
 
 ## 40. Exam-style Questions
+
+<a id="review-bdcc558698"></a>
 
 ### Question 1 [4 marks]
 

@@ -1,11 +1,19 @@
-﻿# Data, Features and Labels
+---
+outline: [2, 2]
+---
+
+# Data, Features and Labels
+
+::: info Study scope
+Features, labels and datasets help explain SL learning approaches. Detailed cleaning, scaling and feature-selection methods are optional HL preprocessing material; they are not extra SL checklist items.
+:::
 
 ## Page map
 
-- [Lesson goals](#1-lesson-goals)
-- [Syllabus mapping](#2-syllabus-mapping)
-- [Core checklist](#core-checklist)
-- [Key terms and detailed lesson](#3-key-terms)
+- [Lesson goals](#_1-lesson-goals)
+- [Syllabus mapping](#_2-syllabus-mapping)
+- [Core checklist](#study-checklist)
+- [Key terms and detailed lesson](#_3-key-terms)
 
 ---
 
@@ -34,7 +42,7 @@ By the end of this lesson, students should be able to:
 | Item | Detail |
 |---|---|
 | Unit | A4 Machine Learning |
-| Label | SL Core |
+| Label | Supporting vocabulary; optional HL preprocessing |
 | Main skill | Understanding what data is used by ML systems and how features/labels are chosen |
 | Connected topics | ML fundamentals, supervised learning, training/testing/validation, model evaluation, bias/ethics/privacy |
 | Practical focus | Identifying features and labels in realistic ML scenarios |
@@ -47,6 +55,8 @@ Features are the input variables used by the model. Labels are the correct outpu
 ---
 
 ## Start here: feature = input, label = answer
+
+[Detailed explanations](#detailed-explanations-and-worked-examples) · [Find the syllabus skill](../course-overview/syllabus-checklist)
 
 A **feature** is an input used by the machine learning model.
 
@@ -83,7 +93,7 @@ After you understand features and labels, then think about data quality and priv
 
 ---
 
-## Core checklist
+## Study checklist
 
 After studying this page, you should be able to:
 
@@ -122,7 +132,11 @@ Avoid these feature and label mistakes:
 
 ---
 
-## 3. Key Terms
+## Detailed explanations and worked examples
+
+Use these sections when you need another explanation or a different example. For a first pass, complete the core route above and then attempt the practice below.
+
+### 3. Key Terms
 
 | English Term | 中文解释 | Exam-style meaning |
 |---|---|---|
@@ -151,12 +165,12 @@ Avoid these feature and label mistakes:
 
 ---
 
-## 4. Concept Explanation
+### 4. Concept Explanation
 
 <LangBlock>
 <template #cn>
 
-### 中文讲解
+#### 中文讲解
 
 Machine learning 的核心是：
 
@@ -212,7 +226,7 @@ model learns relationship between features and label
 
 <template #en>
 
-### English Explanation
+#### English Explanation
 
 The core idea of machine learning is:
 
@@ -269,7 +283,7 @@ model learns relationship between features and label
 
 ---
 
-## 5. Why Data Matters in Machine Learning
+### 5. Why Data Matters in Machine Learning
 
 Machine learning systems learn patterns from data.
 
@@ -277,7 +291,7 @@ If the data is useful and representative, the model has a better chance of learn
 
 If the data is poor, the model may produce poor results.
 
-### Poor Data Can Cause
+#### Poor Data Can Cause
 
 ```text
 wrong predictions
@@ -289,17 +303,17 @@ privacy problems
 misleading evaluation results
 ```
 
-### Strong Exam Phrase
+#### Strong Exam Phrase
 
 The quality, relevance, and representativeness of the data strongly affect the performance and fairness of the machine learning model.
 
 ---
 
-## 6. Dataset
+### 6. Dataset
 
 A dataset is a collection of examples used for machine learning.
 
-### Example Dataset: Email Spam Detection
+#### Example Dataset: Email Spam Detection
 
 | SenderKnown | NumberOfLinks | ContainsUrgentWords | Label |
 |---|---:|---|---|
@@ -315,7 +329,7 @@ features = SenderKnown, NumberOfLinks, ContainsUrgentWords
 label = Spam / NotSpam
 ```
 
-### Dataset Can Be Used For
+#### Dataset Can Be Used For
 
 ```text
 training a model
@@ -326,11 +340,11 @@ monitoring model performance
 
 ---
 
-## 7. Example / Instance
+### 7. Example / Instance
 
 An example, also called an instance, is one item in the dataset.
 
-### In a Table
+#### In a Table
 
 One row is one example.
 
@@ -340,7 +354,7 @@ One row is one example.
 
 This row is one student example.
 
-### In Image Data
+#### In Image Data
 
 One image may be one example.
 
@@ -349,7 +363,7 @@ image = one example
 label = cat / dog / car
 ```
 
-### In Text Data
+#### In Text Data
 
 One message may be one example.
 
@@ -360,11 +374,11 @@ label = positive / negative
 
 ---
 
-## 8. Features
+### 8. Features
 
 Features are input variables used by a model.
 
-### Examples
+#### Examples
 
 | Problem | Possible Features |
 |---|---|
@@ -375,7 +389,7 @@ Features are input variables used by a model.
 | game matchmaking | rank, win rate, latency, role preference |
 | product recommendation | past purchases, views, ratings, category interest |
 
-### Good Features Should Be
+#### Good Features Should Be
 
 ```text
 relevant
@@ -386,18 +400,18 @@ not unnecessarily sensitive
 not causing unfair discrimination
 ```
 
-### Example
+#### Example
 
 For predicting house price, `house size` is likely useful.  
 For predicting house price, `owner's favourite colour` is probably not useful.
 
 ---
 
-## 9. Labels
+### 9. Labels
 
 A label is the correct output or target value in supervised learning.
 
-### Examples
+#### Examples
 
 | Problem | Label |
 |---|---|
@@ -408,7 +422,7 @@ A label is the correct output or target value in supervised learning.
 | fraud detection | fraud / not fraud |
 | sentiment analysis | positive / neutral / negative |
 
-### Labelled Dataset
+#### Labelled Dataset
 
 A labelled dataset contains examples with correct outputs.
 
@@ -417,14 +431,14 @@ A labelled dataset contains examples with correct outputs.
 | "Win money now" | Spam |
 | "See you at meeting" | NotSpam |
 
-### Key Idea
+#### Key Idea
 
 Supervised learning needs labels.  
 Unsupervised learning does not use labelled correct answers.
 
 ---
 
-## 10. Feature vs Label
+### 10. Feature vs Label
 
 | Feature | Label |
 |---|---|
@@ -433,14 +447,14 @@ Unsupervised learning does not use labelled correct answers.
 | examples: size, score, words | examples: price, pass/fail, spam/not spam |
 | used to make prediction | used to train/evaluate prediction |
 
-### Simple Memory
+#### Simple Memory
 
 ```text
 feature = input
 label = answer
 ```
 
-### Example
+#### Example
 
 Problem:
 
@@ -462,7 +476,7 @@ Pass / Fail
 
 ---
 
-## 11. Target Variable
+### 11. Target Variable
 
 The target is the value the model is trying to predict.
 
@@ -472,19 +486,19 @@ In supervised learning:
 target = label
 ```
 
-### Example: Regression
+#### Example: Regression
 
 ```text
 target = house price
 ```
 
-### Example: Classification
+#### Example: Classification
 
 ```text
 target = spam/not spam
 ```
 
-### Why It Matters
+#### Why It Matters
 
 If the target is unclear, the ML problem is unclear.
 
@@ -508,18 +522,18 @@ at risk / not at risk
 
 ---
 
-## 12. Structured Data
+### 12. Structured Data
 
 Structured data is organized in rows and columns.
 
-### Example
+#### Example
 
 | CustomerAge | PurchaseCount | TotalSpent | Churned |
 |---:|---:|---:|---|
 | 22 | 5 | 120.50 | No |
 | 41 | 1 | 25.00 | Yes |
 
-### Examples of Structured Data
+#### Examples of Structured Data
 
 ```text
 database tables
@@ -530,17 +544,17 @@ student records
 transaction tables
 ```
 
-### Advantage
+#### Advantage
 
 Structured data is often easier to process because fields are clearly separated.
 
 ---
 
-## 13. Unstructured Data
+### 13. Unstructured Data
 
 Unstructured data is not organized in fixed rows and columns.
 
-### Examples
+#### Examples
 
 ```text
 images
@@ -553,7 +567,7 @@ PDF documents
 medical scans
 ```
 
-### ML Use
+#### ML Use
 
 ML can still use unstructured data, but it often needs preprocessing.
 
@@ -565,19 +579,19 @@ text converted into tokens or word counts
 audio converted into features
 ```
 
-### Key Idea
+#### Key Idea
 
 Unstructured data may need extra processing before a model can use it.
 
 ---
 
-## 14. Raw Data vs Prepared Data
+### 14. Raw Data vs Prepared Data
 
 Raw data is data before cleaning or processing.
 
 Prepared data is data after it has been cleaned and transformed for machine learning.
 
-### Raw Data Problems
+#### Raw Data Problems
 
 ```text
 missing values
@@ -590,7 +604,7 @@ unbalanced classes
 private data that should not be used
 ```
 
-### Prepared Data May Have
+#### Prepared Data May Have
 
 ```text
 missing values handled
@@ -604,11 +618,11 @@ numeric values scaled
 
 ---
 
-## 15. Data Preprocessing
+### 15. Data Preprocessing
 
 Data preprocessing means preparing data before training.
 
-### Common Preprocessing Steps
+#### Common Preprocessing Steps
 
 ```text
 remove duplicates
@@ -622,7 +636,7 @@ remove unnecessary sensitive data
 check class balance
 ```
 
-### Example
+#### Example
 
 If a dataset uses different date formats:
 
@@ -636,11 +650,11 @@ Preprocessing may convert them to one consistent format.
 
 ---
 
-## 16. Missing Data
+### 16. Missing Data
 
 Missing data means values are absent.
 
-### Example
+#### Example
 
 | StudentID | AttendanceRate | PreviousScore | FinalResult |
 |---:|---:|---:|---|
@@ -649,7 +663,7 @@ Missing data means values are absent.
 
 `PreviousScore` is missing for Student 102.
 
-### Possible Handling
+#### Possible Handling
 
 ```text
 remove the record
@@ -659,19 +673,19 @@ collect the missing data again
 use model that can handle missing values
 ```
 
-### Important
+#### Important
 
 Handling missing data poorly can reduce accuracy or introduce bias.
 
 ---
 
-## 17. Incorrect Data and Incorrect Labels
+### 17. Incorrect Data and Incorrect Labels
 
 Incorrect data means feature values are wrong.
 
 Incorrect labels mean the correct output is wrong.
 
-### Example
+#### Example
 
 A normal email is labelled as spam.
 
@@ -681,13 +695,13 @@ A normal email is labelled as spam.
 
 This is likely an incorrect label.
 
-### Why It Matters
+#### Why It Matters
 
 The model may learn wrong patterns.
 
 If many labels are wrong, model performance can become poor.
 
-### Protection
+#### Protection
 
 ```text
 review labels
@@ -699,18 +713,18 @@ monitor model mistakes
 
 ---
 
-## 18. Duplicate Data
+### 18. Duplicate Data
 
 Duplicate data means the same example appears more than once.
 
-### Example
+#### Example
 
 | EmailID | NumberOfLinks | Label |
 |---:|---:|---|
 | 1 | 5 | Spam |
 | 1 | 5 | Spam |
 
-### Why It Matters
+#### Why It Matters
 
 Duplicates can:
 
@@ -721,17 +735,17 @@ make evaluation misleading
 waste storage
 ```
 
-### Fix
+#### Fix
 
 Remove unnecessary duplicates unless repetition is meaningful.
 
 ---
 
-## 19. Outliers
+### 19. Outliers
 
 An outlier is a value very different from most other values.
 
-### Example
+#### Example
 
 Most house prices are:
 
@@ -747,7 +761,7 @@ One record says:
 
 This may be an error or a very unusual property.
 
-### Why Outliers Matter
+#### Why Outliers Matter
 
 Outliers may:
 
@@ -758,7 +772,7 @@ indicate data entry errors
 represent rare but important cases
 ```
 
-### Handling
+#### Handling
 
 ```text
 check whether it is an error
@@ -770,11 +784,11 @@ use robust methods
 
 ---
 
-## 20. Unbalanced Data
+### 20. Unbalanced Data
 
 Unbalanced data means one class appears much more often than another.
 
-### Example: Fraud Detection
+#### Example: Fraud Detection
 
 | Class | Number of Examples |
 |---|---:|
@@ -783,7 +797,7 @@ Unbalanced data means one class appears much more often than another.
 
 A model might learn to predict `Not Fraud` most of the time.
 
-### Why It Is a Problem
+#### Why It Is a Problem
 
 High overall accuracy may be misleading.
 
@@ -795,7 +809,7 @@ accuracy = 99%
 but fraud detection is useless
 ```
 
-### Solution Ideas
+#### Solution Ideas
 
 ```text
 collect more minority class examples
@@ -806,15 +820,15 @@ adjust model thresholds
 
 ---
 
-## 21. Representative Data
+### 21. Representative Data
 
 Representative data reflects the real-world population or situation where the model will be used.
 
-### Example
+#### Example
 
 A speech recognition model should be trained on speech from many accents, ages, and environments if it will be used by many different people.
 
-### Poor Representative Data
+#### Poor Representative Data
 
 ```text
 only one age group
@@ -824,17 +838,17 @@ only one geographic area
 only clean studio recordings
 ```
 
-### Why It Matters
+#### Why It Matters
 
 If training data is not representative, the model may perform well for some users and poorly for others.
 
 ---
 
-## 22. Data Bias
+### 22. Data Bias
 
 Data bias means data is systematically unbalanced, unfair, or distorted.
 
-### Sources of Bias
+#### Sources of Bias
 
 ```text
 historical unfairness
@@ -846,21 +860,21 @@ using proxy variables
 old data that no longer represents reality
 ```
 
-### Example
+#### Example
 
 A hiring model trained on past hiring decisions may repeat old unfair hiring patterns.
 
-### Key Exam Phrase
+#### Key Exam Phrase
 
 Bias in training data can lead to biased model predictions, which may unfairly disadvantage certain groups.
 
 ---
 
-## 23. Feature Selection
+### 23. Feature Selection
 
 Feature selection means choosing which input variables the model should use.
 
-### Good Feature Selection
+#### Good Feature Selection
 
 Use features that are:
 
@@ -872,7 +886,7 @@ not unnecessarily privacy-invasive
 not unfairly discriminatory
 ```
 
-### Poor Feature Selection
+#### Poor Feature Selection
 
 Problems may happen if features are:
 
@@ -885,7 +899,7 @@ leaking the answer
 not available in real use
 ```
 
-### Example
+#### Example
 
 For student pass/fail prediction:
 
@@ -909,11 +923,11 @@ unless there is a strong ethical and legal reason and careful protection.
 
 ---
 
-## 24. Data Leakage
+### 24. Data Leakage
 
 Data leakage happens when the training data includes information that would not be available at prediction time, or information that directly reveals the label.
 
-### Example
+#### Example
 
 Predict whether a student will pass final exam.
 
@@ -925,11 +939,11 @@ FinalExamScore
 
 This reveals the answer and would not be available before prediction.
 
-### Why It Is Bad
+#### Why It Is Bad
 
 The model may appear very accurate during testing but fail in real use.
 
-### Prevention
+#### Prevention
 
 ```text
 check feature meanings
@@ -940,7 +954,7 @@ review dataset before training
 
 ---
 
-## 25. Training, Validation and Testing Data Preview
+### 25. Training, Validation and Testing Data Preview
 
 Datasets are often split.
 
@@ -950,21 +964,21 @@ Datasets are often split.
 | Validation data | used to tune/select model settings |
 | Testing data | used to evaluate final model on unseen examples |
 
-### Why Split?
+#### Why Split?
 
 If a model is evaluated only on data it has already seen, performance may look better than it really is.
 
-### More Detail
+#### More Detail
 
 This is covered in the `Training, Testing and Validation` page.
 
 ---
 
-## 26. Feature Engineering Preview
+### 26. Feature Engineering Preview
 
 Feature engineering means creating useful features from raw data.
 
-### Example: Date of Birth
+#### Example: Date of Birth
 
 Raw feature:
 
@@ -978,7 +992,7 @@ Engineered feature:
 Age
 ```
 
-### Example: Email Text
+#### Example: Email Text
 
 Raw text:
 
@@ -994,17 +1008,17 @@ contains money-related words
 number of links
 ```
 
-### Key Idea
+#### Key Idea
 
 Good features can help a model learn better patterns.
 
 ---
 
-## 27. Privacy and Data Collection
+### 27. Privacy and Data Collection
 
 ML data may contain personal or sensitive data.
 
-### Personal Data Examples
+#### Personal Data Examples
 
 ```text
 name
@@ -1018,7 +1032,7 @@ face image
 voice recording
 ```
 
-### Privacy Risks
+#### Privacy Risks
 
 ```text
 collecting too much data
@@ -1030,7 +1044,7 @@ re-identification from anonymized data
 using sensitive attributes unfairly
 ```
 
-### Controls
+#### Controls
 
 ```text
 data minimization
@@ -1044,11 +1058,11 @@ privacy review
 
 ---
 
-## 28. Data Minimization in ML
+### 28. Data Minimization in ML
 
 Data minimization means only collecting data needed for the ML task.
 
-### Example
+#### Example
 
 A product recommendation system may need:
 
@@ -1068,7 +1082,7 @@ private messages
 unrelated location history
 ```
 
-### Why It Matters
+#### Why It Matters
 
 Collecting less data reduces:
 
@@ -1082,13 +1096,13 @@ storage and processing cost
 
 ---
 
-## 29. Worked Example: Spam Detection
+### 29. Worked Example: Spam Detection
 
-### Task
+#### Task
 
 Predict whether an email is spam.
 
-### Possible Features
+#### Possible Features
 
 ```text
 sender known or unknown
@@ -1099,13 +1113,13 @@ message length
 subject words
 ```
 
-### Label
+#### Label
 
 ```text
 Spam / NotSpam
 ```
 
-### Data Quality Issues
+#### Data Quality Issues
 
 ```text
 emails labelled incorrectly
@@ -1114,19 +1128,19 @@ too few examples of new scam types
 data from only one language
 ```
 
-### Privacy Issue
+#### Privacy Issue
 
 Emails may contain personal or confidential content, so data should be protected.
 
 ---
 
-## 30. Worked Example: House Price Prediction
+### 30. Worked Example: House Price Prediction
 
-### Task
+#### Task
 
 Predict house price.
 
-### Possible Features
+#### Possible Features
 
 ```text
 house size
@@ -1137,20 +1151,20 @@ distance to city centre
 nearby transport
 ```
 
-### Label
+#### Label
 
 ```text
 actual sale price
 ```
 
-### Learning Type
+#### Learning Type
 
 ```text
 supervised learning
 regression
 ```
 
-### Data Quality Issues
+#### Data Quality Issues
 
 ```text
 missing prices
@@ -1162,13 +1176,13 @@ unrepresentative data from only one suburb
 
 ---
 
-## 31. Worked Example: Student Risk Prediction
+### 31. Worked Example: Student Risk Prediction
 
-### Task
+#### Task
 
 Predict whether a student is at risk of failing.
 
-### Possible Features
+#### Possible Features
 
 ```text
 attendance rate
@@ -1178,13 +1192,13 @@ LMS activity
 late submissions
 ```
 
-### Label
+#### Label
 
 ```text
 at risk / not at risk
 ```
 
-### Ethical Concerns
+#### Ethical Concerns
 
 ```text
 privacy of student data
@@ -1194,19 +1208,19 @@ students being treated differently
 need for human review
 ```
 
-### Important
+#### Important
 
 The model should support teachers, not automatically punish students.
 
 ---
 
-## 32. Worked Example: Product Recommendation
+### 32. Worked Example: Product Recommendation
 
-### Task
+#### Task
 
 Recommend products to customers.
 
-### Possible Features
+#### Possible Features
 
 ```text
 past purchases
@@ -1217,7 +1231,7 @@ cart items
 similar users' behaviour
 ```
 
-### Label
+#### Label
 
 Depends on training method. It might be:
 
@@ -1227,7 +1241,7 @@ rating score
 clicked / not clicked
 ```
 
-### Data Quality Issues
+#### Data Quality Issues
 
 ```text
 new users have little data
@@ -1238,13 +1252,13 @@ old behaviour no longer accurate
 
 ---
 
-## 33. Worked Example: Medical Image Classification
+### 33. Worked Example: Medical Image Classification
 
-### Task
+#### Task
 
 Classify whether a scan shows possible disease signs.
 
-### Features
+#### Features
 
 ```text
 image pixel patterns
@@ -1253,7 +1267,7 @@ patient age if appropriate
 scan type
 ```
 
-### Label
+#### Label
 
 ```text
 disease / no disease
@@ -1265,7 +1279,7 @@ or:
 risk category
 ```
 
-### Data Quality and Ethics
+#### Data Quality and Ethics
 
 ```text
 labels should come from qualified experts
@@ -1276,13 +1290,13 @@ human medical review is needed
 
 ---
 
-## 34. Worked Example: Game Matchmaking
+### 34. Worked Example: Game Matchmaking
 
-### Task
+#### Task
 
 Predict fair match groups or player skill level.
 
-### Possible Features
+#### Possible Features
 
 ```text
 player rank
@@ -1294,7 +1308,7 @@ past performance
 match history
 ```
 
-### Label
+#### Label
 
 Depending on task:
 
@@ -1304,7 +1318,7 @@ skill rating
 balanced / unbalanced match
 ```
 
-### Data Issues
+#### Data Issues
 
 ```text
 smurf accounts distort data
@@ -1315,9 +1329,9 @@ team role effects are complex
 
 ---
 
-## 35. Scenario Answer Bank
+### 35. Scenario Answer Bank
 
-### If Asked: “Identify features and label”
+#### If Asked: “Identify features and label”
 
 Use this structure:
 
@@ -1325,7 +1339,7 @@ Use this structure:
 The features are [input variables] because they are used by the model to make a prediction. The label is [target value] because it is the correct output the model learns to predict.
 ```
 
-### If Asked: “Explain why data quality matters”
+#### If Asked: “Explain why data quality matters”
 
 Use this structure:
 
@@ -1333,7 +1347,7 @@ Use this structure:
 Machine learning models learn patterns from data. If the data is incomplete, incorrect, biased, outdated, or unrepresentative, the model may learn poor patterns and make inaccurate or unfair predictions.
 ```
 
-### If Asked: “Explain representative data”
+#### If Asked: “Explain representative data”
 
 Use this structure:
 
@@ -1341,7 +1355,7 @@ Use this structure:
 Representative data reflects the real users or situations where the model will be used. If some groups or cases are missing, the model may perform poorly for them.
 ```
 
-### If Asked: “Explain privacy concern”
+#### If Asked: “Explain privacy concern”
 
 Use this structure:
 
@@ -1351,7 +1365,7 @@ The dataset may contain personal or sensitive data. The organization should coll
 
 ---
 
-## 36. Common Misconceptions
+### 36. Common Misconceptions
 
 | Mistake | Why it is wrong | Better understanding |
 |---|---|---|
@@ -1457,9 +1471,20 @@ For house price prediction, identify four possible features and the label.
 
 For student pass/fail prediction, identify three possible features and one label.
 
+<a id="review-73a60c4385"></a>
+
 ### Question 6
 
 Explain why data quality affects model performance.
+
+<details>
+<summary>Check your answer</summary>
+
+A model learns relationships present in its training data. Incorrect labels can teach incorrect relationships, and an unrepresentative sample may omit cases encountered in use. Both can reduce prediction quality on new real-world cases.
+
+</details>
+
+---
 
 ### Question 7
 

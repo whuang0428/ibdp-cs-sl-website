@@ -1,11 +1,15 @@
-﻿# LAN and WAN
+---
+outline: [2, 2]
+---
+
+# LAN and WAN
 
 ## Page map
 
-- [Lesson goals](#1-lesson-goals)
-- [Syllabus mapping](#2-syllabus-mapping)
+- [Lesson goals](#_1-lesson-goals)
+- [Syllabus mapping](#_2-syllabus-mapping)
 - [Core checklist](#core-checklist)
-- [Key terms and detailed lesson](#3-key-terms)
+- [Key terms and detailed lesson](#_3-key-terms)
 
 ---
 
@@ -45,6 +49,8 @@ LAN and WAN are mainly distinguished by scale and coverage. A LAN covers a small
 ---
 
 ## Start here: choose the network type by scenario
+
+[Detailed explanations](#detailed-explanations-and-worked-examples) · [Find the syllabus skill](../course-overview/syllabus-checklist)
 
 For exams, do not only say "LAN is small and WAN is big". Use technical details from the scenario.
 
@@ -174,7 +180,11 @@ A LAN connects devices within a limited geographical area, such as a school camp
 
 ---
 
-## 3. Key Terms
+## Detailed explanations and worked examples
+
+Use these sections when you need another explanation or a different example. For a first pass, complete the core route above and then attempt the practice below.
+
+### 3. Key Terms
 
 | English Term | 中文解释 | Exam-style meaning |
 |---|---|---|
@@ -201,12 +211,12 @@ A LAN connects devices within a limited geographical area, such as a school camp
 
 ---
 
-## 4. Concept Explanation
+### 4. Concept Explanation
 
 <LangBlock>
 <template #cn>
 
-### 中文讲解
+#### 中文讲解
 
 网络可以按照覆盖范围分成不同类型。  
 最常见的是：
@@ -263,7 +273,7 @@ school campus connected to cloud services through internet = WAN communication
 
 <template #en>
 
-### English Explanation
+#### English Explanation
 
 Networks can be classified by the area they cover.  
 The most common types are:
@@ -321,7 +331,7 @@ school campus connected to cloud services through the internet = WAN communicati
 
 ---
 
-## 5. What Is a LAN?
+### 5. What Is a LAN?
 
 A **LAN**, or **Local Area Network**, connects devices in a limited local area.
 
@@ -349,7 +359,7 @@ can share files, printers, software, and internet access
 can be wired, wireless, or mixed
 ```
 
-### LAN Devices
+#### LAN Devices
 
 A LAN may include:
 
@@ -365,7 +375,7 @@ wireless access points
 network storage
 ```
 
-### LAN Diagram
+#### LAN Diagram
 
 ```mermaid
 flowchart LR
@@ -422,7 +432,7 @@ A WLAN provides wireless access to a LAN using wireless access points and wirele
 
 ---
 
-## 6. What Is a WAN?
+### 6. What Is a WAN?
 
 A **WAN**, or **Wide Area Network**, connects devices or networks over a large geographical area.
 
@@ -457,7 +467,7 @@ telecommunication provider infrastructure
 
 A WAN usually has lower data transfer rate and higher latency than a LAN because data often travels over longer distances and through more networks.
 
-### WAN Often Connects LANs
+#### WAN Often Connects LANs
 
 A WAN can connect multiple LANs together.
 
@@ -474,7 +484,7 @@ A WAN is a network that covers a large geographical area and may connect multipl
 
 ---
 
-## 7. LAN vs WAN Core Comparison
+### 7. LAN vs WAN Core Comparison
 
 | Feature | LAN | WAN |
 |---|---|---|
@@ -490,11 +500,11 @@ A WAN is a network that covers a large geographical area and may connect multipl
 
 ---
 
-## 8. Geographical Coverage
+### 8. Geographical Coverage
 
 The main difference between LAN and WAN is coverage.
 
-### LAN Coverage
+#### LAN Coverage
 
 ```text
 one room
@@ -504,7 +514,7 @@ one office
 one home
 ```
 
-### WAN Coverage
+#### WAN Coverage
 
 ```text
 multiple buildings far apart
@@ -513,7 +523,7 @@ multiple countries
 global internet
 ```
 
-### Important
+#### Important
 
 The number of devices alone does not decide LAN or WAN.
 
@@ -522,9 +532,9 @@ A WAN can connect fewer sites but across a large distance.
 
 ---
 
-## 9. Ownership and Management
+### 9. Ownership and Management
 
-### LAN Ownership
+#### LAN Ownership
 
 A LAN is usually owned or managed by the organization or individual using it.
 
@@ -536,7 +546,7 @@ school IT department manages school LAN
 company manages office LAN
 ```
 
-### WAN Ownership
+#### WAN Ownership
 
 A WAN often uses infrastructure owned by different organizations.
 
@@ -550,7 +560,7 @@ internet backbone providers
 cloud provider networks
 ```
 
-### Why This Matters
+#### Why This Matters
 
 Ownership affects:
 
@@ -565,9 +575,9 @@ reliability
 
 ---
 
-## 10. Speed and Latency
+### 10. Speed and Latency
 
-### LAN Performance
+#### LAN Performance
 
 A LAN is often faster and has lower latency because:
 
@@ -578,7 +588,7 @@ wired Ethernet can be very fast
 there may be less routing across external networks
 ```
 
-### WAN Performance
+#### WAN Performance
 
 A WAN may have higher latency because:
 
@@ -589,15 +599,15 @@ traffic may cross ISP infrastructure
 network congestion may occur
 ```
 
-### Example
+#### Example
 
 Accessing a file from a local school server may be faster than downloading a file from a server in another country.
 
 ---
 
-## 11. Cost
+### 11. Cost
 
-### LAN Cost
+#### LAN Cost
 
 LAN costs may include:
 
@@ -613,7 +623,7 @@ IT maintenance
 
 For a small local area, LAN setup can be relatively affordable.
 
-### WAN Cost
+#### WAN Cost
 
 WAN costs may include:
 
@@ -631,9 +641,9 @@ WANs are usually more expensive to build and maintain because they cover larger 
 
 ---
 
-## 12. Security
+### 12. Security
 
-### LAN Security
+#### LAN Security
 
 A LAN may be easier to secure because the organization has more direct control over:
 
@@ -647,7 +657,7 @@ local servers
 physical access
 ```
 
-### WAN Security
+#### WAN Security
 
 WAN communication can be riskier because data may travel through external networks.
 
@@ -663,7 +673,7 @@ access control
 monitoring
 ```
 
-### Important
+#### Important
 
 LAN is not automatically secure.  
 Weak passwords, poor permissions, or infected devices can still create risk.
@@ -689,9 +699,9 @@ VPN is linked to LAN/WAN remote access, but this page is not a full network secu
 
 ---
 
-## 13. Examples of LANs
+### 13. Examples of LANs
 
-### Home LAN
+#### Home LAN
 
 ```text
 phones
@@ -712,7 +722,7 @@ smart home devices
 gaming
 ```
 
-### School LAN
+#### School LAN
 
 ```text
 student computers
@@ -735,7 +745,7 @@ lesson resources
 local services
 ```
 
-### Office LAN
+#### Office LAN
 
 ```text
 employee PCs
@@ -757,9 +767,9 @@ communication
 
 ---
 
-## 14. Examples of WANs
+### 14. Examples of WANs
 
-### Internet
+#### Internet
 
 The internet connects networks around the world.
 
@@ -775,7 +785,7 @@ streaming
 remote access
 ```
 
-### Bank WAN
+#### Bank WAN
 
 A bank may connect:
 
@@ -787,7 +797,7 @@ head office
 online banking servers
 ```
 
-### Company WAN
+#### Company WAN
 
 A company may connect:
 
@@ -800,7 +810,7 @@ data centres
 
 ---
 
-## 15. Internet as a WAN
+### 15. Internet as a WAN
 
 The internet is the largest and most familiar WAN.
 
@@ -817,14 +827,14 @@ ISP networks
 
 all connect through internet infrastructure.
 
-### Important
+#### Important
 
 The internet is public and global.  
 A private WAN may be built for one organization, but the internet is shared by many organizations and users.
 
 ---
 
-## 16. LAN, WAN, Internet, Intranet, Extranet
+### 16. LAN, WAN, Internet, Intranet, Extranet
 
 | Term | Meaning | Example |
 |---|---|---|
@@ -834,7 +844,7 @@ A private WAN may be built for one organization, but the internet is shared by m
 | Intranet | private internal network | school staff portal only inside school |
 | Extranet | private network access for selected outsiders | supplier access to company system |
 
-### Intranet
+#### Intranet
 
 An intranet is private and internal to an organization.
 
@@ -844,7 +854,7 @@ Example:
 school staff notices and internal resources
 ```
 
-### Extranet
+#### Extranet
 
 An extranet gives limited access to selected external users.
 
@@ -857,7 +867,7 @@ suppliers access company order system
 
 ---
 
-## 17. LAN and WAN in a School Scenario
+### 17. LAN and WAN in a School Scenario
 
 A school may have:
 
@@ -872,19 +882,19 @@ internet connection
 cloud learning platform
 ```
 
-### LAN Part
+#### LAN Part
 
 ```text
 classroom computers connected to school server and printer
 ```
 
-### WAN Part
+#### WAN Part
 
 ```text
 school network connected to internet and cloud learning platform
 ```
 
-### Example
+#### Example
 
 When a student prints to a school printer:
 
@@ -900,7 +910,7 @@ WAN / internet communication
 
 ---
 
-## 18. LAN and WAN in Cloud Computing
+### 18. LAN and WAN in Cloud Computing
 
 Cloud services are usually accessed through WAN/internet communication.
 
@@ -916,7 +926,7 @@ student laptop on school LAN
 
 The student may feel like the file is in a local folder, but the data may be stored on remote servers.
 
-### Key Link
+#### Key Link
 
 Cloud computing depends heavily on:
 
@@ -929,9 +939,9 @@ network security
 
 ---
 
-## 19. LAN and WAN in Online Gaming
+### 19. LAN and WAN in Online Gaming
 
-### LAN Gaming
+#### LAN Gaming
 
 Devices are connected in the same local network.
 
@@ -943,7 +953,7 @@ stable connection
 no internet required for local match
 ```
 
-### Online WAN Gaming
+#### Online WAN Gaming
 
 Players connect across the internet.
 
@@ -957,14 +967,14 @@ network congestion
 ISP problems
 ```
 
-### Example
+#### Example
 
 A game played with friends in the same computer lab may use LAN.  
 A ranked online match with players in other countries uses WAN/internet.
 
 ---
 
-## 20. Choosing LAN or WAN
+### 20. Choosing LAN or WAN
 
 Use LAN when:
 
@@ -985,7 +995,7 @@ cloud services are needed
 internet access is needed
 ```
 
-### Scenario Table
+#### Scenario Table
 
 | Scenario | LAN or WAN? | Reason |
 |---|---|---|
@@ -998,7 +1008,7 @@ internet access is needed
 
 ---
 
-## 21. Advantages of LAN
+### 21. Advantages of LAN
 
 | Advantage | Explanation |
 |---|---|
@@ -1013,7 +1023,7 @@ internet access is needed
 
 ---
 
-## 22. Disadvantages of LAN
+### 22. Disadvantages of LAN
 
 | Disadvantage | Explanation |
 |---|---|
@@ -1027,7 +1037,7 @@ internet access is needed
 
 ---
 
-## 23. Advantages of WAN
+### 23. Advantages of WAN
 
 | Advantage | Explanation |
 |---|---|
@@ -1041,7 +1051,7 @@ internet access is needed
 
 ---
 
-## 24. Disadvantages of WAN
+### 24. Disadvantages of WAN
 
 | Disadvantage | Explanation |
 |---|---|
@@ -1055,9 +1065,9 @@ internet access is needed
 
 ---
 
-## 25. LAN/WAN and Network Devices
+### 25. LAN/WAN and Network Devices
 
-### LAN Devices
+#### LAN Devices
 
 Common LAN devices:
 
@@ -1071,7 +1081,7 @@ NIC
 Ethernet cable
 ```
 
-### WAN Devices / Infrastructure
+#### WAN Devices / Infrastructure
 
 Common WAN-related components:
 
@@ -1085,7 +1095,7 @@ data centre routers
 VPN gateway
 ```
 
-### Key Device Idea
+#### Key Device Idea
 
 ```text
 switch = connects devices inside a LAN
@@ -1096,7 +1106,7 @@ Network devices are covered in more detail in the next page.
 
 ---
 
-## 26. Worked Example: Home Network
+### 26. Worked Example: Home Network
 
 A home has:
 
@@ -1109,7 +1119,7 @@ router
 internet connection
 ```
 
-### LAN
+#### LAN
 
 Inside the home:
 
@@ -1119,7 +1129,7 @@ laptop, phone, TV, and printer connect to home router
 
 This is a LAN.
 
-### WAN
+#### WAN
 
 When the laptop opens YouTube:
 
@@ -1133,7 +1143,7 @@ This uses WAN/internet.
 
 ---
 
-## 27. Worked Example: School Network
+### 27. Worked Example: School Network
 
 A school has:
 
@@ -1146,7 +1156,7 @@ learning platform
 internet
 ```
 
-### LAN Activities
+#### LAN Activities
 
 ```text
 printing to school printer
@@ -1155,7 +1165,7 @@ logging into school computer
 using shared classroom resources
 ```
 
-### WAN Activities
+#### WAN Activities
 
 ```text
 accessing cloud LMS
@@ -1166,7 +1176,7 @@ downloading software updates
 
 ---
 
-## 28. Worked Example: Company Branches
+### 28. Worked Example: Company Branches
 
 A company has offices in:
 
@@ -1181,7 +1191,7 @@ Each office has a LAN.
 
 The company uses a WAN or VPN over the internet to connect them.
 
-### Benefits
+#### Benefits
 
 ```text
 shared company systems
@@ -1190,7 +1200,7 @@ communication between branches
 remote file access
 ```
 
-### Risks
+#### Risks
 
 ```text
 network latency
@@ -1304,9 +1314,11 @@ WAN means Wide Area Network. It describes a network covering a large geographica
 
 ## 31. Independent Practice
 
-### Question 1
+### Question 1 (Review)
 
-Define LAN.
+[Review: Define LAN](../exam-practice/a1-a2-practice#review-de476ac431). Attempt the linked question again from memory before checking the explanation. This returns to the original exercise rather than introducing a new question.
+
+---
 
 ### Question 2
 
@@ -1326,7 +1338,7 @@ Explain why the internet is considered a WAN.
 
 ### Question 6
 
-Compare LAN and WAN in terms of coverage, ownership, speed, and security.
+Compare and contrast LAN and WAN in terms of coverage, ownership, speed, and security.
 
 ### Question 7
 
@@ -1376,7 +1388,7 @@ A WAN, or Wide Area Network, is a network that covers a large geographical area 
 
 ### Question 3 [6 marks]
 
-Compare LAN and WAN.
+Compare and contrast LAN and WAN.
 
 <details>
 <summary>Mark Scheme Style Answer</summary>

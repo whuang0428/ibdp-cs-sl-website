@@ -1,11 +1,15 @@
-﻿# Cloud Computing
+---
+outline: [2, 2]
+---
+
+# Cloud Computing
 
 ## Page map
 
-- [Lesson goals](#1-lesson-goals)
-- [Syllabus mapping](#2-syllabus-mapping)
+- [Lesson goals](#_1-lesson-goals)
+- [Syllabus mapping](#_2-syllabus-mapping)
 - [Core checklist](#core-checklist)
-- [Key terms and detailed lesson](#3-key-terms)
+- [Key terms and detailed lesson](#_3-key-terms)
 
 ---
 
@@ -46,6 +50,8 @@ Cloud computing does not mean data is stored “in the air”. It means computin
 ---
 
 ## Start here: cloud means remote resources over the internet
+
+[Detailed explanations](#detailed-explanations-and-worked-examples) · [Find the syllabus skill](../course-overview/syllabus-checklist)
 
 **Cloud computing** means using computing resources over the internet instead of relying only on local hardware. These resources may include **storage**, **software applications**, **development platforms**, **virtual servers**, databases, or processing power.
 
@@ -340,7 +346,11 @@ PaaS may be suitable because it provides a platform and tools for developing, te
 
 ---
 
-## 3. Key Terms
+## Detailed explanations and worked examples
+
+Use these sections when you need another explanation or a different example. For a first pass, complete the core route above and then attempt the practice below.
+
+### 3. Key Terms
 
 | English Term | 中文解释 | Exam-style meaning |
 |---|---|---|
@@ -364,12 +374,12 @@ PaaS may be suitable because it provides a platform and tools for developing, te
 
 ---
 
-## 4. Concept Explanation
+### 4. Concept Explanation
 
 <LangBlock>
 <template #cn>
 
-### 中文讲解
+#### 中文讲解
 
 **Cloud computing（云计算）** 指的是通过网络使用远程服务器提供的计算资源。
 
@@ -428,7 +438,7 @@ cloud computing = resources provided by remote servers
 
 <template #en>
 
-### English Explanation
+#### English Explanation
 
 **Cloud computing** means using computing resources provided by remote servers over a network.
 
@@ -488,7 +498,7 @@ cloud computing = resources provided by remote servers
 
 ---
 
-## 5. What Is Cloud Computing?
+### 5. What Is Cloud Computing?
 
 Cloud computing provides computing resources through remote servers accessed over a network.
 
@@ -505,7 +515,7 @@ backup services
 collaboration tools
 ```
 
-### Simple Diagram
+#### Simple Diagram
 
 ```mermaid
 flowchart LR
@@ -516,7 +526,7 @@ flowchart LR
     DC --> S3[Database Servers]
 ```
 
-### Important
+#### Important
 
 Cloud computing still uses real physical hardware.
 
@@ -524,7 +534,7 @@ The difference is that the hardware is usually owned and managed by a cloud prov
 
 ---
 
-## 6. Local Computing vs Cloud Computing
+### 6. Local Computing vs Cloud Computing
 
 | Feature | Local Computing | Cloud Computing |
 |---|---|---|
@@ -537,7 +547,7 @@ The difference is that the hardware is usually owned and managed by a cloud prov
 | Control | more direct local control | depends on provider settings |
 | Risk | local device failure | network/provider/account risks |
 
-### Example
+#### Example
 
 Local storage:
 
@@ -553,7 +563,7 @@ file saved in OneDrive and accessed through internet
 
 ---
 
-## 7. Cloud Storage
+### 7. Cloud Storage
 
 Cloud storage stores files on remote servers.
 
@@ -568,7 +578,7 @@ school cloud storage
 company cloud backup
 ```
 
-### Advantages
+#### Advantages
 
 ```text
 access files from different devices
@@ -578,7 +588,7 @@ off-site backup
 less risk from losing one device
 ```
 
-### Disadvantages
+#### Disadvantages
 
 ```text
 requires internet access
@@ -588,13 +598,13 @@ subscription cost may apply
 large uploads/downloads may be slow
 ```
 
-### Example
+#### Example
 
 A student writes a document on a laptop and later opens it on a tablet because the file is synchronized through cloud storage.
 
 ---
 
-## 8. Cloud Software
+### 8. Cloud Software
 
 Cloud software is software accessed through the internet rather than fully installed and run locally.
 
@@ -610,7 +620,7 @@ web-based email
 learning management systems
 ```
 
-### Advantages
+#### Advantages
 
 ```text
 no need for full local installation
@@ -619,7 +629,7 @@ collaboration is easier
 can access from many devices
 ```
 
-### Disadvantages
+#### Disadvantages
 
 ```text
 depends on internet connection
@@ -630,7 +640,7 @@ subscription or account required
 
 ---
 
-## 9. Data Centres
+### 9. Data Centres
 
 A data centre is a facility containing many servers and networking systems.
 
@@ -647,18 +657,18 @@ physical security
 monitoring systems
 ```
 
-### Why Data Centres Matter
+#### Why Data Centres Matter
 
 Cloud services depend on data centres because they host the servers that store and process data.
 
-### Environmental Note
+#### Environmental Note
 
 Data centres can use large amounts of electricity and water for power and cooling.  
 This creates environmental concerns, but efficient large-scale infrastructure may also reduce duplicated local hardware in some cases.
 
 ---
 
-## 10. Client-Server Idea
+### 10. Client-Server Idea
 
 Cloud computing often uses a client-server model.
 
@@ -667,7 +677,7 @@ client = user device or app requesting service
 server = remote computer providing service
 ```
 
-### Example: Cloud Document
+#### Example: Cloud Document
 
 ```text
 client: student's browser
@@ -684,7 +694,7 @@ other users can receive updates
 
 ---
 
-## 11. SaaS: Software as a Service
+### 11. SaaS: Software as a Service
 
 SaaS means software is provided through the cloud.
 
@@ -696,7 +706,7 @@ mobile app
 thin client
 ```
 
-### Examples
+#### Examples
 
 ```text
 Google Docs
@@ -707,7 +717,7 @@ Canva
 Salesforce
 ```
 
-### Characteristics
+#### Characteristics
 
 ```text
 software managed by provider
@@ -716,13 +726,13 @@ users usually pay by subscription or account
 access from multiple devices
 ```
 
-### Example
+#### Example
 
 Instead of installing a full word processor on every computer, students can use a cloud-based document editor in a browser.
 
 ---
 
-## 12. PaaS: Platform as a Service
+### 12. PaaS: Platform as a Service
 
 PaaS provides a cloud platform for developing, testing, and deploying applications.
 
@@ -737,7 +747,7 @@ deployment tools
 APIs
 ```
 
-### Examples
+#### Examples
 
 ```text
 cloud app hosting platforms
@@ -745,7 +755,7 @@ online database platforms
 web app deployment services
 ```
 
-### Who Uses PaaS?
+#### Who Uses PaaS?
 
 Usually:
 
@@ -756,13 +766,13 @@ students building web apps
 organizations deploying applications
 ```
 
-### Simple Meaning
+#### Simple Meaning
 
 PaaS gives developers a platform so they do not need to manage all server infrastructure themselves.
 
 ---
 
-## 13. IaaS: Infrastructure as a Service
+### 13. IaaS: Infrastructure as a Service
 
 IaaS provides computing infrastructure through the cloud.
 
@@ -777,7 +787,7 @@ load balancers
 virtual servers
 ```
 
-### Who Uses IaaS?
+#### Who Uses IaaS?
 
 Usually:
 
@@ -788,13 +798,13 @@ companies
 schools or organizations needing servers
 ```
 
-### Simple Meaning
+#### Simple Meaning
 
 IaaS is like renting virtual computer hardware instead of buying physical servers.
 
 ---
 
-## 14. SaaS vs PaaS vs IaaS
+### 14. SaaS vs PaaS vs IaaS
 
 | Type | What Provider Gives | Main User |
 |---|---|---|
@@ -802,7 +812,7 @@ IaaS is like renting virtual computer hardware instead of buying physical server
 | PaaS | platform for building/deploying apps | developers |
 | IaaS | virtual infrastructure such as servers/storage | IT teams/developers |
 
-### Simple Analogy
+#### Simple Analogy
 
 ```text
 SaaS = use the finished app
@@ -810,7 +820,7 @@ PaaS = build your app on a prepared platform
 IaaS = rent the virtual machines and infrastructure
 ```
 
-### Example
+#### Example
 
 | Need | Suitable Cloud Model |
 |---|---|
@@ -820,9 +830,9 @@ IaaS = rent the virtual machines and infrastructure
 
 ---
 
-## 15. Public, Private, and Hybrid Cloud
+### 15. Public, Private, and Hybrid Cloud
 
-### Public Cloud
+#### Public Cloud
 
 Public cloud services are provided over shared infrastructure to many customers.
 
@@ -834,7 +844,7 @@ public cloud storage services
 public cloud virtual machines
 ```
 
-### Private Cloud
+#### Private Cloud
 
 Private cloud is cloud infrastructure dedicated to one organization.
 
@@ -845,7 +855,7 @@ by the organization
 or by a provider
 ```
 
-### Hybrid Cloud
+#### Hybrid Cloud
 
 Hybrid cloud combines public and private cloud.
 
@@ -858,7 +868,7 @@ but uses public cloud for general collaboration documents
 
 ---
 
-## 16. Advantages of Cloud Computing
+### 16. Advantages of Cloud Computing
 
 | Advantage | Explanation |
 |---|---|
@@ -871,13 +881,13 @@ but uses public cloud for general collaboration documents
 | Reliability features | providers may use redundancy |
 | Reduced local maintenance | provider manages much infrastructure |
 
-### Example
+#### Example
 
 A school can use cloud document tools so students can work on group projects from home and school without emailing files back and forth.
 
 ---
 
-## 17. Disadvantages and Risks
+### 17. Disadvantages and Risks
 
 | Risk | Explanation |
 |---|---|
@@ -891,23 +901,23 @@ A school can use cloud document tools so students can work on group projects fro
 | Data location/legal issues | data may be stored in another region/country |
 | Performance variation | depends on network speed and provider load |
 
-### Balanced View
+#### Balanced View
 
 Cloud computing is useful, but it is not automatically the best choice for every situation.
 
 ---
 
-## 18. Scalability
+### 18. Scalability
 
 Scalability means resources can be increased or decreased when needed.
 
-### Example
+#### Example
 
 An online shop has normal traffic most of the year but very high traffic during a sale.
 
 With cloud infrastructure, the shop may increase server capacity during the sale and reduce it later.
 
-### Why It Matters
+#### Why It Matters
 
 Scalability helps organizations avoid:
 
@@ -919,7 +929,7 @@ long setup time for new servers
 
 ---
 
-## 19. Availability and Reliability
+### 19. Availability and Reliability
 
 Availability means a service is accessible when needed.
 
@@ -934,7 +944,7 @@ monitoring
 automatic failover
 ```
 
-### But
+#### But
 
 Cloud services can still fail.
 
@@ -948,13 +958,13 @@ configuration error
 cyberattack
 ```
 
-### Exam Phrase
+#### Exam Phrase
 
 Cloud services can improve availability through redundancy, but users still depend on the provider and network connection.
 
 ---
 
-## 20. Cloud Security
+### 20. Cloud Security
 
 Cloud security protects cloud data and services.
 
@@ -971,7 +981,7 @@ backup and recovery
 secure configuration
 ```
 
-### User Responsibility
+#### User Responsibility
 
 Users and organizations must still manage:
 
@@ -988,7 +998,7 @@ Cloud provider security does not remove all user responsibility.
 
 ---
 
-## 21. Cloud Privacy
+### 21. Cloud Privacy
 
 Privacy concerns include:
 
@@ -1002,7 +1012,7 @@ how data can be deleted
 which laws apply
 ```
 
-### Example
+#### Example
 
 A school using cloud storage for student data must consider:
 
@@ -1017,7 +1027,7 @@ data location
 
 ---
 
-## 22. Cloud Backup and Recovery
+### 22. Cloud Backup and Recovery
 
 Cloud services can help backup data.
 
@@ -1041,7 +1051,7 @@ misconfigured backup
 subscription/account loss
 ```
 
-### Important
+#### Important
 
 Cloud sync is not always the same as backup.
 
@@ -1049,7 +1059,7 @@ If a file is deleted and the deletion syncs across devices, the file may disappe
 
 ---
 
-## 23. Cloud Computing in Schools
+### 23. Cloud Computing in Schools
 
 A school may use cloud services for:
 
@@ -1064,7 +1074,7 @@ video meetings
 collaboration
 ```
 
-### Benefits
+#### Benefits
 
 ```text
 students can access work from home
@@ -1073,7 +1083,7 @@ group projects are easier
 school may need fewer local servers
 ```
 
-### Concerns
+#### Concerns
 
 ```text
 student privacy
@@ -1085,7 +1095,7 @@ digital divide for students without reliable internet
 
 ---
 
-## 24. Cloud Computing for Developers
+### 24. Cloud Computing for Developers
 
 Developers may use cloud computing for:
 
@@ -1100,7 +1110,7 @@ container hosting
 CI/CD systems
 ```
 
-### Example
+#### Example
 
 A student creates a web app and deploys it to a cloud platform.
 
@@ -1119,11 +1129,11 @@ This can make deployment easier than managing a physical server.
 
 ---
 
-## 25. Cloud Computing and Databases
+### 25. Cloud Computing and Databases
 
 Many databases can be hosted in the cloud.
 
-### Benefits
+#### Benefits
 
 ```text
 easier remote access
@@ -1132,7 +1142,7 @@ scalability
 less local server maintenance
 ```
 
-### Risks
+#### Risks
 
 ```text
 data breach
@@ -1142,17 +1152,17 @@ provider cost
 legal/privacy concerns
 ```
 
-### Example
+#### Example
 
 A school might use a cloud-hosted database for student records, but must protect access and follow privacy rules.
 
 ---
 
-## 26. Worked Example: Student Cloud Storage
+### 26. Worked Example: Student Cloud Storage
 
 A student writes an essay using cloud storage.
 
-### Process
+#### Process
 
 ```text
 1. Student edits document on laptop.
@@ -1162,7 +1172,7 @@ A student writes an essay using cloud storage.
 5. Latest version is synchronized.
 ```
 
-### Benefits
+#### Benefits
 
 ```text
 access from multiple devices
@@ -1170,7 +1180,7 @@ automatic saving
 easy sharing with teacher
 ```
 
-### Risks
+#### Risks
 
 ```text
 needs internet
@@ -1180,7 +1190,7 @@ account password must be protected
 
 ---
 
-## 27. Worked Example: Online Game Server
+### 27. Worked Example: Online Game Server
 
 An online game uses cloud servers.
 
@@ -1196,7 +1206,7 @@ updates
 anti-cheat services
 ```
 
-### Benefits
+#### Benefits
 
 ```text
 servers can scale with player numbers
@@ -1204,7 +1214,7 @@ players connect from different regions
 data can be backed up
 ```
 
-### Risks
+#### Risks
 
 ```text
 network latency
@@ -1215,7 +1225,7 @@ high cost if usage increases
 
 ---
 
-## 28. Worked Example: School File System
+### 28. Worked Example: School File System
 
 A school decides whether to use local servers or cloud storage.
 
@@ -1224,7 +1234,7 @@ A school decides whether to use local servers or cloud storage.
 | Local server | more direct control, can work on local network | hardware maintenance, backup responsibility |
 | Cloud storage | access anywhere, easier sharing, provider maintenance | internet dependence, privacy/provider concerns |
 
-### Good Answer Style
+#### Good Answer Style
 
 A strong answer should not say one option is always best.  
 It should connect the choice to:
@@ -1411,7 +1421,7 @@ One advantage is that students and teachers can access files and services from d
 
 ### Question 4 [6 marks]
 
-Compare SaaS, PaaS, and IaaS.
+Compare and contrast SaaS, PaaS, and IaaS.
 
 <details>
 <summary>Mark Scheme Style Answer</summary>

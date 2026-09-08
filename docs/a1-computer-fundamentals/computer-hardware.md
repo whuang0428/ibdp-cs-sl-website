@@ -1,4 +1,8 @@
-﻿# Computer Hardware
+---
+outline: [2, 2]
+---
+
+# Computer Hardware
 
 ## 1. Lesson Goals
 
@@ -35,6 +39,8 @@ Hardware means the physical parts of a computer system. Students should not only
 
 ## Start here: match each component to its job
 
+[Detailed explanations](#detailed-explanations-and-worked-examples) · [Find the syllabus skill](../course-overview/syllabus-checklist)
+
 Computer hardware is the physical equipment in a computer system. Learn it by following the data: an **input device** captures data, the **CPU** processes instructions, **primary memory** holds current data and instructions, **secondary storage** keeps data long term, and an **output device** presents the result.
 
 In scenario questions, name the component, state its role, and explain why that role suits the user or system.
@@ -51,7 +57,11 @@ After studying this page, you should be able to:
 
 ---
 
-## 3. Key Terms
+## Detailed explanations and worked examples
+
+Use these sections when you need another explanation or a different example. For a first pass, complete the core route above and then attempt the practice below.
+
+### 3. Key Terms
 
 | English Term | 中文解释 | Exam-style meaning |
 |---|---|---|
@@ -75,12 +85,12 @@ After studying this page, you should be able to:
 
 ---
 
-## 4. Concept Explanation
+### 4. Concept Explanation
 
 <LangBlock>
 <template #cn>
 
-### 中文讲解
+#### 中文讲解
 
 **Computer hardware（计算机硬件）** 是计算机系统中可以被物理接触到的部分。
 
@@ -139,7 +149,7 @@ communication hardware sends and receives data
 
 <template #en>
 
-### English Explanation
+#### English Explanation
 
 **Computer hardware** means the physical parts of a computer system.
 
@@ -199,7 +209,7 @@ communication hardware sends and receives data
 
 ---
 
-## 5. Hardware Classification Overview
+### 5. Hardware Classification Overview
 
 | Hardware Type | Purpose | Examples |
 |---|---|---|
@@ -210,7 +220,7 @@ communication hardware sends and receives data
 | Storage hardware | stores data long term | SSD, HDD, USB drive, memory card |
 | Communication hardware | sends/receives data | network interface card, Wi-Fi adapter, router, modem |
 
-### Key Exam Idea
+#### Key Exam Idea
 
 A device is classified by its role in the system.
 
@@ -224,9 +234,9 @@ because it displays information and also receives touch input.
 
 ---
 
-## 6. Internal and External Hardware
+### 6. Internal and External Hardware
 
-## 6.1 Internal Hardware
+#### 6.1 Internal Hardware
 
 Internal hardware is usually inside the computer case or device.
 
@@ -244,13 +254,13 @@ cooling fan
 network card
 ```
 
-### Example
+##### Example
 
 In a desktop computer, the CPU is attached to the motherboard.  
 RAM slots are also on the motherboard.  
 Storage drives connect to the motherboard.
 
-## 6.2 External Hardware
+#### 6.2 External Hardware
 
 External hardware is connected from outside the main device.
 
@@ -268,7 +278,7 @@ speaker
 projector
 ```
 
-### Peripheral
+##### Peripheral
 
 A peripheral is usually an external device connected to a computer.
 
@@ -288,7 +298,7 @@ Internal hardware is inside the main device. External hardware or peripherals ar
 
 ---
 
-## 7. Input Hardware
+### 7. Input Hardware
 
 Input hardware allows data to enter the computer system.
 
@@ -304,7 +314,7 @@ Input hardware allows data to enter the computer system.
 | Sensor | physical measurement | temperature, light, pressure |
 | Graphics tablet | drawing movement | digital art |
 
-### Sensor as Input
+#### Sensor as Input
 
 Sensors are important in control and embedded systems.
 
@@ -323,7 +333,7 @@ A sensor converts a physical condition into data the system can process.
 
 ---
 
-## 8. Output Hardware
+### 8. Output Hardware
 
 Output hardware presents results from a computer system.
 
@@ -338,7 +348,7 @@ Output hardware presents results from a computer system.
 | Vibration motor | haptic feedback | phone vibration |
 | LED | light signal | status indicator |
 
-### Actuator as Output
+#### Actuator as Output
 
 An actuator is an output device that causes physical action.
 
@@ -356,11 +366,11 @@ This is especially important in embedded and control systems.
 
 ---
 
-## 9. Processing Hardware
+### 9. Processing Hardware
 
 Processing hardware carries out instructions and processes data.
 
-### CPU
+#### CPU
 
 The CPU is the main processor.
 
@@ -377,9 +387,9 @@ coordinates other components
 
 CPU details will be covered in later pages.
 
-### GPU
+#### GPU
 
-The GPU is specialized for graphics and many parallel calculations.
+A GPU contains many processing units that can apply similar operations to many data values in parallel. For example, it can calculate colours for many pixels, perform repeated matrix operations when training a model, or update many cells in a simulation. This parallel architecture makes it useful when work can be divided into many similar calculations.
 
 It is useful for:
 
@@ -391,7 +401,7 @@ machine learning tasks
 scientific simulations
 ```
 
-### CPU vs GPU Preview
+#### CPU vs GPU Preview
 
 | CPU | GPU |
 |---|---|
@@ -401,11 +411,11 @@ scientific simulations
 
 ---
 
-## 10. Memory Hardware
+### 10. Memory Hardware
 
 Memory hardware holds data and instructions used by the CPU.
 
-### RAM
+#### RAM
 
 RAM is temporary working memory.
 
@@ -420,17 +430,17 @@ data needed soon by CPU
 
 RAM is usually volatile, meaning data is lost when power is turned off.
 
-### ROM
+#### ROM
 
 ROM is non-volatile memory that stores important startup or firmware instructions.
 
-### Cache
+#### Cache
 
 Cache is small, very fast memory close to the CPU.
 
 It stores frequently or recently used data/instructions to speed up processing.
 
-### Memory Preview Table
+#### Memory Preview Table
 
 | Type | Volatile? | Main Use |
 |---|---|---|
@@ -440,7 +450,7 @@ It stores frequently or recently used data/instructions to speed up processing.
 
 ---
 
-## 11. Storage Hardware
+### 11. Storage Hardware
 
 Storage hardware saves data long term.
 
@@ -455,7 +465,7 @@ external hard drive
 optical disc
 ```
 
-### SSD
+#### SSD
 
 An SSD has no moving parts and is usually fast.
 
@@ -468,17 +478,17 @@ servers
 game consoles
 ```
 
-### HDD
+#### HDD
 
 An HDD uses spinning magnetic disks.
 
 It is often cheaper per GB but slower than SSD.
 
-### USB Drive / Memory Card
+#### USB Drive / Memory Card
 
 Used for portable storage.
 
-### Storage vs Memory
+#### Storage vs Memory
 
 | Storage | Memory |
 |---|---|
@@ -489,7 +499,7 @@ Used for portable storage.
 
 ---
 
-## 12. Communication Hardware
+### 12. Communication Hardware
 
 Communication hardware allows devices to send and receive data.
 
@@ -505,7 +515,7 @@ switch
 access point
 ```
 
-### Example: Opening a Website
+#### Example: Opening a Website
 
 When a laptop opens a website:
 
@@ -520,7 +530,7 @@ Communication hardware connects individual computers into networks.
 
 ---
 
-## 13. Motherboard
+### 13. Motherboard
 
 The motherboard is the main circuit board in a computer.
 
@@ -536,7 +546,7 @@ ports
 network hardware
 ```
 
-### Why It Matters
+#### Why It Matters
 
 The motherboard allows components to communicate.
 
@@ -556,7 +566,7 @@ The motherboard is like the main platform that connects many computer components
 
 ---
 
-## 14. Ports and Connectors
+### 14. Ports and Connectors
 
 Ports allow devices to connect to a computer.
 
@@ -572,13 +582,13 @@ Examples:
 | SD card slot | memory card |
 | Power connector | electricity supply |
 
-### Important
+#### Important
 
 A port is hardware, but the device may also need software such as a driver to work correctly.
 
 ---
 
-## 15. Device Drivers Preview
+### 15. Device Drivers Preview
 
 A device driver is software, not hardware.
 
@@ -590,19 +600,19 @@ Example:
 printer hardware + printer driver software = printer can work correctly
 ```
 
-### Why Mention Drivers Here?
+#### Why Mention Drivers Here?
 
 Because students may think plugging in hardware is always enough.  
 Often, software is needed to control hardware.
 
 ---
 
-## 16. Hardware and Software Working Together
+### 16. Hardware and Software Working Together
 
 Hardware performs physical operations.  
 Software gives instructions.
 
-### Example: Webcam Video Call
+#### Example: Webcam Video Call
 
 | Component | Role |
 |---|---|
@@ -616,14 +626,14 @@ Software gives instructions.
 | Video call app | application software |
 | Operating system | manages devices and resources |
 
-### Key Idea
+#### Key Idea
 
 No single part does everything.  
 A real system uses many hardware and software components together.
 
 ---
 
-## 17. Worked Example: Gaming Computer
+### 17. Worked Example: Gaming Computer
 
 A gaming computer may include:
 
@@ -640,7 +650,7 @@ network adapter
 cooling system
 ```
 
-### Component Roles
+#### Component Roles
 
 | Component | Role in Gaming |
 |---|---|
@@ -653,7 +663,7 @@ cooling system
 | Network adapter | online multiplayer data |
 | Cooling system | prevents overheating |
 
-### Performance Link
+#### Performance Link
 
 Hardware choice affects:
 
@@ -667,7 +677,7 @@ network responsiveness
 
 ---
 
-## 18. Worked Example: School Printer System
+### 18. Worked Example: School Printer System
 
 A student prints a document.
 
@@ -680,7 +690,7 @@ A student prints a document.
 | Printer | output | produces paper copy |
 | Printer storage/memory | memory/storage | temporarily holds print job |
 
-### Software Needed
+#### Software Needed
 
 ```text
 word processor
@@ -693,7 +703,7 @@ This example shows hardware and software working together.
 
 ---
 
-## 19. Worked Example: Smart Home Thermostat
+### 19. Worked Example: Smart Home Thermostat
 
 A smart thermostat is a computer system with hardware.
 
@@ -710,7 +720,7 @@ This connects hardware to embedded systems and control systems.
 
 ---
 
-## 20. Choosing Suitable Hardware
+### 20. Choosing Suitable Hardware
 
 Hardware should be chosen based on the task.
 
@@ -725,7 +735,7 @@ Hardware should be chosen based on the task.
 
 ---
 
-## 21. Hardware and Performance
+### 21. Hardware and Performance
 
 Hardware affects system performance.
 
@@ -739,7 +749,7 @@ Hardware affects system performance.
 | Faster network adapter | better data transfer speed |
 | Better cooling | reduces overheating and throttling |
 
-### Important
+#### Important
 
 More expensive hardware is not always necessary.  
 The best hardware depends on the task.

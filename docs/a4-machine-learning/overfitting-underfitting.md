@@ -1,4 +1,12 @@
-﻿# Overfitting and Underfitting
+---
+outline: [2, 2]
+---
+
+# Overfitting and Underfitting
+
+::: info Study scope
+Detailed training, model fitting and tuning are A4.3.3 (HL). This is optional depth after the [SL learning types and applications](./ml-fundamentals).
+:::
 
 ## 1. Lesson Goals
 
@@ -25,7 +33,7 @@ By the end of this lesson, students should be able to:
 | Item | Detail |
 |---|---|
 | Unit | A4 Machine Learning |
-| Label | SL Core |
+| Label | HL extension |
 | Main skill | Understanding why models may fail to generalize to new data |
 | Connected topics | ML fundamentals, data/features/labels, supervised learning, training/testing/validation, model evaluation, classification/regression |
 | Practical focus | Interpreting training and testing performance patterns |
@@ -39,6 +47,8 @@ Overfitting means a model learns the training data too specifically and performs
 
 ## Start here: compare training and unseen data
 
+[Detailed explanations](#detailed-explanations-and-worked-examples) · [Find the syllabus skill](../course-overview/syllabus-checklist)
+
 The aim is **generalization**: useful performance on new, unseen data.
 
 ```text
@@ -49,7 +59,7 @@ similar strong performance on both -> better evidence of generalization
 
 One score alone is not enough; compare the model across separate data and consider the scenario.
 
-## Core checklist
+## Study checklist
 
 After studying this page, you should be able to:
 
@@ -72,7 +82,11 @@ After studying this page, you should be able to:
 
 ---
 
-## 3. Key Terms
+## Detailed explanations and worked examples
+
+Use these sections when you need another explanation or a different example. For a first pass, complete the core route above and then attempt the practice below.
+
+### 3. Key Terms
 
 | English Term | 中文解释 | Exam-style meaning |
 |---|---|---|
@@ -99,12 +113,12 @@ After studying this page, you should be able to:
 
 ---
 
-## 4. Concept Explanation
+### 4. Concept Explanation
 
 <LangBlock>
 <template #cn>
 
-### 中文讲解
+#### 中文讲解
 
 Machine learning 的目标不是只在 training data 上表现好。  
 真正的目标是：
@@ -150,7 +164,7 @@ good fit = learns useful patterns and works on new data
 
 <template #en>
 
-### English Explanation
+#### English Explanation
 
 The goal of machine learning is not only to perform well on training data.  
 The real goal is:
@@ -197,11 +211,11 @@ good fit = learns useful patterns and works on new data
 
 ---
 
-## 5. Generalization
+### 5. Generalization
 
 Generalization means a model can make good predictions on new data that was not used during training.
 
-### Why It Matters
+#### Why It Matters
 
 A model is usually used on new real-world examples.
 
@@ -217,14 +231,14 @@ new images
 new game matches
 ```
 
-### Good Generalization
+#### Good Generalization
 
 ```text
 good performance on training data
 good performance on testing data
 ```
 
-### Poor Generalization
+#### Poor Generalization
 
 ```text
 good performance on training data
@@ -239,7 +253,7 @@ Generalization is the ability of a model to perform well on new unseen data, not
 
 ---
 
-## 6. What Is Overfitting?
+### 6. What Is Overfitting?
 
 Overfitting happens when a model learns the training data too specifically.
 
@@ -253,18 +267,18 @@ specific examples
 patterns that do not apply to new data
 ```
 
-### Result
+#### Result
 
 The model performs very well on training data but poorly on testing data.
 
-### Typical Pattern
+#### Typical Pattern
 
 ```text
 training performance = high
 testing performance = low
 ```
 
-### Example
+#### Example
 
 A spam model memorizes exact emails from the training set instead of learning general spam patterns.
 
@@ -276,22 +290,22 @@ Overfitting occurs when a model learns the training data too closely, including 
 
 ---
 
-## 7. What Is Underfitting?
+### 7. What Is Underfitting?
 
 Underfitting happens when a model is too simple or poorly trained to learn useful patterns.
 
-### Result
+#### Result
 
 The model performs poorly on both training data and testing data.
 
-### Typical Pattern
+#### Typical Pattern
 
 ```text
 training performance = low
 testing performance = low
 ```
 
-### Example
+#### Example
 
 A house price model only uses the number of doors to predict price.
 
@@ -312,18 +326,18 @@ Underfitting occurs when a model is too simple or poorly trained, so it fails to
 
 ---
 
-## 8. Good Fit
+### 8. Good Fit
 
 A good fit means the model has learned useful patterns and can generalize.
 
-### Typical Pattern
+#### Typical Pattern
 
 ```text
 training performance = high enough
 testing performance = similar and high enough
 ```
 
-### Example
+#### Example
 
 ```text
 training accuracy = 91%
@@ -332,7 +346,7 @@ testing accuracy = 88%
 
 This may suggest the model generalizes reasonably well.
 
-### Important
+#### Important
 
 A small difference between training and testing performance is normal.
 
@@ -340,7 +354,7 @@ A very large gap may suggest overfitting.
 
 ---
 
-## 9. Performance Pattern Table
+### 9. Performance Pattern Table
 
 | Training Performance | Testing Performance | Likely Situation |
 |---|---|---|
@@ -349,7 +363,7 @@ A very large gap may suggest overfitting.
 | Low | Low | underfitting |
 | Low | High | unusual; check data split, leakage, or metric |
 
-### Example 1
+#### Example 1
 
 ```text
 training accuracy = 99%
@@ -362,7 +376,7 @@ Likely:
 overfitting
 ```
 
-### Example 2
+#### Example 2
 
 ```text
 training accuracy = 55%
@@ -377,11 +391,11 @@ underfitting
 
 ---
 
-## 10. Overfitting Analogy
+### 10. Overfitting Analogy
 
 Overfitting is like memorizing answers.
 
-### Student Example
+#### Student Example
 
 A student memorizes:
 
@@ -395,7 +409,7 @@ The student does well if the exam has the same questions.
 
 But the student fails if the exam tests the same ideas in a new way.
 
-### Model Example
+#### Model Example
 
 A model memorizes training examples instead of learning general patterns.
 
@@ -403,11 +417,11 @@ It performs well on training data but poorly on new data.
 
 ---
 
-## 11. Underfitting Analogy
+### 11. Underfitting Analogy
 
 Underfitting is like not learning enough.
 
-### Student Example
+#### Student Example
 
 A student only learns one simple rule:
 
@@ -417,7 +431,7 @@ always choose answer A
 
 This performs poorly on practice questions and new exams.
 
-### Model Example
+#### Model Example
 
 A model is too simple or uses poor features.
 
@@ -425,11 +439,11 @@ It fails to learn useful patterns and performs badly on training and testing dat
 
 ---
 
-## 12. Model Complexity
+### 12. Model Complexity
 
 Model complexity affects fitting.
 
-### Too Complex
+#### Too Complex
 
 A very complex model may learn small details and noise.
 
@@ -439,7 +453,7 @@ Risk:
 overfitting
 ```
 
-### Too Simple
+#### Too Simple
 
 A very simple model may not capture the real pattern.
 
@@ -449,7 +463,7 @@ Risk:
 underfitting
 ```
 
-### Goal
+#### Goal
 
 Choose a model complex enough to learn useful patterns, but not so complex that it memorizes noise.
 
@@ -461,7 +475,7 @@ balanced → good generalization
 
 ---
 
-## 13. Causes of Overfitting
+### 13. Causes of Overfitting
 
 Common causes include:
 
@@ -477,17 +491,17 @@ not enough regularization
 testing repeatedly on the same test set
 ```
 
-### Example
+#### Example
 
 A model trained on only 20 examples may memorize those examples instead of learning general patterns.
 
-### Exam Phrase
+#### Exam Phrase
 
 Overfitting can occur when a model is too complex for the amount or quality of training data available.
 
 ---
 
-## 14. Causes of Underfitting
+### 14. Causes of Underfitting
 
 Common causes include:
 
@@ -502,21 +516,21 @@ over-regularization
 features do not contain enough information
 ```
 
-### Example
+#### Example
 
 Predicting house price using only `house colour` is likely underfitting because the feature is not useful enough.
 
-### Exam Phrase
+#### Exam Phrase
 
 Underfitting can occur when the model is too simple or the features are insufficient to capture the real pattern in the data.
 
 ---
 
-## 15. Data Noise
+### 15. Data Noise
 
 Noise means random error or irrelevant variation in data.
 
-### Examples
+#### Examples
 
 ```text
 wrong labels
@@ -527,21 +541,21 @@ irrelevant features
 temporary events
 ```
 
-### Overfitting Risk
+#### Overfitting Risk
 
 A complex model may learn noise as if it were a real pattern.
 
-### Example
+#### Example
 
 If one training email has a typo and is labelled spam, an overfitted model may treat that typo as an important spam sign.
 
 ---
 
-## 16. Data Leakage and Overfitting
+### 16. Data Leakage and Overfitting
 
 Data leakage happens when information from testing data or future data accidentally influences training.
 
-### Example
+#### Example
 
 Task:
 
@@ -557,19 +571,19 @@ final exam score
 
 This feature reveals the answer and would not be available before prediction.
 
-### Result
+#### Result
 
 The model may appear to perform extremely well during evaluation but fail in real use.
 
-### Key Idea
+#### Key Idea
 
 Data leakage can create misleadingly high performance.
 
 ---
 
-## 17. Overfitting in Classification
+### 17. Overfitting in Classification
 
-### Example: Spam Detection
+#### Example: Spam Detection
 
 A spam classifier memorizes exact training emails.
 
@@ -585,11 +599,11 @@ Testing result:
 testing accuracy = 65%
 ```
 
-### Problem
+#### Problem
 
 It does not recognize new spam patterns.
 
-### Possible Fix
+#### Possible Fix
 
 ```text
 collect more representative data
@@ -601,9 +615,9 @@ use regularization
 
 ---
 
-## 18. Overfitting in Regression
+### 18. Overfitting in Regression
 
-### Example: House Price Prediction
+#### Example: House Price Prediction
 
 A house price model fits every training example almost perfectly, including unusual outliers.
 
@@ -619,11 +633,11 @@ Testing error:
 high
 ```
 
-### Problem
+#### Problem
 
 The model learned noise in the training data rather than general price patterns.
 
-### Possible Fix
+#### Possible Fix
 
 ```text
 remove or investigate outliers
@@ -635,9 +649,9 @@ regularize model
 
 ---
 
-## 19. Underfitting in Classification
+### 19. Underfitting in Classification
 
-### Example: Student Pass/Fail Prediction
+#### Example: Student Pass/Fail Prediction
 
 A model predicts pass/fail using only one weak feature:
 
@@ -657,11 +671,11 @@ Testing accuracy:
 low
 ```
 
-### Problem
+#### Problem
 
 The feature does not explain the target well.
 
-### Better Features
+#### Better Features
 
 ```text
 attendance
@@ -672,9 +686,9 @@ study hours
 
 ---
 
-## 20. Underfitting in Regression
+### 20. Underfitting in Regression
 
-### Example: Delivery Time Prediction
+#### Example: Delivery Time Prediction
 
 A model predicts delivery time using only:
 
@@ -692,21 +706,21 @@ time of day
 driver availability
 ```
 
-### Result
+#### Result
 
 The model performs poorly on both training and testing data.
 
-### Possible Fix
+#### Possible Fix
 
 Add more relevant features and use a more suitable model.
 
 ---
 
-## 21. Bias-Variance Preview
+### 21. Bias-Variance Preview
 
 This is a useful idea, but keep it simple.
 
-### High Bias
+#### High Bias
 
 Model makes overly simple assumptions.
 
@@ -716,7 +730,7 @@ Often connected to:
 underfitting
 ```
 
-### High Variance
+#### High Variance
 
 Model is too sensitive to training data.
 
@@ -726,7 +740,7 @@ Often connected to:
 overfitting
 ```
 
-### Simple Memory
+#### Simple Memory
 
 ```text
 high bias = too simple
@@ -735,7 +749,7 @@ high variance = too sensitive / too complex
 
 ---
 
-## 22. How to Reduce Overfitting
+### 22. How to Reduce Overfitting
 
 Possible methods:
 
@@ -752,13 +766,13 @@ stop training earlier
 avoid data leakage
 ```
 
-### Student-Level Explanation
+#### Student-Level Explanation
 
 To reduce overfitting, make the model less focused on memorizing training examples and more focused on learning general patterns.
 
 ---
 
-## 23. How to Reduce Underfitting
+### 23. How to Reduce Underfitting
 
 Possible methods:
 
@@ -773,17 +787,17 @@ improve data quality
 choose a better algorithm
 ```
 
-### Student-Level Explanation
+#### Student-Level Explanation
 
 To reduce underfitting, help the model learn more useful patterns from the data.
 
 ---
 
-## 24. Role of Validation Data
+### 24. Role of Validation Data
 
 Validation data helps choose model settings and detect fitting problems before final testing.
 
-### Example
+#### Example
 
 Three models:
 
@@ -796,25 +810,25 @@ Three models:
 Model C may be overfitting.  
 Model B may be a better choice.
 
-### Key Idea
+#### Key Idea
 
 Validation data helps choose a model that generalizes better.
 
 ---
 
-## 25. Role of Testing Data
+### 25. Role of Testing Data
 
 Testing data is used for final evaluation after model choices are finished.
 
-### Why?
+#### Why?
 
 It checks whether the final model performs well on unseen examples.
 
-### Bad Practice
+#### Bad Practice
 
 Using test data repeatedly to tune the model can make the final evaluation unreliable.
 
-### Good Practice
+#### Good Practice
 
 ```text
 train on training set
@@ -824,57 +838,57 @@ final check with test set
 
 ---
 
-## 26. Cross-validation Preview
+### 26. Cross-validation Preview
 
 Cross-validation uses multiple splits of the data to evaluate model performance.
 
-### Why Useful?
+#### Why Useful?
 
 It can give a more reliable estimate when the dataset is small.
 
-### Simple Idea
+#### Simple Idea
 
 ```text
 train and test multiple times using different parts of the data
 average the results
 ```
 
-### Level Control
+#### Level Control
 
 Students do not need detailed calculation here.  
 Understand that it helps check whether performance is stable across different splits.
 
 ---
 
-## 27. Learning Curve Preview
+### 27. Learning Curve Preview
 
 A learning curve shows how model performance changes as training continues or as data size changes.
 
-### Overfitting Pattern
+#### Overfitting Pattern
 
 ```text
 training performance high
 validation/testing performance much lower
 ```
 
-### Underfitting Pattern
+#### Underfitting Pattern
 
 ```text
 training performance low
 validation/testing performance low
 ```
 
-### Use
+#### Use
 
 Learning curves can help diagnose whether more data, better features, or a different model is needed.
 
 ---
 
-## 28. Data Quality and Fitting
+### 28. Data Quality and Fitting
 
 Poor data quality can cause fitting problems.
 
-### Data Problems
+#### Data Problems
 
 ```text
 wrong labels
@@ -887,7 +901,7 @@ irrelevant features
 data leakage
 ```
 
-### Effects
+#### Effects
 
 | Problem | Possible Effect |
 |---|---|
@@ -900,11 +914,11 @@ data leakage
 
 ---
 
-## 29. Overfitting and Bias/Fairness
+### 29. Overfitting and Bias/Fairness
 
 A model may overfit patterns that are not fair or meaningful.
 
-### Example
+#### Example
 
 A student risk model may overfit to a small dataset from one school.
 
@@ -917,36 +931,36 @@ different learning contexts
 different schools
 ```
 
-### Key Idea
+#### Key Idea
 
 Good test performance should be checked across relevant groups, not only overall.
 
 ---
 
-## 30. Underfitting and Bias/Fairness
+### 30. Underfitting and Bias/Fairness
 
 An underfitted model may ignore important differences.
 
-### Example
+#### Example
 
 A medical model that is too simple may miss disease patterns in some groups.
 
-### Risk
+#### Risk
 
 Poor performance may harm users if the model is used for decisions.
 
-### Key Idea
+#### Key Idea
 
 A simple model is not automatically fair.  
 It may still be inaccurate or unfair.
 
 ---
 
-## 31. Monitoring After Deployment
+### 31. Monitoring After Deployment
 
 Even a well-fitted model can become worse over time.
 
-### Model Drift
+#### Model Drift
 
 Model drift happens when real-world data changes.
 
@@ -961,7 +975,7 @@ economic changes
 student behaviour changes
 ```
 
-### Response
+#### Response
 
 ```text
 monitor performance
@@ -973,24 +987,24 @@ update evaluation
 
 ---
 
-## 32. Worked Example: Spam Detection
+### 32. Worked Example: Spam Detection
 
-### Situation
+#### Situation
 
 ```text
 training accuracy = 99%
 testing accuracy = 70%
 ```
 
-### Diagnosis
+#### Diagnosis
 
 Likely overfitting.
 
-### Explanation
+#### Explanation
 
 The model performs very well on training emails but poorly on unseen emails, so it may have memorized training examples or learned noise.
 
-### Improvement
+#### Improvement
 
 ```text
 use more representative emails
@@ -1002,24 +1016,24 @@ monitor new spam tactics
 
 ---
 
-## 33. Worked Example: House Price Prediction
+### 33. Worked Example: House Price Prediction
 
-### Situation
+#### Situation
 
 ```text
 training MAE = 5,000
 testing MAE = 80,000
 ```
 
-### Diagnosis
+#### Diagnosis
 
 Likely overfitting.
 
-### Explanation
+#### Explanation
 
 The model predicts training house prices very closely but has much larger error on unseen houses.
 
-### Improvement
+#### Improvement
 
 ```text
 investigate outliers
@@ -1031,24 +1045,24 @@ use validation set
 
 ---
 
-## 34. Worked Example: Student Risk Model
+### 34. Worked Example: Student Risk Model
 
-### Situation
+#### Situation
 
 ```text
 training accuracy = 58%
 testing accuracy = 56%
 ```
 
-### Diagnosis
+#### Diagnosis
 
 Likely underfitting.
 
-### Explanation
+#### Explanation
 
 The model performs poorly on both training and testing data, so it has not learned useful patterns.
 
-### Improvement
+#### Improvement
 
 ```text
 add relevant features
@@ -1060,9 +1074,9 @@ train properly
 
 ---
 
-## 35. Worked Example: Delivery Time Prediction
+### 35. Worked Example: Delivery Time Prediction
 
-### Situation
+#### Situation
 
 A delivery model uses only:
 
@@ -1079,31 +1093,31 @@ weather
 driver availability
 ```
 
-### Diagnosis
+#### Diagnosis
 
 Likely underfitting.
 
-### Explanation
+#### Explanation
 
 The model does not have enough relevant information to learn delivery time patterns.
 
-### Improvement
+#### Improvement
 
 Add relevant features and evaluate again on unseen data.
 
 ---
 
-## 36. Worked Example: Medical Image Model
+### 36. Worked Example: Medical Image Model
 
-### Situation
+#### Situation
 
 A model performs well on images from one hospital but poorly on images from another hospital.
 
-### Possible Diagnosis
+#### Possible Diagnosis
 
 The model may have overfitted to patterns specific to the first hospital, such as scanner type or image format.
 
-### Improvement
+#### Improvement
 
 ```text
 train on more representative data
@@ -1115,33 +1129,33 @@ monitor fairness and safety
 
 ---
 
-## 37. Scenario Answer Bank
+### 37. Scenario Answer Bank
 
-### If Asked: “Define overfitting”
+#### If Asked: “Define overfitting”
 
 ```text
 Overfitting occurs when a model learns the training data too specifically, including noise or unimportant details, so it performs well on training data but poorly on unseen data.
 ```
 
-### If Asked: “Define underfitting”
+#### If Asked: “Define underfitting”
 
 ```text
 Underfitting occurs when a model is too simple or poorly trained, so it fails to learn useful patterns and performs poorly on both training and unseen data.
 ```
 
-### If Asked: “Identify from results”
+#### If Asked: “Identify from results”
 
 ```text
 The model is likely [overfitting/underfitting] because the training performance is [high/low] and the testing performance is [high/low].
 ```
 
-### If Asked: “Improve overfitting”
+#### If Asked: “Improve overfitting”
 
 ```text
 Overfitting could be reduced by using more representative training data, simplifying the model, removing noisy or irrelevant features, using regularization, and validating the model on unseen data.
 ```
 
-### If Asked: “Improve underfitting”
+#### If Asked: “Improve underfitting”
 
 ```text
 Underfitting could be reduced by using a more suitable or more complex model, adding relevant features, improving feature engineering, improving data quality, or training the model more effectively.
@@ -1149,7 +1163,7 @@ Underfitting could be reduced by using a more suitable or more complex model, ad
 
 ---
 
-## 38. Common Misconceptions
+### 38. Common Misconceptions
 
 | Mistake | Why it is wrong | Better understanding |
 |---|---|---|
@@ -1235,17 +1249,32 @@ Add more relevant features such as house size, location, number of bedrooms, and
 
 ## 40. Independent Practice
 
-### Question 1
+### Question 1 (Review)
 
-Define overfitting.
+[Review: Define overfitting](../exam-practice/a3-a4-practice#review-ce14af711f). Attempt the linked question again from memory before checking the explanation. This returns to the original exercise rather than introducing a new question.
 
-### Question 2
+---
 
-Define underfitting.
+### Question 2 (Review)
+
+[Review: Define underfitting](../exam-practice/a3-a4-practice#review-926a8f361c). Attempt the linked question again from memory before checking the explanation. This returns to the original exercise rather than introducing a new question.
+
+---
+
+<a id="review-8495c6c8df"></a>
 
 ### Question 3
 
 Explain generalization.
+
+<details>
+<summary>Check your answer</summary>
+
+Generalization is a model’s ability to make useful predictions for unseen data drawn from the task it is intended to perform. Strong training performance alone does not demonstrate this ability; performance must be checked using appropriate unseen data.
+
+</details>
+
+---
 
 ### Question 4
 

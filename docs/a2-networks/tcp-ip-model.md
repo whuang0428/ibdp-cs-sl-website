@@ -1,4 +1,12 @@
-﻿# TCP/IP Model
+---
+outline: [2, 2]
+---
+
+# TCP/IP Model
+
+::: info Study scope
+SL includes matching devices to layers (A2.1.3) and the named protocols (A2.1.4). The full layer-function and encapsulation walkthrough is A2.1.5 (HL). Start with the [SL device and protocol reference](./network-devices#devices-layers-and-dhcp).
+:::
 
 ## 1. Lesson Goals
 
@@ -21,6 +29,8 @@ By the end of this lesson, students should be able to:
 ---
 
 ## Start here: TCP/IP is a layered model
+
+[Detailed explanations](#detailed-explanations-and-worked-examples) · [Find the syllabus skill](../course-overview/syllabus-checklist)
 
 TCP/IP is used to describe how data is prepared, addressed, sent, routed, and received across networks.
 
@@ -70,7 +80,7 @@ When data is sent, think of it moving down the layers:
 
 ---
 
-## Core checklist
+## Study checklist
 
 After studying this page, you should be able to:
 
@@ -104,7 +114,7 @@ Use this order when answering TCP/IP or layer questions:
 | Item | Detail |
 |---|---|
 | Unit | A2 Networks |
-| Label | SL Core |
+| Label | SL device associations; HL model depth |
 | Main skill | Understanding layered network communication |
 | Connected topics | Network fundamentals, client-server, packet switching, DNS, web access, wired/wireless transmission, network security |
 | Practical focus | Explaining what happens when a browser accesses a website |
@@ -116,7 +126,11 @@ The TCP/IP model helps explain how data is prepared, addressed, transmitted, and
 
 ---
 
-## 3. Key Terms
+## Detailed explanations and worked examples
+
+Use these sections when you need another explanation or a different example. For a first pass, complete the core route above and then attempt the practice below.
+
+### 3. Key Terms
 
 | English Term | 中文解释 | Exam-style meaning |
 |---|---|---|
@@ -143,12 +157,12 @@ The TCP/IP model helps explain how data is prepared, addressed, transmitted, and
 
 ---
 
-## 4. Concept Explanation
+### 4. Concept Explanation
 
 <LangBlock>
 <template #cn>
 
-### 中文讲解
+#### 中文讲解
 
 网络通信很复杂。  
 当你打开一个网站时，电脑并不是简单地“直接拿到网页”。背后会发生很多步骤：
@@ -206,7 +220,7 @@ data is passed up layers when receiving
 
 <template #en>
 
-### English Explanation
+#### English Explanation
 
 Network communication is complex.  
 When you open a website, the computer does not simply “get the webpage” directly. Many things happen:
@@ -265,7 +279,7 @@ data is passed up layers when receiving
 
 ---
 
-## 5. Why Use Layers?
+### 5. Why Use Layers?
 
 Layering makes network communication easier to design, understand, and troubleshoot.
 
@@ -278,14 +292,14 @@ Layering makes network communication easier to design, understand, and troublesh
 | Interoperability | devices from different manufacturers can communicate |
 | Reusability | applications can use the same lower-layer services |
 
-### Example
+#### Example
 
 A browser does not need to know the exact electrical signals used by Ethernet or Wi-Fi.  
 It uses application protocols, while lower layers handle transport, routing, and transmission.
 
 ---
 
-## 6. TCP/IP Model Overview
+### 6. TCP/IP Model Overview
 
 A common TCP/IP model has four layers.
 
@@ -303,7 +317,7 @@ flowchart TD
     I --> N[Network Access Layer<br/>Ethernet, Wi-Fi]
 ```
 
-### Quick Memory
+#### Quick Memory
 
 ```text
 Application = service
@@ -314,14 +328,14 @@ Network access = local transmission
 
 ---
 
-## 7. Application Layer
+### 7. Application Layer
 
 The application layer provides network services to applications.  
 It is closest to the user and the application software.
 
-### Application layer example
+#### Application layer example
 
-### What It Does
+#### What It Does
 
 The application layer handles:
 
@@ -334,7 +348,7 @@ remote login
 cloud services
 ```
 
-### Examples of Application Layer Protocols
+#### Examples of Application Layer Protocols
 
 | Protocol | Purpose |
 |---|---|
@@ -348,13 +362,13 @@ cloud services
 
 ---
 
-## 8. Transport Layer
+### 8. Transport Layer
 
 The transport layer manages communication between applications on different devices.
 
-### Transport layer example
+#### Transport layer example
 
-### What It Does
+#### What It Does
 
 The transport layer can:
 
@@ -367,14 +381,14 @@ detect missing data
 support retransmission where needed
 ```
 
-### Main Protocols
+#### Main Protocols
 
 ```text
 TCP
 UDP
 ```
 
-### Port Numbers
+#### Port Numbers
 
 Port numbers identify applications/services on a device.
 
@@ -391,13 +405,13 @@ The transport layer manages end-to-end communication between applications, using
 
 ---
 
-## 9. TCP
+### 9. TCP
 
 TCP stands for Transmission Control Protocol.
 
 TCP focuses on reliable delivery.
 
-### TCP Can Provide
+#### TCP Can Provide
 
 ```text
 connection setup
@@ -408,7 +422,7 @@ flow control
 delivery to correct application using ports
 ```
 
-### Example Uses
+#### Example Uses
 
 TCP is suitable for:
 
@@ -424,13 +438,13 @@ because missing or out-of-order data could cause problems.
 
 ---
 
-## 10. UDP
+### 10. UDP
 
 UDP stands for User Datagram Protocol.
 
 UDP is simpler and often faster, but does not provide the same reliability as TCP.
 
-### UDP Characteristics
+#### UDP Characteristics
 
 ```text
 connectionless
@@ -440,7 +454,7 @@ no guaranteed order
 no automatic retransmission
 ```
 
-### Example Uses
+#### Example Uses
 
 UDP may be used for:
 
@@ -453,7 +467,7 @@ DNS queries
 
 where speed and low delay may be more important than perfect retransmission.
 
-### TCP vs UDP
+#### TCP vs UDP
 
 | TCP | UDP |
 |---|---|
@@ -466,19 +480,19 @@ where speed and low delay may be more important than perfect retransmission.
 
 ---
 
-## 11. Internet Layer
+### 11. Internet Layer
 
 The internet layer handles logical addressing and routing.
 
-### Internet layer example
+#### Internet layer example
 
-### Main Protocol
+#### Main Protocol
 
 ```text
 IP = Internet Protocol
 ```
 
-### What It Does
+#### What It Does
 
 The internet layer:
 
@@ -495,7 +509,7 @@ The internet layer uses IP addresses to route packets between networks.
 
 ---
 
-## 12. IP Address
+### 12. IP Address
 
 An IP address identifies a device on a network for routing.
 
@@ -516,11 +530,11 @@ This allows routers to forward data toward the correct destination and allows re
 
 ---
 
-## 13. Network Access Layer
+### 13. Network Access Layer
 
 The network access layer handles communication on the local network link.
 
-### Network interface example
+#### Network interface example
 
 It deals with:
 
@@ -532,7 +546,7 @@ network hardware
 wired/wireless media
 ```
 
-### Examples
+#### Examples
 
 ```text
 Ethernet
@@ -543,7 +557,7 @@ cables
 radio signals
 ```
 
-### What It Does
+#### What It Does
 
 The network access layer may handle:
 
@@ -556,15 +570,15 @@ detecting local transmission errors
 
 ---
 
-## 14. Encapsulation
+### 14. Encapsulation
 
 Encapsulation means each layer adds its own control information to the data.
 
 This extra information is often called a header.
 
-### Encapsulation example
+#### Encapsulation example
 
-### Sending Data
+#### Sending Data
 
 When sending data, it moves down the layers:
 
@@ -576,7 +590,7 @@ Application data
 → transmitted as signals
 ```
 
-### Simple Diagram
+#### Simple Diagram
 
 ```text
 [Application Data]
@@ -585,7 +599,7 @@ Application data
 [Frame Header][IP Header][TCP Header][Application Data][Frame Trailer]
 ```
 
-### Why Encapsulation Matters
+#### Why Encapsulation Matters
 
 Each layer adds information needed for its job.
 
@@ -599,7 +613,7 @@ network access layer adds MAC addresses
 
 ---
 
-## 15. Decapsulation
+### 15. Decapsulation
 
 Decapsulation happens at the receiving device.
 
@@ -615,7 +629,7 @@ signals received
 
 Each layer removes and uses its own header information.
 
-### Simple Meaning
+#### Simple Meaning
 
 ```text
 sending = add headers as data moves down
@@ -624,7 +638,7 @@ receiving = remove headers as data moves up
 
 ---
 
-## 16. Sending Data Through TCP/IP
+### 16. Sending Data Through TCP/IP
 
 When a browser sends a web request:
 
@@ -646,7 +660,7 @@ flowchart TD
 
 ---
 
-## 17. Receiving Data Through TCP/IP
+### 17. Receiving Data Through TCP/IP
 
 When the response reaches the device:
 
@@ -658,13 +672,13 @@ When the response reaches the device:
 5. Browser displays the page.
 ```
 
-### Key Idea
+#### Key Idea
 
 The sender and receiver use the same layered model in opposite directions.
 
 ---
 
-## 18. Worked Example: Opening a Website
+### 18. Worked Example: Opening a Website
 
 A student opens:
 
@@ -679,13 +693,13 @@ https://example.com
 | Internet | IP addresses are used to route packets |
 | Network Access | Wi-Fi or Ethernet transmits frames locally |
 
-### Result
+#### Result
 
 The server response returns through the layers and the browser displays the webpage.
 
 ---
 
-## 19. Worked Example: Sending an Email
+### 19. Worked Example: Sending an Email
 
 When sending an email:
 
@@ -696,17 +710,17 @@ When sending an email:
 | Internet | IP routes packets to mail server |
 | Network Access | Ethernet/Wi-Fi sends frames locally |
 
-### Why TCP?
+#### Why TCP?
 
 Email should arrive correctly and completely, so reliable delivery is important.
 
 ---
 
-## 20. Worked Example: Online Game
+### 20. Worked Example: Online Game
 
 An online game may use UDP for real-time movement updates.
 
-### TCP vs UDP scenario
+#### TCP vs UDP scenario
 
 | Layer | Example |
 |---|---|
@@ -715,14 +729,14 @@ An online game may use UDP for real-time movement updates.
 | Internet | IP routes packets between player and game server |
 | Network Access | Wi-Fi/Ethernet transmits frames |
 
-### Why UDP?
+#### Why UDP?
 
 For fast-paced games, late data may be less useful than new data.  
 Low latency may be more important than retransmitting every missing packet.
 
 ---
 
-## 21. TCP/IP and Packet Switching
+### 21. TCP/IP and Packet Switching
 
 The TCP/IP model connects closely to packet switching.
 
@@ -739,7 +753,7 @@ Packet switching is covered in the next page.
 
 ---
 
-## 22. TCP/IP and DNS
+### 22. TCP/IP and DNS
 
 DNS works at the application layer.
 
@@ -751,7 +765,7 @@ Example:
 example.com → 93.184.216.34
 ```
 
-### Why DNS Is Needed
+#### Why DNS Is Needed
 
 Humans prefer domain names.  
 Networks route using IP addresses.  
@@ -759,7 +773,7 @@ DNS helps applications find the IP address needed for communication.
 
 ---
 
-## 23. TCP/IP and Security
+### 23. TCP/IP and Security
 
 Security can appear at different layers.
 
@@ -770,17 +784,17 @@ Security can appear at different layers.
 | Internet | IP filtering, VPN tunnelling |
 | Network Access | Wi-Fi encryption, MAC filtering |
 
-### HTTPS
+#### HTTPS
 
 HTTPS protects web communication by encrypting data between browser and server.
 
-### VPN
+#### VPN
 
 A VPN can create an encrypted tunnel across a network.
 
 ---
 
-## 24. TCP/IP vs OSI Model
+### 24. TCP/IP vs OSI Model
 
 You may see another model called the OSI model.
 
@@ -789,14 +803,14 @@ You may see another model called the OSI model.
 | TCP/IP | Application, Transport, Internet, Network Access |
 | OSI | Application, Presentation, Session, Transport, Network, Data Link, Physical |
 
-### For This Course
+#### For This Course
 
 Focus on the TCP/IP model unless the syllabus or teacher specifically asks for OSI.  
 The important skill is understanding layered communication and layer roles.
 
 ---
 
-## 25. Common Protocols by Layer
+### 25. Common Protocols by Layer
 
 | Layer | Protocol / Technology | Purpose |
 |---|---|---|
@@ -813,7 +827,7 @@ The important skill is understanding layered communication and layer roles.
 
 ---
 
-## 26. Troubleshooting by Layer
+### 26. Troubleshooting by Layer
 
 Layering helps troubleshooting.
 
@@ -827,7 +841,7 @@ Layering helps troubleshooting.
 | online game has delay | transport / internet / network access |
 | HTTPS certificate warning | application / security |
 
-### Example
+#### Example
 
 If an IP address works but the domain name does not, DNS may be the problem.
 
@@ -964,7 +978,7 @@ Explain the role of the network access layer.
 
 ### Question 7
 
-Compare TCP and UDP.
+Compare and contrast TCP and UDP.
 
 ### Question 8
 

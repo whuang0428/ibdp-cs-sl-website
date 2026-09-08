@@ -1,11 +1,19 @@
-﻿# Supervised Learning
+---
+outline: [2, 2]
+---
+
+# Supervised Learning
+
+::: info Study scope
+The supervised-learning principle and applications support A4.1.1 (SL). Detailed named algorithms, training choices and evaluation belong to the HL model-approach material.
+:::
 
 ## Page map
 
-- [Lesson goals](#1-lesson-goals)
-- [Syllabus mapping](#2-syllabus-mapping)
-- [Core checklist](#core-checklist)
-- [Key terms and detailed lesson](#3-key-terms)
+- [Lesson goals](#_1-lesson-goals)
+- [Syllabus mapping](#_2-syllabus-mapping)
+- [Core checklist](#study-checklist)
+- [Key terms and detailed lesson](#_3-key-terms)
 
 ---
 
@@ -34,7 +42,7 @@ By the end of this lesson, students should be able to:
 | Item | Detail |
 |---|---|
 | Unit | A4 Machine Learning |
-| Label | SL Core |
+| Label | SL learning concept; optional HL model detail |
 | Main skill | Understanding how labelled examples are used to train models for prediction |
 | Connected topics | ML fundamentals, data/features/labels, classification/regression, training/testing/validation, model evaluation, overfitting/underfitting, bias/ethics/privacy |
 | Practical focus | Explaining supervised learning using realistic examples |
@@ -47,6 +55,8 @@ Supervised learning uses labelled examples. The model learns the relationship be
 ---
 
 ## Start here: supervised learning workflow
+
+[Detailed explanations](#detailed-explanations-and-worked-examples) · [Find the syllabus skill](../course-overview/syllabus-checklist)
 
 Supervised learning uses labelled training data.
 
@@ -76,7 +86,7 @@ The key idea is learning the pattern between features and labels.
 
 ---
 
-## Core checklist
+## Study checklist
 
 After studying this page, you should be able to:
 
@@ -117,7 +127,11 @@ Avoid these supervised learning mistakes:
 
 ---
 
-## 3. Key Terms
+## Detailed explanations and worked examples
+
+Use these sections when you need another explanation or a different example. For a first pass, complete the core route above and then attempt the practice below.
+
+### 3. Key Terms
 
 | English Term | 中文解释 | Exam-style meaning |
 |---|---|---|
@@ -146,12 +160,12 @@ Avoid these supervised learning mistakes:
 
 ---
 
-## 4. Concept Explanation
+### 4. Concept Explanation
 
 <LangBlock>
 <template #cn>
 
-### 中文讲解
+#### 中文讲解
 
 **Supervised learning（监督学习）** 是 machine learning 中很常见的一类方法。
 
@@ -222,7 +236,7 @@ trained model + new features → prediction
 
 <template #en>
 
-### English Explanation
+#### English Explanation
 
 **Supervised learning** is one of the most common types of machine learning.
 
@@ -294,7 +308,7 @@ trained model + new features → prediction
 
 ---
 
-## 5. What Is Supervised Learning?
+### 5. What Is Supervised Learning?
 
 Supervised learning is a type of machine learning where a model is trained using labelled examples.
 
@@ -307,7 +321,7 @@ label = correct output
 
 The model learns a relationship between the features and the label.
 
-### Example
+#### Example
 
 A model predicts whether a student will pass.
 
@@ -337,13 +351,13 @@ Supervised learning trains a model using labelled data, where each example has i
 
 ---
 
-## 6. Why It Is Called “Supervised”
+### 6. Why It Is Called “Supervised”
 
 It is called supervised because the training data includes correct answers.
 
 The model can compare its prediction with the known label and improve.
 
-### Simple Idea
+#### Simple Idea
 
 ```text
 model predicts
@@ -351,7 +365,7 @@ known label shows correct answer
 model adjusts to reduce error
 ```
 
-### Analogy
+#### Analogy
 
 It is like a teacher giving practice questions with answers.
 
@@ -366,11 +380,11 @@ It is supervised during training because labelled examples guide learning.
 
 ---
 
-## 7. Labelled Data
+### 7. Labelled Data
 
 Labelled data is data with correct outputs.
 
-### Example: Image Classification
+#### Example: Image Classification
 
 | Image | Label |
 |---|---|
@@ -378,7 +392,7 @@ Labelled data is data with correct outputs.
 | image of dog | Dog |
 | image of car | Car |
 
-### Example: House Price
+#### Example: House Price
 
 | Size | Bedrooms | LocationScore | Label |
 |---:|---:|---:|---:|
@@ -387,23 +401,23 @@ Labelled data is data with correct outputs.
 
 The label is the actual sale price.
 
-### Why Labels Matter
+#### Why Labels Matter
 
 Without labels, supervised learning cannot know what output it should learn to predict.
 
 ---
 
-## 8. Features and Labels in Supervised Learning
+### 8. Features and Labels in Supervised Learning
 
-### Features
+#### Features
 
 Features are input variables.
 
-### Labels
+#### Labels
 
 Labels are correct outputs.
 
-### Example: Fraud Detection
+#### Example: Fraud Detection
 
 | TransactionAmount | LocationRisk | NewDevice | Label |
 |---:|---:|---|---|
@@ -424,7 +438,7 @@ Label:
 Fraud / NotFraud
 ```
 
-### Memory
+#### Memory
 
 ```text
 features = what the model sees
@@ -433,7 +447,7 @@ label = what the model should predict
 
 ---
 
-## 9. Basic Supervised Learning Process
+### 9. Basic Supervised Learning Process
 
 The process is:
 
@@ -448,7 +462,7 @@ The process is:
 8. Monitor and improve model.
 ```
 
-### Diagram
+#### Diagram
 
 ```mermaid
 flowchart LR
@@ -462,11 +476,11 @@ flowchart LR
 
 ---
 
-## 10. Training example: training stage
+### 10. Training example: training stage
 
 During training, the model learns patterns from labelled examples.
 
-### Example
+#### Example
 
 For spam detection:
 
@@ -478,7 +492,7 @@ label = spam / not spam
 
 The model learns which feature patterns are associated with spam.
 
-### Training Output
+#### Training Output
 
 The result of training is:
 
@@ -490,11 +504,11 @@ The trained model can then be used on new examples.
 
 ---
 
-## 11. Prediction example: prediction / inference stage
+### 11. Prediction example: prediction / inference stage
 
 Prediction, also called inference, happens after the model is trained.
 
-### Example
+#### Example
 
 A new email arrives.
 
@@ -512,21 +526,21 @@ It predicts:
 Spam
 ```
 
-### Important
+#### Important
 
 For new data, the true label may not be known yet.  
 The model gives its predicted output.
 
 ---
 
-## 12. Training vs Prediction
+### 12. Training vs Prediction
 
 | Stage | Input | Output | Purpose |
 |---|---|---|---|
 | Training | labelled examples | trained model | learn patterns |
 | Prediction / inference | new features | predicted label/value | use learned pattern |
 
-### Example
+#### Example
 
 House price model:
 
@@ -537,11 +551,11 @@ prediction = estimate price for a house not yet sold
 
 ---
 
-## 13. Classification
+### 13. Classification
 
 Classification is supervised learning where the label is a category.
 
-### Examples
+#### Examples
 
 ```text
 spam / not spam
@@ -552,21 +566,21 @@ low / medium / high risk
 positive / neutral / negative
 ```
 
-### Output
+#### Output
 
 The output is a class/category.
 
-### Exam Phrase
+#### Exam Phrase
 
 Classification predicts a discrete class or category.
 
 ---
 
-## 14. Binary Classification
+### 14. Binary Classification
 
 Binary classification has two possible classes.
 
-### Examples
+#### Examples
 
 ```text
 spam / not spam
@@ -576,24 +590,24 @@ disease / no disease
 approved / rejected
 ```
 
-### Example Dataset
+#### Example Dataset
 
 | PreviousScore | AttendanceRate | Label |
 |---:|---:|---|
 | 80 | 90 | Pass |
 | 42 | 55 | Fail |
 
-### Key Idea
+#### Key Idea
 
 Two possible labels.
 
 ---
 
-## 15. Multi-class Classification
+### 15. Multi-class Classification
 
 Multi-class classification has more than two possible classes.
 
-### Examples
+#### Examples
 
 ```text
 image class = cat / dog / car / bird
@@ -602,17 +616,17 @@ movie genre = comedy / action / drama / horror
 support ticket type = billing / technical / account / delivery
 ```
 
-### Key Idea
+#### Key Idea
 
 The model predicts one category from several possible categories.
 
 ---
 
-## 16. Regression
+### 16. Regression
 
 Regression is supervised learning where the label is a number.
 
-### Examples
+#### Examples
 
 ```text
 house price
@@ -624,17 +638,17 @@ stock demand
 electricity usage
 ```
 
-### Output
+#### Output
 
 The output is a numerical value.
 
-### Exam Phrase
+#### Exam Phrase
 
 Regression predicts a continuous or numerical value.
 
 ---
 
-## 17. Classification vs Regression
+### 17. Classification vs Regression
 
 | Feature | Classification | Regression |
 |---|---|---|
@@ -643,7 +657,7 @@ Regression predicts a continuous or numerical value.
 | Example task | detect spam email | predict house price |
 | Question form | Which class? | How much/how many? |
 
-### Quick Memory
+#### Quick Memory
 
 ```text
 classification = category
@@ -652,7 +666,7 @@ regression = number
 
 ---
 
-## 18. Supervised Learning Examples
+### 18. Supervised Learning Examples
 
 | Scenario | Features | Label | Type |
 |---|---|---|---|
@@ -666,11 +680,11 @@ regression = number
 
 ---
 
-## 19. Choosing Features
+### 19. Choosing Features
 
 Good features should be relevant to the prediction.
 
-### Useful Features
+#### Useful Features
 
 For predicting house price:
 
@@ -682,7 +696,7 @@ age of property
 nearby transport
 ```
 
-### Poor Features
+#### Poor Features
 
 ```text
 owner's favourite colour
@@ -690,7 +704,7 @@ random ID number
 irrelevant text note
 ```
 
-### Risky Features
+#### Risky Features
 
 Some features may cause privacy or fairness problems.
 
@@ -708,11 +722,11 @@ Such features require careful ethical and legal consideration.
 
 ---
 
-## 20. Choosing Labels
+### 20. Choosing Labels
 
 The label should match the prediction goal.
 
-### Bad Goal
+#### Bad Goal
 
 ```text
 help students
@@ -720,7 +734,7 @@ help students
 
 This is too vague.
 
-### Better Goal
+#### Better Goal
 
 ```text
 predict whether a student is at risk of failing
@@ -732,7 +746,7 @@ Label:
 at risk / not at risk
 ```
 
-### Another Example
+#### Another Example
 
 Goal:
 
@@ -746,17 +760,17 @@ Label:
 actual sale price
 ```
 
-### Key Idea
+#### Key Idea
 
 If the label is unclear or poorly chosen, the model may learn the wrong task.
 
 ---
 
-## 21. Data Quality in Supervised Learning
+### 21. Data Quality in Supervised Learning
 
 Supervised learning depends strongly on data quality.
 
-### Problems
+#### Problems
 
 ```text
 missing values
@@ -771,7 +785,7 @@ unbalanced classes
 data leakage
 ```
 
-### Effect
+#### Effect
 
 Poor data may lead to:
 
@@ -785,11 +799,11 @@ misleading evaluation
 
 ---
 
-## 22. Incorrect Labels
+### 22. Incorrect Labels
 
 Incorrect labels are especially harmful in supervised learning.
 
-### Example
+#### Example
 
 A normal email is labelled as spam.
 
@@ -799,12 +813,12 @@ A normal email is labelled as spam.
 
 The model may learn wrong patterns.
 
-### Why It Matters
+#### Why It Matters
 
 The label is the answer used during training.  
 If the answer is wrong, the model is trained with bad guidance.
 
-### Protection
+#### Protection
 
 ```text
 review labels
@@ -816,11 +830,11 @@ measure label quality
 
 ---
 
-## 23. Unbalanced Classes
+### 23. Unbalanced Classes
 
 Unbalanced classes occur when one label appears much more often than another.
 
-### Example: Fraud Detection
+#### Example: Fraud Detection
 
 | Label | Count |
 |---|---:|
@@ -829,11 +843,11 @@ Unbalanced classes occur when one label appears much more often than another.
 
 A model may predict `NotFraud` most of the time and still appear accurate.
 
-### Problem
+#### Problem
 
 Overall accuracy may hide poor performance on the important minority class.
 
-### Better Evaluation
+#### Better Evaluation
 
 For some tasks, use:
 
@@ -848,11 +862,11 @@ These are covered in model evaluation.
 
 ---
 
-## 24. Data Leakage
+### 24. Data Leakage
 
 Data leakage happens when the model trains using information that would not be available in real prediction.
 
-### Example
+#### Example
 
 Task:
 
@@ -868,13 +882,13 @@ FinalExamScore
 
 This reveals the answer and would not be available before the exam.
 
-### Problem
+#### Problem
 
 The model may look very accurate during testing but fail in real use.
 
 ---
 
-## 25. Training, Validation and Testing Preview
+### 25. Training, Validation and Testing Preview
 
 Supervised learning usually splits labelled data.
 
@@ -884,7 +898,7 @@ Supervised learning usually splits labelled data.
 | Validation data | used to tune/select model |
 | Testing data | used to evaluate final model |
 
-### Why Not Test on Training Data?
+#### Why Not Test on Training Data?
 
 Because the model may simply perform well on examples it has already seen.
 
@@ -892,18 +906,18 @@ To check generalization, test on unseen data.
 
 ---
 
-## 26. Generalization
+### 26. Generalization
 
 Generalization means the model performs well on new unseen data.
 
-### Good Generalization
+#### Good Generalization
 
 ```text
 model works well on training data
 model also works well on new data
 ```
 
-### Poor Generalization
+#### Poor Generalization
 
 ```text
 model works well on training data
@@ -912,29 +926,29 @@ model fails on new data
 
 This often happens with overfitting.
 
-### Key Idea
+#### Key Idea
 
 The goal is not just memorizing training examples.  
 The goal is learning patterns that transfer to new cases.
 
 ---
 
-## 27. Overfitting Preview
+### 27. Overfitting Preview
 
 Overfitting happens when the model learns the training data too specifically.
 
-### Symptoms
+#### Symptoms
 
 ```text
 very good training performance
 poor testing/new data performance
 ```
 
-### Example
+#### Example
 
 A model memorizes training emails instead of learning general spam patterns.
 
-### Cause
+#### Cause
 
 ```text
 model too complex
@@ -946,22 +960,22 @@ data leakage
 
 ---
 
-## 28. Underfitting Preview
+### 28. Underfitting Preview
 
 Underfitting happens when the model is too simple to learn useful patterns.
 
-### Symptoms
+#### Symptoms
 
 ```text
 poor training performance
 poor testing performance
 ```
 
-### Example
+#### Example
 
 A house price model uses only one feature, such as number of doors, and ignores size and location.
 
-### Cause
+#### Cause
 
 ```text
 model too simple
@@ -972,11 +986,11 @@ wrong algorithm
 
 ---
 
-## 29. Model Evaluation Preview
+### 29. Model Evaluation Preview
 
 A supervised model must be evaluated.
 
-### Classification Evaluation
+#### Classification Evaluation
 
 Possible measures:
 
@@ -988,7 +1002,7 @@ F1 score
 confusion matrix
 ```
 
-### Regression Evaluation
+#### Regression Evaluation
 
 Possible measures:
 
@@ -998,7 +1012,7 @@ mean squared error
 root mean squared error
 ```
 
-### Student-Level Idea
+#### Student-Level Idea
 
 Evaluation asks:
 
@@ -1011,7 +1025,7 @@ Is the model fair enough and safe enough for the context?
 
 ---
 
-## 30. Advantages of Supervised Learning
+### 30. Advantages of Supervised Learning
 
 | Advantage | Explanation |
 |---|---|
@@ -1024,7 +1038,7 @@ Is the model fair enough and safe enough for the context?
 
 ---
 
-## 31. Limitations of Supervised Learning
+### 31. Limitations of Supervised Learning
 
 | Limitation | Explanation |
 |---|---|
@@ -1040,11 +1054,11 @@ Is the model fair enough and safe enough for the context?
 
 ---
 
-## 32. Supervised Learning and Bias
+### 32. Supervised Learning and Bias
 
 Supervised models can learn bias from labelled data.
 
-### Bias Sources
+#### Bias Sources
 
 ```text
 biased historical decisions
@@ -1055,11 +1069,11 @@ old or narrow data
 unequal data collection
 ```
 
-### Example
+#### Example
 
 If a hiring model is trained on past hiring decisions that were unfair, it may repeat those unfair patterns.
 
-### Mitigation
+#### Mitigation
 
 ```text
 review data sources
@@ -1072,11 +1086,11 @@ collect more representative data
 
 ---
 
-## 33. Supervised Learning and Privacy
+### 33. Supervised Learning and Privacy
 
 Supervised learning may require personal data.
 
-### Risks
+#### Risks
 
 ```text
 collecting more data than needed
@@ -1087,7 +1101,7 @@ re-identification
 data breach
 ```
 
-### Controls
+#### Controls
 
 ```text
 data minimization
@@ -1099,17 +1113,17 @@ privacy review
 clear purpose
 ```
 
-### Example
+#### Example
 
 A student risk model should avoid unnecessary sensitive features and protect student data carefully.
 
 ---
 
-## 34. Human Oversight
+### 34. Human Oversight
 
 Supervised learning predictions may affect real people.
 
-### High-risk Examples
+#### High-risk Examples
 
 ```text
 medical diagnosis support
@@ -1120,7 +1134,7 @@ insurance pricing
 criminal risk prediction
 ```
 
-### Why Human Oversight Matters
+#### Why Human Oversight Matters
 
 Humans can:
 
@@ -1133,19 +1147,19 @@ consider context not in data
 take responsibility
 ```
 
-### Key Idea
+#### Key Idea
 
 In important decisions, supervised learning should often support humans rather than fully replace them.
 
 ---
 
-## 35. Classification example: spam detection
+### 35. Classification example: spam detection
 
-### Task
+#### Task
 
 Classify emails as spam or not spam.
 
-### Features
+#### Features
 
 ```text
 sender known
@@ -1155,32 +1169,32 @@ message length
 attachment present
 ```
 
-### Label
+#### Label
 
 ```text
 Spam / NotSpam
 ```
 
-### Learning Type
+#### Learning Type
 
 ```text
 supervised learning
 classification
 ```
 
-### Possible Error
+#### Possible Error
 
 A normal school email may be incorrectly classified as spam.
 
 ---
 
-## 36. Regression example: house price prediction
+### 36. Regression example: house price prediction
 
-### Task
+#### Task
 
 Predict house price.
 
-### Features
+#### Features
 
 ```text
 size
@@ -1190,32 +1204,32 @@ age of property
 distance to transport
 ```
 
-### Label
+#### Label
 
 ```text
 actual sale price
 ```
 
-### Learning Type
+#### Learning Type
 
 ```text
 supervised learning
 regression
 ```
 
-### Possible Error
+#### Possible Error
 
 The model may predict poorly if trained only on old market data or one suburb.
 
 ---
 
-## 37. Worked Example: Student Pass/Fail Prediction
+### 37. Worked Example: Student Pass/Fail Prediction
 
-### Task
+#### Task
 
 Predict whether a student will pass.
 
-### Features
+#### Features
 
 ```text
 attendance rate
@@ -1225,32 +1239,32 @@ LMS activity
 late submissions
 ```
 
-### Label
+#### Label
 
 ```text
 Pass / Fail
 ```
 
-### Learning Type
+#### Learning Type
 
 ```text
 supervised learning
 classification
 ```
 
-### Ethical Note
+#### Ethical Note
 
 Predictions should be used to support students, not to unfairly label or punish them.
 
 ---
 
-## 38. Worked Example: Delivery Time Prediction
+### 38. Worked Example: Delivery Time Prediction
 
-### Task
+#### Task
 
 Predict delivery time in minutes.
 
-### Features
+#### Features
 
 ```text
 distance
@@ -1261,13 +1275,13 @@ order size
 time of day
 ```
 
-### Label
+#### Label
 
 ```text
 actual delivery time
 ```
 
-### Learning Type
+#### Learning Type
 
 ```text
 supervised learning
@@ -1276,13 +1290,13 @@ regression
 
 ---
 
-## 39. Worked Example: Fraud Detection
+### 39. Worked Example: Fraud Detection
 
-### Task
+#### Task
 
 Predict whether a transaction is fraudulent.
 
-### Features
+#### Features
 
 ```text
 transaction amount
@@ -1293,28 +1307,28 @@ merchant type
 previous user behaviour
 ```
 
-### Label
+#### Label
 
 ```text
 Fraud / NotFraud
 ```
 
-### Learning Type
+#### Learning Type
 
 ```text
 supervised learning
 classification
 ```
 
-### Warning
+#### Warning
 
 Fraud data is often unbalanced, so accuracy alone may be misleading.
 
 ---
 
-## 40. Scenario Answer Bank
+### 40. Scenario Answer Bank
 
-### If Asked: “Define supervised learning”
+#### If Asked: “Define supervised learning”
 
 Use this structure:
 
@@ -1322,7 +1336,7 @@ Use this structure:
 Supervised learning is machine learning that trains a model using labelled data. Each example has input features and a correct output label, so the model can learn patterns and make predictions on new data.
 ```
 
-### If Asked: “Identify features and label”
+#### If Asked: “Identify features and label”
 
 Use this structure:
 
@@ -1330,7 +1344,7 @@ Use this structure:
 The features are [input variables] because they are used by the model to make the prediction. The label is [target] because it is the correct output the model learns to predict.
 ```
 
-### If Asked: “Classification or regression?”
+#### If Asked: “Classification or regression?”
 
 Use this structure:
 
@@ -1338,7 +1352,7 @@ Use this structure:
 This is [classification/regression] because the output is a [category/number].
 ```
 
-### If Asked: “Explain limitation”
+#### If Asked: “Explain limitation”
 
 Use this structure:
 
@@ -1348,7 +1362,7 @@ One limitation is that supervised learning needs labelled data. If labels are in
 
 ---
 
-## 41. Common Misconceptions
+### 41. Common Misconceptions
 
 | Mistake | Why it is wrong | Better understanding |
 |---|---|---|
@@ -1434,9 +1448,11 @@ The model learns from labels as correct answers. Incorrect labels can teach the 
 
 ## 43. Independent Practice
 
-### Question 1
+### Question 1 (Review)
 
-Define supervised learning.
+[Review: Define supervised learning](../exam-practice/a3-a4-practice#review-3fb6b04ba2). Attempt the linked question again from memory before checking the explanation. This returns to the original exercise rather than introducing a new question.
+
+---
 
 ### Question 2
 
@@ -1458,17 +1474,23 @@ For spam detection, identify possible features and the label.
 
 For house price prediction, identify possible features and the label.
 
-### Question 7
+### Question 7 (Review)
 
-Explain the difference between classification and regression.
+[Review: Explain the difference between classification and regression](./classification-regression#review-59ed919533). Attempt the linked question again from memory before checking the explanation. This returns to the original exercise rather than introducing a new question.
 
-### Question 8
+---
 
-Give three examples of classification tasks.
+### Question 8 (Review)
 
-### Question 9
+[Review: Give three examples of classification tasks](./classification-regression#review-49db85b787). Attempt the linked question again from memory before checking the explanation. This returns to the original exercise rather than introducing a new question.
 
-Give three examples of regression tasks.
+---
+
+### Question 9 (Review)
+
+[Review: Give three examples of regression tasks](./classification-regression#review-b15204c0cc). Attempt the linked question again from memory before checking the explanation. This returns to the original exercise rather than introducing a new question.
+
+---
 
 ### Question 10
 

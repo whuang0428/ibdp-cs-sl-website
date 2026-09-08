@@ -1,3 +1,7 @@
+::: tip Find your SL route
+Use the [syllabus checklist](./syllabus-checklist) to find each required skill. Java is the main coding route here, with selected Python comparisons. Pseudocode is a planning aid; Paper 2 programming uses your studied Java or Python option.
+:::
+
 # Course Overview
 
 ## What this course is about

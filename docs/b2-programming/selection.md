@@ -1,11 +1,15 @@
-﻿# Selection
+---
+outline: [2, 2]
+---
+
+# Selection
 
 ## 1. Lesson Goals
 
 By the end of this lesson, students should be able to:
 
 - explain what selection is and why it is used
-- write `IF`, `IF ELSE`, and `ELSE IF` structures in IB pseudocode and Java
+- write `IF`, `IF ELSE`, and `ELSE IF` structures in learning pseudocode and Java
 - use comparison operators and Boolean operators correctly
 - trace selection code and predict which branch will run
 - write nested selection statements
@@ -23,7 +27,7 @@ By the end of this lesson, students should be able to:
 | Label | SL Core |
 | Main skill | Making decisions in algorithms and programs |
 | Connected topics | Variables, data types, loops, arrays, searching, testing, OOP setters |
-| Programming language focus | IB pseudocode + Java |
+| Programming language focus | learning pseudocode + Java |
 | Exam relevance | Trace tables, output prediction, algorithm writing, validation, code correction |
 
 ::: tip Learning Focus
@@ -33,6 +37,8 @@ Selection is the foundation of decision-making in programs. Searching, validatio
 ---
 
 ## Start here: selection means choosing a path
+
+[Detailed explanations](#detailed-explanations-and-worked-examples) · [Find the syllabus skill](../course-overview/syllabus-checklist)
 
 Selection allows a program to choose different actions depending on a condition.
 
@@ -116,7 +122,11 @@ When you meet a selection trace or debug question, use this order:
 
 ---
 
-## 3. Key Terms
+## Detailed explanations and worked examples
+
+Use these sections when you need another explanation or a different example. For a first pass, complete the core route above and then attempt the practice below.
+
+### 3. Key Terms
 
 | English Term | 中文解释 | Exam-style meaning |
 |---|---|---|
@@ -134,12 +144,12 @@ When you meet a selection trace or debug question, use this order:
 
 ---
 
-## 4. Concept Explanation
+### 4. Concept Explanation
 
 <LangBlock>
 <template #cn>
 
-### 中文讲解
+#### 中文讲解
 
 **Selection（选择结构）** 让程序根据条件选择不同的执行路径。
 
@@ -181,7 +191,7 @@ Selection 后面会大量用到：
 
 <template #en>
 
-### English Explanation
+#### English Explanation
 
 **Selection** allows a program to choose different execution paths depending on a condition.
 
@@ -224,9 +234,9 @@ Selection is used heavily later in:
 
 ---
 
-## 5. Real-life Example
+### 5. Real-life Example
 
-### Example: School Grade Decision
+#### Example: School Grade Decision
 
 Boundary case example: `50` matters because the condition uses `>=`.
 
@@ -244,7 +254,7 @@ The computer does not “understand” passing like a human. It follows the cond
 
 ---
 
-## 6. Comparison Operators
+### 6. Comparison Operators
 
 Comparison operators are used to create Boolean conditions.
 
@@ -268,11 +278,11 @@ score == 50;  // comparison
 
 ---
 
-## 7. Basic IF Statement
+### 7. Basic IF Statement
 
 Simple IF example: this branch runs only when the condition is true.
 
-## 7.1 IB Pseudocode Pattern
+#### 7.1 Learning Pseudocode Pattern
 
 ```text
 IF mark >= 50 THEN
@@ -280,7 +290,7 @@ IF mark >= 50 THEN
 END IF
 ```
 
-## 7.2 Java Code Example
+#### 7.2 Java Code Example
 
 ```java
 public class BasicIfExample {
@@ -294,7 +304,7 @@ public class BasicIfExample {
 }
 ```
 
-## 7.3 Line-by-line Explanation
+#### 7.3 Line-by-line Explanation
 
 | Code | Explanation |
 |---|---|
@@ -303,7 +313,7 @@ public class BasicIfExample {
 | `{ ... }` | Code inside braces runs only if condition is true |
 | `System.out.println("Pass");` | Outputs Pass if condition is true |
 
-## 7.4 Trace Table
+#### 7.4 Trace Table
 
 | mark | Condition `mark >= 50` | Output |
 |---:|---|---|
@@ -314,13 +324,13 @@ A simple `IF` statement may do nothing if the condition is false.
 
 ---
 
-## 8. IF ELSE Statement
+### 8. IF ELSE Statement
 
 IF / ELSE example: this structure chooses exactly one of two paths.
 
 An `IF ELSE` statement gives two possible branches.
 
-## 8.1 IB Pseudocode
+#### 8.1 Learning Pseudocode
 
 ```text
 IF mark >= 50 THEN
@@ -330,7 +340,7 @@ ELSE
 END IF
 ```
 
-## 8.2 Java Code
+#### 8.2 Java Code
 
 ```java
 public class IfElseExample {
@@ -346,7 +356,7 @@ public class IfElseExample {
 }
 ```
 
-## 8.3 Trace Table
+#### 8.3 Trace Table
 
 | mark | Condition `mark >= 50` | Branch Taken | Output |
 |---:|---|---|---|
@@ -360,13 +370,13 @@ An `IF ELSE` statement runs one branch if the condition is true and another bran
 
 ---
 
-## 9. ELSE IF: Multiple Conditions
+### 9. ELSE IF: Multiple Conditions
 
 ELSE IF example: conditions are checked in order until the first true condition is found.
 
 Use `ELSE IF` when there are more than two possible outcomes.
 
-### 9.1 Example: Grade Boundaries
+#### 9.1 Example: Grade Boundaries
 
 | Mark Range | Grade |
 |---|---|
@@ -376,7 +386,7 @@ Use `ELSE IF` when there are more than two possible outcomes.
 | 50-59 | D |
 | below 50 | F |
 
-### 9.2 IB Pseudocode
+#### 9.2 Learning Pseudocode
 
 ```text
 IF mark >= 80 THEN
@@ -392,7 +402,7 @@ ELSE
 END IF
 ```
 
-### 9.3 Java Code
+#### 9.3 Java Code
 
 ```java
 public class ElseIfExample {
@@ -414,7 +424,7 @@ public class ElseIfExample {
 }
 ```
 
-### 9.4 Trace Table
+#### 9.4 Trace Table
 
 For `mark = 76`:
 
@@ -437,11 +447,11 @@ In an `ELSE IF` chain, once one condition is true, the later conditions are skip
 
 ---
 
-## 10. Order of Conditions Matters
+### 10. Order of Conditions Matters
 
 Common exam trap: a broad condition placed too early can stop a later, more specific condition from running.
 
-### 10.1 Wrong Order
+#### 10.1 Wrong Order
 
 ```java
 int mark = 85;
@@ -465,7 +475,7 @@ Problem:
 mark >= 50 is true first, so the later mark >= 80 condition is never reached.
 ```
 
-### 10.2 Correct Order
+#### 10.2 Correct Order
 
 ```java
 int mark = 85;
@@ -483,13 +493,13 @@ Output:
 A
 ```
 
-### 10.3 Rule
+#### 10.3 Rule
 
 For grade boundaries, check the most specific or highest boundary first.
 
 ---
 
-## 11. Boolean Operators
+### 11. Boolean Operators
 
 Boolean operators combine or modify conditions.
 
@@ -501,9 +511,9 @@ Boolean operators combine or modify conditions.
 
 ---
 
-## 12. AND Operator `&&`
+### 12. AND Operator `&&`
 
-### 12.1 Example: Valid Mark
+#### 12.1 Example: Valid Mark
 
 Boolean condition example: both parts must be true for the whole condition to be true.
 
@@ -525,9 +535,9 @@ Both conditions must be true.
 
 ---
 
-## 13. OR Operator `||`
+### 13. OR Operator `||`
 
-### 13.1 Example: Weekend
+#### 13.1 Example: Weekend
 
 Boolean condition example: only one part needs to be true for the whole condition to be true.
 
@@ -561,9 +571,9 @@ day == "Saturday"
 
 ---
 
-## 14. NOT Operator `!`
+### 14. NOT Operator `!`
 
-### 14.1 Example
+#### 14.1 Example
 
 ```java
 boolean loggedIn = false;
@@ -588,17 +598,17 @@ If `loggedIn` is false, `!loggedIn` is true.
 
 ---
 
-## 15. Range Checking and Validation
+### 15. Range Checking and Validation
 
 Boundary case example: values exactly on the valid edges should be accepted.
 
 Selection is often used to validate input.
 
-### 15.1 Problem
+#### 15.1 Problem
 
 A mark must be between 0 and 100.
 
-### 15.2 IB Pseudocode
+#### 15.2 Learning Pseudocode
 
 ```text
 INPUT mark
@@ -610,7 +620,7 @@ ELSE
 END IF
 ```
 
-### 15.3 Java Code
+#### 15.3 Java Code
 
 ```java
 import java.util.Scanner;
@@ -633,7 +643,7 @@ public class MarkValidation {
 }
 ```
 
-### 15.4 Trace Table
+#### 15.4 Trace Table
 
 | mark | `mark >= 0` | `mark <= 100` | Whole condition | Output |
 |---:|---|---|---|---|
@@ -649,20 +659,20 @@ For validation questions, always test boundary values such as 0 and 100.
 
 ---
 
-## 16. Nested IF
+### 16. Nested IF
 
 Nested IF example: trace the outer condition before checking the inner condition.
 
 A nested IF is an IF statement inside another IF statement.
 
-### 16.1 Real-life Example
+#### 16.1 Real-life Example
 
 A student can join an advanced programming club if:
 
 1. their mark is at least 80
 2. they have completed the basic programming course
 
-### 16.2 Java Code
+#### 16.2 Java Code
 
 ```java
 public class NestedIfExample {
@@ -683,7 +693,7 @@ public class NestedIfExample {
 }
 ```
 
-### 16.3 Trace Table
+#### 16.3 Trace Table
 
 | mark | completedBasicCourse | Outer condition `mark >= 80` | Inner condition | Output |
 |---:|---|---|---|---|
@@ -693,7 +703,7 @@ public class NestedIfExample {
 
 ---
 
-## 17. Nested IF vs AND
+### 17. Nested IF vs AND
 
 This nested IF:
 
@@ -720,11 +730,11 @@ if (mark >= 80 && completedBasicCourse) {
 
 ---
 
-## 18. Switch Statement Preview
+### 18. Switch Statement Preview
 
 Sometimes many exact-value choices can be written using `switch`.
 
-### Java Example
+#### Java Example
 
 ```java
 int option = 2;
@@ -971,7 +981,7 @@ Write Java code that outputs `"Even"` if a number is even, otherwise outputs `"O
 
 ### Question 2
 
-Write IB pseudocode that checks whether a password is equal to `"open123"`.
+Write learning pseudocode that checks whether a password is equal to `"open123"`.
 
 ### Question 3
 
@@ -1148,7 +1158,7 @@ Possible marks:
 
 ### Question 4 [6 marks]
 
-Compare a simple `IF` statement and an `IF ELSE` statement.
+Compare and contrast a simple `IF` statement and an `IF ELSE` statement.
 
 <details>
 <summary>Mark Scheme Style Answer</summary>

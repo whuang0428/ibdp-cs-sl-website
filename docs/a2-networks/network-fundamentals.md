@@ -1,4 +1,8 @@
-﻿# Network Fundamentals
+---
+outline: [2, 2]
+---
+
+# Network Fundamentals
 
 ## 1. Lesson Goals
 
@@ -38,6 +42,8 @@ A network is not just “the internet”. A network is any set of connected devi
 
 ## Start here: follow data from one device to another
 
+[Detailed explanations](#detailed-explanations-and-worked-examples) · [Find the syllabus skill](../course-overview/syllabus-checklist)
+
 A network connects devices so they can communicate and share resources. For each scenario, identify the **source**, **destination**, connection method, addressing, protocol, and the resource or service being used.
 
 Network performance is not described by bandwidth alone: **throughput** is the rate actually achieved, while **latency** is the delay before data arrives.
@@ -61,7 +67,46 @@ Failover improves **availability**, but it does not prevent every failure. The b
 
 ---
 
-## 3. Key Terms
+## Network types and modern infrastructure
+
+**SL focus: A2.1.1–A2.1.2.** Start with the area served and the purpose of the connection.
+
+| Type | Purpose and example | Distinction |
+|---|---|---|
+| LAN | Connect devices within a limited site, such as a school | May use wired and wireless links |
+| WAN | Connect networks over a larger geographical area | Often uses telecommunications providers |
+| PAN | Connect devices around one person, such as a phone and wireless headphones | Usually short range; it need not provide internet access |
+| VPN | Provide a protected logical connection across another network | Its defining feature is the tunnel, not a fixed geographical size |
+
+| Infrastructure | How it is used | Benefit | Limitation |
+|---|---|---|---|
+| Internet | Interconnect independently managed networks | Communication and access to remote services | Availability, congestion and security depend on many systems |
+| Cloud computing | Rent remotely managed applications or computing resources | Scale capacity without owning all hardware | Provider dependence, connection needs and recurring cost |
+| Distributed system | Several networked computers cooperate on one service or problem | Can share load and tolerate some failures | Coordination, consistency and partial failures are harder to manage |
+| Edge computing | Process data near its source, such as a camera beside a road | Lower response delay and less raw data transmission | Local devices have limited resources and need maintenance |
+| Mobile network | Connect devices through cellular base stations | Connectivity while moving over a wide area | Coverage, handovers, congestion and battery use |
+
+A smart traffic controller may process camera data at the edge for a quick response, while a cloud service analyses long-term traffic trends. Sending every frame to a remote server creates network dependence. Processing locally does not remove the need for security or updates.
+
+### Practice: match infrastructure to needs
+
+A runner's watch sends readings to a phone, and the phone uploads a summary through a cellular connection. Identify the short-range network and the infrastructure used for the upload. Explain one reason to summarize readings locally.
+
+<details><summary>Answer</summary>
+
+The watch–phone link is a PAN; the upload uses a mobile network. Local processing can reduce the amount transmitted and can keep immediate feedback working when coverage is poor.
+
+</details>
+
+Continue with [network topologies, segmentation and IP addressing](./network-architecture-addressing).
+
+---
+
+## Detailed explanations and worked examples
+
+Use these sections when you need another explanation or a different example. For a first pass, complete the core route above and then attempt the practice below.
+
+### 3. Key Terms
 
 | English Term | 中文解释 | Exam-style meaning |
 |---|---|---|
@@ -88,12 +133,12 @@ Failover improves **availability**, but it does not prevent every failure. The b
 
 ---
 
-## 4. Concept Explanation
+### 4. Concept Explanation
 
 <LangBlock>
 <template #cn>
 
-### 中文讲解
+#### 中文讲解
 
 **Network（网络）** 是由两个或更多设备连接起来形成的系统。  
 这些设备可以互相发送数据、共享资源或访问服务。
@@ -151,7 +196,7 @@ network = connected devices communicating and sharing resources
 
 <template #en>
 
-### English Explanation
+#### English Explanation
 
 A **network** is a system formed by connecting two or more devices.  
 These devices can send data to each other, share resources, or access services.
@@ -210,11 +255,11 @@ network = connected devices communicating and sharing resources
 
 ---
 
-## 5. What Is a Computer Network?
+### 5. What Is a Computer Network?
 
 A computer network is a group of connected devices that can communicate and share data or resources.
 
-### Examples
+#### Examples
 
 ```text
 home Wi-Fi network
@@ -227,7 +272,7 @@ bank ATM network
 cloud service network
 ```
 
-### Minimum Requirement
+#### Minimum Requirement
 
 A basic network needs:
 
@@ -237,7 +282,7 @@ a way to connect them
 rules for communication
 ```
 
-### Simple Diagram
+#### Simple Diagram
 
 ```mermaid
 flowchart LR
@@ -249,7 +294,7 @@ flowchart LR
 
 ---
 
-## 6. Why Networks Are Used
+### 6. Why Networks Are Used
 
 Networks are used because they allow devices and users to share and communicate.
 
@@ -271,7 +316,7 @@ Networks allow communication and resource sharing between devices, such as shari
 
 ---
 
-## 7. Basic Network Components
+### 7. Basic Network Components
 
 A network may include:
 
@@ -288,7 +333,7 @@ modems
 firewalls
 ```
 
-### Overview Table
+#### Overview Table
 
 | Component | Basic Role |
 |---|---|
@@ -306,7 +351,7 @@ Detailed network devices will be covered in the **Network Devices** page.
 
 ---
 
-## 8. Node, Host, Client, and Server
+### 8. Node, Host, Client, and Server
 
 These terms are related but not identical.
 
@@ -317,7 +362,7 @@ These terms are related but not identical.
 | Client | requests services/resources | web browser requesting webpage |
 | Server | provides services/resources | web server sending webpage |
 
-### Example: Opening a Website
+#### Example: Opening a Website
 
 ```text
 client = user's browser/laptop
@@ -329,11 +374,11 @@ The server sends a response.
 
 ---
 
-## 9. Data Transmission
+### 9. Data Transmission
 
 Data transmission means sending data from one device to another.
 
-### Basic Process
+#### Basic Process
 
 ```text
 1. Sender prepares data.
@@ -343,7 +388,7 @@ Data transmission means sending data from one device to another.
 5. Signals are interpreted back into data.
 ```
 
-### Signal Types
+#### Signal Types
 
 | Medium | Signal Type |
 |---|---|
@@ -352,18 +397,18 @@ Data transmission means sending data from one device to another.
 | Wi-Fi | radio signal |
 | Bluetooth | radio signal |
 
-### Key Idea
+#### Key Idea
 
 Data is abstract information.  
 Signals are the physical way data travels.
 
 ---
 
-## 10. Wired and Wireless Connections
+### 10. Wired and Wireless Connections
 
 Networks may use wired or wireless communication.
 
-### Wired
+#### Wired
 
 Examples:
 
@@ -389,7 +434,7 @@ requires cables
 installation can be harder
 ```
 
-### Wireless
+#### Wireless
 
 Examples:
 
@@ -421,7 +466,7 @@ Detailed wired and wireless transmission is covered later.
 
 ---
 
-## 11. Protocols
+### 11. Protocols
 
 A protocol is a set of rules for communication.
 
@@ -436,7 +481,7 @@ how data is routed
 how security is applied
 ```
 
-### Real-life Analogy
+#### Real-life Analogy
 
 When people communicate, they need shared rules:
 
@@ -449,7 +494,7 @@ format of message
 
 Computers also need shared rules. These rules are protocols.
 
-### Examples
+#### Examples
 
 ```text
 TCP
@@ -468,7 +513,7 @@ A protocol is a set of rules that defines how data is transmitted and received a
 
 ---
 
-## 12. The Internet Is a Network of Networks
+### 12. The Internet Is a Network of Networks
 
 The internet is not one single computer or one single cable.
 
@@ -485,7 +530,7 @@ internet service provider network
 
 These networks are connected together.
 
-### Simple Diagram
+#### Simple Diagram
 
 ```mermaid
 flowchart LR
@@ -495,18 +540,18 @@ flowchart LR
     INT --> DC[Data Centre / Web Servers]
 ```
 
-### Key Idea
+#### Key Idea
 
 A local network connects devices in a small area.  
 The internet connects many networks across the world.
 
 ---
 
-## 13. IP Address and MAC Address Preview
+### 13. IP Address and MAC Address Preview
 
 Devices need addresses so data can be sent to the correct place.
 
-### IP Address
+#### IP Address
 
 An IP address is used to identify a device on a network and route data between networks.
 
@@ -516,7 +561,7 @@ Example:
 192.168.1.25
 ```
 
-### MAC Address
+#### MAC Address
 
 A MAC address is a hardware address for a network interface.
 
@@ -526,7 +571,7 @@ Example format:
 A4:5E:60:12:9F:22
 ```
 
-### Simple Difference
+#### Simple Difference
 
 | IP Address | MAC Address |
 |---|---|
@@ -538,7 +583,7 @@ More detail appears in later network pages.
 
 ---
 
-## 14. Packets Preview
+### 14. Packets Preview
 
 Data sent over networks is often split into packets.
 
@@ -554,7 +599,7 @@ sequence information
 error checking information
 ```
 
-### Why Use Packets?
+#### Why Use Packets?
 
 Packet switching can help:
 
@@ -569,11 +614,11 @@ Detailed packet switching is covered later.
 
 ---
 
-## 15. Bandwidth, Throughput, and Latency
+### 15. Bandwidth, Throughput, and Latency
 
 These terms describe network performance.
 
-### Bandwidth
+#### Bandwidth
 
 Bandwidth is the maximum data transfer capacity of a connection.
 
@@ -584,7 +629,7 @@ Example:
 1 Gbps
 ```
 
-### Throughput
+#### Throughput
 
 Throughput is the actual data transfer rate achieved.
 
@@ -598,7 +643,7 @@ device limits
 protocol overhead
 ```
 
-### Latency
+#### Latency
 
 Latency is delay.
 
@@ -610,7 +655,7 @@ Example:
 High latency causes delay in online games or video calls.
 ```
 
-### Comparison
+#### Comparison
 
 | Term | Meaning | Simple Analogy |
 |---|---|---|
@@ -620,7 +665,7 @@ High latency causes delay in online games or video calls.
 
 ---
 
-## 16. Network Speed Is Not Only Bandwidth
+### 16. Network Speed Is Not Only Bandwidth
 
 A student may think:
 
@@ -643,7 +688,7 @@ packet loss
 distance
 ```
 
-### Example
+#### Example
 
 For downloading a large file:
 
@@ -665,7 +710,7 @@ bandwidth, latency, jitter, and packet loss all matter
 
 ---
 
-## 17. Benefits of Networks
+### 17. Benefits of Networks
 
 | Benefit | Explanation |
 |---|---|
@@ -680,7 +725,7 @@ bandwidth, latency, jitter, and packet loss all matter
 
 ---
 
-## 18. Risks and Disadvantages of Networks
+### 18. Risks and Disadvantages of Networks
 
 | Risk / Disadvantage | Explanation |
 |---|---|
@@ -693,13 +738,13 @@ bandwidth, latency, jitter, and packet loss all matter
 | Performance issues | congestion or weak signal can slow communication |
 | Unauthorized access | weak passwords or poor permissions can expose data |
 
-### Balanced View
+#### Balanced View
 
 Networks are useful, but they must be managed and secured properly.
 
 ---
 
-## 19. Network Security Preview
+### 19. Network Security Preview
 
 Basic security methods include:
 
@@ -716,7 +761,7 @@ VPN
 network monitoring
 ```
 
-### Example
+#### Example
 
 A school network should prevent students from:
 
@@ -731,7 +776,7 @@ Network security is covered in more depth later.
 
 ---
 
-## 20. Worked Example: Home Network
+### 20. Worked Example: Home Network
 
 A home network may include:
 
@@ -746,7 +791,7 @@ game console
 internet connection
 ```
 
-### What Happens?
+#### What Happens?
 
 ```text
 devices connect to router
@@ -755,7 +800,7 @@ devices can share internet access
 devices may communicate with each other
 ```
 
-### Example Use
+#### Example Use
 
 A laptop sends a print job to a wireless printer.
 
@@ -767,7 +812,7 @@ router/access point = forwards wireless traffic
 
 ---
 
-## 21. Worked Example: School Network
+### 21. Worked Example: School Network
 
 A school network may include:
 
@@ -783,7 +828,7 @@ firewall
 internet connection
 ```
 
-### Benefits
+#### Benefits
 
 ```text
 students access shared resources
@@ -794,7 +839,7 @@ internet access is controlled
 files can be backed up centrally
 ```
 
-### Risks
+#### Risks
 
 ```text
 unauthorized access
@@ -806,7 +851,7 @@ misconfigured permissions
 
 ---
 
-## 22. Worked Example: Accessing a Website
+### 22. Worked Example: Accessing a Website
 
 When a student opens a website:
 
@@ -836,7 +881,7 @@ These topics are developed in later A2 pages.
 
 ---
 
-## 23. Worked Example: Online Game
+### 23. Worked Example: Online Game
 
 An online game may use a network to send:
 
@@ -859,7 +904,7 @@ bandwidth
 network stability
 ```
 
-### Why Latency Matters
+#### Why Latency Matters
 
 If latency is high:
 
@@ -871,7 +916,7 @@ competitive gameplay becomes harder
 
 ---
 
-## 24. Network Fundamentals and Later A2 Topics
+### 24. Network Fundamentals and Later A2 Topics
 
 This page is the foundation for the rest of A2.
 

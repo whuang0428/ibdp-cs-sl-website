@@ -114,6 +114,18 @@ Avoid adding a criterion such as `The interface will look professional`. If appe
 
 Criterion B should show a realistic development route, not a diary written after the product is finished.
 
+### Problem decomposition
+
+| Component problem | Output needed | SC link |
+|---|---|---|
+| Validate donations | Valid item batch with safe quantity and date values | SC1 |
+| Decide whether a request can be fulfilled | Allow/refuse result before any stock changes | SC2-SC4 |
+| Allocate suitable batches | Earliest-expiry allocation that meets the requested amount | SC2-SC4 |
+| Preserve consistent records | Saved request, allocation and remaining quantities | SC3-SC5 |
+| Identify stock needing attention | Low-stock/expiry report and matching export | SC6 |
+
+This breaks down the problem before scheduling implementation. The component model in Criterion C then shows how the chosen system implements these responsibilities.
+
 ### Weak plan entry
 
 | Week | Task |

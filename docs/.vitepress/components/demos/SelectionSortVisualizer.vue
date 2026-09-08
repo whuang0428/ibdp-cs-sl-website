@@ -247,8 +247,9 @@ const showFullTrace = ref(false)
 const arrayValues = computed(() => {
   return arrayText.value
     .split(',')
+    .filter((item) => item.trim() !== '')
     .map((item) => Number(item.trim()))
-    .filter((item) => !Number.isNaN(item))
+    .filter((item) => Number.isFinite(item))
 })
 
 const steps = computed(() => {

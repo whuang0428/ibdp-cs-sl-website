@@ -1,11 +1,15 @@
-﻿# Trace Tables
+---
+outline: [2, 2]
+---
+
+# Trace Tables
 
 ## Page map
 
-- [Lesson goals](#1-lesson-goals)
-- [Syllabus mapping](#2-syllabus-mapping)
+- [Lesson goals](#_1-lesson-goals)
+- [Syllabus mapping](#_2-syllabus-mapping)
 - [Core checklist](#core-checklist)
-- [Key terms and detailed lesson](#3-key-terms)
+- [Key terms and detailed lesson](#_3-key-terms)
 
 ---
 
@@ -47,6 +51,8 @@ A trace table records the values of variables as an algorithm runs. It helps stu
 ---
 
 ## Start here: how to learn trace tables
+
+[Detailed explanations](#detailed-explanations-and-worked-examples) · [Find the syllabus skill](../course-overview/syllabus-checklist)
 
 Trace tables are not just about copying variable values. They are a way to follow an algorithm step by step.
 
@@ -113,7 +119,11 @@ When completing a trace table question, use this order:
 
 ---
 
-## 3. Key Terms
+## Detailed explanations and worked examples
+
+Use these sections when you need another explanation or a different example. For a first pass, complete the core route above and then attempt the practice below.
+
+### 3. Key Terms
 
 | English Term | 中文解释 | Exam-style meaning |
 |---|---|---|
@@ -140,12 +150,12 @@ When completing a trace table question, use this order:
 
 ---
 
-## 4. Concept Explanation
+### 4. Concept Explanation
 
 <LangBlock>
 <template #cn>
 
-### 中文讲解
+#### 中文讲解
 
 **Trace table（跟踪表）** 是用来手动检查 algorithm 的表格。  
 它记录 algorithm 运行过程中 variable 的变化。
@@ -197,7 +207,7 @@ trace table = manually run algorithm and record variable values
 
 <template #en>
 
-### English Explanation
+#### English Explanation
 
 A **trace table** is a table used to manually check an algorithm.  
 It records how variable values change while the algorithm runs.
@@ -250,17 +260,17 @@ trace table = manually run algorithm and record variable values
 
 ---
 
-## 5. What Is a Trace Table?
+### 5. What Is a Trace Table?
 
 A trace table is a table used to record the values of variables as an algorithm runs.
 
-### Simple Definition
+#### Simple Definition
 
 ```text
 A trace table records variable values step by step during a dry run of an algorithm.
 ```
 
-### It Helps To
+#### It Helps To
 
 ```text
 predict output
@@ -277,11 +287,11 @@ A trace table records the values of variables as an algorithm runs, helping to p
 
 ---
 
-## 6. Why Trace Tables Are Useful
+### 6. Why Trace Tables Are Useful
 
 Trace tables are useful because algorithms can be difficult to understand just by reading them.
 
-### Benefits
+#### Benefits
 
 | Benefit | Explanation |
 |---|---|
@@ -294,17 +304,17 @@ Trace tables are useful because algorithms can be difficult to understand just b
 | Debug code | same idea can be used when checking programs |
 | Improve exam accuracy | reduces guessing |
 
-### Key Idea
+#### Key Idea
 
 Tracing forces students to follow the algorithm exactly instead of guessing the result.
 
 ---
 
-## 7. Dry Run Method
+### 7. Dry Run Method
 
 A dry run means manually executing an algorithm without using a computer.
 
-### Method
+#### Method
 
 ```text
 1. Read the algorithm carefully.
@@ -319,13 +329,13 @@ A dry run means manually executing an algorithm without using a computer.
 10. Stop only when the algorithm ends.
 ```
 
-### Exam Tip
+#### Exam Tip
 
 Do not skip steps just because the algorithm looks easy.
 
 ---
 
-## 8. Basic Trace Table Format
+### 8. Basic Trace Table Format
 
 A trace table usually includes:
 
@@ -336,25 +346,25 @@ condition result
 output
 ```
 
-### Example Format
+#### Example Format
 
 | Step | x | y | condition | Output |
 |---:|---:|---:|---|---|
 | 1 |  |  |  |  |
 | 2 |  |  |  |  |
 
-### Important
+#### Important
 
 Not every trace table needs all columns.  
 Use columns for variables and conditions that change or matter.
 
 ---
 
-## 9. Beginner example: tracing assignment
+### 9. Beginner example: tracing assignment
 
 Assignment changes a variable value.
 
-### Algorithm
+#### Algorithm
 
 ```text
 x ← 4
@@ -363,7 +373,7 @@ x ← x * 2
 OUTPUT x
 ```
 
-### Trace Table
+#### Trace Table
 
 | Step | x | Output |
 |---:|---:|---|
@@ -372,7 +382,7 @@ OUTPUT x
 | 3 | 14 |  |
 | 4 | 14 | 14 |
 
-### Key Idea
+#### Key Idea
 
 For:
 
@@ -384,11 +394,11 @@ use the old value of `x`, calculate the new value, then store it back in `x`.
 
 ---
 
-## 10. Tracing Sequence
+### 10. Tracing Sequence
 
 Sequence means instructions run in order.
 
-### Algorithm
+#### Algorithm
 
 ```text
 a ← 5
@@ -398,7 +408,7 @@ a ← c * 2
 OUTPUT a
 ```
 
-### Trace Table
+#### Trace Table
 
 | Step | a | b | c | Output |
 |---:|---:|---:|---:|---|
@@ -408,17 +418,17 @@ OUTPUT a
 | 4 | 14 | 2 | 7 |  |
 | 5 | 14 | 2 | 7 | 14 |
 
-### Common Mistake
+#### Common Mistake
 
 Students sometimes forget that changing `a` later does not automatically change old values of `c`.
 
 ---
 
-## 11. Tracing Input
+### 11. Tracing Input
 
 When an algorithm says `INPUT`, use the next given input value.
 
-### Algorithm
+#### Algorithm
 
 ```text
 INPUT x
@@ -433,7 +443,7 @@ Given inputs:
 8, 6
 ```
 
-### Trace Table
+#### Trace Table
 
 | Step | x | y | sum | Output |
 |---:|---:|---:|---:|---|
@@ -442,17 +452,17 @@ Given inputs:
 | 3 | 8 | 6 | 14 |  |
 | 4 | 8 | 6 | 14 | 14 |
 
-### Key Idea
+#### Key Idea
 
 Input values are used in the order they are given.
 
 ---
 
-## 12. Tracing Output
+### 12. Tracing Output
 
 Only write an output when an `OUTPUT` statement runs.
 
-### Algorithm
+#### Algorithm
 
 ```text
 x ← 2
@@ -462,7 +472,7 @@ x ← x + 1
 OUTPUT x
 ```
 
-### Trace Table
+#### Trace Table
 
 | Step | x | Output |
 |---:|---:|---|
@@ -472,7 +482,7 @@ OUTPUT x
 | 4 | 4 |  |
 | 5 | 4 | 4 |
 
-### Output Order
+#### Output Order
 
 Final output is:
 
@@ -481,18 +491,18 @@ Final output is:
 4
 ```
 
-### Common Mistake
+#### Common Mistake
 
 Do not output every variable change.  
 Output only when the algorithm says `OUTPUT`.
 
 ---
 
-## 13. Tracing Selection
+### 13. Tracing Selection
 
 Selection uses IF/ELSE decisions.
 
-### Algorithm
+#### Algorithm
 
 ```text
 INPUT score
@@ -512,7 +522,7 @@ Given input:
 72
 ```
 
-### Trace Table
+#### Trace Table
 
 | Step | score | score >= 50? | result | Output |
 |---:|---:|---|---|---|
@@ -521,13 +531,13 @@ Given input:
 | 3 | 72 | true | Pass |  |
 | 4 | 72 | true | Pass | Pass |
 
-### Key Idea
+#### Key Idea
 
 Only the branch matching the condition runs.
 
 ---
 
-## 14. Tracing Selection with False Condition
+### 14. Tracing Selection with False Condition
 
 Same algorithm, input:
 
@@ -535,7 +545,7 @@ Same algorithm, input:
 42
 ```
 
-### Trace Table
+#### Trace Table
 
 | Step | score | score >= 50? | result | Output |
 |---:|---:|---|---|---|
@@ -544,15 +554,15 @@ Same algorithm, input:
 | 3 | 42 | false | Fail |  |
 | 4 | 42 | false | Fail | Fail |
 
-### Common Mistake
+#### Common Mistake
 
 Do not run both IF and ELSE branches.
 
 ---
 
-## 15. Tracing Multiple Conditions
+### 15. Tracing Multiple Conditions
 
-### Algorithm
+#### Algorithm
 
 ```text
 INPUT username
@@ -571,7 +581,7 @@ Given inputs:
 admin, 0000
 ```
 
-### Trace Table
+#### Trace Table
 
 | Step | username | password | username = "admin"? | password = "1234"? | AND result | Output |
 |---:|---|---|---|---|---|---|
@@ -580,17 +590,17 @@ admin, 0000
 | 3 | admin | 0000 | true | false | false |  |
 | 4 | admin | 0000 | true | false | false | Access denied |
 
-### Key Idea
+#### Key Idea
 
 For `AND`, both conditions must be true.
 
 ---
 
-## 16. Loop example: tracing FOR loops
+### 16. Loop example: tracing FOR loops
 
 A FOR loop repeats a known number of times.
 
-### Algorithm
+#### Algorithm
 
 ```text
 total ← 0
@@ -609,7 +619,7 @@ Given inputs:
 4, 7, 2
 ```
 
-### Trace Table
+#### Trace Table
 
 | Iteration | count | number | total | Output |
 |---:|---:|---:|---:|---|
@@ -619,17 +629,17 @@ Given inputs:
 | 3 | 3 | 2 | 13 |  |
 | End |  |  | 13 | 13 |
 
-### Key Idea
+#### Key Idea
 
 The loop runs for count values 1, 2, and 3.
 
 ---
 
-## 17. Counters in Trace Tables
+### 17. Counters in Trace Tables
 
 A counter counts repetitions or items.
 
-### Algorithm
+#### Algorithm
 
 ```text
 count ← 0
@@ -641,7 +651,7 @@ ENDFOR
 OUTPUT count
 ```
 
-### Trace Table
+#### Trace Table
 
 | Iteration | i | count | Output |
 |---:|---:|---:|---|
@@ -652,7 +662,7 @@ OUTPUT count
 | 4 | 4 | 4 |  |
 | End |  | 4 | 4 |
 
-### Memory
+#### Memory
 
 ```text
 counter = counts how many
@@ -660,11 +670,11 @@ counter = counts how many
 
 ---
 
-## 18. Accumulators in Trace Tables
+### 18. Accumulators in Trace Tables
 
 An accumulator stores a running total.
 
-### Algorithm
+#### Algorithm
 
 ```text
 total ← 0
@@ -683,7 +693,7 @@ Given inputs:
 5, 10, 3, 7
 ```
 
-### Trace Table
+#### Trace Table
 
 | Iteration | i | price | total | Output |
 |---:|---:|---:|---:|---|
@@ -694,7 +704,7 @@ Given inputs:
 | 4 | 4 | 7 | 25 |  |
 | End |  |  | 25 | 25 |
 
-### Memory
+#### Memory
 
 ```text
 accumulator = adds values together
@@ -702,11 +712,11 @@ accumulator = adds values together
 
 ---
 
-## 19. Tracing WHILE Loops
+### 19. Tracing WHILE Loops
 
 A WHILE loop repeats while a condition is true.
 
-### Algorithm
+#### Algorithm
 
 ```text
 count ← 1
@@ -717,7 +727,7 @@ WHILE count <= 3
 ENDWHILE
 ```
 
-### Trace Table
+#### Trace Table
 
 | Step | count | count <= 3? | Output |
 |---:|---:|---|---|
@@ -729,7 +739,7 @@ ENDWHILE
 | 6 | 3 | true | 3 |
 | 7 | 4 | false |  |
 
-### Final Output
+#### Final Output
 
 ```text
 1
@@ -737,17 +747,17 @@ ENDWHILE
 3
 ```
 
-### Key Idea
+#### Key Idea
 
 The condition is checked before each loop iteration.
 
 ---
 
-## 20. Tracing REPEAT UNTIL Loops
+### 20. Tracing REPEAT UNTIL Loops
 
 A REPEAT UNTIL loop runs at least once.
 
-### Algorithm
+#### Algorithm
 
 ```text
 REPEAT
@@ -763,7 +773,7 @@ Given inputs:
 abc, test, secret
 ```
 
-### Trace Table
+#### Trace Table
 
 | Iteration | password | password = "secret"? | Output |
 |---:|---|---|---|
@@ -772,15 +782,15 @@ abc, test, secret
 | 3 | secret | true |  |
 | End | secret | true | Access granted |
 
-### Key Idea
+#### Key Idea
 
 The input happens before the condition is checked.
 
 ---
 
-## 21. Tracing Nested Selection
+### 21. Tracing Nested Selection
 
-### Algorithm
+#### Algorithm
 
 ```text
 INPUT mark
@@ -804,7 +814,7 @@ Given input:
 65
 ```
 
-### Trace Table
+#### Trace Table
 
 | Step | mark | mark >= 80? | mark >= 60? | mark >= 50? | grade | Output |
 |---:|---:|---|---|---|---|---|
@@ -813,17 +823,17 @@ Given input:
 | 3 | 65 | false | true |  | B |  |
 | 4 | 65 | false | true |  | B | B |
 
-### Key Idea
+#### Key Idea
 
 After one branch is chosen, later ELSE IF branches are not checked.
 
 ---
 
-## 22. Flag example: tracing flags
+### 22. Flag example: tracing flags
 
 A flag is a Boolean variable that remembers whether something has happened.
 
-### Algorithm
+#### Algorithm
 
 ```text
 found ← false
@@ -848,7 +858,7 @@ Given inputs:
 Ben, Chen, Ali, Dana
 ```
 
-### Trace Table
+#### Trace Table
 
 | Iteration | i | name | name = "Ali"? | found | Output |
 |---:|---:|---|---|---|---|
@@ -859,15 +869,15 @@ Ben, Chen, Ali, Dana
 | 4 | 4 | Dana | false | true |  |
 | End |  |  |  | true | Found |
 
-### Key Idea
+#### Key Idea
 
 Once `found` becomes true, it stays true unless the algorithm changes it.
 
 ---
 
-## 23. Tracing Search with Early Stop
+### 23. Tracing Search with Early Stop
 
-### Algorithm
+#### Algorithm
 
 ```text
 found ← false
@@ -890,7 +900,7 @@ Given inputs:
 3, 7, 9, 4, 1
 ```
 
-### Trace Table
+#### Trace Table
 
 | Iteration | i | number | number = 9? | found | i <= 5 AND found = false? | Output |
 |---:|---:|---:|---|---|---|---|
@@ -900,15 +910,15 @@ Given inputs:
 | 3 | 4 | 9 | true | true | false |  |
 | End | 4 | 9 | true | true | false | true |
 
-### Important
+#### Important
 
 The remaining inputs are not used because the loop stops once `found = true`.
 
 ---
 
-## 24. Tracing Output Inside a Loop
+### 24. Tracing Output Inside a Loop
 
-### Algorithm
+#### Algorithm
 
 ```text
 FOR i ← 1 TO 3
@@ -916,7 +926,7 @@ FOR i ← 1 TO 3
 ENDFOR
 ```
 
-### Trace Table
+#### Trace Table
 
 | Iteration | i | i * 2 | Output |
 |---:|---:|---:|---|
@@ -924,7 +934,7 @@ ENDFOR
 | 2 | 2 | 4 | 4 |
 | 3 | 3 | 6 | 6 |
 
-### Final Output
+#### Final Output
 
 ```text
 2
@@ -932,16 +942,16 @@ ENDFOR
 6
 ```
 
-### Common Mistake
+#### Common Mistake
 
 Students sometimes write only the last output.  
 But if OUTPUT is inside the loop, it runs every iteration.
 
 ---
 
-## 25. Tracing Output After a Loop
+### 25. Tracing Output After a Loop
 
-### Algorithm
+#### Algorithm
 
 ```text
 total ← 0
@@ -953,7 +963,7 @@ ENDFOR
 OUTPUT total
 ```
 
-### Trace Table
+#### Trace Table
 
 | Iteration | i | total | Output |
 |---:|---:|---:|---|
@@ -963,19 +973,19 @@ OUTPUT total
 | 3 | 3 | 6 |  |
 | End |  | 6 | 6 |
 
-### Final Output
+#### Final Output
 
 ```text
 6
 ```
 
-### Key Difference
+#### Key Difference
 
 If OUTPUT is after the loop, it runs once.
 
 ---
 
-## 26. Common Trace Table Errors
+### 26. Common Trace Table Errors
 
 | Error | Why It Happens | How to Avoid |
 |---|---|---|
@@ -992,11 +1002,11 @@ If OUTPUT is after the loop, it runs once.
 
 ---
 
-## 27. Off-by-one Errors
+### 27. Off-by-one Errors
 
 An off-by-one error means a loop runs one too many or one too few times.
 
-### Example
+#### Example
 
 If the goal is to input 5 scores:
 
@@ -1022,15 +1032,15 @@ WHILE count < 5
 
 if count starts at 1, this may run only 4 times.
 
-### Trace tables help detect this.
+#### Trace tables help detect this.
 
 ---
 
-## 28. Logic Errors Found by Tracing
+### 28. Logic Errors Found by Tracing
 
 A logic error means the algorithm runs but gives the wrong result.
 
-### Example
+#### Example
 
 Problem:
 
@@ -1044,17 +1054,17 @@ Wrong algorithm:
 average ← total / 4
 ```
 
-### Trace Result
+#### Trace Result
 
 The total may be correct, but the average is wrong.
 
-### Fix
+#### Fix
 
 ```text
 average ← total / 5
 ```
 
-### Common Logic Errors
+#### Common Logic Errors
 
 ```text
 wrong operator
@@ -1067,7 +1077,7 @@ condition reversed
 
 ---
 
-## 29. Trace Table Exam Strategy
+### 29. Trace Table Exam Strategy
 
 When completing a trace table:
 
@@ -1084,7 +1094,7 @@ When completing a trace table:
 10. Review loop boundaries.
 ```
 
-### Quick Check
+#### Quick Check
 
 Ask yourself:
 
@@ -1097,9 +1107,9 @@ Did I record every output?
 
 ---
 
-## 30. Worked Example: Average of Five Scores
+### 30. Worked Example: Average of Five Scores
 
-### Algorithm
+#### Algorithm
 
 ```text
 total ← 0
@@ -1119,7 +1129,7 @@ Given inputs:
 10, 20, 30, 40, 50
 ```
 
-### Trace Table
+#### Trace Table
 
 | Iteration | count | score | total | average | Output |
 |---:|---:|---:|---:|---:|---|
@@ -1133,9 +1143,9 @@ Given inputs:
 
 ---
 
-## 31. Worked Example: Largest Number
+### 31. Worked Example: Largest Number
 
-### Algorithm
+#### Algorithm
 
 ```text
 INPUT number
@@ -1157,7 +1167,7 @@ Given inputs:
 8, 3, 11, 5, 9
 ```
 
-### Trace Table
+#### Trace Table
 
 | Step / Iteration | count | number | number > largest? | largest | Output |
 |---|---:|---:|---|---:|---|
@@ -1169,7 +1179,7 @@ Given inputs:
 | 5 | 5 | 9 | false | 11 |  |
 | End |  |  |  | 11 | 11 |
 
-### Final Output
+#### Final Output
 
 ```text
 11
@@ -1177,9 +1187,9 @@ Given inputs:
 
 ---
 
-## 32. Worked Example: Password Attempts
+### 32. Worked Example: Password Attempts
 
-### Algorithm
+#### Algorithm
 
 ```text
 correctPassword ← "secret"
@@ -1210,7 +1220,7 @@ Given inputs:
 abc, test, secret
 ```
 
-### Trace Table
+#### Trace Table
 
 | Iteration | attempts | password | password = correctPassword? | loggedIn | Output |
 |---:|---:|---|---|---|---|
@@ -1220,7 +1230,7 @@ abc, test, secret
 | 3 | 3 | secret | true | true |  |
 | End | 3 | secret | true | true | Access granted |
 
-### Final Output
+#### Final Output
 
 ```text
 Incorrect
@@ -1230,9 +1240,9 @@ Access granted
 
 ---
 
-## 33. Worked Example: Discount Calculator
+### 33. Worked Example: Discount Calculator
 
-### Algorithm
+#### Algorithm
 
 ```text
 INPUT total
@@ -1253,7 +1263,7 @@ Given input:
 150
 ```
 
-### Trace Table
+#### Trace Table
 
 | Step | total | total > 100? | discount | finalPrice | Output |
 |---:|---:|---|---:|---:|---|
@@ -1265,9 +1275,9 @@ Given input:
 
 ---
 
-## 34. Worked Example: Count Passes
+### 34. Worked Example: Count Passes
 
-### Algorithm
+#### Algorithm
 
 ```text
 passCount ← 0
@@ -1288,7 +1298,7 @@ Given inputs:
 40, 55, 70, 20, 90
 ```
 
-### Trace Table
+#### Trace Table
 
 | Iteration | i | score | score >= 50? | passCount | Output |
 |---:|---:|---:|---|---:|---|
@@ -1302,9 +1312,9 @@ Given inputs:
 
 ---
 
-## 35. Error-tracing example: output position error
+### 35. Error-tracing example: output position error
 
-### Wrong Algorithm
+#### Wrong Algorithm
 
 Problem:
 
@@ -1330,7 +1340,7 @@ Given inputs:
 2, 4, 6
 ```
 
-### Trace Table
+#### Trace Table
 
 | Iteration | i | number | total | Output |
 |---:|---:|---:|---:|---|
@@ -1339,43 +1349,43 @@ Given inputs:
 | 2 | 2 | 4 | 6 | 6 |
 | 3 | 3 | 6 | 12 | 12 |
 
-### Problem
+#### Problem
 
 The algorithm outputs the running total each time, not just the final total.
 
-### Fix
+#### Fix
 
 Move `OUTPUT total` after the loop.
 
 ---
 
-## 36. Scenario Answer Bank
+### 36. Scenario Answer Bank
 
-### If Asked: “Define trace table”
+#### If Asked: “Define trace table”
 
 ```text
 A trace table records the values of variables as an algorithm runs, helping to predict outputs and identify logic errors.
 ```
 
-### If Asked: “Why are trace tables useful?”
+#### If Asked: “Why are trace tables useful?”
 
 ```text
 Trace tables are useful because they show how variable values change step by step, making it easier to understand the algorithm, predict output, and find logic errors.
 ```
 
-### If Asked: “Explain dry run”
+#### If Asked: “Explain dry run”
 
 ```text
 A dry run means manually following an algorithm step by step using sample input values.
 ```
 
-### If Asked: “Find a logic error”
+#### If Asked: “Find a logic error”
 
 ```text
 By tracing the algorithm, we can see that [variable/output] becomes [wrong value]. The error is caused by [wrong line/condition/loop boundary]. It should be changed to [fix].
 ```
 
-### If Asked: “Output inside vs after loop”
+#### If Asked: “Output inside vs after loop”
 
 ```text
 If the OUTPUT statement is inside the loop, it runs every iteration. If it is after the loop, it runs once after the loop finishes.
@@ -1383,7 +1393,7 @@ If the OUTPUT statement is inside the loop, it runs every iteration. If it is af
 
 ---
 
-## 37. Common Misconceptions
+### 37. Common Misconceptions
 
 | Mistake | Why it is wrong | Better understanding |
 |---|---|---|
@@ -1512,9 +1522,11 @@ The loop runs only 4 times, so it inputs one mark too few. It should use `FOR i 
 
 ## 39. Independent Practice
 
-### Question 1
+### Question 1 (Review)
 
-Define trace table.
+[Review: Define trace table](../exam-practice/b1-practice#review-9946369995). Attempt the linked question again from memory before checking the explanation. This returns to the original exercise rather than introducing a new question.
+
+---
 
 ### Question 2
 

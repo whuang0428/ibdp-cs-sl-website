@@ -17,7 +17,7 @@
     <div class="main-grid">
       <article class="panel">
         <p class="panel-title">1. SELECT fields</p>
-        <p class="hint">Choose which fields should appear in the result.</p>
+        <p class="hint">Choose the fields to show. If none are selected, SELECT * shows all fields.</p>
 
         <div class="checkbox-grid">
           <label v-for="field in fields" :key="field.key" class="check-item">
@@ -110,7 +110,8 @@
 
     <div class="query-panel">
       <p class="panel-title">Generated SQL</p>
-      <pre><code>{{ generatedSql }}</code></pre>
+      <p v-if="numericValueError" role="alert">Enter a finite number for {{ fieldLabel(whereField) }} to build the query.</p>
+      <pre v-else><code>{{ generatedSql }}</code></pre>
     </div>
 
     <div class="step-panel">
@@ -238,6 +239,12 @@ const filterableFields = computed(() => fields)
 
 const whereFieldInfo = computed(() => fields.find((field) => field.key === whereField.value))
 
+const numericValueError = computed(() =>
+  whereFieldInfo.value?.type === 'number' &&
+  whereValue.value.trim() !== '' &&
+  !Number.isFinite(Number(whereValue.value.trim()))
+)
+
 const availableOperators = computed(() => {
   if (!whereFieldInfo.value) {
     return ['=']
@@ -253,14 +260,15 @@ const availableOperators = computed(() => {
 watch(whereField, () => {
   whereOperator.value = availableOperators.value[0] || '='
   whereValue.value = ''
-})
+}, { flush: 'sync' })
 
 const visibleResultFields = computed(() => {
-  const selected = fields.filter((field) => selectedFields.value.includes(field.key))
-  return selected.length > 0 ? selected : [{ key: 'studentID', label: 'StudentID' }]
+  const selected = selectedFields.value.map((key) => fields.find((field) => field.key === key))
+  return selected.length > 0 ? selected : fields
 })
 
 const filteredRows = computed(() => {
+  if (numericValueError.value) return []
   if (!whereField.value || whereValue.value.trim() === '') {
     return [...students]
   }
@@ -306,6 +314,7 @@ const projectedRows = computed(() => {
 })
 
 const generatedSql = computed(() => {
+  if (numericValueError.value) return ''
   const selectClause = selectedFields.value.length
     ? selectedFields.value.map((key) => fieldLabel(key)).join(', ')
     : '*'
@@ -314,7 +323,11 @@ const generatedSql = computed(() => {
 
   if (whereField.value && whereValue.value.trim() !== '') {
     const value = formatSqlValue(whereField.value, whereValue.value.trim())
-    lines.push(`WHERE ${fieldLabel(whereField.value)} ${whereOperator.value} ${value}`)
+    if (whereOperator.value === 'contains') {
+      lines.push(`WHERE LOWER(${fieldLabel(whereField.value)}) LIKE ${value} ESCAPE '!'`)
+    } else {
+      lines.push(`WHERE ${fieldLabel(whereField.value)} ${whereOperator.value} ${value}`)
+    }
   }
 
   if (orderField.value) {
@@ -352,7 +365,7 @@ function matchesWhere(row) {
     return String(actual).toLowerCase().includes(rawValue.toLowerCase())
   }
 
-  return String(actual).toLowerCase() === rawValue.toLowerCase()
+  return String(actual) === rawValue
 }
 
 function fieldLabel(key) {
@@ -363,14 +376,15 @@ function formatSqlValue(field, value) {
   const info = fields.find((item) => item.key === field)
 
   if (info?.type === 'number') {
-    return value
+    return String(Number(value))
   }
 
   if (whereOperator.value === 'contains') {
-    return `'%${value}%'`
+    const escaped = value.toLowerCase().replace(/!/g, '!!').replace(/%/g, '!%').replace(/_/g, '!_').replace(/'/g, "''")
+    return `'%${escaped}%'`
   }
 
-  return `'${value}'`
+  return `'${value.replace(/'/g, "''")}'`
 }
 
 function clearWhere() {

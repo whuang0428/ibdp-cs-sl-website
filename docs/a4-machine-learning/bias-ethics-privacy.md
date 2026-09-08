@@ -1,11 +1,15 @@
-﻿# Bias, Ethics and Privacy
+---
+outline: [2, 2]
+---
+
+# Bias, Ethics and Privacy
 
 ## Page map
 
-- [Lesson goals](#1-lesson-goals)
-- [Syllabus mapping](#2-syllabus-mapping)
+- [Lesson goals](#_1-lesson-goals)
+- [Syllabus mapping](#_2-syllabus-mapping)
 - [Core checklist](#core-checklist)
-- [Key terms and detailed lesson](#3-key-terms)
+- [Key terms and detailed lesson](#_3-key-terms)
 
 ---
 
@@ -47,6 +51,8 @@ Machine learning systems are not neutral just because they use data. If the data
 ---
 
 ## Start here: risk, impact, safeguard
+
+[Detailed explanations](#detailed-explanations-and-worked-examples) · [Find the syllabus skill](../course-overview/syllabus-checklist)
 
 Machine learning systems can create ethical risks if data, design, or use is unfair or unsafe.
 
@@ -122,7 +128,38 @@ Example: a hospital model may suggest a diagnosis, but a doctor should review th
 
 ---
 
-## 3. Key Terms
+## Emerging technologies and changing responsibilities
+
+**SL focus: A4.4.1–A4.4.2.** Reassess a decision when the technology, affected people or available evidence changes. A safeguard that worked for a small trial may be inadequate after deployment at scale.
+
+| Context | Issue to investigate | Reasoned response |
+|---|---|---|
+| Large AI services | Energy and water use, equipment manufacture and disposal | Measure impacts; consider smaller suitable models, efficient hardware and resource use |
+| AI in online communication | Misleading generated material, amplification of harassment or biased recommendations | Make provenance clear, allow reporting and review, and assess who is disadvantaged |
+| Augmented reality (AR) | A device overlays information on the real world while potentially capturing bystanders | Minimize capture, explain uses and limit storage; consider consent beyond the wearer |
+| Virtual reality (VR) | Immersive services can collect movement and interaction data | Limit collection, secure sensitive records and provide accessible alternatives |
+| Quantum computing | Future capabilities may affect some current cryptographic protections and widen access inequalities | Evaluate credible capability evidence and plan appropriate security transitions; do not assume every current encryption system is already broken |
+| Pervasive AI decisions | People may be unable to challenge an inaccurate automated decision | Assign responsibility, explain relevant factors and provide a meaningful appeal route |
+
+**Worked judgement:** AR navigation may help a visitor find a room, but persistent recording of everyone nearby creates a separate privacy cost. On-device processing and short retention can reduce that cost, while an accessible non-AR map supports people who cannot use the device. Review the policy if recordings start being used for a new purpose.
+
+### Practice: reassess a deployment
+
+A school expands a small AI help service to all students and starts retaining conversations indefinitely. Discuss two reasons to reassess its original consent and privacy arrangements.
+
+<details><summary>Answer</summary>
+
+More students may include different ages, needs and vulnerabilities, so the original notice or consent may not cover the expanded group. Indefinite retention changes the exposure and purpose of stored data, increasing the consequences of misuse or breach. Set an explained purpose, proportionate retention, access controls and routes to challenge or correct records.
+
+</details>
+
+---
+
+## Detailed explanations and worked examples
+
+Use these sections when you need another explanation or a different example. For a first pass, complete the core route above and then attempt the practice below.
+
+### 3. Key Terms
 
 | English Term | 中文解释 | Exam-style meaning |
 |---|---|---|
@@ -151,12 +188,12 @@ Example: a hospital model may suggest a diagnosis, but a doctor should review th
 
 ---
 
-## 4. Concept Explanation
+### 4. Concept Explanation
 
 <LangBlock>
 <template #cn>
 
-### 中文讲解
+#### 中文讲解
 
 Machine learning 会从 data 中学习 patterns。  
 所以如果 data 本身有问题，model 也可能学到有问题的 pattern。
@@ -215,7 +252,7 @@ privacy = protect personal data and use it properly
 
 <template #en>
 
-### English Explanation
+#### English Explanation
 
 Machine learning learns patterns from data.  
 So if the data has problems, the model may learn problematic patterns too.
@@ -275,7 +312,7 @@ privacy = protect personal data and use it properly
 
 ---
 
-## 5. Why This Topic Matters
+### 5. Why This Topic Matters
 
 Machine learning systems can affect real people.
 
@@ -296,7 +333,7 @@ facial recognition
 
 If the model is wrong or unfair, people may be harmed.
 
-### Possible Harms
+#### Possible Harms
 
 ```text
 unfair rejection
@@ -311,17 +348,17 @@ lack of explanation
 over-reliance on automated decisions
 ```
 
-### Key Idea
+#### Key Idea
 
 A technically accurate model may still be ethically risky.
 
 ---
 
-## 6. What Is Bias in ML?
+### 6. What Is Bias in ML?
 
 Bias is a systematic distortion or unfairness in data, model behaviour, or outcomes.
 
-### Bias Can Affect
+#### Bias Can Affect
 
 ```text
 who is represented in data
@@ -332,21 +369,21 @@ which groups are harmed
 how model outputs are interpreted
 ```
 
-### Example
+#### Example
 
 A speech recognition model trained mostly on one accent may perform worse for users with other accents.
 
-### Strong Exam Phrase
+#### Strong Exam Phrase
 
 Bias in machine learning can occur when training data, labels, features, or model decisions systematically produce inaccurate or unfair outcomes for certain groups.
 
 ---
 
-## 7. Data Bias
+### 7. Data Bias
 
 Data bias happens when the training data is not fair, complete, or representative.
 
-### Causes
+#### Causes
 
 ```text
 some groups are missing or underrepresented
@@ -357,31 +394,31 @@ data contains historical unfairness
 labels are subjective or inconsistent
 ```
 
-### Example
+#### Example
 
 A face recognition model trained mostly on one demographic group may perform worse for other groups.
 
-### Effect
+#### Effect
 
 The model may work well for some people but poorly for others.
 
 ---
 
-## 8. Sampling Bias
+### 8. Sampling Bias
 
 Sampling bias happens when the collected data does not represent the population where the model will be used.
 
-### Example
+#### Example
 
 A school builds a student risk model using data from only high-performing schools.
 
 If used in all schools, the model may not work well for schools with different resources or student needs.
 
-### Why It Matters
+#### Why It Matters
 
 The model may learn patterns that only apply to the sample, not the wider population.
 
-### Mitigation
+#### Mitigation
 
 ```text
 collect data from diverse and relevant groups
@@ -392,21 +429,21 @@ update data when real users change
 
 ---
 
-## 9. Historical Bias
+### 9. Historical Bias
 
 Historical bias happens when past data reflects unfair real-world decisions.
 
-### Example
+#### Example
 
 A hiring model trained on past hiring decisions may learn patterns from past discrimination.
 
 Even if the algorithm is mathematically correct, it may repeat unfair history.
 
-### Key Idea
+#### Key Idea
 
 Historical data is not automatically fair data.
 
-### Mitigation
+#### Mitigation
 
 ```text
 review data sources
@@ -418,21 +455,21 @@ include human and ethical review
 
 ---
 
-## 10. Label Bias
+### 10. Label Bias
 
 Label bias happens when the labels used for training are unfair, subjective, or incorrect.
 
-### Example
+#### Example
 
 A dataset labels student behaviour as "problematic" based on inconsistent teacher reports.
 
 If some groups are more likely to be reported for the same behaviour, the labels may be biased.
 
-### Effect
+#### Effect
 
 The model may learn to reproduce biased labels.
 
-### Mitigation
+#### Mitigation
 
 ```text
 define labels clearly
@@ -444,11 +481,11 @@ check label distribution across groups
 
 ---
 
-## 11. Feature Bias and Proxy Variables
+### 11. Feature Bias and Proxy Variables
 
 A proxy variable is a feature that indirectly represents another attribute.
 
-### Example
+#### Example
 
 A model does not use income directly, but uses:
 
@@ -461,21 +498,21 @@ device type
 
 These may indirectly reveal income or social background.
 
-### Risk
+#### Risk
 
 Even if sensitive attributes are removed, proxy variables may still cause unfair outcomes.
 
-### Exam Phrase
+#### Exam Phrase
 
 Removing a sensitive attribute does not always remove bias because other features may act as proxies for that attribute.
 
 ---
 
-## 12. Algorithmic Bias
+### 12. Algorithmic Bias
 
 Algorithmic bias can occur when model design, optimization goals, or thresholds produce unfair outcomes.
 
-### Examples
+#### Examples
 
 ```text
 model optimizes overall accuracy but ignores minority group performance
@@ -484,11 +521,11 @@ model is tuned on validation data that is not representative
 recommendation algorithm reinforces narrow content exposure
 ```
 
-### Key Idea
+#### Key Idea
 
 Bias can come from both data and system design.
 
-### Mitigation
+#### Mitigation
 
 ```text
 use suitable evaluation metrics
@@ -500,11 +537,11 @@ include ethical review
 
 ---
 
-## 13. Bias in Model Evaluation
+### 13. Bias in Model Evaluation
 
 A model may have high overall performance but poor performance for one group.
 
-### Example
+#### Example
 
 ```text
 overall accuracy = 92%
@@ -512,11 +549,11 @@ group A accuracy = 96%
 group B accuracy = 72%
 ```
 
-### Problem
+#### Problem
 
 Overall accuracy hides unequal performance.
 
-### Better Practice
+#### Better Practice
 
 Evaluate:
 
@@ -530,11 +567,11 @@ real-world impact of errors
 
 ---
 
-## 14. Fairness
+### 14. Fairness
 
 Fairness means avoiding unjust or harmful treatment of people or groups.
 
-### Fairness Questions
+#### Fairness Questions
 
 ```text
 Does the model work equally well for different groups?
@@ -544,18 +581,18 @@ Are sensitive or proxy features being used unfairly?
 Can affected users challenge the decision?
 ```
 
-### Important
+#### Important
 
 Fairness is not just a technical metric.  
 It also depends on social context and consequences.
 
 ---
 
-## 15. Ethics in Machine Learning
+### 15. Ethics in Machine Learning
 
 Ethics is about responsible and acceptable use of machine learning.
 
-### Ethical Questions
+#### Ethical Questions
 
 ```text
 Should this model be built?
@@ -568,17 +605,17 @@ Can users appeal or correct errors?
 Is data collected fairly?
 ```
 
-### Key Idea
+#### Key Idea
 
 Just because a model can be built does not mean it should be used.
 
 ---
 
-## 16. Accountability
+### 16. Accountability
 
 Accountability means someone is responsible for the system and its outcomes.
 
-### Why It Matters
+#### Why It Matters
 
 If a model wrongly rejects a loan, flags a student, or affects medical support, users need to know:
 
@@ -591,7 +628,7 @@ who handles complaints
 who is responsible for harm
 ```
 
-### Good Practice
+#### Good Practice
 
 ```text
 clear ownership
@@ -604,11 +641,11 @@ regular monitoring
 
 ---
 
-## 17. Transparency
+### 17. Transparency
 
 Transparency means being open about how data and models are used.
 
-### Examples
+#### Examples
 
 Users may need to know:
 
@@ -622,17 +659,17 @@ how long data is kept
 how to challenge a decision
 ```
 
-### Limitation
+#### Limitation
 
 Full technical details may be hard to explain, but systems should still provide meaningful information.
 
 ---
 
-## 18. Explainability
+### 18. Explainability
 
 Explainability is the ability to understand why a model produced an output.
 
-### Why It Matters
+#### Why It Matters
 
 Explainability helps:
 
@@ -644,7 +681,7 @@ teachers/doctors/staff review outputs
 regulators/auditors inspect systems
 ```
 
-### Example
+#### Example
 
 A student risk model should not only say:
 
@@ -658,17 +695,17 @@ It should ideally give useful reasons, such as:
 low attendance and missing assignments contributed to prediction
 ```
 
-### Limitation
+#### Limitation
 
 Some models are more difficult to explain than others.
 
 ---
 
-## 19. Human Oversight
+### 19. Human Oversight
 
 Human oversight means humans review, monitor, or approve model outputs.
 
-### Needed Especially For
+#### Needed Especially For
 
 ```text
 medical decisions
@@ -680,7 +717,7 @@ insurance pricing
 content moderation appeals
 ```
 
-### Why?
+#### Why?
 
 Models can be:
 
@@ -693,25 +730,25 @@ missing context
 based on poor data
 ```
 
-### Good Use
+#### Good Use
 
 ML should often support human decision-making rather than fully replace it in high-stakes contexts.
 
 ---
 
-## 20. Automation Bias
+### 20. Automation Bias
 
 Automation bias happens when people trust automated outputs too much.
 
-### Example
+#### Example
 
 A teacher sees that an ML system labels a student as "high risk" and accepts it without reviewing context.
 
-### Risk
+#### Risk
 
 Humans may ignore their own judgement or other evidence.
 
-### Mitigation
+#### Mitigation
 
 ```text
 train users to question model outputs
@@ -724,11 +761,11 @@ monitor decisions
 
 ---
 
-## 21. Privacy in Machine Learning
+### 21. Privacy in Machine Learning
 
 Privacy means personal data should be collected, used, stored, shared, and deleted responsibly.
 
-### ML Privacy Risks
+#### ML Privacy Risks
 
 ```text
 large datasets may contain personal data
@@ -740,15 +777,15 @@ model outputs may reveal private information
 anonymized data may be re-identified
 ```
 
-### Key Idea
+#### Key Idea
 
 ML data often comes from databases, apps, sensors, websites, or user behaviour, so privacy must be considered from the start.
 
 ---
 
-## 22. Personal Data and Sensitive Data
+### 22. Personal Data and Sensitive Data
 
-### Personal Data
+#### Personal Data
 
 Personal data can identify a person directly or indirectly.
 
@@ -768,7 +805,7 @@ account ID
 purchase history
 ```
 
-### Sensitive Data
+#### Sensitive Data
 
 Sensitive data may cause greater harm if exposed or misused.
 
@@ -786,17 +823,17 @@ disability information
 passport/identity data
 ```
 
-### Key Point
+#### Key Point
 
 Sensitive data needs stronger protection and clearer justification.
 
 ---
 
-## 23. Data Minimization
+### 23. Data Minimization
 
 Data minimization means collecting only the data needed for a clear purpose.
 
-### Example
+#### Example
 
 A movie recommendation system may need:
 
@@ -815,7 +852,7 @@ private messages
 exact home address
 ```
 
-### Why It Matters
+#### Why It Matters
 
 Less data reduces:
 
@@ -829,17 +866,17 @@ legal/ethical responsibility
 
 ---
 
-## 24. Consent and Purpose Limitation
+### 24. Consent and Purpose Limitation
 
 Consent means users give permission for data collection or use.
 
 Purpose limitation means data should be used only for the stated purpose.
 
-### Example
+#### Example
 
 If a school collects attendance data for student support, it should not use it for unrelated marketing.
 
-### Good Practice
+#### Good Practice
 
 ```text
 explain what data is collected
@@ -851,13 +888,13 @@ allow users to understand or challenge use
 
 ---
 
-## 25. Anonymization and Pseudonymization
+### 25. Anonymization and Pseudonymization
 
-### Anonymization
+#### Anonymization
 
 Anonymization removes identifying information so a person cannot reasonably be identified.
 
-### Pseudonymization
+#### Pseudonymization
 
 Pseudonymization replaces identifying information with a code.
 
@@ -869,24 +906,24 @@ StudentID 10231 → Participant A17
 
 A mapping may still exist, so identity could be recovered by someone with access to the mapping.
 
-### Difference
+#### Difference
 
 | Method | Identity Recovery |
 |---|---|
 | anonymization | should not be reasonably possible |
 | pseudonymization | possible if mapping key exists |
 
-### Important
+#### Important
 
 Anonymization can reduce risk, but it must be done carefully because re-identification may still be possible in some datasets.
 
 ---
 
-## 26. Access Control and Encryption
+### 26. Access Control and Encryption
 
 ML datasets should be protected.
 
-### Access Control
+#### Access Control
 
 Only authorized people should access data.
 
@@ -899,7 +936,7 @@ administrators manage permissions
 external users cannot access raw data
 ```
 
-### Encryption
+#### Encryption
 
 Encryption protects data confidentiality.
 
@@ -913,17 +950,17 @@ model files if sensitive
 logs
 ```
 
-### Key Idea
+#### Key Idea
 
 Privacy is not only about rules. It also needs technical protection.
 
 ---
 
-## 27. Retention and Deletion
+### 27. Retention and Deletion
 
 Retention means how long data is kept.
 
-### Good Practice
+#### Good Practice
 
 ```text
 do not keep data longer than necessary
@@ -933,17 +970,17 @@ define retention schedule
 review stored datasets regularly
 ```
 
-### Example
+#### Example
 
 A school ML project should not keep old student behaviour data forever without a clear reason.
 
-### Risk
+#### Risk
 
 Keeping unnecessary data increases harm if a breach happens.
 
 ---
 
-## 28. Security and Privacy Link
+### 28. Security and Privacy Link
 
 Security and privacy are connected but different.
 
@@ -952,7 +989,7 @@ Security and privacy are connected but different.
 | Security | protect data from unauthorized access, loss, or damage |
 | Privacy | responsible use of personal data |
 
-### Example
+#### Example
 
 A dataset can be secure but still unethical if:
 
@@ -963,13 +1000,13 @@ data is used for a different purpose
 data is kept forever
 ```
 
-### Key Idea
+#### Key Idea
 
 Good ML systems need both security and privacy.
 
 ---
 
-## 29. High-stakes Decisions
+### 29. High-stakes Decisions
 
 High-stakes decisions can seriously affect people's lives.
 
@@ -985,7 +1022,7 @@ insurance pricing
 immigration screening
 ```
 
-### Extra Care Needed
+#### Extra Care Needed
 
 ```text
 strong evaluation
@@ -998,13 +1035,13 @@ documentation
 monitoring after deployment
 ```
 
-### Key Idea
+#### Key Idea
 
 The higher the risk, the stronger the safeguards should be.
 
 ---
 
-## 30. Reducing Bias and Ethical Risk
+### 30. Reducing Bias and Ethical Risk
 
 Possible methods:
 
@@ -1021,13 +1058,13 @@ provide appeal mechanisms
 document data sources and model limitations
 ```
 
-### Important
+#### Important
 
 Bias cannot always be fully removed, but it can be identified, reduced, monitored, and managed.
 
 ---
 
-## 31. Reducing Privacy Risk
+### 31. Reducing Privacy Risk
 
 Possible methods:
 
@@ -1044,21 +1081,21 @@ audit data access
 train staff on privacy responsibilities
 ```
 
-### Strong Exam Phrase
+#### Strong Exam Phrase
 
 Privacy risk can be reduced through data minimization, consent, access control, encryption, anonymization or pseudonymization, and retention limits.
 
 ---
 
-## 32. Worked Example: Hiring Model
+### 32. Worked Example: Hiring Model
 
 Bias example: this scenario shows how historical data and proxy variables can create unfair decisions.
 
-### Scenario
+#### Scenario
 
 A company trains a model using past hiring decisions.
 
-### Risks
+#### Risks
 
 ```text
 historical bias
@@ -1069,7 +1106,7 @@ unfair rejection
 difficulty appealing decision
 ```
 
-### Controls
+#### Controls
 
 ```text
 review training data for historical bias
@@ -1080,21 +1117,21 @@ provide explanation and appeal process
 monitor outcomes after deployment
 ```
 
-### Key Point
+#### Key Point
 
 Past decisions should not automatically be treated as fair labels.
 
 ---
 
-## 33. Worked Example: Student Risk Prediction
+### 33. Worked Example: Student Risk Prediction
 
 Human oversight example: this scenario shows why predictions should support students, not automatically label or punish them.
 
-### Scenario
+#### Scenario
 
 A school predicts which students are at risk of failing.
 
-### Possible Features
+#### Possible Features
 
 ```text
 attendance
@@ -1104,7 +1141,7 @@ LMS activity
 late submissions
 ```
 
-### Risks
+#### Risks
 
 ```text
 student privacy
@@ -1115,11 +1152,11 @@ stress or stigma
 incorrect predictions
 ```
 
-### Good Use
+#### Good Use
 
 Use the model to provide support, not punishment.
 
-### Controls
+#### Controls
 
 ```text
 data minimization
@@ -1132,15 +1169,15 @@ appeal/correction process
 
 ---
 
-## 34. Worked Example: Medical Screening
+### 34. Worked Example: Medical Screening
 
 Human oversight example: this scenario shows why high-risk ML outputs should be reviewed by qualified professionals.
 
-### Scenario
+#### Scenario
 
 A model helps identify possible disease signs in images.
 
-### Risks
+#### Risks
 
 ```text
 false negatives may delay treatment
@@ -1150,7 +1187,7 @@ medical data is sensitive
 model may be difficult to explain
 ```
 
-### Controls
+#### Controls
 
 ```text
 expert medical review
@@ -1161,21 +1198,21 @@ human oversight
 regular monitoring
 ```
 
-### Key Point
+#### Key Point
 
 The model should support qualified professionals, not replace them without review.
 
 ---
 
-## 35. Worked Example: Facial Recognition
+### 35. Worked Example: Facial Recognition
 
 Privacy example: this scenario shows how identification systems can affect consent, surveillance, and unequal accuracy.
 
-### Scenario
+#### Scenario
 
 A system identifies people from images.
 
-### Risks
+#### Risks
 
 ```text
 privacy invasion
@@ -1186,7 +1223,7 @@ lack of consent
 misuse by organizations
 ```
 
-### Controls
+#### Controls
 
 ```text
 strict purpose limitation
@@ -1199,15 +1236,15 @@ clear policies and transparency
 
 ---
 
-## 36. Worked Example: Recommendation System
+### 36. Worked Example: Recommendation System
 
 Transparency example: this scenario shows how recommendation systems can shape user behaviour and collect personal data.
 
-### Scenario
+#### Scenario
 
 A platform recommends videos or products.
 
-### Risks
+#### Risks
 
 ```text
 filter bubbles
@@ -1218,7 +1255,7 @@ unfair targeting
 over-collection of data
 ```
 
-### Controls
+#### Controls
 
 ```text
 data minimization
@@ -1231,15 +1268,15 @@ limit sensitive targeting
 
 ---
 
-## 37. Worked Example: Fraud Detection
+### 37. Worked Example: Fraud Detection
 
 Safeguard example: this scenario shows how false positives, false negatives, privacy, and review processes connect.
 
-### Scenario
+#### Scenario
 
 A bank model flags possible fraud.
 
-### Risks
+#### Risks
 
 ```text
 false positives block legitimate transactions
@@ -1249,7 +1286,7 @@ privacy risk from financial data
 lack of explanation to customer
 ```
 
-### Controls
+#### Controls
 
 ```text
 precision and recall evaluation
@@ -1261,33 +1298,33 @@ appeal or support process
 
 ---
 
-## 38. Scenario Answer Bank
+### 38. Scenario Answer Bank
 
-### If Asked: “Explain bias in ML”
+#### If Asked: “Explain bias in ML”
 
 ```text
 Bias in ML occurs when the data, labels, features, model design, or use context systematically produces inaccurate or unfair outcomes for certain people or groups.
 ```
 
-### If Asked: “Explain why biased data is a problem”
+#### If Asked: “Explain why biased data is a problem”
 
 ```text
 The model learns patterns from training data. If the training data is biased, incomplete, or unrepresentative, the model may learn biased patterns and make unfair or inaccurate predictions.
 ```
 
-### If Asked: “Explain privacy risk”
+#### If Asked: “Explain privacy risk”
 
 ```text
 ML systems may collect and process personal or sensitive data. If too much data is collected, used without consent, stored too long, or poorly protected, users may suffer privacy harm or data breach.
 ```
 
-### If Asked: “Recommend controls”
+#### If Asked: “Recommend controls”
 
 ```text
 The system should use representative data, evaluate performance across groups, minimize personal data collection, protect data with access control and encryption, provide human oversight, and allow review or appeal of important decisions.
 ```
 
-### If Asked: “Why human oversight?”
+#### If Asked: “Why human oversight?”
 
 ```text
 Human oversight is important because ML predictions can be wrong, biased, hard to explain, or missing context. Humans can review high-risk decisions and reduce harm.
@@ -1295,7 +1332,7 @@ Human oversight is important because ML predictions can be wrong, biased, hard t
 
 ---
 
-## 39. Detailed misconception table
+### 39. Detailed misconception table
 
 | Mistake | Why it is wrong | Better understanding |
 |---|---|---|

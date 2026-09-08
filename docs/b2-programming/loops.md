@@ -1,4 +1,8 @@
-﻿# Loops
+---
+outline: [2, 2]
+---
+
+# Loops
 
 ## 1. Lesson Goals
 
@@ -7,7 +11,7 @@ By the end of this lesson, students should be able to:
 - explain why loops are used in programs
 - distinguish **count-controlled** and **condition-controlled** loops
 - write and trace `FOR`, `WHILE`, and `DO WHILE` style loops
-- translate simple IB pseudocode loops into Java
+- translate simple learning pseudocode loops into Java
 - identify common loop errors such as infinite loops and off-by-one errors
 - use loops to calculate totals, counts, and repeated outputs
 - answer exam-style tracing and explanation questions
@@ -22,7 +26,7 @@ By the end of this lesson, students should be able to:
 | Label | SL Core |
 | Main skill | Writing and tracing repetition structures |
 | Connected topics | Variables, selection, arrays, searching, sorting, testing |
-| Programming language focus | IB pseudocode + Java |
+| Programming language focus | learning pseudocode + Java |
 | Exam relevance | Trace tables, output prediction, algorithm writing, error correction |
 
 ::: tip Learning Focus
@@ -32,6 +36,8 @@ Loops are one of the most important programming topics. If students cannot trace
 ---
 
 ## Start here: loops repeat steps
+
+[Detailed explanations](#detailed-explanations-and-worked-examples) · [Find the syllabus skill](../course-overview/syllabus-checklist)
 
 A loop is used when a program needs to repeat instructions.
 
@@ -117,7 +123,11 @@ When tracing a loop, use this order:
 
 ---
 
-## 3. Key Terms
+## Detailed explanations and worked examples
+
+Use these sections when you need another explanation or a different example. For a first pass, complete the core route above and then attempt the practice below.
+
+### 3. Key Terms
 
 | English Term | 中文解释 | Exam-style meaning |
 |---|---|---|
@@ -134,12 +144,12 @@ When tracing a loop, use this order:
 
 ---
 
-## 4. Concept Explanation
+### 4. Concept Explanation
 
 <LangBlock>
 <template #cn>
 
-### 中文讲解
+#### 中文讲解
 
 **Loop（循环）** 用来重复执行一段代码。如果没有循环，程序员可能需要重复写很多相似的语句。
 
@@ -173,7 +183,7 @@ System.out.println(5);
 
 <template #en>
 
-### English Explanation
+#### English Explanation
 
 A **loop** is used to repeat a block of code. Without loops, programmers may need to write many repeated statements.
 
@@ -208,9 +218,9 @@ The key to learning loops is not only memorizing syntax. Students must understan
 
 ---
 
-## 5. Real-life Example
+### 5. Real-life Example
 
-### WHILE loop example: Repeating a login attempt
+#### WHILE loop example: Repeating a login attempt
 
 A system may allow a user to enter a password up to three times.
 
@@ -236,9 +246,9 @@ This example combines loops and selection. The loop repeats password input, whil
 
 ---
 
-## 6. Loop Type Comparison
+### 6. Loop Type Comparison
 
-| Loop Type | Best Used When | IB Pseudocode Style | Java Style |
+| Loop Type | Best Used When | Learning Pseudocode Style | Java Style |
 |---|---|---|---|
 | FOR loop | Number of repetitions is known | `FOR i = 1 TO 10 DO` | `for (int i = 1; i <= 10; i++)` |
 | WHILE loop | Repeat while condition is true | `WHILE total < 100 DO` | `while (total < 100)` |
@@ -246,9 +256,9 @@ This example combines loops and selection. The loop repeats password input, whil
 
 ---
 
-## 7. Count-controlled Loop: FOR
+### 7. Count-controlled Loop: FOR
 
-### 7.1 IB Pseudocode Pattern
+#### 7.1 Learning Pseudocode Pattern
 
 ```text
 FOR i = 1 TO 5 DO
@@ -256,7 +266,7 @@ FOR i = 1 TO 5 DO
 END FOR
 ```
 
-### 7.2 Java Code Example
+#### 7.2 Java Code Example
 
 ```java
 public class ForLoopExample {
@@ -268,7 +278,7 @@ public class ForLoopExample {
 }
 ```
 
-### 7.3 Line-by-line Explanation
+#### 7.3 Line-by-line Explanation
 
 | Code | Explanation |
 |---|---|
@@ -277,7 +287,7 @@ public class ForLoopExample {
 | `i++` | After each iteration, `i` increases by 1 |
 | `System.out.println(i);` | Outputs the current value of `i` |
 
-### 7.4 Counter loop example: Trace Table
+#### 7.4 Counter loop example: Trace Table
 
 | Iteration | i before output | Condition `i <= 5` | Output | i after `i++` |
 |---:|---:|---|---:|---:|
@@ -300,9 +310,9 @@ Final output:
 
 ---
 
-## 8. Condition-controlled Loop: WHILE
+### 8. Condition-controlled Loop: WHILE
 
-### 8.1 IB Pseudocode Pattern
+#### 8.1 Learning Pseudocode Pattern
 
 ```text
 total = 0
@@ -315,7 +325,7 @@ END WHILE
 OUTPUT total
 ```
 
-### 8.2 Java Code Example
+#### 8.2 Java Code Example
 
 ```java
 import java.util.Scanner;
@@ -338,7 +348,7 @@ public class WhileLoopExample {
 }
 ```
 
-### 8.3 Line-by-line Explanation
+#### 8.3 Line-by-line Explanation
 
 | Code | Explanation |
 |---|---|
@@ -348,7 +358,7 @@ public class WhileLoopExample {
 | `total = total + number;` | Adds input to the total |
 | `System.out.println(...)` | Outputs final total after loop stops |
 
-### 8.4 Accumulator example: Trace Example
+#### 8.4 Accumulator example: Trace Example
 
 Assume the user enters:
 
@@ -375,9 +385,9 @@ A `WHILE` loop may run zero times if the condition is false before the first ite
 
 ---
 
-## 9. DO WHILE Loop
+### 9. DO WHILE Loop
 
-### 9.1 When to Use
+#### 9.1 When to Use
 
 A `DO WHILE` loop is useful when the loop body must run at least once.
 
@@ -388,7 +398,7 @@ Ask user for a menu choice
 Then check whether the choice is valid
 ```
 
-### 9.2 Java Code Example
+#### 9.2 Java Code Example
 
 ```java
 import java.util.Scanner;
@@ -411,7 +421,7 @@ public class DoWhileExample {
 }
 ```
 
-### 9.3 Explanation
+#### 9.3 Explanation
 
 | Code | Explanation |
 |---|---|
@@ -420,7 +430,7 @@ public class DoWhileExample {
 | `while (choice != 1 && choice != 2);` | Loop repeats while choice is invalid |
 | `&&` | Both conditions must be true for loop to continue |
 
-### 9.4 DO WHILE example: Trace Example
+#### 9.4 DO WHILE example: Trace Example
 
 Input values:
 
@@ -442,13 +452,13 @@ You selected: 2
 
 ---
 
-## 10. Accumulator and Counter Patterns
+### 10. Accumulator and Counter Patterns
 
-### 10.1 Accumulator example: Calculating a Total
+#### 10.1 Accumulator example: Calculating a Total
 
 An **accumulator** stores a running total.
 
-#### IB Pseudocode
+##### Learning Pseudocode
 
 ```text
 total = 0
@@ -461,7 +471,7 @@ END FOR
 OUTPUT total
 ```
 
-#### Java
+##### Java
 
 ```java
 import java.util.Scanner;
@@ -484,11 +494,11 @@ public class TotalMarks {
 }
 ```
 
-### 10.2 Counter loop example: Counting Matching Values
+#### 10.2 Counter loop example: Counting Matching Values
 
 A **counter** counts how many times something happens.
 
-#### Java Example
+##### Java Example
 
 ```java
 public class CountPasses {
@@ -507,7 +517,7 @@ public class CountPasses {
 }
 ```
 
-### 10.3 Trace Table
+#### 10.3 Trace Table
 
 | i | marks[i] | Condition `marks[i] >= 50` | passCount |
 |---:|---:|---|---:|
@@ -525,13 +535,13 @@ Pass count: 3
 
 ---
 
-## 11. Infinite Loops
+### 11. Infinite Loops
 
-### 11.1 What is an Infinite Loop?
+#### 11.1 What is an Infinite Loop?
 
 An **infinite loop** is a loop that never stops because its condition never becomes false.
 
-### 11.2 Infinite loop example: Wrong Code
+#### 11.2 Infinite loop example: Wrong Code
 
 ```java
 int i = 1;
@@ -549,7 +559,7 @@ i never changes
 
 The condition `i <= 5` is always true.
 
-### 11.3 Corrected Code
+#### 11.3 Corrected Code
 
 ```java
 int i = 1;
@@ -562,19 +572,19 @@ while (i <= 5) {
 
 Now `i` increases each iteration, so the loop eventually stops.
 
-### 11.4 Exam-style Explanation
+#### 11.4 Exam-style Explanation
 
 An infinite loop occurs because the loop control variable is not updated, so the loop condition never becomes false.
 
 ---
 
-## 12. Off-by-one Errors
+### 12. Off-by-one Errors
 
-### 12.1 What is an Off-by-one Error?
+#### 12.1 What is an Off-by-one Error?
 
 An **off-by-one error** happens when a loop runs one too many or one too few times.
 
-### 12.2 Off-by-one example
+#### 12.2 Off-by-one example
 
 ```java
 for (int i = 1; i < 5; i++) {
@@ -593,7 +603,7 @@ Output:
 
 This does **not** output 5 because the condition is `i < 5`, not `i <= 5`.
 
-### 12.3 Correct Version
+#### 12.3 Correct Version
 
 ```java
 for (int i = 1; i <= 5; i++) {
@@ -611,7 +621,7 @@ Output:
 5
 ```
 
-### 12.4 Common exam trap: Array Loop Warning
+#### 12.4 Common exam trap: Array Loop Warning
 
 For arrays, this is correct:
 
@@ -641,11 +651,11 @@ Index `5` is out of bounds.
 
 ---
 
-## 13. Nested Loop Preview
+### 13. Nested Loop Preview
 
 A **nested loop** is a loop inside another loop.
 
-### Example: Output a 3 by 4 grid
+#### Example: Output a 3 by 4 grid
 
 ```java
 public class NestedLoopPreview {
@@ -862,7 +872,7 @@ Write Java code to output numbers from 10 down to 1.
 
 ### Question 2
 
-Write IB pseudocode to input 5 numbers and output their total.
+Write learning pseudocode to input 5 numbers and output their total.
 
 ### Question 3
 
@@ -1018,7 +1028,7 @@ Possible marks:
 
 ### Question 4 [6 marks]
 
-Compare a `FOR` loop and a `WHILE` loop.
+Compare and contrast a `FOR` loop and a `WHILE` loop.
 
 <details>
 <summary>Mark Scheme Style Answer</summary>

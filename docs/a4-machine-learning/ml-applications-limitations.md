@@ -1,11 +1,15 @@
-﻿# ML Applications and Limitations
+---
+outline: [2, 2]
+---
+
+# ML Applications and Limitations
 
 ## Page map
 
-- [Lesson goals](#1-lesson-goals)
-- [Syllabus mapping](#2-syllabus-mapping)
+- [Lesson goals](#_1-lesson-goals)
+- [Syllabus mapping](#_2-syllabus-mapping)
 - [Core checklist](#core-checklist)
-- [Key terms and detailed lesson](#3-key-terms)
+- [Key terms and detailed lesson](#_3-key-terms)
 
 ---
 
@@ -45,6 +49,8 @@ Machine learning can be useful when patterns are hard to write as rules and enou
 ---
 
 ## Start here: how to answer ML scenario questions
+
+[Detailed explanations](#detailed-explanations-and-worked-examples) · [Find the syllabus skill](../course-overview/syllabus-checklist)
 
 Machine learning questions often give a real-world scenario. Students should not only name an application.
 
@@ -154,7 +160,11 @@ CNN output in a high-impact setting should still be evaluated on representative 
 
 ---
 
-## 3. Key Terms
+## Detailed explanations and worked examples
+
+Use these sections when you need another explanation or a different example. For a first pass, complete the core route above and then attempt the practice below.
+
+### 3. Key Terms
 
 | English Term | 中文解释 | Exam-style meaning |
 |---|---|---|
@@ -183,12 +193,12 @@ CNN output in a high-impact setting should still be evaluated on representative 
 
 ---
 
-## 4. Concept Explanation
+### 4. Concept Explanation
 
 <LangBlock>
 <template #cn>
 
-### 中文讲解
+#### 中文讲解
 
 Machine learning 可以应用在很多真实系统中。  
 例如：
@@ -250,7 +260,7 @@ but ML must be evaluated, monitored, and used responsibly
 
 <template #en>
 
-### English Explanation
+#### English Explanation
 
 Machine learning can be used in many real systems.  
 For example:
@@ -313,7 +323,7 @@ but ML must be evaluated, monitored, and used responsibly
 
 ---
 
-## 5. When Machine Learning Is Useful
+### 5. When Machine Learning Is Useful
 
 Machine learning is useful when:
 
@@ -327,7 +337,7 @@ human decisions need support
 large-scale data processing is needed
 ```
 
-### Good ML Fit Examples
+#### Good ML Fit Examples
 
 ```text
 spam detection
@@ -340,13 +350,13 @@ medical image support
 customer segmentation
 ```
 
-### Why?
+#### Why?
 
 These problems often involve complex patterns that are difficult to express as simple fixed rules.
 
 ---
 
-## 6. When Machine Learning May Not Be Suitable
+### 6. When Machine Learning May Not Be Suitable
 
 Machine learning is not always the best choice.
 
@@ -364,7 +374,7 @@ privacy risk is too high
 the system may be used unfairly
 ```
 
-### Example
+#### Example
 
 A simple pass/fail rule:
 
@@ -375,13 +385,13 @@ if score >= 50 then pass
 does not need ML.  
 Traditional programming is clearer, cheaper, and easier to explain.
 
-### Key Exam Phrase
+#### Key Exam Phrase
 
 ML should be used when it is appropriate for the problem, not simply because it is available.
 
 ---
 
-## 7. Common ML Application Types
+### 7. Common ML Application Types
 
 | Application Type | What ML Does | Example |
 |---|---|---|
@@ -398,11 +408,11 @@ ML should be used when it is appropriate for the problem, not simply because it 
 
 ---
 
-## 8. Recommendation Systems
+### 8. Recommendation Systems
 
 Recommendation systems suggest items to users.
 
-### Examples
+#### Examples
 
 ```text
 movies
@@ -415,7 +425,7 @@ games
 friends/accounts to follow
 ```
 
-### Possible Data
+#### Possible Data
 
 ```text
 past purchases
@@ -428,7 +438,7 @@ item categories
 time spent
 ```
 
-### Benefits
+#### Benefits
 
 ```text
 helps users find relevant content
@@ -438,7 +448,7 @@ personalizes experience
 handles large item collections
 ```
 
-### Limitations and Risks
+#### Limitations and Risks
 
 ```text
 filter bubbles
@@ -451,11 +461,11 @@ over-personalization
 
 ---
 
-## 9. Spam Detection
+### 9. Spam Detection
 
 Spam detection classifies messages as spam or not spam.
 
-### Possible Features
+#### Possible Features
 
 ```text
 sender address
@@ -466,7 +476,7 @@ attachments
 urgent or suspicious phrases
 ```
 
-### Benefits
+#### Benefits
 
 ```text
 reduces unwanted emails
@@ -475,7 +485,7 @@ saves time
 can adapt to new spam patterns
 ```
 
-### Limitations
+#### Limitations
 
 ```text
 false positives may block important emails
@@ -487,11 +497,11 @@ privacy concerns if email content is processed
 
 ---
 
-## 10. Fraud Detection
+### 10. Fraud Detection
 
 Fraud detection identifies suspicious transactions or behaviour.
 
-### Possible Data
+#### Possible Data
 
 ```text
 transaction amount
@@ -503,7 +513,7 @@ login pattern
 previous user behaviour
 ```
 
-### Benefits
+#### Benefits
 
 ```text
 detects suspicious activity quickly
@@ -512,7 +522,7 @@ reduces financial loss
 supports human fraud teams
 ```
 
-### Limitations
+#### Limitations
 
 ```text
 fraud is rare and data is imbalanced
@@ -522,17 +532,17 @@ fraud patterns change
 financial data is sensitive
 ```
 
-### Important
+#### Important
 
 Fraud detection often needs human review or extra verification.
 
 ---
 
-## 11. Medical Applications
+### 11. Medical Applications
 
 ML can support healthcare tasks.
 
-### Examples
+#### Examples
 
 ```text
 medical image analysis
@@ -543,7 +553,7 @@ hospital resource prediction
 personalized treatment support
 ```
 
-### Benefits
+#### Benefits
 
 ```text
 can process large medical datasets
@@ -553,7 +563,7 @@ may speed up screening
 can help prioritize cases
 ```
 
-### Limitations and Risks
+#### Limitations and Risks
 
 ```text
 wrong predictions can harm patients
@@ -565,17 +575,17 @@ false negatives may delay treatment
 false positives may cause stress
 ```
 
-### Key Idea
+#### Key Idea
 
 Medical ML should support qualified professionals, not replace careful clinical judgement.
 
 ---
 
-## 12. Education Applications
+### 12. Education Applications
 
 ML can support education.
 
-### Examples
+#### Examples
 
 ```text
 student risk prediction
@@ -586,7 +596,7 @@ learning analytics
 recommendation of practice tasks
 ```
 
-### Possible Data
+#### Possible Data
 
 ```text
 attendance
@@ -597,7 +607,7 @@ time on tasks
 past performance
 ```
 
-### Benefits
+#### Benefits
 
 ```text
 early support for students
@@ -606,7 +616,7 @@ teacher decision support
 large-scale learning pattern analysis
 ```
 
-### Limitations and Risks
+#### Limitations and Risks
 
 ```text
 student privacy
@@ -618,13 +628,13 @@ incorrect predictions
 data collected beyond purpose
 ```
 
-### Good Use
+#### Good Use
 
 Use predictions to provide support, not punishment.
 
 ---
 
-## 13. Finance Applications
+### 13. Finance Applications
 
 ML is used in finance for:
 
@@ -638,7 +648,7 @@ personalized financial advice
 anti-money laundering monitoring
 ```
 
-### Benefits
+#### Benefits
 
 ```text
 quick processing
@@ -648,7 +658,7 @@ cost reduction
 decision support
 ```
 
-### Limitations and Risks
+#### Limitations and Risks
 
 ```text
 biased loan decisions
@@ -662,11 +672,11 @@ data drift when markets change
 
 ---
 
-## 14. Transport Applications
+### 14. Transport Applications
 
 ML can support transport systems.
 
-### Examples
+#### Examples
 
 ```text
 traffic prediction
@@ -677,7 +687,7 @@ autonomous vehicle perception
 predictive maintenance
 ```
 
-### Benefits
+#### Benefits
 
 ```text
 reduces delay
@@ -687,7 +697,7 @@ supports safety monitoring
 predicts maintenance needs
 ```
 
-### Limitations and Risks
+#### Limitations and Risks
 
 ```text
 weather or accidents may change patterns suddenly
@@ -699,11 +709,11 @@ privacy concerns from location tracking
 
 ---
 
-## 15. Security Applications
+### 15. Security Applications
 
 ML can help detect threats.
 
-### Examples
+#### Examples
 
 ```text
 network anomaly detection
@@ -714,7 +724,7 @@ login behaviour analysis
 bot detection
 ```
 
-### Benefits
+#### Benefits
 
 ```text
 detects patterns at scale
@@ -723,7 +733,7 @@ supports security teams
 can adapt to new threats
 ```
 
-### Limitations and Risks
+#### Limitations and Risks
 
 ```text
 attackers adapt
@@ -736,11 +746,11 @@ logs may contain sensitive data
 
 ---
 
-## 16. Media and Language Applications
+### 16. Media and Language Applications
 
 ML is used for language and media tasks.
 
-### Examples
+#### Examples
 
 ```text
 translation
@@ -753,7 +763,7 @@ image generation
 voice assistants
 ```
 
-### Benefits
+#### Benefits
 
 ```text
 makes information more accessible
@@ -762,7 +772,7 @@ supports communication
 processes large text/audio/image datasets
 ```
 
-### Limitations and Risks
+#### Limitations and Risks
 
 ```text
 misinformation
@@ -776,11 +786,11 @@ difficulty explaining outputs
 
 ---
 
-## 17. Game Applications
+### 17. Game Applications
 
 ML can be used in games.
 
-### Examples
+#### Examples
 
 ```text
 matchmaking
@@ -792,7 +802,7 @@ content recommendation
 player churn prediction
 ```
 
-### Benefits
+#### Benefits
 
 ```text
 fairer matches
@@ -802,7 +812,7 @@ detects toxic or cheating behaviour
 improves retention
 ```
 
-### Limitations and Risks
+#### Limitations and Risks
 
 ```text
 smurf accounts distort data
@@ -814,11 +824,11 @@ unfair matchmaking if model is poor
 
 ---
 
-## 18. Business and Customer Service Applications
+### 18. Business and Customer Service Applications
 
 ML can support business tasks.
 
-### Examples
+#### Examples
 
 ```text
 customer support chatbots
@@ -830,7 +840,7 @@ document processing
 sentiment analysis
 ```
 
-### Benefits
+#### Benefits
 
 ```text
 faster service
@@ -840,7 +850,7 @@ personalized marketing
 large-scale analysis
 ```
 
-### Limitations and Risks
+#### Limitations and Risks
 
 ```text
 poor chatbot answers frustrate users
@@ -853,11 +863,11 @@ lack of human support
 
 ---
 
-## 19. Scientific Research Applications
+### 19. Scientific Research Applications
 
 ML can help research by finding patterns in large datasets.
 
-### Examples
+#### Examples
 
 ```text
 climate data analysis
@@ -868,7 +878,7 @@ materials discovery
 environmental monitoring
 ```
 
-### Benefits
+#### Benefits
 
 ```text
 processes large and complex data
@@ -877,7 +887,7 @@ supports prediction and simulation
 speeds up analysis
 ```
 
-### Limitations
+#### Limitations
 
 ```text
 results require expert interpretation
@@ -889,7 +899,7 @@ errors may mislead research
 
 ---
 
-## 20. Benefits of Machine Learning
+### 20. Benefits of Machine Learning
 
 Machine learning can provide many benefits.
 
@@ -908,7 +918,7 @@ Machine learning can provide many benefits.
 
 ---
 
-## 21. Core Limitations of Machine Learning
+### 21. Core Limitations of Machine Learning
 
 ML has important limitations.
 
@@ -929,11 +939,11 @@ ML has important limitations.
 
 ---
 
-## 22. Data Quality Limitations
+### 22. Data Quality Limitations
 
 ML systems depend heavily on data.
 
-### Poor Data Includes
+#### Poor Data Includes
 
 ```text
 missing values
@@ -948,7 +958,7 @@ small dataset
 unbalanced classes
 ```
 
-### Effect
+#### Effect
 
 Poor data may cause:
 
@@ -960,17 +970,17 @@ poor generalization
 misleading evaluation
 ```
 
-### Exam Phrase
+#### Exam Phrase
 
 A machine learning model is only as good as the data and assumptions used to train and evaluate it.
 
 ---
 
-## 23. Bias and Fairness Limitations
+### 23. Bias and Fairness Limitations
 
 ML can learn bias from data or design.
 
-### Bias Sources
+#### Bias Sources
 
 ```text
 historical unfairness
@@ -982,11 +992,11 @@ different group performance
 poor evaluation
 ```
 
-### Example
+#### Example
 
 A hiring model trained on biased past hiring data may unfairly reject some applicants.
 
-### Safeguards
+#### Safeguards
 
 ```text
 representative data
@@ -999,11 +1009,11 @@ monitoring after deployment
 
 ---
 
-## 24. Explainability Limitations
+### 24. Explainability Limitations
 
 Some ML models are difficult to explain.
 
-### Problem
+#### Problem
 
 Users may not know why the model made a decision.
 
@@ -1018,7 +1028,7 @@ insurance pricing
 legal decisions
 ```
 
-### Why It Matters
+#### Why It Matters
 
 Lack of explainability can make it hard to:
 
@@ -1030,17 +1040,17 @@ build trust
 meet legal or ethical requirements
 ```
 
-### Safeguard
+#### Safeguard
 
 Use explainable methods where possible and provide meaningful reasons or human review.
 
 ---
 
-## 25. Privacy Limitations
+### 25. Privacy Limitations
 
 ML often requires large datasets, which may include personal data.
 
-### Privacy Risks
+#### Privacy Risks
 
 ```text
 collecting too much data
@@ -1052,7 +1062,7 @@ re-identification
 model outputs exposing private information
 ```
 
-### Safeguards
+#### Safeguards
 
 ```text
 data minimization
@@ -1067,11 +1077,11 @@ privacy review
 
 ---
 
-## 26. Security Limitations
+### 26. Security Limitations
 
 ML systems can be attacked or misused.
 
-### Possible Risks
+#### Possible Risks
 
 ```text
 training data poisoning
@@ -1083,11 +1093,11 @@ false input to sensors
 abuse of generated content
 ```
 
-### Example
+#### Example
 
 A small change to an image may cause an image classifier to make a wrong prediction.
 
-### Safeguards
+#### Safeguards
 
 ```text
 secure data pipeline
@@ -1101,11 +1111,11 @@ incident response plan
 
 ---
 
-## 27. Model Drift
+### 27. Model Drift
 
 Model drift happens when real-world data changes and the model becomes less accurate.
 
-### Examples
+#### Examples
 
 ```text
 new spam tactics
@@ -1117,11 +1127,11 @@ new student learning patterns
 new disease variants
 ```
 
-### Why It Matters
+#### Why It Matters
 
 A model that worked well last year may not work well now.
 
-### Safeguards
+#### Safeguards
 
 ```text
 monitor performance
@@ -1133,11 +1143,11 @@ update features
 
 ---
 
-## 28. Over-reliance on ML
+### 28. Over-reliance on ML
 
 People may trust ML outputs too much.
 
-### Risk
+#### Risk
 
 Humans may:
 
@@ -1149,11 +1159,11 @@ miss model errors
 treat probability as certainty
 ```
 
-### Example
+#### Example
 
 A teacher may accept a student risk label without considering personal circumstances.
 
-### Safeguards
+#### Safeguards
 
 ```text
 human oversight
@@ -1165,11 +1175,11 @@ allow appeals
 
 ---
 
-## 29. Cost and Resource Limitations
+### 29. Cost and Resource Limitations
 
 ML can be expensive.
 
-### Costs
+#### Costs
 
 ```text
 data collection
@@ -1184,7 +1194,7 @@ security and privacy controls
 maintenance
 ```
 
-### Key Idea
+#### Key Idea
 
 A simple rule-based system may be better if the task is simple and the cost of ML is not justified.
 
@@ -1220,19 +1230,19 @@ safeguard
 
 ---
 
-## 31. Worked Example: Recommendation System
+### 31. Worked Example: Recommendation System
 
-### Application
+#### Application
 
 A streaming platform recommends videos.
 
-### ML Use
+#### ML Use
 
 ```text
 predict which videos a user may watch or like
 ```
 
-### Data
+#### Data
 
 ```text
 watch history
@@ -1242,7 +1252,7 @@ similar users' behaviour
 video categories
 ```
 
-### Benefits
+#### Benefits
 
 ```text
 personalized content
@@ -1250,7 +1260,7 @@ easier discovery
 increased engagement
 ```
 
-### Limitations
+#### Limitations
 
 ```text
 filter bubbles
@@ -1260,7 +1270,7 @@ cold-start problem
 harmful content amplification
 ```
 
-### Safeguards
+#### Safeguards
 
 ```text
 user controls
@@ -1271,19 +1281,19 @@ monitor harmful outcomes
 
 ---
 
-## 32. Worked Example: Fraud Detection
+### 32. Worked Example: Fraud Detection
 
-### Application
+#### Application
 
 A bank flags suspicious transactions.
 
-### ML Use
+#### ML Use
 
 ```text
 detect unusual or risky transaction patterns
 ```
 
-### Benefits
+#### Benefits
 
 ```text
 fast detection
@@ -1291,7 +1301,7 @@ large-scale monitoring
 reduced financial loss
 ```
 
-### Limitations
+#### Limitations
 
 ```text
 false positives block normal customers
@@ -1301,7 +1311,7 @@ privacy risks
 fraud patterns change
 ```
 
-### Safeguards
+#### Safeguards
 
 ```text
 precision/recall evaluation
@@ -1313,13 +1323,13 @@ model updates
 
 ---
 
-## 33. Worked Example: Medical Image Support
+### 33. Worked Example: Medical Image Support
 
-### Application
+#### Application
 
 A model helps detect possible disease signs in scans.
 
-### Benefits
+#### Benefits
 
 ```text
 supports doctors
@@ -1328,7 +1338,7 @@ may identify subtle patterns
 prioritizes cases
 ```
 
-### Limitations
+#### Limitations
 
 ```text
 false negatives can delay treatment
@@ -1338,7 +1348,7 @@ model may not represent all patient groups
 needs expert validation
 ```
 
-### Safeguards
+#### Safeguards
 
 ```text
 human medical review
@@ -1350,13 +1360,13 @@ ongoing monitoring
 
 ---
 
-## 34. Worked Example: Student Risk Prediction
+### 34. Worked Example: Student Risk Prediction
 
-### Application
+#### Application
 
 A school predicts which students may need support.
 
-### Benefits
+#### Benefits
 
 ```text
 early intervention
@@ -1365,7 +1375,7 @@ teacher decision support
 resource planning
 ```
 
-### Limitations
+#### Limitations
 
 ```text
 privacy concerns
@@ -1376,7 +1386,7 @@ incorrect predictions
 student stress
 ```
 
-### Safeguards
+#### Safeguards
 
 ```text
 data minimization
@@ -1389,13 +1399,13 @@ appeal/correction process
 
 ---
 
-## 35. Worked Example: Delivery Time Prediction
+### 35. Worked Example: Delivery Time Prediction
 
-### Application
+#### Application
 
 A delivery app predicts arrival time.
 
-### Benefits
+#### Benefits
 
 ```text
 better customer information
@@ -1404,7 +1414,7 @@ resource allocation
 service optimization
 ```
 
-### Limitations
+#### Limitations
 
 ```text
 traffic/weather changes
@@ -1414,7 +1424,7 @@ location privacy
 model drift
 ```
 
-### Safeguards
+#### Safeguards
 
 ```text
 real-time updates
@@ -1426,13 +1436,13 @@ communicate uncertainty
 
 ---
 
-## 36. Worked Example: Game Matchmaking
+### 36. Worked Example: Game Matchmaking
 
-### Application
+#### Application
 
 A game uses ML to create fair matches.
 
-### Benefits
+#### Benefits
 
 ```text
 better player experience
@@ -1441,7 +1451,7 @@ reduced waiting time
 personalized difficulty
 ```
 
-### Limitations
+#### Limitations
 
 ```text
 smurf accounts distort data
@@ -1451,7 +1461,7 @@ privacy from behaviour tracking
 unfair matches if model is poor
 ```
 
-### Safeguards
+#### Safeguards
 
 ```text
 monitor match quality
@@ -1463,33 +1473,33 @@ update model after balance patches
 
 ---
 
-## 37. Scenario Answer Bank
+### 37. Scenario Answer Bank
 
-### If Asked: “Give an ML application”
+#### If Asked: “Give an ML application”
 
 ```text
 One application of ML is [application]. The model uses [data/features] to predict or identify [output]. This is useful because [benefit].
 ```
 
-### If Asked: “Explain an ML limitation”
+#### If Asked: “Explain an ML limitation”
 
 ```text
 One limitation is that ML depends on training data. If the data is biased, incomplete, outdated, or unrepresentative, the model may make inaccurate or unfair predictions.
 ```
 
-### If Asked: “Evaluate whether ML is suitable”
+#### If Asked: “Evaluate whether ML is suitable”
 
 ```text
 ML may be suitable because [reason: complex pattern / large data / prediction needed]. However, it may be limited by [data quality / privacy / bias / explainability / cost]. Suitable safeguards include [evaluation, human oversight, privacy controls, monitoring].
 ```
 
-### If Asked: “Why human oversight is needed”
+#### If Asked: “Why human oversight is needed”
 
 ```text
 Human oversight is needed because ML predictions can be wrong, biased, hard to explain, or missing context. Humans can review important decisions and reduce harm.
 ```
 
-### If Asked: “Why monitoring is needed”
+#### If Asked: “Why monitoring is needed”
 
 ```text
 Monitoring is needed because real-world data can change over time, causing model drift and reducing model performance.
@@ -1497,7 +1507,7 @@ Monitoring is needed because real-world data can change over time, causing model
 
 ---
 
-## 38. Common Misconceptions
+### 38. Common Misconceptions
 
 | Mistake | Why it is wrong | Better understanding |
 |---|---|---|

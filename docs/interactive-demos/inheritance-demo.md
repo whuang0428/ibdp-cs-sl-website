@@ -1,4 +1,4 @@
-﻿---
+---
 aside: false
 ---
 
@@ -7,6 +7,10 @@ import InheritanceDemo from '../.vitepress/components/demos/InheritanceDemo.vue'
 </script>
 
 # Inheritance Demo
+
+::: info Study scope
+SL: explain inheritance and polymorphism conceptually. Writing a multi-class inheritance implementation is HL depth.
+:::
 
 ## Learning Goals
 

@@ -1,4 +1,4 @@
-﻿---
+---
 aside: false
 ---
 
@@ -7,6 +7,10 @@ import ConfusionMatrixVisualizer from '../.vitepress/components/demos/ConfusionM
 </script>
 
 # Confusion Matrix Visualizer
+
+::: info Study scope
+HL evaluation detail (A4.3.3). This demo is optional for SL; start with the learning-types and ethics lessons.
+:::
 
 ## Learning Goals
 

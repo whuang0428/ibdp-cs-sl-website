@@ -1,11 +1,15 @@
-﻿# Logic Gates
+---
+outline: [2, 2]
+---
+
+# Logic Gates
 
 ## Page map
 
-- [Lesson goals](#1-lesson-goals)
-- [Syllabus mapping](#2-syllabus-mapping)
+- [Lesson goals](#_1-lesson-goals)
+- [Syllabus mapping](#_2-syllabus-mapping)
 - [Core checklist](#core-checklist)
-- [Key terms and detailed lesson](#3-key-terms)
+- [Key terms and detailed lesson](#_3-key-terms)
 
 ---
 
@@ -15,7 +19,7 @@ By the end of this lesson, students should be able to:
 
 - explain what a logic gate is
 - explain how logic gates relate to binary and digital circuits
-- identify the symbols and truth tables for NOT, AND, OR, NAND, NOR, and XOR
+- identify the symbols and truth tables for NOT, AND, OR, NAND, NOR, XOR, and XNOR
 - construct truth tables for simple logic expressions
 - interpret logic expressions using Boolean operators
 - distinguish Boolean logic from normal arithmetic
@@ -47,6 +51,8 @@ Logic gates are the building blocks of digital circuits. Students should connect
 
 ## Start here: gates process binary inputs
 
+[Detailed explanations](#detailed-explanations-and-worked-examples) · [Find the syllabus skill](../course-overview/syllabus-checklist)
+
 Logic gates matter because computer systems process binary values. A **logic gate** takes one or more binary **inputs** such as `0` or `1`, applies a Boolean rule, and produces one binary **output**.
 
 The core route for this page is:
@@ -55,7 +61,7 @@ The core route for this page is:
 Boolean logic -> logic gates -> truth tables -> logic circuits
 ```
 
-Core keywords: **Boolean logic**, **logic gate**, **input**, **output**, **truth table**, **logic circuit**, **AND**, **OR**, **NOT**, **NAND**, **NOR**, and **XOR**.
+Core keywords: **Boolean logic**, **logic gate**, **input**, **output**, **truth table**, **logic circuit**, **AND**, **OR**, **NOT**, **NAND**, **NOR**, **XOR**, and **XNOR**.
 
 ---
 
@@ -64,11 +70,11 @@ Core keywords: **Boolean logic**, **logic gate**, **input**, **output**, **truth
 By the end of this page, you should be able to:
 
 - identify common logic gate symbols
-- complete truth tables
+- complete truth tables and simplify expressions using a three-variable Karnaugh map or Boolean algebra
 - evaluate Boolean expressions
 - construct logic circuits from expressions
 - write Boolean expressions from circuits
-- compare the behaviour of **AND**, **OR**, **NOT**, **NAND**, **NOR**, and **XOR**
+- compare the behaviour of **AND**, **OR**, **NOT**, **NAND**, **NOR**, **XOR**, and **XNOR**
 - answer Paper 1 style circuit questions step by step
 
 ---
@@ -487,7 +493,59 @@ A -------------/
 
 ---
 
-## 3. Key Terms
+## XNOR and three-variable simplification
+
+**SL focus: A1.2.3–A1.2.5.** Include XNOR alongside NOT, AND, OR, NAND, NOR and XOR. For two inputs, XNOR gives `1` when the inputs are equal. Its symbol is an XOR gate with an inversion circle at the output.
+
+| A | B | A XOR B | A XNOR B |
+|---|---|---|---|
+| 0 | 0 | 0 | 1 |
+| 0 | 1 | 1 | 0 |
+| 1 | 0 | 1 | 0 |
+| 1 | 1 | 0 | 1 |
+
+A comparison circuit can use XNOR to check whether two single-bit values match. A three-input truth table has eight rows. Evaluate each intermediate output before calculating the final output.
+
+### Worked Karnaugh map
+
+A Karnaugh map places truth-table outputs in an order where adjacent cells differ in one input. For three variables, put `A` on the rows and `BC` on columns in **Gray-code order: 00, 01, 11, 10**.
+
+For `F = (A AND B) OR (A AND C)`:
+
+| A / BC | 00 | 01 | 11 | 10 |
+|---|---|---|---|---|
+| 0 | 0 | 0 | 0 | 0 |
+| 1 | 0 | 1 | 1 | 1 |
+
+1. Copy each output into its matching input cell.
+2. Group adjacent `1`s in rectangles containing 1, 2, 4 or 8 cells. Larger groups remove more changing variables. Groups may overlap and may wrap across opposite edges; diagonal cells are not adjacent.
+3. In row `A = 1`, group columns `01` and `11`: only `A = 1` and `C = 1` stay fixed, giving `A AND C`.
+4. Group columns `11` and `10`: this gives `A AND B`.
+5. OR the group terms. The middle `1` belongs to both groups; no group may contain a `0`.
+
+### Algebraic simplification
+
+Here `+` means OR, multiplication means AND, and `NOT` means inversion. For example, factorization gives `AB + AC = A(B + C)`.
+
+Useful identities include `A + A = A`, `A × 1 = A`, `A × 0 = 0`, and `A + AB = A`. De Morgan's laws give `NOT(A AND B) = (NOT A) OR (NOT B)` and `NOT(A OR B) = (NOT A) AND (NOT B)`. Apply the laws supplied with an assessment question and check the result with a truth table.
+
+### Practice: simplify and draw
+
+A truth table gives `F = 1` for input triples `000, 001, 100, 101`, and `0` otherwise. Complete a three-variable Karnaugh map, simplify the expression and describe the resulting circuit.
+
+<details><summary>Answer</summary>
+
+Both rows have `1`s in columns `BC = 00, 01`. Group all four cells. `A` and `C` change, while `B` remains `0`, so `F = NOT B`. The circuit needs one NOT gate connected to input B. Check all eight input combinations against the original outputs.
+
+</details>
+
+---
+
+## Detailed explanations and worked examples
+
+Use these sections when you need another explanation or a different example. For a first pass, complete the core route above and then attempt the practice below.
+
+### 3. Key Terms
 
 | English Term | 中文解释 | Exam-style meaning |
 |---|---|---|
@@ -509,12 +567,12 @@ A -------------/
 
 ---
 
-## 4. Concept Explanation
+### 4. Concept Explanation
 
 <LangBlock>
 <template #cn>
 
-### 中文讲解
+#### 中文讲解
 
 计算机内部使用 binary：
 
@@ -578,7 +636,7 @@ binary values → logic gates → truth tables → circuits → decision making
 
 <template #en>
 
-### English Explanation
+#### English Explanation
 
 Computers use binary internally:
 
@@ -643,7 +701,7 @@ binary values → logic gates → truth tables → circuits → decision making
 
 ---
 
-## 5. Why Logic Gates Matter
+### 5. Why Logic Gates Matter
 
 Logic gates are important because digital computers are built from circuits that process binary signals.
 
@@ -659,7 +717,7 @@ sensors and control systems
 decision circuits
 ```
 
-### Simple Example
+#### Simple Example
 
 A security light should turn on when:
 
@@ -679,7 +737,7 @@ This can be represented using an AND gate.
 
 ---
 
-## 6. Boolean Values
+### 6. Boolean Values
 
 Logic gates use Boolean values.
 
@@ -692,7 +750,7 @@ Logic gates use Boolean values.
 | no | 0 |
 | yes | 1 |
 
-### Important
+#### Important
 
 Logic gates do not treat `1 + 1` as arithmetic addition.  
 They use Boolean rules.
@@ -711,18 +769,18 @@ not:
 
 ---
 
-## 7. Truth Tables
+### 7. Truth Tables
 
 A truth table lists every possible input combination and the output produced.
 
-### For One Input
+#### For One Input
 
 | A | Output |
 |---:|---:|
 | 0 | ? |
 | 1 | ? |
 
-### For Two Inputs
+#### For Two Inputs
 
 | A | B | Output |
 |---:|---:|---:|
@@ -731,7 +789,7 @@ A truth table lists every possible input combination and the output produced.
 | 1 | 0 | ? |
 | 1 | 1 | ? |
 
-### Number of Rows
+#### Number of Rows
 
 For `n` inputs:
 
@@ -750,7 +808,7 @@ Examples:
 
 ---
 
-## 8. NOT Gate
+### 8. NOT Gate
 
 A NOT gate has one input and one output.
 
@@ -761,14 +819,14 @@ NOT 0 = 1
 NOT 1 = 0
 ```
 
-### Truth Table
+#### Truth Table
 
 | A | NOT A |
 |---:|---:|
 | 0 | 1 |
 | 1 | 0 |
 
-### Boolean Expression
+#### Boolean Expression
 
 ```text
 NOT A
@@ -780,7 +838,7 @@ or sometimes:
 ¬A
 ```
 
-### Example
+#### Example
 
 If `doorClosed = 1`, then:
 
@@ -790,11 +848,11 @@ NOT doorClosed = 0
 
 ---
 
-## 9. AND Gate
+### 9. AND Gate
 
 An AND gate outputs 1 only if all inputs are 1.
 
-### Truth Table
+#### Truth Table
 
 | A | B | A AND B |
 |---:|---:|---:|
@@ -803,19 +861,19 @@ An AND gate outputs 1 only if all inputs are 1.
 | 1 | 0 | 0 |
 | 1 | 1 | 1 |
 
-### Boolean Expression
+#### Boolean Expression
 
 ```text
 A AND B
 ```
 
-### Simple Meaning
+#### Simple Meaning
 
 ```text
 both A and B must be true
 ```
 
-### Example
+#### Example
 
 A door unlocks only if:
 
@@ -833,11 +891,11 @@ correctPIN AND validCard
 
 ---
 
-## 10. OR Gate
+### 10. OR Gate
 
 An OR gate outputs 1 if at least one input is 1.
 
-### Truth Table
+#### Truth Table
 
 | A | B | A OR B |
 |---:|---:|---:|
@@ -846,19 +904,19 @@ An OR gate outputs 1 if at least one input is 1.
 | 1 | 0 | 1 |
 | 1 | 1 | 1 |
 
-### Boolean Expression
+#### Boolean Expression
 
 ```text
 A OR B
 ```
 
-### Simple Meaning
+#### Simple Meaning
 
 ```text
 A is true, or B is true, or both are true
 ```
 
-### Example
+#### Example
 
 An alarm sounds if:
 
@@ -876,7 +934,7 @@ smoke OR heat
 
 ---
 
-## 11. NAND Gate
+### 11. NAND Gate
 
 A NAND gate is the opposite of AND.
 
@@ -884,7 +942,7 @@ A NAND gate is the opposite of AND.
 NAND = NOT AND
 ```
 
-### Truth Table
+#### Truth Table
 
 | A | B | A AND B | A NAND B |
 |---:|---:|---:|---:|
@@ -893,19 +951,19 @@ NAND = NOT AND
 | 1 | 0 | 0 | 1 |
 | 1 | 1 | 1 | 0 |
 
-### Boolean Expression
+#### Boolean Expression
 
 ```text
 NOT (A AND B)
 ```
 
-### Simple Meaning
+#### Simple Meaning
 
 NAND outputs 0 only when both inputs are 1.
 
 ---
 
-## 12. NOR Gate
+### 12. NOR Gate
 
 A NOR gate is the opposite of OR.
 
@@ -913,7 +971,7 @@ A NOR gate is the opposite of OR.
 NOR = NOT OR
 ```
 
-### Truth Table
+#### Truth Table
 
 | A | B | A OR B | A NOR B |
 |---:|---:|---:|---:|
@@ -922,25 +980,25 @@ NOR = NOT OR
 | 1 | 0 | 1 | 0 |
 | 1 | 1 | 1 | 0 |
 
-### Boolean Expression
+#### Boolean Expression
 
 ```text
 NOT (A OR B)
 ```
 
-### Simple Meaning
+#### Simple Meaning
 
 NOR outputs 1 only when both inputs are 0.
 
 ---
 
-## 13. XOR Gate
+### 13. XOR Gate
 
 An XOR gate outputs 1 when the inputs are different.
 
 XOR means exclusive OR.
 
-### Truth Table
+#### Truth Table
 
 | A | B | A XOR B |
 |---:|---:|---:|
@@ -949,19 +1007,19 @@ XOR means exclusive OR.
 | 1 | 0 | 1 |
 | 1 | 1 | 0 |
 
-### Boolean Expression
+#### Boolean Expression
 
 ```text
 A XOR B
 ```
 
-### Simple Meaning
+#### Simple Meaning
 
 ```text
 A or B is true, but not both
 ```
 
-### Example
+#### Example
 
 A warning light turns on if exactly one sensor reports a fault.
 
@@ -995,12 +1053,12 @@ XOR = different
 
 ---
 
-## 15. Logic Gate Symbols
+### 15. Logic Gate Symbols
 
 Different exam boards and textbooks may use different symbol styles.  
 The most important skill is to identify the gate by its label and truth table.
 
-### Simple Text Symbols
+#### Simple Text Symbols
 
 ```text
 A ----\
@@ -1018,7 +1076,7 @@ B ----/
 A ---- NOT ---- Output
 ```
 
-### Exam Tip
+#### Exam Tip
 
 If a question gives a diagram, carefully identify:
 
@@ -1031,7 +1089,7 @@ final output
 
 ---
 
-## 16. Boolean Expressions
+### 16. Boolean Expressions
 
 A Boolean expression combines inputs using logic operators.
 
@@ -1046,7 +1104,7 @@ A AND (NOT B)
 NOT (A OR B)
 ```
 
-### Order Matters
+#### Order Matters
 
 Parentheses help show which operation happens first.
 
@@ -1064,7 +1122,7 @@ is different from:
 
 ---
 
-## 17. Constructing a Truth Table
+### 17. Constructing a Truth Table
 
 To construct a truth table:
 
@@ -1075,7 +1133,7 @@ To construct a truth table:
 4. Check each row carefully.
 ```
 
-### Two Inputs
+#### Two Inputs
 
 | A | B |
 |---:|---:|
@@ -1084,7 +1142,7 @@ To construct a truth table:
 | 1 | 0 |
 | 1 | 1 |
 
-### Three Inputs
+#### Three Inputs
 
 | A | B | C |
 |---:|---:|---:|
@@ -1099,7 +1157,7 @@ To construct a truth table:
 
 ---
 
-## 18. Worked Example 1: A AND NOT B
+### 18. Worked Example 1: A AND NOT B
 
 Expression:
 
@@ -1107,7 +1165,7 @@ Expression:
 A AND (NOT B)
 ```
 
-### Step 1: Inputs
+#### Step 1: Inputs
 
 | A | B |
 |---:|---:|
@@ -1116,7 +1174,7 @@ A AND (NOT B)
 | 1 | 0 |
 | 1 | 1 |
 
-### Step 2: Add NOT B
+#### Step 2: Add NOT B
 
 | A | B | NOT B |
 |---:|---:|---:|
@@ -1125,7 +1183,7 @@ A AND (NOT B)
 | 1 | 0 | 1 |
 | 1 | 1 | 0 |
 
-### Step 3: A AND NOT B
+#### Step 3: A AND NOT B
 
 | A | B | NOT B | A AND (NOT B) |
 |---:|---:|---:|---:|
@@ -1136,7 +1194,7 @@ A AND (NOT B)
 
 ---
 
-## 19. Worked Example 2: (A OR B) AND C
+### 19. Worked Example 2: (A OR B) AND C
 
 Expression:
 
@@ -1144,7 +1202,7 @@ Expression:
 (A OR B) AND C
 ```
 
-### Truth Table
+#### Truth Table
 
 | A | B | C | A OR B | (A OR B) AND C |
 |---:|---:|---:|---:|---:|
@@ -1157,7 +1215,7 @@ Expression:
 | 1 | 1 | 0 | 1 | 0 |
 | 1 | 1 | 1 | 1 | 1 |
 
-### Explanation
+#### Explanation
 
 The final output is 1 when:
 
@@ -1169,7 +1227,7 @@ C is 1
 
 ---
 
-## 20. Worked Example 3: NOT (A AND B)
+### 20. Worked Example 3: NOT (A AND B)
 
 Expression:
 
@@ -1183,7 +1241,7 @@ This is the same as:
 A NAND B
 ```
 
-### Truth Table
+#### Truth Table
 
 | A | B | A AND B | NOT (A AND B) |
 |---:|---:|---:|---:|
@@ -1194,7 +1252,7 @@ A NAND B
 
 ---
 
-## 21. From Circuit to Expression
+### 21. From Circuit to Expression
 
 When reading a circuit:
 
@@ -1205,7 +1263,7 @@ When reading a circuit:
 4. Write the final expression.
 ```
 
-### Example Circuit in Text
+#### Example Circuit in Text
 
 ```text
 A ----\
@@ -1228,7 +1286,7 @@ Output = (A AND B) OR C
 
 ---
 
-## 22. From Expression to Circuit
+### 22. From Expression to Circuit
 
 Expression:
 
@@ -1256,11 +1314,11 @@ C -------------/
 
 ---
 
-## 23. Logic Gates and Programming Conditions
+### 23. Logic Gates and Programming Conditions
 
 Logic gates are connected to programming conditions.
 
-### Java Example: AND
+#### Java Example: AND
 
 ```java
 if (hasCard && correctPIN) {
@@ -1274,7 +1332,7 @@ Equivalent Boolean logic:
 hasCard AND correctPIN
 ```
 
-### Java Example: OR
+#### Java Example: OR
 
 ```java
 if (isAdmin || isTeacher) {
@@ -1288,7 +1346,7 @@ Equivalent Boolean logic:
 isAdmin OR isTeacher
 ```
 
-### Java Example: NOT
+#### Java Example: NOT
 
 ```java
 if (!doorClosed) {
@@ -1304,7 +1362,7 @@ NOT doorClosed
 
 ---
 
-## 24. Real-world Example: Security Door
+### 24. Real-world Example: Security Door
 
 A security door unlocks when:
 
@@ -1338,7 +1396,7 @@ Truth table:
 
 ---
 
-## 25. Real-world Example: Alarm System
+### 25. Real-world Example: Alarm System
 
 An alarm sounds when:
 
@@ -1372,7 +1430,7 @@ Truth table:
 
 ---
 
-## 26. Real-world Example: Heating Control
+### 26. Real-world Example: Heating Control
 
 Heating turns on when:
 

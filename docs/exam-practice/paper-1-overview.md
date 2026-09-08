@@ -1,4 +1,8 @@
-﻿# Paper 1 Overview
+---
+outline: [2, 2]
+---
+
+# Paper 1 Overview
 
 ## 1. Page Purpose
 
@@ -1005,16 +1009,9 @@ An accumulator is a register in the CPU used to store intermediate results of ar
 
 ---
 
-### Question 3 [2 marks]
+### Question 3 (Review)
 
-Outline one role of accounting in an operating system.
-
-<details>
-<summary>Mark Scheme Style Answer</summary>
-
-Accounting records or monitors how system resources are used, such as CPU time, memory, storage, or user activity. This can support billing, auditing, performance monitoring, or detecting misuse.
-
-</details>
+[Review: Outline one role of accounting in an operating system](./a1-a2-practice#review-2f8c0592e1). Attempt the linked question again from memory before checking the explanation. This returns to the original exercise rather than introducing a new question.
 
 ---
 
@@ -1059,16 +1056,9 @@ The network interface layer handles the physical transmission of data over the l
 
 ---
 
-### Question 3 [3 marks]
+### Question 3 (Review)
 
-List three advantages of fiber-optic cable compared with twisted-pair cable.
-
-<details>
-<summary>Mark Scheme Style Answer</summary>
-
-Possible answers include higher bandwidth, faster data transmission, longer transmission distance, less electromagnetic interference, greater security against tapping, and lower signal attenuation.
-
-</details>
+[Review: List three advantages of fiber-optic cable compared with twisted-pair cable](./a1-a2-practice#review-a924a6e465). Attempt the linked question again from memory before checking the explanation. This returns to the original exercise rather than introducing a new question.
 
 ---
 

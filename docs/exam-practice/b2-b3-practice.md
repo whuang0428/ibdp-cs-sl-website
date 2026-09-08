@@ -1,11 +1,23 @@
-﻿# B2 and B3 Practice
+---
+outline: [2, 2]
+---
+
+# B2 and B3 Practice
+
+::: tip Choose a practice mode
+This collection mixes new exercises with explicit Review links for retrieval practice. It is not a single timed paper. For a self-contained test, use the [original mock bank](./mini-mock-exam-bank) or the [Paper 2 integrated set](./paper-2-integrated-practice).
+:::
+
+::: info Programming practice
+Pseudocode tasks on this page are algorithm-planning drills. Paper 2 programming questions use your chosen Java or Python option. After planning an answer, implement it in that language; use the [integrated practice set](../exam-practice/paper-2-integrated-practice) for paired Java/Python questions.
+:::
 
 ## Page map
 
-- [Page purpose](#1-page-purpose)
-- [Practice targets](#2-b2-and-b3-practice-targets)
-- [Quick revision map](#4-quick-revision-map)
-- [Exam technique](#5-exam-technique-for-b2-and-b3)
+- [Page purpose](#_1-page-purpose)
+- [Practice targets](#_2-b2-and-b3-practice-targets)
+- [Quick revision map](#_4-quick-revision-map)
+- [Exam technique](#_5-exam-technique-for-b2-and-b3)
 
 ---
 
@@ -508,16 +520,9 @@ A `WHILE` loop is more suitable when the number of repetitions is not known in a
 
 ## 11. Practice Set 6: Arrays and Lists
 
-### Question 1 [2 marks]
+### Question 1 (Review)
 
-Define array.
-
-<details>
-<summary>Mark Scheme Style Answer</summary>
-
-An array is a data structure that stores multiple values of the same type under one name, with each value accessed using an index.
-
-</details>
+[Review: Define array](../b2-programming/two-dimensional-arrays#review-92ccf70839). Attempt the linked question again from memory before checking the explanation. This returns to the original exercise rather than introducing a new question.
 
 ---
 
@@ -805,6 +810,8 @@ A function returns a value to the part of the program that called it. A procedur
 
 ## 15. Practice Set 10: Validation, Verification and Testing
 
+<a id="review-0004200fc9"></a>
+
 ### Question 1 [2 marks]
 
 Define validation.
@@ -1071,6 +1078,8 @@ A class is a blueprint or template that defines the attributes and methods that 
 
 ---
 
+<a id="review-c1ad7e71d8"></a>
+
 ### Question 2 [2 marks]
 
 Define object.
@@ -1147,16 +1156,9 @@ Each object is an instance of the `Student` class with its own values.
 
 ---
 
-### Question 2 [4 marks]
+### Question 2 (Review)
 
-Distinguish between a class and an object.
-
-<details>
-<summary>Mark Scheme Style Answer</summary>
-
-A class is a blueprint or template that defines attributes and methods. An object is an instance of a class created from that blueprint, with its own specific attribute values.
-
-</details>
+[Review: Distinguish between a class and an object](../b3-oop/classes-objects#review-39d594ff3c). Attempt the linked question again from memory before checking the explanation. This returns to the original exercise rather than introducing a new question.
 
 ---
 
@@ -1192,16 +1194,9 @@ displayDetails()
 
 ## 20. Practice Set 15: Encapsulation
 
-### Question 1 [3 marks]
+### Question 1 (Review)
 
-Define encapsulation.
-
-<details>
-<summary>Mark Scheme Style Answer</summary>
-
-Encapsulation is the bundling of data and methods inside a class while restricting direct access to the internal data of objects.
-
-</details>
+[Review: Define encapsulation](../b3-oop/encapsulation#review-1d28827fe7). Attempt the linked question again from memory before checking the explanation. This returns to the original exercise rather than introducing a new question.
 
 ---
 
@@ -1554,7 +1549,7 @@ Encapsulation can make `health` private so it cannot be changed directly to an i
 
 ---
 
-## 25. Mini Mock: B2 Programming
+## 25. Mixed Topic Review: B2 Programming
 
 ### Instructions
 
@@ -1564,16 +1559,9 @@ Total: 30 marks.
 
 ---
 
-### Question 1 [2 marks]
+### Question 1 (Review)
 
-Define validation.
-
-<details>
-<summary>Mark Scheme Style Answer</summary>
-
-Validation checks whether input data is sensible, reasonable, or allowed before it is processed.
-
-</details>
+[Review: Define validation](#review-0004200fc9). Attempt the linked question again from memory before checking the explanation. This returns to the original exercise rather than introducing a new question.
 
 ---
 
@@ -1700,7 +1688,7 @@ A function returns a value to the part of the program that called it, while a pr
 
 ---
 
-## 26. Mini Mock: B3 OOP
+## 26. Mixed Topic Review: B3 OOP
 
 ### Instructions
 
@@ -1710,29 +1698,15 @@ Total: 30 marks.
 
 ---
 
-### Question 1 [2 marks]
+### Question 1 (Review)
 
-Define object.
-
-<details>
-<summary>Mark Scheme Style Answer</summary>
-
-An object is an instance of a class with its own attribute values and access to the class methods.
-
-</details>
+[Review: Define object](#review-c1ad7e71d8). Attempt the linked question again from memory before checking the explanation. This returns to the original exercise rather than introducing a new question.
 
 ---
 
-### Question 2 [4 marks]
+### Question 2 (Review)
 
-Distinguish between an attribute and a method.
-
-<details>
-<summary>Mark Scheme Style Answer</summary>
-
-An attribute stores data about an object, such as a player's score. A method is an action or behaviour that an object can perform, such as `addScore()`.
-
-</details>
+[Review: Distinguish between an attribute and a method](../b3-oop/attributes-methods#review-359ab6fbc3). Attempt the linked question again from memory before checking the explanation. This returns to the original exercise rather than introducing a new question.
 
 ---
 

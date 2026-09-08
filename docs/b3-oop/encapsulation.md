@@ -1,11 +1,15 @@
-﻿# Encapsulation
+---
+outline: [2, 2]
+---
+
+# Encapsulation
 
 ## Page map
 
-- [Lesson goals](#1-lesson-goals)
-- [Syllabus mapping](#2-syllabus-mapping)
+- [Lesson goals](#_1-lesson-goals)
+- [Syllabus mapping](#_2-syllabus-mapping)
 - [Core checklist](#core-checklist)
-- [Key terms and detailed lesson](#3-key-terms)
+- [Key terms and detailed lesson](#_3-key-terms)
 
 ---
 
@@ -44,6 +48,8 @@ Encapsulation is not only about writing `private`. The key idea is **controlled 
 ---
 
 ## Start here: encapsulation controls access to object data
+
+[Detailed explanations](#detailed-explanations-and-worked-examples) · [Find the syllabus skill](../course-overview/syllabus-checklist)
 
 **Encapsulation** means keeping an object's data and the methods that use that data together inside a **class**. In simple terms, the class should protect its own **attributes** and provide **methods** for safe access.
 
@@ -338,7 +344,11 @@ Private attributes prevent outside code from directly assigning invalid marks, s
 
 ---
 
-## 3. Key Terms
+## Detailed explanations and worked examples
+
+Use these sections when you need another explanation or a different example. For a first pass, complete the core route above and then attempt the practice below.
+
+### 3. Key Terms
 
 | English Term | 中文解释 | Exam-style meaning |
 |---|---|---|
@@ -357,12 +367,12 @@ Private attributes prevent outside code from directly assigning invalid marks, s
 
 ---
 
-## 4. Concept Explanation
+### 4. Concept Explanation
 
 <LangBlock>
 <template #cn>
 
-### 中文讲解
+#### 中文讲解
 
 **Encapsulation（封装）** 是 OOP 的一个重要原则。
 
@@ -418,7 +428,7 @@ if (mark >= 0 && mark <= 100) {
 
 <template #en>
 
-### English Explanation
+#### English Explanation
 
 **Encapsulation** is an important principle in object-oriented programming.
 
@@ -475,7 +485,7 @@ This makes object data safer and easier to maintain.
 
 ---
 
-## 5. Real-life Analogy: Bank Account
+### 5. Real-life Analogy: Bank Account
 
 A bank account should protect its balance.
 
@@ -514,9 +524,9 @@ Encapsulation protects the internal state of an object, just like a bank protect
 
 ---
 
-## 6. Public Attributes: Poor Design
+### 6. Public Attributes: Poor Design
 
-### Poor Student Class
+#### Poor Student Class
 
 ```java
 public class Student {
@@ -525,7 +535,7 @@ public class Student {
 }
 ```
 
-### Main Program
+#### Main Program
 
 ```java
 public class TestStudent {
@@ -540,7 +550,7 @@ public class TestStudent {
 }
 ```
 
-### Problem
+#### Problem
 
 Output:
 
@@ -550,7 +560,7 @@ Output:
 
 This is a problem because a mark of 150 is invalid if the valid range is 0 to 100.
 
-### Why Poor Design?
+#### Why Poor Design?
 
 | Issue | Explanation |
 |---|---|
@@ -561,9 +571,9 @@ This is a problem because a mark of 150 is invalid if the valid range is 0 to 10
 
 ---
 
-## 7. Private Attributes: Better Design
+### 7. Private Attributes: Better Design
 
-### Improved Student Class
+#### Improved Student Class
 
 ```java
 public class Student {
@@ -586,7 +596,7 @@ public class Student {
 }
 ```
 
-### Main Program
+#### Main Program
 
 ```java
 public class TestStudent {
@@ -598,7 +608,7 @@ public class TestStudent {
 }
 ```
 
-### Output
+#### Output
 
 ```text
 Alice scored 85
@@ -608,14 +618,14 @@ Now the attributes are protected because they are `private`.
 
 ---
 
-## 8. `private` vs `public`
+### 8. `private` vs `public`
 
 | Access Modifier | Meaning | Usually Used For |
 |---|---|---|
 | `private` | Only accessible inside the same class | Attributes |
 | `public` | Accessible from outside the class | Constructors and methods |
 
-### Example
+#### Example
 
 ```java
 public class Student {
@@ -640,9 +650,9 @@ Attributes are often declared private so that outside code cannot directly chang
 
 ---
 
-## 9. What Happens If Outside Code Accesses Private Data?
+### 9. What Happens If Outside Code Accesses Private Data?
 
-### Student.java
+#### Student.java
 
 ```java
 public class Student {
@@ -651,7 +661,7 @@ public class Student {
 }
 ```
 
-### TestStudent.java
+#### TestStudent.java
 
 ```java
 public class TestStudent {
@@ -671,7 +681,7 @@ Possible idea of error:
 mark has private access in Student
 ```
 
-### Meaning
+#### Meaning
 
 Outside code cannot directly access private attributes.
 
@@ -679,11 +689,11 @@ This is intentional. It protects object data.
 
 ---
 
-## 10. Controlled Access Through Methods
+### 10. Controlled Access Through Methods
 
 If attributes are private, outside code needs public methods to interact with them.
 
-### Student.java
+#### Student.java
 
 ```java
 public class Student {
@@ -711,7 +721,7 @@ public class Student {
 }
 ```
 
-### TestStudent.java
+#### TestStudent.java
 
 ```java
 public class TestStudent {
@@ -727,7 +737,7 @@ public class TestStudent {
 }
 ```
 
-### Output
+#### Output
 
 ```text
 90
@@ -738,9 +748,9 @@ The invalid value 150 is rejected, so the mark remains 90.
 
 ---
 
-## 11. Object State Trace with Encapsulation
+### 11. Object State Trace with Encapsulation
 
-### Code
+#### Code
 
 ```java
 Student s1 = new Student("Alice", 85);
@@ -749,7 +759,7 @@ s1.setMark(90);
 s1.setMark(150);
 ```
 
-### Trace Table
+#### Trace Table
 
 | Step | Action | Valid? | s1.mark |
 |---:|---|---|---:|
@@ -769,7 +779,7 @@ Encapsulation does not mean data can never change. It means data changes through
 
 ---
 
-## 12. Accessors and Mutators Preview
+### 12. Accessors and Mutators Preview
 
 Encapsulation often uses:
 
@@ -782,7 +792,7 @@ accessors + mutators
 | Accessor | getter | Read private data |
 | Mutator | setter | Change private data |
 
-### Getter Example
+#### Getter Example
 
 ```java
 public int getMark() {
@@ -790,7 +800,7 @@ public int getMark() {
 }
 ```
 
-### Setter Example
+#### Setter Example
 
 ```java
 public void setMark(int mark) {
@@ -804,11 +814,11 @@ These will be explained fully in the next page.
 
 ---
 
-## 13. Encapsulation and Validation
+### 13. Encapsulation and Validation
 
 Validation is one of the strongest reasons for encapsulation.
 
-### Without Encapsulation
+#### Without Encapsulation
 
 ```java
 s1.mark = -20;
@@ -816,7 +826,7 @@ s1.mark = -20;
 
 The object now has invalid state.
 
-### With Encapsulation
+#### With Encapsulation
 
 ```java
 s1.setMark(-20);
@@ -834,7 +844,7 @@ public void setMark(int mark) {
 
 The invalid value is rejected.
 
-### Why This Helps
+#### Why This Helps
 
 | Benefit | Explanation |
 |---|---|
@@ -845,7 +855,7 @@ The invalid value is rejected.
 
 ---
 
-## 14. Encapsulation and Maintainability
+### 14. Encapsulation and Maintainability
 
 Imagine many parts of a program directly change `mark`:
 
@@ -869,7 +879,7 @@ This makes the program easier to maintain.
 
 ---
 
-## 15. Encapsulation and Abstraction
+### 15. Encapsulation and Abstraction
 
 Encapsulation is related to abstraction.
 
@@ -891,9 +901,9 @@ The outside code uses public methods. It does not need to know the internal deta
 
 ---
 
-## 16. Complete Example: BankAccount
+### 16. Complete Example: BankAccount
 
-### BankAccount.java
+#### BankAccount.java
 
 ```java
 public class BankAccount {
@@ -932,7 +942,7 @@ public class BankAccount {
 }
 ```
 
-### TestBankAccount.java
+#### TestBankAccount.java
 
 ```java
 public class TestBankAccount {
@@ -948,13 +958,13 @@ public class TestBankAccount {
 }
 ```
 
-### Output
+#### Output
 
 ```text
 A001: 120.0
 ```
 
-### Trace Table
+#### Trace Table
 
 | Step | Action | Valid? | balance |
 |---:|---|---|---:|
@@ -967,7 +977,7 @@ The invalid withdrawal is rejected.
 
 ---
 
-## 17. Poor vs Improved Design
+### 17. Poor vs Improved Design
 
 | Design | Example | Problem / Benefit |
 |---|---|---|
@@ -1135,9 +1145,11 @@ public class Player {
 
 Define encapsulation in your own words.
 
-### Question 2
+### Question 2 (Review)
 
-Explain why attributes are often declared `private`.
+[Review: Explain why attributes are often declared private](#review-5c216a7bc8). Attempt the linked question again from memory before checking the explanation. This returns to the original exercise rather than introducing a new question.
+
+---
 
 ### Question 3
 
@@ -1194,6 +1206,8 @@ public class BankAccount {
 
 ## 21. Exam-style Questions
 
+<a id="review-1d28827fe7"></a>
+
 ### Question 1 [4 marks]
 
 Define encapsulation.
@@ -1206,6 +1220,8 @@ Encapsulation is the OOP principle of combining data and the methods that operat
 </details>
 
 ---
+
+<a id="review-5c216a7bc8"></a>
 
 ### Question 2 [5 marks]
 

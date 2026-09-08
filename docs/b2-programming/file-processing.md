@@ -1,4 +1,8 @@
-﻿# File Processing
+---
+outline: [2, 2]
+---
+
+# File Processing
 
 ## 1. Lesson Goals
 
@@ -7,7 +11,7 @@ By the end of this lesson, students should be able to:
 - explain why files are used in programs
 - distinguish between temporary data in memory and persistent data in files
 - explain the difference between reading from a file and writing to a file
-- understand basic text file processing in IB pseudocode
+- understand basic text file processing in learning pseudocode
 - read a text file line by line in Java
 - write output to a text file in Java
 - process file data using loops, selection, arrays, and variables
@@ -18,6 +22,8 @@ By the end of this lesson, students should be able to:
 ---
 
 ## Start here: file input and file output
+
+[Detailed explanations](#detailed-explanations-and-worked-examples) · [Find the syllabus skill](../course-overview/syllabus-checklist)
 
 File input means reading data from a file into a program.
 
@@ -79,7 +85,7 @@ After studying this page, you should be able to:
 | Label | SL Core / practical programming support |
 | Main skill | Reading data from files and writing data to files |
 | Connected topics | Variables, data types, input/output, loops, arrays, testing, debugging |
-| Programming language focus | IB pseudocode + Java |
+| Programming language focus | learning pseudocode + Java |
 | Exam relevance | File input/output concepts, algorithm writing, tracing loops over file records |
 
 ::: tip Learning Focus
@@ -88,7 +94,11 @@ File processing allows a program to remember data after the program closes. With
 
 ---
 
-## 3. Key Terms
+## Detailed explanations and worked examples
+
+Use these sections when you need another explanation or a different example. For a first pass, complete the core route above and then attempt the practice below.
+
+### 3. Key Terms
 
 | English Term | 中文解释 | Exam-style meaning |
 |---|---|---|
@@ -109,12 +119,12 @@ File processing allows a program to remember data after the program closes. With
 
 ---
 
-## 4. Concept Explanation
+### 4. Concept Explanation
 
 <LangBlock>
 <template #cn>
 
-### 中文讲解
+#### 中文讲解
 
 程序运行时，变量中的数据通常是临时的。程序关闭后，变量里的值就会消失。
 
@@ -148,7 +158,7 @@ append to file     追加到文件末尾
 
 <template #en>
 
-### English Explanation
+#### English Explanation
 
 Data stored in variables is usually temporary while the program is running. When the program closes, variable values disappear.
 
@@ -183,9 +193,9 @@ File processing often uses loops because a file may contain many lines of data, 
 
 ---
 
-## 5. Real-life Example
+### 5. Real-life Example
 
-### Example: Student Marks File
+#### Example: Student Marks File
 
 A teacher has a file called:
 
@@ -220,7 +230,7 @@ This is more practical than typing all marks every time the program runs.
 
 ---
 
-## 6. Temporary Data vs Persistent Data
+### 6. Temporary Data vs Persistent Data
 
 | Type | Where Stored | What Happens When Program Ends? | Example |
 |---|---|---|---|
@@ -228,13 +238,13 @@ This is more practical than typing all marks every time the program runs.
 | File data | Secondary storage | Remains saved | `marks.txt` |
 | Database data | Database storage | Remains saved | student database |
 
-### Exam-friendly sentence
+#### Exam-friendly sentence
 
 Files are useful because they allow data to be stored persistently, so the data can still be accessed after the program has ended.
 
 ---
 
-## 7. File Input and File Output
+### 7. File Input and File Output
 
 | Operation | Meaning | Example |
 |---|---|---|
@@ -242,7 +252,7 @@ Files are useful because they allow data to be stored persistently, so the data 
 | File output | Program writes data to a file | Save results to `results.txt` |
 | Append | Program adds data to end of file | Add a new score to existing file |
 
-### Important Difference
+#### Important Difference
 
 ```text
 reading = file → program
@@ -265,7 +275,7 @@ Use this order when answering file processing pseudocode or explanation question
 
 ---
 
-## 8. Text Files
+### 8. Text Files
 
 A text file stores characters that humans can read.
 
@@ -291,7 +301,7 @@ The comma is a **delimiter**, because it separates the name and mark.
 
 ---
 
-## 9. IB Pseudocode: Reading a File
+### 9. Learning Pseudocode: Reading a File
 
 Different resources may write file pseudocode slightly differently. The core idea is:
 
@@ -306,7 +316,7 @@ END WHILE
 CLOSEFILE "marks.txt"
 ```
 
-### Explanation
+#### Explanation
 
 | Pseudocode | Meaning |
 |---|---|
@@ -321,7 +331,7 @@ Exact pseudocode style may vary, but exam answers should clearly show opening, r
 
 ---
 
-## 10. IB Pseudocode: Writing a File
+### 10. Learning Pseudocode: Writing a File
 
 ```text
 OPENFILE "summary.txt" FOR WRITE
@@ -331,7 +341,7 @@ WRITEFILE "summary.txt", "Average mark: 76.75"
 CLOSEFILE "summary.txt"
 ```
 
-### Important Point
+#### Important Point
 
 Writing to a file may overwrite existing content depending on the mode used.
 
@@ -343,13 +353,13 @@ Writing to a file may overwrite existing content depending on the mode used.
 
 ---
 
-## 11. Java File Reading: Basic Pattern
+### 11. Java File Reading: Basic Pattern
 
-### Reading example
+#### Reading example
 
 Java has several ways to read files. For beginner teaching, one clear method is using `File` and `Scanner`.
 
-### Example File: `marks.txt`
+#### Example File: `marks.txt`
 
 Put this file in the same project folder:
 
@@ -360,7 +370,7 @@ Put this file in the same project folder:
 62
 ```
 
-### Java Code
+#### Java Code
 
 ```java
 import java.io.File;
@@ -388,7 +398,7 @@ public class ReadMarks {
 
 ---
 
-## 12. Java File Reading Explanation
+### 12. Java File Reading Explanation
 
 | Code | Explanation |
 |---|---|
@@ -400,7 +410,7 @@ public class ReadMarks {
 | `reader.close()` | Closes the file reader |
 | `catch (...)` | Runs if the file cannot be found |
 
-### Output
+#### Output
 
 For this file:
 
@@ -422,13 +432,13 @@ The output is:
 
 ---
 
-## 13. Reading Numbers from a File
+### 13. Reading Numbers from a File
 
-### Number conversion example
+#### Number conversion example
 
 If the file stores numbers, each line can be converted from `String` to `int`.
 
-### Java Code
+#### Java Code
 
 ```java
 import java.io.File;
@@ -464,7 +474,7 @@ public class ReadNumberMarks {
 }
 ```
 
-### Key Line
+#### Key Line
 
 ```java
 int mark = Integer.parseInt(line);
@@ -474,7 +484,7 @@ This converts text like `"80"` into integer `80`.
 
 ---
 
-## 14. Trace Table: Reading Marks
+### 14. Trace Table: Reading Marks
 
 File content:
 
@@ -500,9 +510,9 @@ average = 307 / 4 = 76.75
 
 ---
 
-## 15. Reading CSV-style Lines
+### 15. Reading CSV-style Lines
 
-### CSV-style record example
+#### CSV-style record example
 
 A line may contain multiple values separated by commas.
 
@@ -514,7 +524,7 @@ Ben,72
 Clara,90
 ```
 
-### Java Code
+#### Java Code
 
 ```java
 import java.io.File;
@@ -545,7 +555,7 @@ public class ReadStudents {
 }
 ```
 
-### Explanation
+#### Explanation
 
 | Code | Meaning |
 |---|---|
@@ -556,13 +566,13 @@ public class ReadStudents {
 
 ---
 
-## 16. Java File Writing: Basic Pattern
+### 16. Java File Writing: Basic Pattern
 
-### Writing example
+#### Writing example
 
 To write to a file, Java can use `PrintWriter`.
 
-### Java Code
+#### Java Code
 
 ```java
 import java.io.FileNotFoundException;
@@ -587,7 +597,7 @@ public class WriteSummary {
 }
 ```
 
-### Output File: `summary.txt`
+#### Output File: `summary.txt`
 
 ```text
 Average mark: 76.75
@@ -600,9 +610,9 @@ Highest mark: 90
 
 ---
 
-## 17. Appending to a File
+### 17. Appending to a File
 
-### Appending example
+#### Appending example
 
 Appending means adding new content to the end of the file.
 
@@ -630,7 +640,7 @@ public class AppendResult {
 }
 ```
 
-### Key Line
+#### Key Line
 
 ```java
 new FileWriter("log.txt", true)
@@ -640,13 +650,13 @@ The `true` means append mode.
 
 ---
 
-## 18. Reading and Writing Together
+### 18. Reading and Writing Together
 
-### Problem
+#### Problem
 
 Read marks from `marks.txt`, calculate average, and write the result to `summary.txt`.
 
-### Java Code
+#### Java Code
 
 ```java
 import java.io.File;
@@ -692,9 +702,9 @@ public class MarksSummary {
 
 ---
 
-## 19. File Errors and Defensive Checks
+### 19. File Errors and Defensive Checks
 
-### Common Problems
+#### Common Problems
 
 | Problem | Possible Cause |
 |---|---|
@@ -705,7 +715,7 @@ public class MarksSummary {
 | Extra blank line | Parsing may fail |
 | File overwritten | Write mode used instead of append mode |
 
-### Defensive Example: Avoid Divide by Zero
+#### Defensive Example: Avoid Divide by Zero
 
 ```java
 if (count > 0) {
@@ -889,7 +899,7 @@ Explain why files are useful in programs.
 
 ### Question 2
 
-Write IB pseudocode to open a file called `names.txt`, read all names, and output each name.
+Write learning pseudocode to open a file called `names.txt`, read all names, and output each name.
 
 ### Question 3
 
@@ -1031,7 +1041,7 @@ One possible error is that the file cannot be found because the filename or fold
 ## 24. Independent practice
 ### Independent practice part A: Pseudocode
 
-Write IB pseudocode to:
+Write learning pseudocode to:
 
 1. open `marks.txt`
 2. read each mark

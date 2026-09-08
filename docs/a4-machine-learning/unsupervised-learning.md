@@ -1,11 +1,19 @@
-﻿# Unsupervised Learning
+---
+outline: [2, 2]
+---
+
+# Unsupervised Learning
+
+::: info Study scope
+The unsupervised-learning principle and applications support A4.1.1 (SL). Detailed clustering and association-rule methods are HL depth.
+:::
 
 ## Page map
 
-- [Lesson goals](#1-lesson-goals)
-- [Syllabus mapping](#2-syllabus-mapping)
-- [Core checklist](#core-checklist)
-- [Key terms and detailed lesson](#3-key-terms)
+- [Lesson goals](#_1-lesson-goals)
+- [Syllabus mapping](#_2-syllabus-mapping)
+- [Core checklist](#study-checklist)
+- [Key terms and detailed lesson](#_3-key-terms)
 
 ---
 
@@ -34,7 +42,7 @@ By the end of this lesson, students should be able to:
 | Item | Detail |
 |---|---|
 | Unit | A4 Machine Learning |
-| Label | SL Core |
+| Label | SL learning concept; optional HL model detail |
 | Main skill | Understanding how ML can discover patterns in data without given labels |
 | Connected topics | ML fundamentals, data/features/labels, supervised learning, model evaluation, bias/ethics/privacy, applications and limitations |
 | Practical focus | Explaining clustering, grouping, and anomaly detection using real scenarios |
@@ -48,11 +56,13 @@ Unsupervised learning uses unlabelled data. The model is not given the correct a
 
 ## Start here: find patterns without given labels
 
+[Detailed explanations](#detailed-explanations-and-worked-examples) · [Find the syllabus skill](../course-overview/syllabus-checklist)
+
 Unsupervised learning uses **unlabelled data**. It may group similar records, find unusual cases, or reveal structure, but it is not given a correct output for each training example.
 
 Do not confuse clustering with classification: classification predicts a known label, while clustering discovers groups that still need interpretation.
 
-## Core checklist
+## Study checklist
 
 After studying this page, you should be able to:
 
@@ -76,7 +86,11 @@ After studying this page, you should be able to:
 
 ---
 
-## 3. Key Terms
+## Detailed explanations and worked examples
+
+Use these sections when you need another explanation or a different example. For a first pass, complete the core route above and then attempt the practice below.
+
+### 3. Key Terms
 
 | English Term | 中文解释 | Exam-style meaning |
 |---|---|---|
@@ -103,12 +117,12 @@ After studying this page, you should be able to:
 
 ---
 
-## 4. Concept Explanation
+### 4. Concept Explanation
 
 <LangBlock>
 <template #cn>
 
-### 中文讲解
+#### 中文讲解
 
 **Unsupervised learning（无监督学习）** 和 supervised learning 最大的区别是：
 
@@ -160,7 +174,7 @@ anomaly detection = find unusual examples
 
 <template #en>
 
-### English Explanation
+#### English Explanation
 
 The biggest difference between **unsupervised learning** and supervised learning is:
 
@@ -213,7 +227,7 @@ anomaly detection = find unusual examples
 
 ---
 
-## 5. What Is Unsupervised Learning?
+### 5. What Is Unsupervised Learning?
 
 Unsupervised learning is a type of machine learning where the model is trained on data without labels.
 
@@ -228,13 +242,13 @@ unusual examples
 relationships
 ```
 
-### Simple Definition
+#### Simple Definition
 
 ```text
 Unsupervised learning finds patterns in unlabelled data.
 ```
 
-### Example
+#### Example
 
 A streaming platform has user watch histories.
 
@@ -257,11 +271,11 @@ Unsupervised learning uses unlabelled data to discover patterns, groups, or stru
 
 ---
 
-## 6. Unlabelled Data
+### 6. Unlabelled Data
 
 Unlabelled data means the examples do not include correct output labels.
 
-### Example: Customer Data
+#### Example: Customer Data
 
 | CustomerID | AverageSpend | VisitsPerMonth | ElectronicsRatio |
 |---:|---:|---:|---:|
@@ -277,7 +291,7 @@ CustomerType
 
 The model may try to find groups based on the available features.
 
-### Supervised Version
+#### Supervised Version
 
 A supervised dataset might have:
 
@@ -290,7 +304,7 @@ The label `CustomerType` makes it supervised.
 
 ---
 
-## 7. Supervised vs Unsupervised Learning
+### 7. Supervised vs Unsupervised Learning
 
 | Feature | Supervised Learning | Unsupervised Learning |
 |---|---|---|
@@ -301,7 +315,7 @@ The label `CustomerType` makes it supervised.
 | Example | spam/not spam prediction | customer segmentation |
 | Evaluation | compare prediction with correct label | harder; needs interpretation |
 
-### Quick Memory
+#### Quick Memory
 
 ```text
 supervised = learns from answers
@@ -310,7 +324,7 @@ unsupervised = finds patterns without answers
 
 ---
 
-## 8. Why Use Unsupervised Learning?
+### 8. Why Use Unsupervised Learning?
 
 Unsupervised learning is useful when:
 
@@ -324,7 +338,7 @@ we want to reduce data complexity
 we want to understand data before building another model
 ```
 
-### Example
+#### Example
 
 A company may not know its customer types in advance.
 
@@ -333,7 +347,7 @@ Then humans can interpret the groups and decide what they mean.
 
 ---
 
-## 9. Basic Unsupervised Learning Process
+### 9. Basic Unsupervised Learning Process
 
 A simple process is:
 
@@ -349,7 +363,7 @@ A simple process is:
 9. Monitor and update if data changes.
 ```
 
-### Diagram
+#### Diagram
 
 ```mermaid
 flowchart LR
@@ -361,26 +375,26 @@ flowchart LR
     F --> G[Use Carefully]
 ```
 
-### Key Difference
+#### Key Difference
 
 There is no known label to directly compare against during training.
 
 ---
 
-## 10. Clustering
+### 10. Clustering
 
 Clustering is a common unsupervised learning task.
 
 It groups similar examples together.
 
-### Basic Idea
+#### Basic Idea
 
 ```text
 examples in same cluster are similar
 examples in different clusters are less similar
 ```
 
-### Example: Customer Segmentation
+#### Example: Customer Segmentation
 
 Features:
 
@@ -406,11 +420,11 @@ Clustering groups similar data examples together without using pre-defined class
 
 ---
 
-## 11. Cluster
+### 11. Cluster
 
 A cluster is a group of similar data points.
 
-### Example
+#### Example
 
 A game company groups players by behaviour.
 
@@ -424,7 +438,7 @@ new players
 high-spending players
 ```
 
-### Important
+#### Important
 
 The model may find groups, but humans need to interpret what the groups mean.
 
@@ -432,11 +446,11 @@ A cluster does not automatically have a meaningful name until someone analyses i
 
 ---
 
-## 12. Similarity
+### 12. Similarity
 
 Unsupervised learning often depends on similarity.
 
-### Example
+#### Example
 
 Two customers may be similar if they have:
 
@@ -447,7 +461,7 @@ similar visit frequency
 similar browsing behaviour
 ```
 
-### Feature Choice Matters
+#### Feature Choice Matters
 
 If you choose poor features, clusters may be meaningless.
 
@@ -459,13 +473,13 @@ CustomerID number
 
 is usually not a meaningful feature for customer grouping.
 
-### Scaling Matters
+#### Scaling Matters
 
 If one feature has a much larger numeric range, it may dominate distance-based clustering.
 
 ---
 
-## 13. Clustering vs Classification
+### 13. Clustering vs Classification
 
 Students often confuse clustering and classification.
 
@@ -477,25 +491,25 @@ Students often confuse clustering and classification.
 | Example | group customers by behaviour | predict spam/not spam |
 | Labels during training | not given | given |
 
-### Simple Memory
+#### Simple Memory
 
 ```text
 classification = predict known categories
 clustering = discover groups
 ```
 
-### Example
+#### Example
 
 If the model predicts `Spam` or `NotSpam` using labelled emails, that is classification.  
 If it groups emails by similarity without labels, that is clustering.
 
 ---
 
-## 14. Anomaly Detection
+### 14. Anomaly Detection
 
 Anomaly detection finds unusual examples or behaviours.
 
-### Example: Fraud
+#### Example: Fraud
 
 Most transactions may follow normal patterns.
 
@@ -511,7 +525,7 @@ unusual merchant type
 
 The system may flag it as an anomaly.
 
-### Other Examples
+#### Other Examples
 
 ```text
 network intrusion detection
@@ -528,11 +542,11 @@ Anomaly detection identifies data points or behaviours that are unusual compared
 
 ---
 
-## 15. Anomaly Does Not Always Mean Bad
+### 15. Anomaly Does Not Always Mean Bad
 
 An anomaly is unusual, but it is not always harmful or wrong.
 
-### Examples
+#### Examples
 
 | Anomaly | Could Mean |
 |---|---|
@@ -542,17 +556,17 @@ An anomaly is unusual, but it is not always harmful or wrong.
 | unusual game behaviour | cheating or highly skilled player |
 | unusual shop purchase | fraud or special event |
 
-### Key Idea
+#### Key Idea
 
 Anomaly detection should usually trigger review, not automatic punishment.
 
 ---
 
-## 16. Association Patterns Preview
+### 16. Association Patterns Preview
 
 Unsupervised learning can also find associations.
 
-### Example: Market Basket Analysis
+#### Example: Market Basket Analysis
 
 A shop may find:
 
@@ -562,7 +576,7 @@ customers who buy laptops often buy mouse/keyboard
 customers who buy game consoles often buy controllers
 ```
 
-### Use
+#### Use
 
 Associations can support:
 
@@ -574,17 +588,17 @@ marketing
 inventory planning
 ```
 
-### Level Control
+#### Level Control
 
 Association is useful to know, but clustering and anomaly detection are usually the most important introductory unsupervised tasks.
 
 ---
 
-## 17. Dimensionality Reduction Preview
+### 17. Dimensionality Reduction Preview
 
 Dimensionality reduction reduces the number of features while trying to keep important information.
 
-### Why Useful?
+#### Why Useful?
 
 Datasets may have many features.
 
@@ -598,22 +612,22 @@ slower to use
 more difficult to interpret
 ```
 
-### Example
+#### Example
 
 A dataset with 100 features may be reduced to 2 or 3 main components for visualization.
 
-### Level Control
+#### Level Control
 
 Students do not need the mathematics here.  
 Just know it can simplify data while trying to preserve important patterns.
 
 ---
 
-## 18. Feature Selection in Unsupervised Learning
+### 18. Feature Selection in Unsupervised Learning
 
 Choosing features is very important.
 
-### Example: Customer Clustering
+#### Example: Customer Clustering
 
 Useful features:
 
@@ -642,17 +656,17 @@ health information
 unnecessary demographic data
 ```
 
-### Key Idea
+#### Key Idea
 
 Unsupervised learning may find groups based on whatever features are given, even if those features are irrelevant or unfair.
 
 ---
 
-## 19. Data Preparation for Unsupervised Learning
+### 19. Data Preparation for Unsupervised Learning
 
 Data usually needs preparation.
 
-### Common Steps
+#### Common Steps
 
 ```text
 remove duplicates
@@ -666,11 +680,11 @@ reduce noise
 check representativeness
 ```
 
-### Why Scaling Matters
+#### Why Scaling Matters
 
 If one feature has values from 0 to 1 and another has values from 0 to 1,000,000, some algorithms may give too much importance to the larger-scale feature.
 
-### Example
+#### Example
 
 For customer clustering:
 
@@ -683,11 +697,11 @@ Scaling may be needed so both features can contribute fairly.
 
 ---
 
-## 20. Interpreting Clusters
+### 20. Interpreting Clusters
 
 Unsupervised learning can find clusters, but it does not automatically explain them.
 
-### Example
+#### Example
 
 A model finds:
 
@@ -707,18 +721,18 @@ Cluster 2 = rare high-spend customers
 Cluster 3 = discount-focused customers
 ```
 
-### Warning
+#### Warning
 
 Cluster names are human interpretations.  
 They may be wrong or oversimplified.
 
 ---
 
-## 21. Evaluating Unsupervised Learning
+### 21. Evaluating Unsupervised Learning
 
 Evaluation is harder than supervised learning because there may be no correct labels.
 
-### Possible Questions
+#### Possible Questions
 
 ```text
 Are the clusters meaningful?
@@ -729,17 +743,17 @@ Are the results explainable enough?
 Do domain experts agree?
 ```
 
-### Example
+#### Example
 
 Customer clusters are useful if they help the shop understand behaviour and improve service without unfair treatment.
 
-### Key Idea
+#### Key Idea
 
 Unsupervised learning results often need human interpretation and validation.
 
 ---
 
-## 22. Advantages of Unsupervised Learning
+### 22. Advantages of Unsupervised Learning
 
 | Advantage | Explanation |
 |---|---|
@@ -753,7 +767,7 @@ Unsupervised learning results often need human interpretation and validation.
 
 ---
 
-## 23. Limitations of Unsupervised Learning
+### 23. Limitations of Unsupervised Learning
 
 | Limitation | Explanation |
 |---|---|
@@ -768,11 +782,11 @@ Unsupervised learning results often need human interpretation and validation.
 
 ---
 
-## 24. Unsupervised Learning and Bias
+### 24. Unsupervised Learning and Bias
 
 Unsupervised learning can still create biased or unfair results.
 
-### How Bias Can Occur
+#### How Bias Can Occur
 
 ```text
 data underrepresents some groups
@@ -782,12 +796,12 @@ clusters are interpreted in a harmful way
 outliers are treated as suspicious without context
 ```
 
-### Example
+#### Example
 
 A customer clustering system may group people by spending patterns that strongly correlate with income or location.  
 If used unfairly, this may lead to unequal service or pricing.
 
-### Protection
+#### Protection
 
 ```text
 review features
@@ -800,11 +814,11 @@ monitor real-world impact
 
 ---
 
-## 25. Unsupervised Learning and Privacy
+### 25. Unsupervised Learning and Privacy
 
 Unsupervised learning may use large datasets.
 
-### Privacy Risks
+#### Privacy Risks
 
 ```text
 personal data used without clear purpose
@@ -815,7 +829,7 @@ anomalies expose private behaviour
 data breach
 ```
 
-### Controls
+#### Controls
 
 ```text
 data minimization
@@ -827,17 +841,17 @@ privacy impact review
 clear purpose and consent where needed
 ```
 
-### Key Idea
+#### Key Idea
 
 Even if data has no labels, it may still contain personal or sensitive information.
 
 ---
 
-## 26. Human Oversight
+### 26. Human Oversight
 
 Human oversight is important because unsupervised learning results are not automatically correct or meaningful.
 
-### Humans Need To Check
+#### Humans Need To Check
 
 ```text
 what clusters mean
@@ -848,19 +862,19 @@ whether the result should affect people
 whether the model is used responsibly
 ```
 
-### Example
+#### Example
 
 If a school groups students by learning behaviour, teachers should use the groups to provide support, not to label students unfairly.
 
 ---
 
-## 27. Worked Example: Customer Segmentation
+### 27. Worked Example: Customer Segmentation
 
-### Task
+#### Task
 
 Group customers by shopping behaviour.
 
-### Data
+#### Data
 
 ```text
 average spending
@@ -870,14 +884,14 @@ discount use
 return rate
 ```
 
-### Learning Type
+#### Learning Type
 
 ```text
 unsupervised learning
 clustering
 ```
 
-### Possible Clusters
+#### Possible Clusters
 
 ```text
 frequent budget shoppers
@@ -887,23 +901,23 @@ discount-focused customers
 rare shoppers
 ```
 
-### Use
+#### Use
 
 The shop may personalize recommendations or understand customer needs.
 
-### Risk
+#### Risk
 
 Clusters may be used unfairly for pricing or targeting.
 
 ---
 
-## 28. Worked Example: News Article Grouping
+### 28. Worked Example: News Article Grouping
 
-### Task
+#### Task
 
 Group news articles by topic.
 
-### Data
+#### Data
 
 ```text
 article text
@@ -913,14 +927,14 @@ source
 publication time
 ```
 
-### Learning Type
+#### Learning Type
 
 ```text
 unsupervised learning
 clustering
 ```
 
-### Possible Clusters
+#### Possible Clusters
 
 ```text
 sports articles
@@ -930,19 +944,19 @@ entertainment articles
 finance articles
 ```
 
-### Limitation
+#### Limitation
 
 The model may group articles by style or source instead of topic if features are poorly chosen.
 
 ---
 
-## 29. Worked Example: Network Anomaly Detection
+### 29. Worked Example: Network Anomaly Detection
 
-### Task
+#### Task
 
 Find unusual network activity.
 
-### Data
+#### Data
 
 ```text
 packet volume
@@ -953,32 +967,32 @@ data transfer amount
 failed access attempts
 ```
 
-### Learning Type
+#### Learning Type
 
 ```text
 unsupervised learning
 anomaly detection
 ```
 
-### Possible Output
+#### Possible Output
 
 ```text
 flag unusual traffic for investigation
 ```
 
-### Important
+#### Important
 
 An anomaly may be a cyberattack, but it could also be a normal software update or unusual legitimate activity.
 
 ---
 
-## 30. Worked Example: Game Behaviour Analysis
+### 30. Worked Example: Game Behaviour Analysis
 
-### Task
+#### Task
 
 Group players by behaviour.
 
-### Data
+#### Data
 
 ```text
 play time
@@ -990,14 +1004,14 @@ team communication
 leaving rate
 ```
 
-### Learning Type
+#### Learning Type
 
 ```text
 unsupervised learning
 clustering
 ```
 
-### Possible Clusters
+#### Possible Clusters
 
 ```text
 competitive players
@@ -1007,23 +1021,23 @@ new players
 highly active players
 ```
 
-### Use
+#### Use
 
 Game designers may improve matchmaking, tutorials, or game balance.
 
-### Risk
+#### Risk
 
 Players may be unfairly labelled if clusters are interpreted too strongly.
 
 ---
 
-## 31. Worked Example: Medical Pattern Discovery
+### 31. Worked Example: Medical Pattern Discovery
 
-### Task
+#### Task
 
 Explore patient data to find possible subgroups.
 
-### Data
+#### Data
 
 ```text
 symptoms
@@ -1033,31 +1047,31 @@ age group
 treatment response
 ```
 
-### Learning Type
+#### Learning Type
 
 ```text
 unsupervised learning
 clustering
 ```
 
-### Use
+#### Use
 
 Researchers may discover patient subgroups that respond differently to treatments.
 
-### Important
+#### Important
 
 Medical experts must interpret and validate the findings.  
 The model should not make unsupported medical conclusions by itself.
 
 ---
 
-## 32. Worked Example: Fraud Anomaly Detection
+### 32. Worked Example: Fraud Anomaly Detection
 
-### Task
+#### Task
 
 Find unusual transactions.
 
-### Data
+#### Data
 
 ```text
 transaction amount
@@ -1068,27 +1082,27 @@ device
 previous behaviour
 ```
 
-### Learning Type
+#### Learning Type
 
 ```text
 unsupervised learning
 anomaly detection
 ```
 
-### Output
+#### Output
 
 ```text
 flag transaction for review
 ```
 
-### Risk
+#### Risk
 
 Unusual does not always mean fraudulent.  
 A user travelling overseas may make unusual but legitimate purchases.
 
 ---
 
-## 33. When to Use Supervised vs Unsupervised Learning
+### 33. When to Use Supervised vs Unsupervised Learning
 
 | Situation | Better Fit |
 |---|---|
@@ -1099,16 +1113,16 @@ A user travelling overseas may make unusual but legitimate purchases.
 | You want to explore unknown patterns | unsupervised learning |
 | You have clear rules and no need for learning | traditional programming may be enough |
 
-### Example
+#### Example
 
 If emails are labelled as spam/not spam, use supervised classification.  
 If emails are not labelled and you want to group similar emails, use unsupervised clustering.
 
 ---
 
-## 34. Scenario Answer Bank
+### 34. Scenario Answer Bank
 
-### If Asked: “Define unsupervised learning”
+#### If Asked: “Define unsupervised learning”
 
 Use this structure:
 
@@ -1116,7 +1130,7 @@ Use this structure:
 Unsupervised learning is a type of machine learning that uses unlabelled data to find patterns, groups, or structures without being given correct output labels.
 ```
 
-### If Asked: “Compare with supervised learning”
+#### If Asked: “Compare and contrast with supervised learning”
 
 Use this structure:
 
@@ -1124,7 +1138,7 @@ Use this structure:
 Supervised learning uses labelled examples with correct outputs, while unsupervised learning uses unlabelled data and tries to discover patterns or groups without given answers.
 ```
 
-### If Asked: “Explain clustering”
+#### If Asked: “Explain clustering”
 
 Use this structure:
 
@@ -1132,7 +1146,7 @@ Use this structure:
 Clustering is an unsupervised learning task that groups similar examples together based on their features. The groups are not given in advance and must be interpreted after they are found.
 ```
 
-### If Asked: “Explain limitation”
+#### If Asked: “Explain limitation”
 
 Use this structure:
 
@@ -1142,7 +1156,7 @@ A limitation is that unsupervised learning results can be hard to evaluate becau
 
 ---
 
-## 35. Common Misconceptions
+### 35. Common Misconceptions
 
 | Mistake | Why it is wrong | Better understanding |
 |---|---|---|
@@ -1228,9 +1242,11 @@ Because it may still contain personal or sensitive information, such as location
 
 ## 37. Independent Practice
 
-### Question 1
+### Question 1 (Review)
 
-Define unsupervised learning.
+[Review: Define unsupervised learning](../exam-practice/a3-a4-practice#review-306ee0acaf). Attempt the linked question again from memory before checking the explanation. This returns to the original exercise rather than introducing a new question.
+
+---
 
 ### Question 2
 
@@ -1260,9 +1276,11 @@ Explain why clustering is not the same as classification.
 
 Explain why feature selection matters in unsupervised learning.
 
-### Question 9
+### Question 9 (Review)
 
-Explain two limitations of unsupervised learning.
+[Review: Explain two limitations of unsupervised learning](#review-d42ff71083). Attempt the linked question again from memory before checking the explanation. This returns to the original exercise rather than introducing a new question.
+
+---
 
 ### Question 10
 
@@ -1310,6 +1328,8 @@ The company could use unsupervised learning, such as clustering, because the dat
 </details>
 
 ---
+
+<a id="review-d42ff71083"></a>
 
 ### Question 4 [6 marks]
 

@@ -1,4 +1,8 @@
-﻿# Inheritance and Polymorphism
+---
+outline: [2, 2]
+---
+
+# Inheritance and Polymorphism
 
 ::: warning Extension / enrichment content
 This page is for extension learning or HL-related enrichment. It is not a required SL core topic unless your teacher tells you to study it.
@@ -1171,6 +1175,8 @@ Polymorphism allows different subclass objects to be processed through the same 
 
 ## 31. Exam-style Questions
 
+<a id="review-94938bab7f"></a>
+
 ### Question 1 [2 marks]
 
 Define inheritance.
@@ -1183,6 +1189,8 @@ Inheritance is an object-oriented feature where a subclass inherits attributes a
 </details>
 
 ---
+
+<a id="review-9e7e9ca624"></a>
 
 ### Question 2 [2 marks]
 
@@ -1361,13 +1369,17 @@ It allows the same method call to work with different subclass objects, making c
 
 ## 33. Independent Practice
 
-### Question 1
+### Question 1 (Review)
 
-Define inheritance.
+[Review: Define inheritance](#review-94938bab7f). Attempt the linked question again from memory before checking the explanation. This returns to the original exercise rather than introducing a new question.
 
-### Question 2
+---
 
-Define polymorphism.
+### Question 2 (Review)
+
+[Review: Define polymorphism](#review-9e7e9ca624). Attempt the linked question again from memory before checking the explanation. This returns to the original exercise rather than introducing a new question.
+
+---
 
 ### Question 3
 
@@ -1391,7 +1403,7 @@ Explain how method overriding supports polymorphism.
 
 ### Question 8
 
-Compare inheritance and composition.
+Compare and contrast inheritance and composition.
 
 ### Question 9
 

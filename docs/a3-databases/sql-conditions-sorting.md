@@ -1,11 +1,15 @@
-﻿# SQL Conditions and Sorting
+---
+outline: [2, 2]
+---
+
+# SQL Conditions and Sorting
 
 ## Page map
 
-- [Lesson goals](#1-lesson-goals)
-- [Syllabus mapping](#2-syllabus-mapping)
+- [Lesson goals](#_1-lesson-goals)
+- [Syllabus mapping](#_2-syllabus-mapping)
 - [Core checklist](#core-checklist)
-- [Key terms and detailed lesson](#3-key-terms)
+- [Key terms and detailed lesson](#_3-key-terms)
 
 ---
 
@@ -46,6 +50,8 @@ By the end of this lesson, students should be able to:
 ---
 
 ## Start here: SQL pattern first
+
+[Detailed explanations](#detailed-explanations-and-worked-examples) · [Find the syllabus skill](../course-overview/syllabus-checklist)
 
 SQL questions often reward correct structure more than long explanations.
 
@@ -142,7 +148,17 @@ When writing a SQL query from a question, use this order:
 
 ---
 
-## 3. Key Terms
+## Complete the SQL route
+
+Practise inclusive BETWEEN conditions, two-table JOIN queries, GROUP BY and HAVING in [SQL: Related Tables and Data Changes](./sql-relational-operations). These extend the core SELECT/WHERE/ORDER BY pattern.
+
+---
+
+## Detailed explanations and worked examples
+
+Use these sections when you need another explanation or a different example. For a first pass, complete the core route above and then attempt the practice below.
+
+### 3. Key Terms
 
 | English Term | 中文解释 | Exam-style meaning |
 |---|---|---|
@@ -171,12 +187,12 @@ When writing a SQL query from a question, use this order:
 
 ---
 
-## 4. Concept Explanation
+### 4. Concept Explanation
 
 <LangBlock>
 <template #cn>
 
-### 中文讲解
+#### 中文讲解
 
 上一页我们学习了最基础的 SQL：
 
@@ -237,7 +253,7 @@ ORDER BY = sort the result
 
 <template #en>
 
-### English Explanation
+#### English Explanation
 
 In the previous page, we learned basic SQL:
 
@@ -299,7 +315,7 @@ ORDER BY = sort the result
 
 ---
 
-## 5. Basic Query Structure
+### 5. Basic Query Structure
 
 A basic SQL query with filtering and sorting can follow this structure:
 
@@ -310,7 +326,7 @@ WHERE condition
 ORDER BY field_name ASC;
 ```
 
-### Clause Order
+#### Clause Order
 
 The usual order is:
 
@@ -321,7 +337,7 @@ WHERE
 ORDER BY
 ```
 
-### Example
+#### Example
 
 ```sql
 SELECT FirstName, LastName, GradeLevel
@@ -330,7 +346,7 @@ WHERE GradeLevel = 10
 ORDER BY LastName ASC;
 ```
 
-### Meaning
+#### Meaning
 
 ```text
 Show FirstName, LastName, and GradeLevel
@@ -345,9 +361,9 @@ Do not write `ORDER BY` before `WHERE`. The usual order is `WHERE` before `ORDER
 
 ---
 
-## 6. Sample Tables Used in This Page
+### 6. Sample Tables Used in This Page
 
-### Student Table
+#### Student Table
 
 | StudentID | FirstName | LastName | GradeLevel | Score |
 |---:|---|---|---:|---:|
@@ -357,7 +373,7 @@ Do not write `ORDER BY` before `WHERE`. The usual order is `WHERE` before `ORDER
 | 104 | David | Zhang | 11 | 65 |
 | 105 | Eva | Li | 10 | 95 |
 
-### Product Table
+#### Product Table
 
 | ProductID | ProductName | Category | Price | StockQuantity |
 |---:|---|---|---:|---:|
@@ -367,7 +383,7 @@ Do not write `ORDER BY` before `WHERE`. The usual order is `WHERE` before `ORDER
 | 204 | Laptop | Computer | 999.99 | 5 |
 | 205 | USB Cable | Accessory | 9.99 | 100 |
 
-### Book Table
+#### Book Table
 
 | BookID | Title | Author | PublicationYear | Available |
 |---:|---|---|---:|---|
@@ -378,11 +394,11 @@ Do not write `ORDER BY` before `WHERE`. The usual order is `WHERE` before `ORDER
 
 ---
 
-## 7. WHERE Clause
+### 7. WHERE Clause
 
 The `WHERE` clause filters records.
 
-### Pattern
+#### Pattern
 
 ```sql
 SELECT field1, field2
@@ -390,7 +406,7 @@ FROM table_name
 WHERE condition;
 ```
 
-### Example
+#### Example
 
 ```sql
 SELECT FirstName, LastName, GradeLevel
@@ -398,7 +414,7 @@ FROM Student
 WHERE GradeLevel = 10;
 ```
 
-### Result
+#### Result
 
 | FirstName | LastName | GradeLevel |
 |---|---|---:|
@@ -406,14 +422,14 @@ WHERE GradeLevel = 10;
 | Ben | Wang | 10 |
 | Eva | Li | 10 |
 
-### Key Idea
+#### Key Idea
 
 `WHERE` does not choose columns.  
 It chooses which rows/records should be included.
 
 ---
 
-## 8. Comparison Operators
+### 8. Comparison Operators
 
 SQL conditions often use comparison operators.
 
@@ -426,7 +442,7 @@ SQL conditions often use comparison operators.
 | `<=` | less than or equal to | `Score <= 70` |
 | `>=` | greater than or equal to | `StockQuantity >= 20` |
 
-### Example
+#### Example
 
 ```sql
 SELECT FirstName, Score
@@ -438,11 +454,11 @@ This returns students with scores greater than 80.
 
 ---
 
-## 9. Equal To Condition
+### 9. Equal To Condition
 
 Use `=` to match exact values.
 
-### Numeric Example
+#### Numeric Example
 
 ```sql
 SELECT FirstName, LastName
@@ -450,7 +466,7 @@ FROM Student
 WHERE GradeLevel = 10;
 ```
 
-### Text Example
+#### Text Example
 
 ```sql
 SELECT ProductName, Price
@@ -458,7 +474,7 @@ FROM Product
 WHERE Category = 'Accessory';
 ```
 
-### Important
+#### Important
 
 Text values are usually written in quotes:
 
@@ -478,11 +494,11 @@ Numeric values usually do not need quotes:
 
 ---
 
-## 10. Not Equal To Condition
+### 10. Not Equal To Condition
 
 Use `<>` to mean not equal to.
 
-### Example
+#### Example
 
 ```sql
 SELECT FirstName, LastName, GradeLevel
@@ -490,24 +506,24 @@ FROM Student
 WHERE GradeLevel <> 10;
 ```
 
-### Result
+#### Result
 
 | FirstName | LastName | GradeLevel |
 |---|---|---:|
 | Cara | Liu | 11 |
 | David | Zhang | 11 |
 
-### Note
+#### Note
 
 Some SQL systems also support `!=`, but `<>` is standard SQL and exam-friendly.
 
 ---
 
-## 11. Greater Than and Less Than
+### 11. Greater Than and Less Than
 
 Use comparison operators for numbers and dates.
 
-### Greater Than
+#### Greater Than
 
 ```sql
 SELECT FirstName, Score
@@ -515,7 +531,7 @@ FROM Student
 WHERE Score > 80;
 ```
 
-### Less Than
+#### Less Than
 
 ```sql
 SELECT ProductName, Price
@@ -523,7 +539,7 @@ FROM Product
 WHERE Price < 50;
 ```
 
-### Result for Product Query
+#### Result for Product Query
 
 | ProductName | Price |
 |---|---:|
@@ -533,9 +549,9 @@ WHERE Price < 50;
 
 ---
 
-## 12. Greater Than or Equal To and Less Than or Equal To
+### 12. Greater Than or Equal To and Less Than or Equal To
 
-### Greater Than or Equal To
+#### Greater Than or Equal To
 
 ```sql
 SELECT FirstName, Score
@@ -543,7 +559,7 @@ FROM Student
 WHERE Score >= 90;
 ```
 
-### Less Than or Equal To
+#### Less Than or Equal To
 
 ```sql
 SELECT FirstName, Score
@@ -551,7 +567,7 @@ FROM Student
 WHERE Score <= 70;
 ```
 
-### Key Difference
+#### Key Difference
 
 ```text
 > 90 means more than 90
@@ -565,11 +581,11 @@ WHERE Score <= 70;
 
 ---
 
-## 13. Text Conditions
+### 13. Text Conditions
 
 Text values usually need quotes.
 
-### Correct
+#### Correct
 
 ```sql
 SELECT ProductName, Price
@@ -577,7 +593,7 @@ FROM Product
 WHERE Category = 'Accessory';
 ```
 
-### Incorrect
+#### Incorrect
 
 ```sql
 SELECT ProductName, Price
@@ -585,13 +601,13 @@ FROM Product
 WHERE Category = Accessory;
 ```
 
-### Why Incorrect?
+#### Why Incorrect?
 
 Without quotes, SQL may treat `Accessory` as a field name instead of a text value.
 
 ---
 
-## 14. Boolean Conditions
+### 14. Boolean Conditions
 
 Some tables include Boolean fields.
 
@@ -602,7 +618,7 @@ Example:
 | 501 | Dune | true |
 | 502 | The Hobbit | false |
 
-### Example
+#### Example
 
 ```sql
 SELECT Title
@@ -610,7 +626,7 @@ FROM Book
 WHERE Available = true;
 ```
 
-### Note
+#### Note
 
 Boolean syntax can vary slightly between database systems.
 
@@ -624,11 +640,11 @@ For exam-style answers, use the style shown in the question or table.
 
 ---
 
-## 15. Date Conditions Preview
+### 15. Date Conditions Preview
 
 Date values are often written in quotes.
 
-### Example
+#### Example
 
 ```sql
 SELECT Title, PublicationYear
@@ -644,18 +660,18 @@ FROM Appointment
 WHERE AppointmentDate = '2026-05-22';
 ```
 
-### Important
+#### Important
 
 Different database systems may format dates differently.  
 In exams, follow the date format given in the question.
 
 ---
 
-## 16. AND
+### 16. AND
 
 `AND` combines conditions where both conditions must be true.
 
-### Pattern
+#### Pattern
 
 ```sql
 SELECT field1, field2
@@ -663,7 +679,7 @@ FROM table_name
 WHERE condition1 AND condition2;
 ```
 
-### Example
+#### Example
 
 ```sql
 SELECT FirstName, LastName, GradeLevel, Score
@@ -671,14 +687,14 @@ FROM Student
 WHERE GradeLevel = 10 AND Score >= 90;
 ```
 
-### Result
+#### Result
 
 | FirstName | LastName | GradeLevel | Score |
 |---|---|---:|---:|
 | Amy | Chen | 10 | 92 |
 | Eva | Li | 10 | 95 |
 
-### Meaning
+#### Meaning
 
 Only students who are both:
 
@@ -691,11 +707,11 @@ are returned.
 
 ---
 
-## 17. OR
+### 17. OR
 
 `OR` combines conditions where at least one condition must be true.
 
-### Example
+#### Example
 
 ```sql
 SELECT FirstName, LastName, GradeLevel
@@ -705,7 +721,7 @@ WHERE GradeLevel = 10 OR GradeLevel = 11;
 
 This returns records where either condition is true.
 
-### Product Example
+#### Product Example
 
 ```sql
 SELECT ProductName, Category
@@ -713,7 +729,7 @@ FROM Product
 WHERE Category = 'Accessory' OR Category = 'Display';
 ```
 
-### Meaning
+#### Meaning
 
 Show products that are either:
 
@@ -724,14 +740,14 @@ or Display
 
 ---
 
-## 18. AND vs OR
+### 18. AND vs OR
 
 | Operator | Meaning | Result |
 |---|---|---|
 | AND | both conditions true | narrower result |
 | OR | at least one condition true | wider result |
 
-### Example
+#### Example
 
 ```sql
 WHERE Category = 'Accessory' AND Price < 20
@@ -753,17 +769,17 @@ means:
 products that are Accessory, plus any product cheaper than 20
 ```
 
-### Common Mistake
+#### Common Mistake
 
 Students often use `OR` when they need `AND`.
 
 ---
 
-## 19. NOT
+### 19. NOT
 
 `NOT` reverses a condition.
 
-### Example
+#### Example
 
 ```sql
 SELECT ProductName, Category
@@ -783,18 +799,18 @@ Equivalent idea:
 WHERE Category <> 'Accessory'
 ```
 
-### Use Carefully
+#### Use Carefully
 
 `NOT` can make conditions harder to read.  
 For simple not-equal comparisons, `<>` is often clearer.
 
 ---
 
-## 20. Parentheses in Conditions
+### 20. Parentheses in Conditions
 
 Parentheses make the logic clearer when using `AND` and `OR`.
 
-### Example
+#### Example
 
 ```sql
 SELECT ProductName, Category, Price
@@ -802,23 +818,23 @@ FROM Product
 WHERE Category = 'Accessory' AND (Price < 20 OR StockQuantity > 80);
 ```
 
-### Why Parentheses Matter
+#### Why Parentheses Matter
 
 They show which conditions should be grouped together.
 
 Without parentheses, the database may interpret the condition differently from what the student intended.
 
-### Exam Advice
+#### Exam Advice
 
 Use parentheses when a query has both `AND` and `OR`.
 
 ---
 
-## 21. ORDER BY
+### 21. ORDER BY
 
 `ORDER BY` sorts the result set.
 
-### Pattern
+#### Pattern
 
 ```sql
 SELECT field1, field2
@@ -826,7 +842,7 @@ FROM table_name
 ORDER BY field_name;
 ```
 
-### Example
+#### Example
 
 ```sql
 SELECT FirstName, LastName, Score
@@ -836,7 +852,7 @@ ORDER BY Score;
 
 By default, many SQL systems sort in ascending order.
 
-### Result
+#### Result
 
 | FirstName | LastName | Score |
 |---|---|---:|
@@ -848,7 +864,7 @@ By default, many SQL systems sort in ascending order.
 
 ---
 
-## 22. ASC and DESC
+### 22. ASC and DESC
 
 `ASC` means ascending order.
 
@@ -866,7 +882,7 @@ FROM Student
 ORDER BY Score DESC;
 ```
 
-### Ascending
+#### Ascending
 
 ```text
 small to large
@@ -874,7 +890,7 @@ A to Z
 oldest to newest in many date contexts
 ```
 
-### Descending
+#### Descending
 
 ```text
 large to small
@@ -884,9 +900,9 @@ newest to oldest in many date contexts
 
 ---
 
-## 23. Sort by Text Field
+### 23. Sort by Text Field
 
-### Example
+#### Example
 
 ```sql
 SELECT FirstName, LastName
@@ -894,7 +910,7 @@ FROM Student
 ORDER BY LastName ASC;
 ```
 
-### Result
+#### Result
 
 | FirstName | LastName |
 |---|---|
@@ -904,15 +920,15 @@ ORDER BY LastName ASC;
 | Ben | Wang |
 | David | Zhang |
 
-### Explanation
+#### Explanation
 
 The result is sorted alphabetically by `LastName`.
 
 ---
 
-## 24. Sort by Numeric Field
+### 24. Sort by Numeric Field
 
-### Example
+#### Example
 
 ```sql
 SELECT ProductName, Price
@@ -920,7 +936,7 @@ FROM Product
 ORDER BY Price DESC;
 ```
 
-### Result
+#### Result
 
 | ProductName | Price |
 |---|---:|
@@ -930,17 +946,17 @@ ORDER BY Price DESC;
 | Mouse | 19.99 |
 | USB Cable | 9.99 |
 
-### Explanation
+#### Explanation
 
 `DESC` sorts the products from highest price to lowest price.
 
 ---
 
-## 25. WHERE and ORDER BY Together
+### 25. WHERE and ORDER BY Together
 
 You can filter records first, then sort the result.
 
-### Example
+#### Example
 
 ```sql
 SELECT ProductName, Category, Price
@@ -949,7 +965,7 @@ WHERE Category = 'Accessory'
 ORDER BY Price ASC;
 ```
 
-### Result
+#### Result
 
 | ProductName | Category | Price |
 |---|---|---:|
@@ -957,7 +973,7 @@ ORDER BY Price ASC;
 | Mouse | Accessory | 19.99 |
 | Keyboard | Accessory | 49.99 |
 
-### Meaning
+#### Meaning
 
 ```text
 First filter to only Accessory products.
@@ -966,11 +982,11 @@ Then sort those products by Price from low to high.
 
 ---
 
-## 26. Sorting by Multiple Fields
+### 26. Sorting by Multiple Fields
 
 SQL can sort by more than one field.
 
-### Example
+#### Example
 
 ```sql
 SELECT FirstName, LastName, GradeLevel, Score
@@ -978,20 +994,20 @@ FROM Student
 ORDER BY GradeLevel ASC, Score DESC;
 ```
 
-### Meaning
+#### Meaning
 
 ```text
 Sort by GradeLevel from low to high.
 For students with the same GradeLevel, sort by Score from high to low.
 ```
 
-### Level Control
+#### Level Control
 
 This is useful, but many exam questions only require sorting by one field.
 
 ---
 
-## 27. Selecting, Filtering, and Sorting
+### 27. Selecting, Filtering, and Sorting
 
 These three actions are different.
 
@@ -1002,7 +1018,7 @@ These three actions are different.
 | WHERE | filters records/rows | `WHERE Score >= 90` |
 | ORDER BY | sorts output | `ORDER BY Score DESC` |
 
-### Example
+#### Example
 
 ```sql
 SELECT FirstName, Score
@@ -1022,7 +1038,7 @@ sort from highest score to lowest
 
 ---
 
-## 28. Query Interpretation Method
+### 28. Query Interpretation Method
 
 When reading a query, use this order:
 
@@ -1033,7 +1049,7 @@ When reading a query, use this order:
 4. ORDER BY: identify how results are sorted.
 ```
 
-### Example
+#### Example
 
 ```sql
 SELECT ProductName, Price
@@ -1053,7 +1069,7 @@ Sort = highest price first among matching products
 
 ---
 
-## 29. Writing Query Method
+### 29. Writing Query Method
 
 When writing a query from a prompt:
 
@@ -1065,13 +1081,13 @@ When writing a query from a prompt:
 5. Write clauses in SQL order.
 ```
 
-### Prompt
+#### Prompt
 
 ```text
 Show product names and prices for products cheaper than 50, sorted by price from highest to lowest.
 ```
 
-### SQL
+#### SQL
 
 ```sql
 SELECT ProductName, Price
@@ -1082,13 +1098,13 @@ ORDER BY Price DESC;
 
 ---
 
-## 30. Basic WHERE example: grade 10 students
+### 30. Basic WHERE example: grade 10 students
 
-### Prompt
+#### Prompt
 
 Show the first and last names of Grade 10 students.
 
-### SQL
+#### SQL
 
 ```sql
 SELECT FirstName, LastName
@@ -1096,7 +1112,7 @@ FROM Student
 WHERE GradeLevel = 10;
 ```
 
-### Explanation
+#### Explanation
 
 ```text
 SELECT chooses name fields.
@@ -1106,13 +1122,13 @@ WHERE filters to GradeLevel 10 only.
 
 ---
 
-## 31. ORDER BY example: high scores
+### 31. ORDER BY example: high scores
 
-### Prompt
+#### Prompt
 
 Show students with scores of at least 90, highest score first.
 
-### SQL
+#### SQL
 
 ```sql
 SELECT FirstName, LastName, Score
@@ -1121,7 +1137,7 @@ WHERE Score >= 90
 ORDER BY Score DESC;
 ```
 
-### Result
+#### Result
 
 | FirstName | LastName | Score |
 |---|---|---:|
@@ -1130,13 +1146,13 @@ ORDER BY Score DESC;
 
 ---
 
-## 32. Worked Example: Accessory Products
+### 32. Worked Example: Accessory Products
 
-### Prompt
+#### Prompt
 
 Show accessory products sorted by price from low to high.
 
-### SQL
+#### SQL
 
 ```sql
 SELECT ProductName, Price
@@ -1145,7 +1161,7 @@ WHERE Category = 'Accessory'
 ORDER BY Price ASC;
 ```
 
-### Result
+#### Result
 
 | ProductName | Price |
 |---|---:|
@@ -1155,13 +1171,13 @@ ORDER BY Price ASC;
 
 ---
 
-## 33. Worked Example: Low Stock Products
+### 33. Worked Example: Low Stock Products
 
-### Prompt
+#### Prompt
 
 Show products with stock quantity less than 20.
 
-### SQL
+#### SQL
 
 ```sql
 SELECT ProductName, StockQuantity
@@ -1169,7 +1185,7 @@ FROM Product
 WHERE StockQuantity < 20;
 ```
 
-### Result
+#### Result
 
 | ProductName | StockQuantity |
 |---|---:|
@@ -1178,13 +1194,13 @@ WHERE StockQuantity < 20;
 
 ---
 
-## 34. Worked Example: Available Books
+### 34. Worked Example: Available Books
 
-### Prompt
+#### Prompt
 
 Show available books sorted by publication year.
 
-### SQL
+#### SQL
 
 ```sql
 SELECT Title, Author, PublicationYear
@@ -1193,7 +1209,7 @@ WHERE Available = true
 ORDER BY PublicationYear ASC;
 ```
 
-### Result
+#### Result
 
 | Title | Author | PublicationYear |
 |---|---|---:|
@@ -1203,13 +1219,13 @@ ORDER BY PublicationYear ASC;
 
 ---
 
-## 35. AND example: AND condition
+### 35. AND example: AND condition
 
-### Prompt
+#### Prompt
 
 Show Grade 10 students with score above 80.
 
-### SQL
+#### SQL
 
 ```sql
 SELECT FirstName, LastName, Score
@@ -1217,7 +1233,7 @@ FROM Student
 WHERE GradeLevel = 10 AND Score > 80;
 ```
 
-### Result
+#### Result
 
 | FirstName | LastName | Score |
 |---|---|---:|
@@ -1226,13 +1242,13 @@ WHERE GradeLevel = 10 AND Score > 80;
 
 ---
 
-## 36. OR example: OR condition
+### 36. OR example: OR condition
 
-### Prompt
+#### Prompt
 
 Show products in the Accessory or Display category.
 
-### SQL
+#### SQL
 
 ```sql
 SELECT ProductName, Category
@@ -1240,7 +1256,7 @@ FROM Product
 WHERE Category = 'Accessory' OR Category = 'Display';
 ```
 
-### Result
+#### Result
 
 | ProductName | Category |
 |---|---|
@@ -1251,9 +1267,9 @@ WHERE Category = 'Accessory' OR Category = 'Display';
 
 ---
 
-## 37. Common exam trap: correct the query
+### 37. Common exam trap: correct the query
 
-### Incorrect Query
+#### Incorrect Query
 
 ```sql
 SELECT ProductName, Price
@@ -1262,11 +1278,11 @@ ORDER BY Price DESC
 WHERE Price < 50;
 ```
 
-### Problem
+#### Problem
 
 `WHERE` must come before `ORDER BY`.
 
-### Correct Query
+#### Correct Query
 
 ```sql
 SELECT ProductName, Price
@@ -1277,9 +1293,9 @@ ORDER BY Price DESC;
 
 ---
 
-## 38. Worked Example: Text Quotes
+### 38. Worked Example: Text Quotes
 
-### Incorrect Query
+#### Incorrect Query
 
 ```sql
 SELECT ProductName
@@ -1287,11 +1303,11 @@ FROM Product
 WHERE Category = Accessory;
 ```
 
-### Problem
+#### Problem
 
 Text value should be in quotes.
 
-### Correct Query
+#### Correct Query
 
 ```sql
 SELECT ProductName
@@ -1301,11 +1317,11 @@ WHERE Category = 'Accessory';
 
 ---
 
-## 39. LIKE Preview
+### 39. LIKE Pattern Matching
 
-Some SQL systems use `LIKE` to match patterns in text.
+`LIKE` matches patterns in text and is required for SL (A3.3.2). The `%` wildcard represents zero or more characters.
 
-### Example
+#### Example
 
 ```sql
 SELECT FirstName, LastName
@@ -1313,23 +1329,23 @@ FROM Student
 WHERE LastName LIKE 'C%';
 ```
 
-This may mean:
+This selects:
 
 ```text
 last names starting with C
 ```
 
-### Level Control
+#### Level Control
 
-`LIKE` is useful, but if your syllabus or exam question only expects basic comparison operators, use simple `=` conditions unless pattern matching is requested.
+Use `=` for an exact value and `LIKE` for a requested text pattern. For example, `C%` matches `Chen` and `C` but not `MacChen`. Case sensitivity can depend on the DBMS and collation; use the assumptions supplied in the question.
 
 ---
 
-## 40. IN Preview
+### 40. IN Preview
 
 Some SQL systems use `IN` as a shorter way to check multiple values.
 
-### Example
+#### Example
 
 ```sql
 SELECT ProductName, Category
@@ -1343,15 +1359,15 @@ This is similar to:
 WHERE Category = 'Accessory' OR Category = 'Display'
 ```
 
-### Level Control
+#### Level Control
 
 Use `OR` if the exam expects simpler SQL.
 
 ---
 
-## 41. Scenario Answer Bank
+### 41. Scenario Answer Bank
 
-### If Asked: “Filter records”
+#### If Asked: “Filter records”
 
 Use:
 
@@ -1361,7 +1377,7 @@ FROM TableName
 WHERE FieldName = value;
 ```
 
-### If Asked: “Sort records”
+#### If Asked: “Sort records”
 
 Use:
 
@@ -1377,7 +1393,7 @@ or:
 ORDER BY FieldName DESC;
 ```
 
-### If Asked: “Filter and sort”
+#### If Asked: “Filter and sort”
 
 Use:
 
@@ -1388,7 +1404,7 @@ WHERE condition
 ORDER BY FieldName ASC;
 ```
 
-### If Asked: “Explain a query”
+#### If Asked: “Explain a query”
 
 Use this structure:
 
@@ -1536,9 +1552,11 @@ Write a query to show products sorted by price from low to high.
 
 Write a query to show available books sorted by title alphabetically.
 
-### Question 9
+### Question 9 (Review)
 
-Explain the difference between `AND` and `OR`.
+[Review: Explain the difference between AND and OR](../exam-practice/a1-a2-practice#review-c9b4150a65). Attempt the linked question again from memory before checking the explanation. This returns to the original exercise rather than introducing a new question.
+
+---
 
 ### Question 10
 

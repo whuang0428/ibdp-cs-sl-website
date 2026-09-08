@@ -1,4 +1,8 @@
-﻿# CPU Components
+---
+outline: [2, 2]
+---
+
+# CPU Components
 
 ## 1. Lesson Goals
 
@@ -37,6 +41,8 @@ Students should understand the CPU as a processor that repeatedly fetches, decod
 ---
 
 ## Start here: what the CPU does
+
+[Detailed explanations](#detailed-explanations-and-worked-examples) · [Find the syllabus skill](../course-overview/syllabus-checklist)
 
 The CPU executes instructions.
 
@@ -103,7 +109,27 @@ When answering a CPU component question, use this order:
 
 ---
 
-## 3. Key Terms
+## Processor types and the bus route
+
+**SL focus: A1.1.1.** A single-core processor has one execution core. A multi-core processor has several cores that can work on separate tasks or suitable parts of one program. A **co-processor** supports the main CPU by performing a specialized task, such as graphics or cryptographic processing. More cores do not make every program proportionally faster; work must be divisible and coordinated.
+
+To read memory, the CPU places an address in MAR and sends it on the **address bus**. A read signal travels on the **control bus**. The returned instruction or data travels on the **data bus** to MDR. PC identifies the next instruction address; IR (also called CIR) holds the current instruction; AC/ACC can hold arithmetic results. Keep the address separate from the value at that address.
+
+**Practice:** A laptop runs a browser while encoding a video. Explain why multiple cores may help, and why doubling the core count does not guarantee half the time.
+
+<details><summary>Answer</summary>
+
+Different tasks, or parallel parts of encoding, can use separate cores. Serial work, synchronization, memory access and I/O can still limit performance, so the whole job need not scale directly with the number of cores.
+
+</details>
+
+---
+
+## Detailed explanations and worked examples
+
+Use these sections when you need another explanation or a different example. For a first pass, complete the core route above and then attempt the practice below.
+
+### 3. Key Terms
 
 | English Term | 中文解释 | Exam-style meaning |
 |---|---|---|
@@ -125,12 +151,12 @@ When answering a CPU component question, use this order:
 
 ---
 
-## 4. Concept Explanation
+### 4. Concept Explanation
 
 <LangBlock>
 <template #cn>
 
-### 中文讲解
+#### 中文讲解
 
 **CPU（Central Processing Unit）** 是计算机中的主要处理器。  
 它的主要任务是执行程序指令。
@@ -178,7 +204,7 @@ registers 保存 CPU 当前正在使用的小量数据
 
 <template #en>
 
-### English Explanation
+#### English Explanation
 
 The **CPU**, or Central Processing Unit, is the main processor in a computer.  
 Its main job is to execute program instructions.
@@ -227,7 +253,7 @@ registers keep small amounts of data currently used by the CPU
 
 ---
 
-## 5. What Does the CPU Do?
+### 5. What Does the CPU Do?
 
 The CPU processes instructions and data.
 
@@ -243,7 +269,7 @@ controlling data movement
 coordinating other components
 ```
 
-### ALU example: Running a Simple Calculation
+#### ALU example: Running a Simple Calculation
 
 If a program needs to calculate:
 
@@ -267,7 +293,7 @@ The CPU fetches, decodes, and executes instructions and controls the processing 
 
 ---
 
-## 6. CPU Is Not the Whole Computer
+### 6. CPU Is Not the Whole Computer
 
 Students often say:
 
@@ -291,7 +317,7 @@ data
 users
 ```
 
-### Comparison
+#### Comparison
 
 | Component | Role |
 |---|---|
@@ -306,7 +332,7 @@ The CPU is essential, but it cannot work alone.
 
 ---
 
-## 7. Main CPU Components
+### 7. Main CPU Components
 
 The main CPU components are:
 
@@ -317,7 +343,7 @@ Registers
 Cache
 ```
 
-### Overview Table
+#### Overview Table
 
 | Component | Main Role |
 |---|---|
@@ -326,7 +352,7 @@ Cache
 | Registers | store small amounts of data/instructions very quickly |
 | Cache | stores frequently used data/instructions for faster access |
 
-### Simple Diagram
+#### Simple Diagram
 
 ```text
 CPU
@@ -338,14 +364,14 @@ CPU
 
 ---
 
-## 8. Control Unit
+### 8. Control Unit
 
 The **Control Unit**, or CU, manages and coordinates CPU operations.
 
 It does not usually perform calculations itself.  
 Instead, it controls the movement of instructions and data.
 
-### Main Roles
+#### Main Roles
 
 The Control Unit:
 
@@ -357,7 +383,7 @@ coordinates ALU, registers, and memory
 manages the sequence of operations
 ```
 
-### Simple Analogy
+#### Simple Analogy
 
 The Control Unit is like a manager or conductor.
 
@@ -369,7 +395,7 @@ when to do it
 where data should move
 ```
 
-### Control unit example
+#### Control unit example
 
 If an instruction says:
 
@@ -381,11 +407,11 @@ The Control Unit decodes the instruction and coordinates the ALU to perform addi
 
 ---
 
-## 9. Arithmetic Logic Unit
+### 9. Arithmetic Logic Unit
 
 The **Arithmetic Logic Unit**, or **ALU**, performs arithmetic and logical operations.
 
-### Arithmetic Operations
+#### Arithmetic Operations
 
 Examples:
 
@@ -398,7 +424,7 @@ increment
 decrement
 ```
 
-### Logic Operations
+#### Logic Operations
 
 Examples:
 
@@ -409,7 +435,7 @@ check if two values are equal
 perform AND / OR / NOT operations
 ```
 
-### ALU example
+#### ALU example
 
 For this condition:
 
@@ -431,7 +457,7 @@ The ALU performs arithmetic calculations and logical comparisons.
 
 ---
 
-## 10. Registers
+### 10. Registers
 
 Registers are very small, very fast storage locations inside the CPU.
 
@@ -445,13 +471,13 @@ intermediate results
 control information
 ```
 
-### Why Registers Are Needed
+#### Why Registers Are Needed
 
 The CPU needs extremely fast access to small amounts of data during processing.
 
 RAM is fast compared with storage, but registers are even faster because they are inside the CPU.
 
-### Register Characteristics
+#### Register Characteristics
 
 | Feature | Register |
 |---|---|
@@ -463,7 +489,7 @@ RAM is fast compared with storage, but registers are even faster because they ar
 
 ---
 
-## 11. Important CPU Registers
+### 11. Important CPU Registers
 
 Common registers include:
 
@@ -487,17 +513,17 @@ CIR
 
 ---
 
-## 12. Program Counter
+### 12. Program Counter
 
 The **Program Counter**, or **PC**, stores the address of the next instruction to be fetched.
 
-### Role
+#### Role
 
 ```text
 PC tells the CPU where the next instruction is in memory.
 ```
 
-### Register example
+#### Register example
 
 If the next instruction is stored at memory address:
 
@@ -513,23 +539,23 @@ PC = 2048
 
 After fetching the instruction, the PC is usually updated to point to the next instruction.
 
-### Exam Phrase
+#### Exam Phrase
 
 The Program Counter holds the memory address of the next instruction to be fetched.
 
 ---
 
-## 13. Memory Address Register
+### 13. Memory Address Register
 
 The **Memory Address Register**, or **MAR**, holds the address in memory that the CPU wants to access.
 
-### Role
+#### Role
 
 ```text
 MAR stores the memory address currently being read from or written to.
 ```
 
-### Register example
+#### Register example
 
 If the CPU wants to read data from memory address:
 
@@ -545,23 +571,23 @@ MAR = 2048
 
 The address is sent to memory so the correct location can be accessed.
 
-### Exam Phrase
+#### Exam Phrase
 
 The MAR stores the address of the memory location currently being accessed.
 
 ---
 
-## 14. Memory Data Register
+### 14. Memory Data Register
 
 The **Memory Data Register**, or **MDR**, holds data being transferred to or from memory.
 
-### Role
+#### Role
 
 ```text
 MDR stores the actual data or instruction moving between CPU and memory.
 ```
 
-### Register example
+#### Register example
 
 If memory address 2048 contains:
 
@@ -575,30 +601,30 @@ then after reading memory:
 MDR = LOAD A
 ```
 
-### Read and Write
+#### Read and Write
 
 | Operation | MDR Role |
 |---|---|
 | Read from memory | receives data from memory |
 | Write to memory | holds data to be written to memory |
 
-### Exam Phrase
+#### Exam Phrase
 
 The MDR holds data being transferred between the CPU and memory.
 
 ---
 
-## 15. Current Instruction Register
+### 15. Current Instruction Register
 
 The **Current Instruction Register**, or **CIR**, holds the instruction currently being decoded or executed.
 
-### Role
+#### Role
 
 ```text
 CIR stores the current instruction while the CPU decodes or executes it.
 ```
 
-### Register example
+#### Register example
 
 If the CPU has fetched:
 
@@ -614,7 +640,7 @@ CIR = ADD 5, 3
 
 The Control Unit decodes the instruction in the CIR.
 
-### Exam Phrase
+#### Exam Phrase
 
 The CIR stores the current instruction being decoded or executed.
 
@@ -640,19 +666,19 @@ CIR = current instruction
 
 ---
 
-## 17. Cache
+### 17. Cache
 
 Cache is small, fast memory close to or inside the CPU.
 
 It stores frequently used or recently used data and instructions.
 
-### Why Cache Is Useful
+#### Why Cache Is Useful
 
 Accessing RAM is slower than accessing cache.
 
 If the CPU can find needed data in cache, it can reduce waiting time.
 
-### Cache Characteristics
+#### Cache Characteristics
 
 | Feature | Cache |
 |---|---|
@@ -662,13 +688,13 @@ If the CPU can find needed data in cache, it can reduce waiting time.
 | Cost | expensive per unit |
 | Purpose | speed up repeated access to data/instructions |
 
-### Cache example
+#### Cache example
 
 If a loop uses the same instruction many times, the CPU may access it from cache instead of repeatedly fetching from RAM.
 
 ---
 
-## 18. CPU and RAM Working Together
+### 18. CPU and RAM Working Together
 
 The CPU does not usually execute instructions directly from secondary storage.
 
@@ -682,7 +708,7 @@ program stored on SSD
 → results stored in RAM or sent to output/storage
 ```
 
-### Diagram
+#### Diagram
 
 ```mermaid
 flowchart LR
@@ -693,13 +719,13 @@ flowchart LR
     R --> S
 ```
 
-### Key Idea
+#### Key Idea
 
 RAM acts as the CPU's main working area while programs are running.
 
 ---
 
-## 19. CPU, RAM, Cache, and Storage
+### 19. CPU, RAM, Cache, and Storage
 
 | Component | Role | Speed | Capacity | Volatile? |
 |---|---|---|---|---|
@@ -708,7 +734,7 @@ RAM acts as the CPU's main working area while programs are running.
 | RAM | active programs/data | fast | medium/large | yes |
 | SSD/HDD | long-term files/programs | slower | large | no |
 
-### Memory Hierarchy
+#### Memory Hierarchy
 
 ```text
 Registers
@@ -729,7 +755,7 @@ lower = slower, larger, cheaper per unit
 
 ---
 
-## 20. Buses Preview
+### 20. Buses Preview
 
 Buses are communication pathways between CPU, memory, and other components.
 
@@ -741,7 +767,7 @@ data bus
 control bus
 ```
 
-### Simple Roles
+#### Simple Roles
 
 | Bus | Purpose |
 |---|---|
@@ -749,7 +775,7 @@ control bus
 | Data bus | carries data |
 | Control bus | carries control signals |
 
-### Bus example
+#### Bus example
 
 During a memory read:
 
@@ -765,7 +791,7 @@ This is a preview. The fetch-decode-execute page will connect buses more directl
 
 ---
 
-## 21. CPU Performance Factors
+### 21. CPU Performance Factors
 
 CPU performance can be affected by several features.
 
@@ -779,14 +805,14 @@ CPU performance can be affected by several features.
 | Heat and cooling | Overheating can reduce speed |
 | Software efficiency | Poor software can waste CPU time |
 
-### Important
+#### Important
 
 A higher clock speed does not always mean better performance in every task.  
 Performance depends on the whole system and the workload.
 
 ---
 
-## 22. Multiple Cores
+### 22. Multiple Cores
 
 A core is a processing unit within a CPU.
 
@@ -800,7 +826,7 @@ A CPU may have:
 or more
 ```
 
-### Why More Cores Can Help
+#### Why More Cores Can Help
 
 More cores can allow:
 
@@ -810,14 +836,14 @@ parallel processing for suitable programs
 better multitasking
 ```
 
-### Limitation
+#### Limitation
 
 A program must be designed to use multiple cores effectively.  
 Some tasks cannot be easily split into parallel parts.
 
 ---
 
-## 23. Clock Speed
+### 23. Clock Speed
 
 Clock speed is the number of cycles per second.
 
@@ -835,7 +861,7 @@ For example:
 
 means about 3.5 billion cycles per second.
 
-### Important
+#### Important
 
 Clock speed affects how quickly instructions may be processed, but it is not the only factor.
 
@@ -851,7 +877,7 @@ software design
 
 ---
 
-## 24. Worked Example: Opening a Program
+### 24. Worked Example: Opening a Program
 
 When a student opens a Java IDE:
 
@@ -880,7 +906,7 @@ operating system
 
 ---
 
-## 25. Worked Example: Simple Instruction Flow
+### 25. Worked Example: Simple Instruction Flow
 
 Suppose a simplified program instruction says:
 
@@ -996,9 +1022,11 @@ Cache stores frequently or recently used data and instructions close to the CPU,
 
 ## 28. Independent Practice
 
-### Question 1
+### Question 1 (Review)
 
-Define CPU.
+[Review: Define CPU](../exam-practice/a1-a2-practice#review-22f022a133). Attempt the linked question again from memory before checking the explanation. This returns to the original exercise rather than introducing a new question.
+
+---
 
 ### Question 2
 

@@ -1,4 +1,8 @@
-﻿# Constructors
+---
+outline: [2, 2]
+---
+
+# Constructors
 
 ## 1. Lesson Goals
 
@@ -36,6 +40,8 @@ A constructor prepares a new object by giving its attributes initial values. Stu
 ---
 
 ## Start here: constructors set up new objects
+
+[Detailed explanations](#detailed-explanations-and-worked-examples) · [Find the syllabus skill](../course-overview/syllabus-checklist)
 
 A constructor is a special method used when an object is created.
 
@@ -116,7 +122,11 @@ When reading constructor code, use this order:
 
 ---
 
-## 3. Key Terms
+## Detailed explanations and worked examples
+
+Use these sections when you need another explanation or a different example. For a first pass, complete the core route above and then attempt the practice below.
+
+### 3. Key Terms
 
 | English Term | 中文解释 | Exam-style meaning |
 |---|---|---|
@@ -134,12 +144,12 @@ When reading constructor code, use this order:
 
 ---
 
-## 4. Concept Explanation
+### 4. Concept Explanation
 
 <LangBlock>
 <template #cn>
 
-### 中文讲解
+#### 中文讲解
 
 **Constructor（构造器）** 是一种特殊的代码块，用来在创建 object 的时候给 object 设置初始值。
 
@@ -186,7 +196,7 @@ Constructor 的几个关键特点：
 
 <template #en>
 
-### English Explanation
+#### English Explanation
 
 A **constructor** is a special block of code used to set up a new object when it is created.
 
@@ -234,9 +244,9 @@ Important features of constructors:
 
 ---
 
-## 5. Real-life Example
+### 5. Real-life Example
 
-### Example: Creating a Student Record
+#### Example: Creating a Student Record
 
 Object creation example: each constructor call creates a separate `Student` object with its own starting state.
 
@@ -263,13 +273,13 @@ A constructor is like filling in a form when creating a new record. The object s
 
 ---
 
-## 6. Constructor Syntax
+### 6. Constructor Syntax
 
 Constructor example: the constructor name matches the class name and has no return type.
 
 A constructor looks similar to a method, but it is different.
 
-### Basic Constructor Pattern
+#### Basic Constructor Pattern
 
 ```java
 public ClassName(parameters) {
@@ -277,7 +287,7 @@ public ClassName(parameters) {
 }
 ```
 
-### Example
+#### Example
 
 ```java
 public Student(String studentName, int studentMark) {
@@ -286,7 +296,7 @@ public Student(String studentName, int studentMark) {
 }
 ```
 
-### Constructor Rules
+#### Constructor Rules
 
 | Rule | Example |
 |---|---|
@@ -298,13 +308,13 @@ public Student(String studentName, int studentMark) {
 
 ---
 
-## 7. Default Constructor
+### 7. Default Constructor
 
 Initial state example: a default constructor can give every new object the same safe starting values.
 
 A **default constructor** has no parameters.
 
-### Student.java
+#### Student.java
 
 ```java
 public class Student {
@@ -322,7 +332,7 @@ public class Student {
 }
 ```
 
-### TestStudent.java
+#### TestStudent.java
 
 ```java
 public class TestStudent {
@@ -334,13 +344,13 @@ public class TestStudent {
 }
 ```
 
-### Output
+#### Output
 
 ```text
 Unknown scored 0
 ```
 
-### Explanation
+#### Explanation
 
 | Code | Meaning |
 |---|---|
@@ -351,13 +361,13 @@ Unknown scored 0
 
 ---
 
-## 8. Parameterized Constructor
+### 8. Parameterized Constructor
 
 Parameter example: constructor arguments are copied into parameters and then stored in attributes.
 
 A **parameterized constructor** receives values from outside.
 
-### Student.java
+#### Student.java
 
 ```java
 public class Student {
@@ -375,7 +385,7 @@ public class Student {
 }
 ```
 
-### TestStudent.java
+#### TestStudent.java
 
 ```java
 public class TestStudent {
@@ -389,14 +399,14 @@ public class TestStudent {
 }
 ```
 
-### Output
+#### Output
 
 ```text
 Alice scored 85
 Ben scored 42
 ```
 
-### Explanation
+#### Explanation
 
 | Constructor Call | studentName | studentMark | Object State |
 |---|---|---:|---|
@@ -405,25 +415,25 @@ Ben scored 42
 
 ---
 
-## 9. Object State Trace with Constructor
+### 9. Object State Trace with Constructor
 
 Initial state example: trace constructor calls by writing the attribute values created for each object.
 
-### Code
+#### Code
 
 ```java
 Student s1 = new Student("Alice", 85);
 Student s2 = new Student("Ben", 42);
 ```
 
-### Trace Table
+#### Trace Table
 
 | Step | Code | Object Created | name | mark |
 |---:|---|---|---|---:|
 | 1 | `new Student("Alice", 85)` | s1 | Alice | 85 |
 | 2 | `new Student("Ben", 42)` | s2 | Ben | 42 |
 
-### Final Object State
+#### Final Object State
 
 | Object | name | mark |
 |---|---|---:|
@@ -434,7 +444,7 @@ The same constructor runs twice, but each object receives different values.
 
 ---
 
-## 10. Constructor vs Normal Method
+### 10. Constructor vs Normal Method
 
 Common exam trap: `public void Student(...)` is a normal method, not a constructor.
 
@@ -448,7 +458,7 @@ Constructors look similar to methods, but they are not the same.
 | When it runs | Automatically when `new` is used | Runs when called explicitly |
 | Example call | `new Student("Alice", 85)` | `s1.displayInfo()` |
 
-### Constructor
+#### Constructor
 
 ```java
 public Student(String studentName, int studentMark) {
@@ -457,7 +467,7 @@ public Student(String studentName, int studentMark) {
 }
 ```
 
-### Normal Method
+#### Normal Method
 
 ```java
 public void displayInfo() {
@@ -471,13 +481,13 @@ If you write `public void Student(...)`, it is not a constructor. It is a normal
 
 ---
 
-## 11. The `this` Keyword
+### 11. The `this` Keyword
 
 this / self example: `this` identifies the current object's attribute when a parameter has the same name.
 
 Sometimes constructor parameters have the same names as attributes.
 
-### Example
+#### Example
 
 ```java
 public class Student {
@@ -491,7 +501,7 @@ public class Student {
 }
 ```
 
-### Meaning
+#### Meaning
 
 | Code | Meaning |
 |---|---|
@@ -500,7 +510,7 @@ public class Student {
 | `this.mark` | the attribute of the current object |
 | `mark` | the constructor parameter |
 
-### Why Use `this`?
+#### Why Use `this`?
 
 `this` makes it clear that we are assigning parameter values into the object's attributes.
 
@@ -511,13 +521,13 @@ current object's name attribute = name parameter
 
 ---
 
-## 12. Constructor with Validation
+### 12. Constructor with Validation
 
 Constructor example: a constructor can check starting values before storing them in attributes.
 
 Constructors can also check whether starting values are valid.
 
-### Example
+#### Example
 
 ```java
 public class Student {
@@ -540,7 +550,7 @@ public class Student {
 }
 ```
 
-### Test
+#### Test
 
 ```java
 Student s1 = new Student("Alice", 85);
@@ -550,7 +560,7 @@ s1.displayInfo();
 s2.displayInfo();
 ```
 
-### Output
+#### Output
 
 ```text
 Alice scored 85
@@ -565,13 +575,13 @@ This connects constructors to selection and validation from B2.
 
 ---
 
-## 13. Multiple Constructors: Constructor Overloading
+### 13. Multiple Constructors: Constructor Overloading
 
 Object creation example: Java chooses the constructor that matches the arguments in the `new` call.
 
 A class can have more than one constructor if the parameter lists are different.
 
-### Example
+#### Example
 
 ```java
 public class Student {
@@ -594,7 +604,7 @@ public class Student {
 }
 ```
 
-### Test
+#### Test
 
 ```java
 Student s1 = new Student();
@@ -604,14 +614,14 @@ s1.displayInfo();
 s2.displayInfo();
 ```
 
-### Output
+#### Output
 
 ```text
 Unknown scored 0
 Alice scored 85
 ```
 
-### Explanation
+#### Explanation
 
 | Constructor Call | Constructor Used |
 |---|---|
@@ -620,7 +630,7 @@ Alice scored 85
 
 ---
 
-## 14. What If No Constructor Is Written?
+### 14. What If No Constructor Is Written?
 
 If a class has no constructor written by the programmer, Java provides a default no-argument constructor automatically.
 
@@ -658,7 +668,7 @@ Student s1 = new Student(); // error if no no-argument constructor exists
 
 ---
 
-## 15. Complete Student Class Example
+### 15. Complete Student Class Example
 
 ```java
 public class Student {
@@ -690,7 +700,7 @@ public class Student {
 }
 ```
 
-### TestStudent.java
+#### TestStudent.java
 
 ```java
 public class TestStudent {
@@ -708,7 +718,7 @@ public class TestStudent {
 }
 ```
 
-### Output
+#### Output
 
 ```text
 Unknown scored 0

@@ -1,4 +1,8 @@
-﻿# ERD Basics
+---
+outline: [2, 2]
+---
+
+# ERD Basics
 
 ## 1. Lesson Goals
 
@@ -37,6 +41,8 @@ An ERD is a planning diagram for a database. It shows entities, their attributes
 ---
 
 ## Start here: from scenario to ERD
+
+[Detailed explanations](#detailed-explanations-and-worked-examples) · [Find the syllabus skill](../course-overview/syllabus-checklist)
 
 When an ERD question gives you a written scenario, turn the words into a database design step by step:
 
@@ -101,7 +107,36 @@ A link table such as Enrollment may be needed.
 
 ---
 
-## 3. Key Terms
+## Cardinality and modality
+
+**SL focus: A3.2.2.** For each relationship, ask both **how many at most?** and **how many at least?** Cardinality often describes the maximum (`one` or `many`); modality describes the minimum (`zero` for optional, `one` for required). State both when the notation uses a range.
+
+| Range | Meaning |
+|---|---|
+| `0..1` | Optional, at most one |
+| `1..1` | Exactly one |
+| `0..*` | Zero or many |
+| `1..*` | One or many |
+
+A member may have **zero or many** loans; every loan belongs to **exactly one** member. A newly registered member can therefore exist without a loan. The Loan table needs a required MemberID foreign key. A simple one-to-many description alone does not tell you whether zero is permitted.
+
+### Practice: read the business rule
+
+Every booking must name exactly one room. A room may have no bookings. State the range in each direction and identify the foreign key's table.
+
+<details><summary>Answer</summary>
+
+For one booking, rooms are `1..1`; for one room, bookings are `0..*`. Put RoomID as a required foreign key in Booking. Do not require a new room to have a booking before it can be stored.
+
+</details>
+
+---
+
+## Detailed explanations and worked examples
+
+Use these sections when you need another explanation or a different example. For a first pass, complete the core route above and then attempt the practice below.
+
+### 3. Key Terms
 
 | English Term | 中文解释 | Exam-style meaning |
 |---|---|---|
@@ -125,12 +160,12 @@ A link table such as Enrollment may be needed.
 
 ---
 
-## 4. Concept Explanation
+### 4. Concept Explanation
 
 <LangBlock>
 <template #cn>
 
-### 中文讲解
+#### 中文讲解
 
 **ERD** 全称是：
 
@@ -205,7 +240,7 @@ relationship = link between things
 
 <template #en>
 
-### English Explanation
+#### English Explanation
 
 **ERD** stands for:
 
@@ -275,7 +310,7 @@ relationship = link between things
 
 ---
 
-## 5. What Is an ERD?
+### 5. What Is an ERD?
 
 An **Entity Relationship Diagram** is a visual model of a database.
 
@@ -289,7 +324,7 @@ cardinality
 keys
 ```
 
-### Example
+#### Example
 
 A simple library ERD may show:
 
@@ -311,11 +346,11 @@ An ERD is a diagram used to model the entities, attributes, and relationships in
 
 ---
 
-## 6. Why ERDs Are Used
+### 6. Why ERDs Are Used
 
 ERDs are used because they help design a database clearly before implementation.
 
-### Benefits
+#### Benefits
 
 | Benefit | Explanation |
 |---|---|
@@ -328,17 +363,17 @@ ERDs are used because they help design a database clearly before implementation.
 | Documentation | records database structure |
 | Supports normalization | helps identify poor table design |
 
-### Example
+#### Example
 
 Before creating a school database, an ERD can help decide whether `Course1`, `Course2`, and `Course3` should be fields in Student table or whether an Enrollment table is needed.
 
 ---
 
-## 7. Basic entity example: entity
+### 7. Basic entity example: entity
 
 An entity is a real-world object, person, place, event, or concept that data is stored about.
 
-### Examples
+#### Examples
 
 ```text
 Student
@@ -357,7 +392,7 @@ Player
 Match
 ```
 
-### Entity to Table
+#### Entity to Table
 
 In a relational database, an entity usually becomes a table.
 
@@ -368,7 +403,7 @@ Entity: Student
 Table: Student(StudentID, FirstName, LastName, Email)
 ```
 
-### Entity Instance
+#### Entity Instance
 
 An entity instance is one specific example of an entity.
 
@@ -379,11 +414,11 @@ Entity instance = Amy Chen
 
 ---
 
-## 8. Attribute example: attribute
+### 8. Attribute example: attribute
 
 An attribute is a property or detail of an entity.
 
-### Example: Student Entity
+#### Example: Student Entity
 
 Attributes:
 
@@ -396,7 +431,7 @@ Email
 GradeLevel
 ```
 
-### Example: Book Entity
+#### Example: Book Entity
 
 Attributes:
 
@@ -408,7 +443,7 @@ PublicationYear
 Category
 ```
 
-### Attribute to Field
+#### Attribute to Field
 
 In a table, attributes usually become fields/columns.
 
@@ -416,7 +451,7 @@ In a table, attributes usually become fields/columns.
 Entity attribute = table field
 ```
 
-### Good Attribute Choice
+#### Good Attribute Choice
 
 Attributes should describe the entity directly.
 
@@ -442,11 +477,11 @@ These probably belong in related tables.
 
 ---
 
-## 9. Relationship example: relationship
+### 9. Relationship example: relationship
 
 A relationship is a connection between entities.
 
-### Examples
+#### Examples
 
 ```text
 Student enrolls in Course
@@ -457,7 +492,7 @@ Player joins Match
 Teacher teaches Course
 ```
 
-### Relationship to Foreign Key
+#### Relationship to Foreign Key
 
 In relational tables, relationships are often implemented using foreign keys.
 
@@ -482,7 +517,7 @@ Order.CustomerID → Customer.CustomerID
 
 ---
 
-## 10. ERD Core Pattern
+### 10. ERD Core Pattern
 
 A simple ERD idea follows this pattern:
 
@@ -495,7 +530,7 @@ Entity B
 Cardinality
 ```
 
-### Example
+#### Example
 
 ```text
 Customer places Order
@@ -516,7 +551,7 @@ Order(OrderID, CustomerID, OrderDate)
 
 ---
 
-## 11. ERD Notation Preview
+### 11. ERD Notation Preview
 
 Different teachers and textbooks may use slightly different ERD notation.
 
@@ -534,7 +569,7 @@ Course(PK CourseID, CourseName)
 Enrollment(PK EnrollmentID, FK StudentID, FK CourseID, EnrollDate)
 ```
 
-### Mermaid Example
+#### Mermaid Example
 
 ```mermaid
 erDiagram
@@ -567,11 +602,11 @@ ERD symbols may vary. Focus on understanding entities, attributes, keys, and car
 
 ---
 
-## 12. Cardinality example: cardinality
+### 12. Cardinality example: cardinality
 
 Cardinality describes how many instances of one entity can relate to instances of another entity.
 
-### Common Types
+#### Common Types
 
 ```text
 one-to-one
@@ -579,7 +614,7 @@ one-to-many
 many-to-many
 ```
 
-### Examples
+#### Examples
 
 | Scenario | Cardinality |
 |---|---|
@@ -589,17 +624,17 @@ many-to-many
 | students take many courses | many-to-many |
 | products appear in many orders | many-to-many |
 
-### Exam Phrase
+#### Exam Phrase
 
 Cardinality shows the number of records in one table that can be associated with records in another table.
 
 ---
 
-## 13. One-to-One in ERD
+### 13. One-to-One in ERD
 
 A one-to-one relationship means one instance of Entity A relates to one instance of Entity B.
 
-### Example
+#### Example
 
 ```text
 Person has Passport
@@ -621,12 +656,12 @@ erDiagram
     }
 ```
 
-### Explanation
+#### Explanation
 
 One person has one passport.  
 One passport belongs to one person.
 
-### Use Cases
+#### Use Cases
 
 One-to-one may be used to:
 
@@ -639,11 +674,11 @@ control access to certain data
 
 ---
 
-## 14. One-to-Many in ERD
+### 14. One-to-Many in ERD
 
 A one-to-many relationship means one instance of Entity A can relate to many instances of Entity B.
 
-### Example
+#### Example
 
 ```text
 Customer places Order
@@ -666,12 +701,12 @@ erDiagram
     }
 ```
 
-### Explanation
+#### Explanation
 
 One customer can place many orders.  
 Each order belongs to one customer.
 
-### Foreign Key Placement
+#### Foreign Key Placement
 
 For one-to-many:
 
@@ -689,11 +724,11 @@ is the foreign key.
 
 ---
 
-## 15. Many-to-Many in ERD
+### 15. Many-to-Many in ERD
 
 A many-to-many relationship means many instances of Entity A can relate to many instances of Entity B.
 
-### Example
+#### Example
 
 ```text
 Student takes Course
@@ -737,11 +772,11 @@ erDiagram
 
 ---
 
-## 16. Link table example: linking table in ERD
+### 16. Link table example: linking table in ERD
 
 A linking table resolves a many-to-many relationship.
 
-### Linking Table Contains
+#### Linking Table Contains
 
 ```text
 its own primary key OR composite key
@@ -750,7 +785,7 @@ foreign key to second table
 optional relationship attributes
 ```
 
-### Example
+#### Example
 
 ```text
 Enrollment(EnrollmentID, StudentID, CourseID, EnrollDate, Status)
@@ -764,7 +799,7 @@ CourseID = FK to Course
 EnrollDate and Status = details about this enrollment
 ```
 
-### Other Examples
+#### Other Examples
 
 | Many-to-Many | Linking Table |
 |---|---|
@@ -776,7 +811,7 @@ EnrollDate and Status = details about this enrollment
 
 ---
 
-## 17. Primary Keys in ERDs
+### 17. Primary Keys in ERDs
 
 Primary keys are usually shown in the entity box.
 
@@ -791,7 +826,7 @@ LastName
 Email
 ```
 
-### Why Show Primary Keys?
+#### Why Show Primary Keys?
 
 Primary keys show:
 
@@ -801,7 +836,7 @@ how other tables can refer to this table
 which field should be unique and not null
 ```
 
-### Good Primary Key Examples
+#### Good Primary Key Examples
 
 ```text
 StudentID
@@ -815,7 +850,7 @@ AppointmentID
 
 ---
 
-## 18. Foreign Keys in ERDs
+### 18. Foreign Keys in ERDs
 
 Foreign keys show how one entity/table links to another.
 
@@ -829,7 +864,7 @@ FK CustomerID
 OrderDate
 ```
 
-### What This Means
+#### What This Means
 
 `CustomerID` in Order links to:
 
@@ -837,7 +872,7 @@ OrderDate
 Customer.CustomerID
 ```
 
-### Why Show Foreign Keys?
+#### Why Show Foreign Keys?
 
 Foreign keys show:
 
@@ -850,7 +885,7 @@ how referential integrity can be enforced
 
 ---
 
-## 19. From ERD to Tables
+### 19. From ERD to Tables
 
 A simple rule:
 
@@ -861,26 +896,26 @@ primary key → primary key field
 relationship → foreign key or linking table
 ```
 
-### Example ERD Idea
+#### Example ERD Idea
 
 ```text
 Customer places Order
 ```
 
-### Tables
+#### Tables
 
 ```text
 Customer(CustomerID, CustomerName, Email)
 Order(OrderID, CustomerID, OrderDate)
 ```
 
-### Explanation
+#### Explanation
 
 Because this is one-to-many, `CustomerID` appears as a foreign key in Order.
 
 ---
 
-## 20. From Scenario to ERD
+### 20. From Scenario to ERD
 
 When given a scenario, follow this process:
 
@@ -894,7 +929,7 @@ When given a scenario, follow this process:
 7. Check for redundancy and repeating groups.
 ```
 
-### Example Scenario
+#### Example Scenario
 
 ```text
 A library stores books and members. Members can borrow many books. Each loan stores loan date and return date.
@@ -917,14 +952,14 @@ Book appears in Loan
 
 ---
 
-## 21. Worked Example: School Courses
+### 21. Worked Example: School Courses
 
-### Scenario
+#### Scenario
 
 A school stores students and courses.  
 Students can take many courses, and each course can have many students.
 
-### Entities
+#### Entities
 
 ```text
 Student
@@ -932,7 +967,7 @@ Course
 Enrollment
 ```
 
-### ERD
+#### ERD
 
 ```mermaid
 erDiagram
@@ -960,21 +995,21 @@ erDiagram
     }
 ```
 
-### Explanation
+#### Explanation
 
 Student and Course have a many-to-many relationship, so Enrollment is used as a linking table.
 
 ---
 
-## 22. Worked Example: Library Loans
+### 22. Worked Example: Library Loans
 
-### Scenario
+#### Scenario
 
 A library has members and books.  
 A member can borrow many books.  
 A book can be borrowed many times over time.
 
-### Entities
+#### Entities
 
 ```text
 Member
@@ -982,7 +1017,7 @@ Book
 Loan
 ```
 
-### ERD
+#### ERD
 
 ```mermaid
 erDiagram
@@ -1010,21 +1045,21 @@ erDiagram
     }
 ```
 
-### Explanation
+#### Explanation
 
 Loan links Member and Book and stores details about borrowing.
 
 ---
 
-## 23. Worked Example: Online Shop
+### 23. Worked Example: Online Shop
 
-### Scenario
+#### Scenario
 
 A customer places orders.  
 An order can contain many products.  
 A product can appear in many orders.
 
-### Entities
+#### Entities
 
 ```text
 Customer
@@ -1033,7 +1068,7 @@ Product
 OrderItem
 ```
 
-### ERD
+#### ERD
 
 ```mermaid
 erDiagram
@@ -1067,21 +1102,21 @@ erDiagram
     }
 ```
 
-### Explanation
+#### Explanation
 
 OrderItem resolves the many-to-many relationship between Order and Product.
 
 ---
 
-## 24. Worked Example: Hospital Appointments
+### 24. Worked Example: Hospital Appointments
 
-### Scenario
+#### Scenario
 
 Patients make appointments with doctors.  
 A patient can have many appointments.  
 A doctor can have many appointments.
 
-### Entities
+#### Entities
 
 ```text
 Patient
@@ -1089,7 +1124,7 @@ Doctor
 Appointment
 ```
 
-### ERD
+#### ERD
 
 ```mermaid
 erDiagram
@@ -1117,21 +1152,21 @@ erDiagram
     }
 ```
 
-### Explanation
+#### Explanation
 
 Appointment links a patient and a doctor and stores the date/time details.
 
 ---
 
-## 25. Worked Example: Game Matches
+### 25. Worked Example: Game Matches
 
-### Scenario
+#### Scenario
 
 Players join matches.  
 Each match contains many players.  
 Each player can join many matches.
 
-### Entities
+#### Entities
 
 ```text
 Player
@@ -1139,7 +1174,7 @@ Match
 MatchPlayer
 ```
 
-### ERD
+#### ERD
 
 ```mermaid
 erDiagram
@@ -1166,7 +1201,7 @@ erDiagram
     }
 ```
 
-### Explanation
+#### Explanation
 
 MatchPlayer links Player and Match and can store score/result for that player's performance in that match.
 
@@ -1266,7 +1301,7 @@ is usually wrong because one customer can place many orders.
 
 ---
 
-## 28. ERD and Normalization Preview
+### 28. ERD and Normalization Preview
 
 ERDs support good database design, but normalization checks the design more formally.
 
@@ -1280,7 +1315,7 @@ delete anomalies
 inconsistency
 ```
 
-### Example
+#### Example
 
 If customer details are repeated in every order record, normalization suggests separating:
 
@@ -1295,7 +1330,7 @@ Normalization is covered in the next A3 page.
 
 ---
 
-## 29. ERD and SQL Preview
+### 29. ERD and SQL Preview
 
 SQL queries depend on ERD relationships.
 
@@ -1316,15 +1351,15 @@ Customer 1 ─── many Order
 
 and `Order.CustomerID` is a foreign key.
 
-### Key Idea
+#### Key Idea
 
 A good ERD makes SQL queries easier and clearer.
 
 ---
 
-## 30. ERD Scenario Answer Bank
+### 30. ERD Scenario Answer Bank
 
-### If Asked: “Identify entities”
+#### If Asked: “Identify entities”
 
 Use this structure:
 
@@ -1332,7 +1367,7 @@ Use this structure:
 The main entities are [A], [B], and [C] because the system needs to store data about these objects or concepts.
 ```
 
-### If Asked: “Identify attributes”
+#### If Asked: “Identify attributes”
 
 Use this structure:
 
@@ -1340,7 +1375,7 @@ Use this structure:
 For the [Entity] entity, suitable attributes include [ID], [name], [date/status/other details]. [ID] can be used as the primary key.
 ```
 
-### If Asked: “Explain relationship”
+#### If Asked: “Explain relationship”
 
 Use this structure:
 
@@ -1348,7 +1383,7 @@ Use this structure:
 The relationship between [A] and [B] is [one-to-many / many-to-many / one-to-one] because one [A] can relate to [number] [B], and one [B] can relate to [number] [A].
 ```
 
-### If Asked: “Explain linking table”
+#### If Asked: “Explain linking table”
 
 Use this structure:
 

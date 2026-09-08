@@ -1,4 +1,8 @@
-﻿# DNS and Web Access
+---
+outline: [2, 2]
+---
+
+# DNS and Web Access
 
 ## 1. Lesson Goals
 
@@ -21,6 +25,8 @@ By the end of this lesson, students should be able to:
 ---
 
 ## Start here: from URL to web page
+
+[Detailed explanations](#detailed-explanations-and-worked-examples) · [Find the syllabus skill](../course-overview/syllabus-checklist)
 
 When a user enters a URL, the browser must find the server and request the web page.
 
@@ -112,7 +118,11 @@ Students should not simply say “the browser opens the website”. A strong ans
 
 ---
 
-## 3. Key Terms
+## Detailed explanations and worked examples
+
+Use these sections when you need another explanation or a different example. For a first pass, complete the core route above and then attempt the practice below.
+
+### 3. Key Terms
 
 | English Term | 中文解释 | Exam-style meaning |
 |---|---|---|
@@ -138,12 +148,12 @@ Students should not simply say “the browser opens the website”. A strong ans
 
 ---
 
-## 4. Concept Explanation
+### 4. Concept Explanation
 
 <LangBlock>
 <template #cn>
 
-### 中文讲解
+#### 中文讲解
 
 当你在浏览器输入一个网址时，例如：
 
@@ -197,7 +207,7 @@ DNS helps humans use names, while networks use IP addresses.
 
 <template #en>
 
-### English Explanation
+#### English Explanation
 
 When you type a web address into a browser, for example:
 
@@ -252,13 +262,13 @@ DNS helps humans use names, while networks use IP addresses.
 
 ---
 
-## 5. What Is DNS?
+### 5. What Is DNS?
 
 DNS stands for **Domain Name System**.
 
 DNS resolves domain names into IP addresses.
 
-### Why DNS Exists
+#### Why DNS Exists
 
 Humans prefer names:
 
@@ -277,7 +287,7 @@ Computers and routers use addresses:
 
 DNS connects these two worlds.
 
-### Simple Definition
+#### Simple Definition
 
 ```text
 DNS translates a human-readable domain name into an IP address that can be used to locate the server.
@@ -289,14 +299,14 @@ DNS resolves domain names into IP addresses so that a client can locate and comm
 
 ---
 
-## 6. Domain Name vs IP Address
+### 6. Domain Name vs IP Address
 
 | Concept | Meaning | Example |
 |---|---|---|
 | Domain name | human-readable name | `www.example.com` |
 | IP address | network address used for routing | `93.184.216.34` |
 
-### Why Use Domain Names?
+#### Why Use Domain Names?
 
 Domain names are:
 
@@ -306,7 +316,7 @@ more meaningful than numbers
 more stable for users if server IP changes
 ```
 
-### Why Use IP Addresses?
+#### Why Use IP Addresses?
 
 IP addresses are needed because:
 
@@ -318,11 +328,11 @@ server locations must be identified on a network
 
 ---
 
-## 7. URL, Domain Name, and Webpage
+### 7. URL, Domain Name, and Webpage
 
 Students often mix these terms.
 
-### Example URL
+#### Example URL
 
 ```text
 https://www.example.com/cs/notes.html
@@ -335,17 +345,17 @@ https://www.example.com/cs/notes.html
 | `/cs/notes.html` | path to resource |
 | full line | URL |
 
-### Webpage
+#### Webpage
 
 The webpage is the content displayed by the browser after resources are received.
 
-### Website
+#### Website
 
 A website is a collection of related webpages and resources.
 
 ---
 
-## 8. Browser as Client
+### 8. Browser as Client
 
 A browser is client software.
 
@@ -358,7 +368,7 @@ Safari
 Firefox
 ```
 
-### Browser Role
+#### Browser Role
 
 The browser:
 
@@ -372,7 +382,7 @@ renders webpage for the user
 manages cookies, cache, and sessions
 ```
 
-### Client-Server Link
+#### Client-Server Link
 
 ```text
 browser = client
@@ -384,7 +394,7 @@ The server responds.
 
 ---
 
-## 9. Web Server
+### 9. Web Server
 
 A web server provides webpages and web resources to clients.
 
@@ -400,7 +410,7 @@ API responses
 database-generated pages
 ```
 
-### Server Role
+#### Server Role
 
 The web server:
 
@@ -413,7 +423,7 @@ sends HTTP/HTTPS response
 returns status codes and content
 ```
 
-### Example
+#### Example
 
 If the browser requests:
 
@@ -429,7 +439,7 @@ HTML content of index.html
 
 ---
 
-## 10. Basic Website Access Process
+### 10. Basic Website Access Process
 
 When a user enters a URL:
 
@@ -447,7 +457,7 @@ When a user enters a URL:
 11. Browser renders webpage.
 ```
 
-### Diagram
+#### Diagram
 
 ```mermaid
 sequenceDiagram
@@ -466,7 +476,7 @@ sequenceDiagram
 
 ---
 
-## 11. Step 1: User Enters URL
+### 11. Step 1: User Enters URL
 
 The user enters something like:
 
@@ -482,7 +492,7 @@ domain name = www.example.com
 path = /about
 ```
 
-### If Protocol Is Missing
+#### If Protocol Is Missing
 
 Modern browsers may automatically assume:
 
@@ -494,11 +504,11 @@ or search the typed text using a search engine if it is not a clear URL.
 
 ---
 
-## 12. Step 2: Browser Checks Cache
+### 12. Step 2: Browser Checks Cache
 
 The browser may check whether it already has some information stored.
 
-### Cache example
+#### Cache example
 
 Cache may include:
 
@@ -512,7 +522,7 @@ fonts
 cookies/session data
 ```
 
-### Why Cache Helps
+#### Why Cache Helps
 
 Cache can:
 
@@ -522,20 +532,20 @@ reduce network traffic
 avoid downloading unchanged resources again
 ```
 
-### Important
+#### Important
 
 Cache is not always used.  
 The browser may still need to contact the server to check if content has changed.
 
 ---
 
-## 13. Step 3: DNS Lookup
+### 13. Step 3: DNS Lookup
 
 If the browser does not already know the IP address, it needs DNS.
 
-### DNS lookup example
+#### DNS lookup example
 
-### DNS Lookup Goal
+#### DNS Lookup Goal
 
 ```text
 domain name → IP address
@@ -547,7 +557,7 @@ Example:
 www.example.com → 93.184.216.34
 ```
 
-### Simplified DNS Process
+#### Simplified DNS Process
 
 ```text
 1. Browser/OS checks local DNS cache.
@@ -556,14 +566,14 @@ www.example.com → 93.184.216.34
 4. IP address is returned to the client.
 ```
 
-### Important
+#### Important
 
 Students do not need every DNS server type unless required.  
 The key exam idea is that DNS resolves domain names to IP addresses.
 
 ---
 
-## 14. DNS Resolver and Cache
+### 14. DNS Resolver and Cache
 
 A DNS resolver helps find the IP address for a domain name.
 
@@ -576,7 +586,7 @@ company network
 public DNS provider
 ```
 
-### DNS Cache
+#### DNS Cache
 
 DNS results may be stored temporarily in:
 
@@ -587,7 +597,7 @@ router cache
 DNS resolver cache
 ```
 
-### Why Cache DNS?
+#### Why Cache DNS?
 
 Caching reduces:
 
@@ -597,13 +607,13 @@ DNS server load
 network traffic
 ```
 
-### Risk
+#### Risk
 
 If cached DNS information is old or poisoned, the user may be directed incorrectly.
 
 ---
 
-## 15. Step 4: Connection to Server
+### 15. Step 4: Connection to Server
 
 After the IP address is known, the browser can communicate with the server.
 
@@ -622,7 +632,7 @@ browser connects using port 80
 data is not encrypted by default
 ```
 
-### Ports
+#### Ports
 
 | Protocol | Common Port |
 |---|---:|
@@ -632,11 +642,11 @@ data is not encrypted by default
 
 ---
 
-## 16. Step 5: HTTP or HTTPS Request
+### 16. Step 5: HTTP or HTTPS Request
 
 The browser sends a request.
 
-### HTTP request example
+#### HTTP request example
 
 Example request idea:
 
@@ -645,7 +655,7 @@ GET /about HTTP/1.1
 Host: www.example.com
 ```
 
-### Request May Include
+#### Request May Include
 
 ```text
 resource path
@@ -657,7 +667,7 @@ accepted file types
 security/session information
 ```
 
-### GET and POST Preview
+#### GET and POST Preview
 
 | Method | Common Use |
 |---|---|
@@ -666,7 +676,7 @@ security/session information
 
 ---
 
-## 17. Step 6: Server Response
+### 17. Step 6: Server Response
 
 The web server sends a response.
 
@@ -682,7 +692,7 @@ images
 other resources
 ```
 
-### Common Status Codes
+#### Common Status Codes
 
 | Code | Meaning |
 |---:|---|
@@ -692,7 +702,7 @@ other resources
 | 404 | not found |
 | 500 | server error |
 
-### Example
+#### Example
 
 If a requested file does not exist:
 
@@ -702,11 +712,11 @@ server may return 404 Not Found
 
 ---
 
-## 18. Step 7: Packet Transfer
+### 18. Step 7: Packet Transfer
 
 Requests and responses are sent as packets across the network.
 
-### Packet transfer example
+#### Packet transfer example
 
 This involves:
 
@@ -718,7 +728,7 @@ IP addresses
 network access technologies
 ```
 
-### Example
+#### Example
 
 A webpage response may be too large for one packet.
 
@@ -735,7 +745,7 @@ The browser receives packets and reassembles the data.
 
 ---
 
-## 19. Step 8: Browser Renders Webpage
+### 19. Step 8: Browser Renders Webpage
 
 After receiving resources, the browser displays the page.
 
@@ -750,7 +760,7 @@ request extra resources
 display final webpage
 ```
 
-### Important
+#### Important
 
 A webpage is often made from many resources.
 
@@ -769,7 +779,7 @@ The browser may send multiple requests to load everything.
 
 ---
 
-## 20. HTTP vs HTTPS
+### 20. HTTP vs HTTPS
 
 | Feature | HTTP | HTTPS |
 |---|---|---|
@@ -780,7 +790,7 @@ The browser may send multiple requests to load everything.
 | Use today | less recommended | standard for modern websites |
 | Browser display | may show “Not secure” | usually shows lock icon |
 
-### Why HTTPS Matters
+#### Why HTTPS Matters
 
 HTTPS helps protect:
 
@@ -792,7 +802,7 @@ session cookies
 page content from tampering
 ```
 
-### HTTPS security example
+#### HTTPS security example
 
 ::: tip Exam Phrase
 HTTPS is more secure than HTTP because it encrypts data between the browser and server, helping protect confidentiality and integrity.
@@ -800,7 +810,7 @@ HTTPS is more secure than HTTP because it encrypts data between the browser and 
 
 ---
 
-## 21. TLS and Certificates Preview
+### 21. TLS and Certificates Preview
 
 HTTPS uses TLS to secure communication.
 
@@ -812,13 +822,13 @@ server authentication
 data integrity
 ```
 
-### Certificate
+#### Certificate
 
 A certificate helps the browser check that it is communicating with the correct server.
 
 If a certificate is invalid, the browser may show a warning.
 
-### Level Control
+#### Level Control
 
 Students do not need deep cryptography here.  
 The key idea is:
@@ -829,11 +839,11 @@ HTTPS = HTTP + encryption/security layer
 
 ---
 
-## 22. DNS and Security
+### 22. DNS and Security
 
 DNS is essential, but it can be attacked.
 
-### Risks
+#### Risks
 
 ```text
 DNS spoofing
@@ -843,7 +853,7 @@ malicious redirects
 fake websites
 ```
 
-### Example
+#### Example
 
 An attacker may try to make:
 
@@ -859,7 +869,7 @@ bankexample.com
 
 or may try to redirect a domain to a malicious IP address.
 
-### Protection Ideas
+#### Protection Ideas
 
 ```text
 HTTPS certificates
@@ -872,7 +882,7 @@ security filtering
 
 ---
 
-## 23. Web Access and TCP/IP Layers
+### 23. Web Access and TCP/IP Layers
 
 When accessing a website:
 
@@ -883,7 +893,7 @@ When accessing a website:
 | Internet | IP addressing and routing |
 | Network Access | Ethernet/Wi-Fi transmission |
 
-### Summary
+#### Summary
 
 ```text
 DNS finds IP address.
@@ -895,23 +905,23 @@ Wi-Fi/Ethernet sends frames locally.
 
 ---
 
-## 24. Web Access and Client-Server Model
+### 24. Web Access and Client-Server Model
 
 Web access is usually client-server.
 
-### Client
+#### Client
 
 ```text
 browser
 ```
 
-### Server
+#### Server
 
 ```text
 web server
 ```
 
-### Request-Response
+#### Request-Response
 
 ```text
 browser requests webpage
@@ -930,11 +940,11 @@ e-commerce systems
 
 ---
 
-## 25. Web Access and Packet Switching
+### 25. Web Access and Packet Switching
 
 Webpage data is transmitted using packets.
 
-### Why Packets?
+#### Why Packets?
 
 ```text
 large resources can be split
@@ -943,7 +953,7 @@ lost packets can be retransmitted if TCP is used
 many users can share network links
 ```
 
-### Example
+#### Example
 
 A single webpage can require many packet transfers for:
 
@@ -957,7 +967,7 @@ API data
 
 ---
 
-## 26. Worked Example: Opening a School LMS
+### 26. Worked Example: Opening a School LMS
 
 A student opens a school learning platform.
 
@@ -973,7 +983,7 @@ A student opens a school learning platform.
 9. Browser receives packets and renders page.
 ```
 
-### Components Involved
+#### Components Involved
 
 ```text
 browser
@@ -988,7 +998,7 @@ cache
 
 ---
 
-## 27. Worked Example: 404 Error
+### 27. Worked Example: 404 Error
 
 A user enters:
 
@@ -996,7 +1006,7 @@ A user enters:
 https://example.com/missing-page
 ```
 
-### What Happens?
+#### What Happens?
 
 ```text
 DNS may still work
@@ -1006,7 +1016,7 @@ server returns 404 Not Found
 browser displays an error page
 ```
 
-### Important
+#### Important
 
 A 404 error usually means:
 
@@ -1019,7 +1029,7 @@ It does not always mean DNS failed or internet is disconnected.
 
 ---
 
-## 28. Worked Example: DNS Problem
+### 28. Worked Example: DNS Problem
 
 A user enters a website domain, but the browser cannot find it.
 
@@ -1033,7 +1043,7 @@ domain does not exist
 DNS records misconfigured
 ```
 
-### Symptom
+#### Symptom
 
 The browser may show an error like:
 
@@ -1042,13 +1052,13 @@ server IP address could not be found
 DNS_PROBE_FINISHED_NXDOMAIN
 ```
 
-### Important
+#### Important
 
 If DNS fails, the browser may not know which IP address to contact.
 
 ---
 
-## 29. Worked Example: Slow Webpage
+### 29. Worked Example: Slow Webpage
 
 A webpage may load slowly because of:
 
@@ -1064,7 +1074,7 @@ weak Wi-Fi
 browser cache disabled
 ```
 
-### Good Explanation
+#### Good Explanation
 
 Do not just say:
 
@@ -1208,13 +1218,15 @@ Describe the steps that occur when a user enters a URL into a browser.
 
 Explain the role of the browser in web access.
 
-### Question 6
+### Question 6 (Review)
 
-Explain the role of a web server.
+[Review: Explain the role of a web server](../exam-practice/a1-a2-practice#review-7819e34b3e). Attempt the linked question again from memory before checking the explanation. This returns to the original exercise rather than introducing a new question.
+
+---
 
 ### Question 7
 
-Compare HTTP and HTTPS.
+Compare and contrast HTTP and HTTPS.
 
 ### Question 8
 

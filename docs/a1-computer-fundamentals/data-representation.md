@@ -1,4 +1,8 @@
-﻿# Data Representation
+---
+outline: [2, 2]
+---
+
+# Data Representation
 
 ## 1. Lesson Goals
 
@@ -19,6 +23,8 @@ By the end of this lesson, students should be able to:
 ---
 
 ## Start here: data is stored as binary
+
+[Detailed explanations](#detailed-explanations-and-worked-examples) · [Find the syllabus skill](../course-overview/syllabus-checklist)
 
 Computers store and process data using binary.
 
@@ -120,7 +126,46 @@ Students should understand that computers store and process all data as binary p
 
 ---
 
-## 3. Key Terms
+## Binary, decimal and hexadecimal conversions
+
+**SL focus: A1.2.1–A1.2.2.** Hexadecimal is base 16. Its digits are `0–9` and `A–F`, where `A = 10` through `F = 15`. One hexadecimal digit represents exactly four bits. Hexadecimal makes long binary patterns easier for people to read; the computer still stores bits.
+
+| Conversion | Method | Worked example |
+|---|---|---|
+| Binary to decimal | Add the place values with a `1` | `00101101₂ = 32 + 8 + 4 + 1 = 45₁₀` |
+| Decimal to binary | Select powers of two, or repeatedly divide by 2 and read remainders upwards | `45₁₀ = 00101101₂` in eight bits |
+| Hexadecimal to decimal | Multiply each digit by its power of 16 | `2D₁₆ = 2 × 16 + 13 = 45₁₀` |
+| Decimal to hexadecimal | Divide by 16; convert the remainder to a hex digit | `45 ÷ 16 = 2` remainder `13`, so `2D₁₆` |
+| Binary to hexadecimal | Group four bits from the right | `0010 1101₂ = 2D₁₆` |
+| Hexadecimal to binary | Write four bits for **each** hex digit | `A3₁₆ = 1010 0011₂` |
+
+For longer values, continue the place values: `1A3₁₆ = 1 × 256 + 10 × 16 + 3 = 419₁₀`. Leading zeroes preserve a specified width without changing an unsigned value. Do not drop zeroes inside a number.
+
+### Conversion practice
+
+Convert `11010110₂` to hexadecimal and decimal. Then write `94₁₀` in hexadecimal and eight-bit binary.
+
+<details><summary>Answer with working</summary>
+
+`1101 0110₂ = D6₁₆`. Its decimal value is `128 + 64 + 16 + 4 + 2 = 214`.
+
+`94 ÷ 16 = 5` remainder `14`, so `5E₁₆ = 0101 1110₂`.
+
+</details>
+
+### Video and compression
+
+A digital video represents a sequence of image frames, normally alongside encoded audio. More pixels per frame, greater colour depth, more frames per second or a longer duration increase the uncompressed data amount. A simple estimate for image data alone is `width × height × bits per pixel × frames per second × seconds`; audio, metadata and compression must be considered separately.
+
+Study [lossless run-length encoding and lossy transform coding](./compression) after the binary representation examples. Compression is part of the SL hardware-and-operation content, not an optional file-size trick.
+
+---
+
+## Detailed explanations and worked examples
+
+Use these sections when you need another explanation or a different example. For a first pass, complete the core route above and then attempt the practice below.
+
+### 3. Key Terms
 
 | English Term | 中文解释 | Exam-style meaning |
 |---|---|---|
@@ -145,12 +190,12 @@ Students should understand that computers store and process all data as binary p
 
 ---
 
-## 4. Concept Explanation
+### 4. Concept Explanation
 
 <LangBlock>
 <template #cn>
 
-### 中文讲解
+#### 中文讲解
 
 计算机内部使用电子电路工作。  
 这些电路最容易表示两种状态：
@@ -204,7 +249,7 @@ higher bit depth usually means larger sound file
 
 <template #en>
 
-### English Explanation
+#### English Explanation
 
 Computers work using electronic circuits.  
 These circuits can easily represent two states:
@@ -259,7 +304,7 @@ higher bit depth usually means larger sound file
 
 ---
 
-## 5. Why Computers Use Binary
+### 5. Why Computers Use Binary
 
 Computers use binary because digital circuits can reliably represent two states.
 
@@ -272,7 +317,7 @@ Computers use binary because digital circuits can reliably represent two states.
 | false | 0 |
 | true | 1 |
 
-### Why Not Use 10 Digits Directly?
+#### Why Not Use 10 Digits Directly?
 
 A computer could theoretically use more voltage levels, but two states are easier and more reliable.
 
@@ -291,7 +336,7 @@ Computers use binary because electronic circuits can reliably represent two stat
 
 ---
 
-## 6. Bits, Nibbles, Bytes, and Words
+### 6. Bits, Nibbles, Bytes, and Words
 
 | Unit | Size | Meaning |
 |---|---:|---|
@@ -300,7 +345,7 @@ Computers use binary because electronic circuits can reliably represent two stat
 | byte | 8 bits | common unit of storage |
 | word | depends on CPU | group of bits processed as a unit |
 
-### Examples
+#### Examples
 
 ```text
 1 bit: 1
@@ -308,7 +353,7 @@ Computers use binary because electronic circuits can reliably represent two stat
 8 bits: 10101100
 ```
 
-### Byte Example
+#### Byte Example
 
 A byte has 8 bits:
 
@@ -330,13 +375,13 @@ The meaning depends on how the data is interpreted.
 
 ---
 
-## 7. Place Values in Binary
+### 7. Place Values in Binary
 
 Binary is base 2.
 
 Each position has a value that is a power of 2.
 
-### 8-bit Place Values
+#### 8-bit Place Values
 
 | 128 | 64 | 32 | 16 | 8 | 4 | 2 | 1 |
 |---:|---:|---:|---:|---:|---:|---:|---:|
@@ -359,9 +404,9 @@ The denary value is:
 
 ---
 
-## 8. Binary to Denary
+### 8. Binary to Denary
 
-### Method
+#### Method
 
 ```text
 1. Write the place values.
@@ -369,9 +414,9 @@ The denary value is:
 3. Add the place values where the bit is 1.
 ```
 
-### Binary conversion example
+#### Binary conversion example
 
-### Example 1
+#### Example 1
 
 Convert:
 
@@ -397,7 +442,7 @@ Answer:
 01001101₂ = 77₁₀
 ```
 
-### Example 2
+#### Example 2
 
 ```text
 11111111₂ = 255₁₀
@@ -411,9 +456,9 @@ because:
 
 ---
 
-## 9. Denary to Binary
+### 9. Denary to Binary
 
-### Method
+#### Method
 
 Use place values from left to right.
 
@@ -436,7 +481,7 @@ So:
 106₁₀ = 01101010₂
 ```
 
-### Quick Check
+#### Quick Check
 
 ```text
 64 + 32 + 8 + 2 = 106
@@ -444,7 +489,7 @@ So:
 
 ---
 
-## 10. Range of Unsigned Binary
+### 10. Range of Unsigned Binary
 
 With n bits, unsigned binary can represent:
 
@@ -452,7 +497,7 @@ With n bits, unsigned binary can represent:
 0 to 2^n - 1
 ```
 
-### Examples
+#### Examples
 
 | Bits | Number of Patterns | Unsigned Range |
 |---:|---:|---|
@@ -462,7 +507,7 @@ With n bits, unsigned binary can represent:
 | 8 | 256 | 0 to 255 |
 | 16 | 65,536 | 0 to 65,535 |
 
-### 8-bit Example
+#### 8-bit Example
 
 The largest 8-bit unsigned value is:
 
@@ -472,11 +517,11 @@ The largest 8-bit unsigned value is:
 
 ---
 
-## 11. Overflow Preview
+### 11. Overflow Preview
 
 Overflow happens when a value is too large for the number of bits available.
 
-### Example
+#### Example
 
 If only 8 bits are available, the largest unsigned number is:
 
@@ -492,7 +537,7 @@ Trying to store:
 
 requires more than 8 bits.
 
-### Why This Matters
+#### Why This Matters
 
 Computers have fixed-size storage units.  
 If a result exceeds the available range, the system must handle it somehow.
@@ -503,7 +548,7 @@ This is a preview. Teach signed binary and overflow in more detail only if requi
 
 ---
 
-## 12. Characters
+### 12. Characters
 
 Computers represent characters using binary codes.
 
@@ -523,9 +568,9 @@ a
 A **character set** maps each character to a number.  
 That number is then stored in binary.
 
-### Text representation example
+#### Text representation example
 
-### Simple Example
+#### Simple Example
 
 ```text
 Character A → code 65 → binary 01000001
@@ -536,7 +581,7 @@ It stores a binary code that represents the character.
 
 ---
 
-## 13. ASCII
+### 13. ASCII
 
 ASCII is an older character set used for common English letters, digits, and symbols.
 
@@ -550,7 +595,7 @@ Examples:
 | 0 | 48 | 00110000 |
 | Space | 32 | 00100000 |
 
-### Limitation
+#### Limitation
 
 ASCII is limited and does not support all world languages and modern symbols.
 
@@ -566,7 +611,7 @@ many world scripts
 
 ---
 
-## 14. Unicode
+### 14. Unicode
 
 Unicode is a much larger character set designed to represent characters from many languages and symbol systems.
 
@@ -584,7 +629,7 @@ emoji
 many other scripts
 ```
 
-### Why Unicode Is Needed
+#### Why Unicode Is Needed
 
 A global computer system needs to represent many languages.
 
@@ -599,7 +644,7 @@ Hello
 
 Unicode allows these to be represented using standard codes.
 
-### ASCII vs Unicode
+#### ASCII vs Unicode
 
 | ASCII | Unicode |
 |---|---|
@@ -610,13 +655,13 @@ Unicode allows these to be represented using standard codes.
 
 ---
 
-## 15. Bitmap Images
+### 15. Bitmap Images
 
 A bitmap image is made of pixels.
 
 A **pixel** is a tiny picture element.
 
-### Simple Image Grid
+#### Simple Image Grid
 
 ```text
 pixel pixel pixel
@@ -627,7 +672,7 @@ pixel pixel pixel
 Each pixel has a colour.  
 The colour is represented using binary.
 
-### Important Image Factors
+#### Important Image Factors
 
 ```text
 resolution
@@ -638,7 +683,7 @@ These affect image quality and file size.
 
 ---
 
-## 16. Resolution
+### 16. Resolution
 
 Resolution is the number of pixels in an image.
 
@@ -660,7 +705,7 @@ Number of pixels:
 1920 × 1080 = 2,073,600 pixels
 ```
 
-### Higher Resolution
+#### Higher Resolution
 
 Higher resolution usually means:
 
@@ -674,11 +719,11 @@ more processing needed
 
 ---
 
-## 17. Colour Depth
+### 17. Colour Depth
 
 Colour depth is the number of bits used to represent the colour of each pixel.
 
-### Examples
+#### Examples
 
 | Colour Depth | Number of Colours |
 |---:|---:|
@@ -694,7 +739,7 @@ Formula:
 number of colours = 2^(colour depth)
 ```
 
-### Higher Colour Depth
+#### Higher Colour Depth
 
 Higher colour depth usually means:
 
@@ -706,7 +751,7 @@ larger file size
 
 ---
 
-## 18. Image File Size
+### 18. Image File Size
 
 Uncompressed bitmap file size can be estimated using:
 
@@ -720,7 +765,7 @@ Then convert bits to bytes:
 bytes = bits ÷ 8
 ```
 
-### Example
+#### Example
 
 Image:
 
@@ -736,18 +781,18 @@ File size:
 80,000 ÷ 8 = 10,000 bytes
 ```
 
-### Note
+#### Note
 
 Real image files may also include metadata and compression, so actual file size may differ.
 
 ---
 
-## 19. Sound Representation
+### 19. Sound Representation
 
 Sound is analogue in the real world.  
 Computers store sound digitally using samples.
 
-### Process
+#### Process
 
 ```text
 sound wave
@@ -766,7 +811,7 @@ number of channels
 
 ---
 
-## 20. Sampling Rate
+### 20. Sampling Rate
 
 Sampling rate is the number of samples taken per second.
 
@@ -783,7 +828,7 @@ Example:
 44.1 kHz = 44,100 samples per second
 ```
 
-### Higher Sampling Rate
+#### Higher Sampling Rate
 
 Higher sampling rate usually means:
 
@@ -795,7 +840,7 @@ larger file size
 
 ---
 
-## 21. Bit Depth for Sound
+### 21. Bit Depth for Sound
 
 Bit depth is the number of bits used to store each sound sample.
 
@@ -807,7 +852,7 @@ Example:
 24-bit sample
 ```
 
-### Higher Bit Depth
+#### Higher Bit Depth
 
 Higher bit depth usually means:
 
@@ -819,7 +864,7 @@ larger file size
 
 ---
 
-## 22. Sound File Size
+### 22. Sound File Size
 
 Uncompressed sound file size can be estimated using:
 
@@ -827,7 +872,7 @@ Uncompressed sound file size can be estimated using:
 file size in bits = sampling rate × bit depth × duration × channels
 ```
 
-### Example
+#### Example
 
 Mono sound:
 
@@ -845,17 +890,17 @@ File size:
 640,000 ÷ 8 = 80,000 bytes
 ```
 
-### Stereo
+#### Stereo
 
 Stereo has 2 channels, so file size doubles compared with mono if other settings stay the same.
 
 ---
 
-## 23. Compression Preview
+### 23. Compression Preview
 
 Compression reduces file size.
 
-### Compression example
+#### Compression example
 
 It can be:
 
@@ -864,7 +909,7 @@ lossless
 lossy
 ```
 
-### Lossless Compression
+#### Lossless Compression
 
 Lossless compression allows the original data to be restored exactly.
 
@@ -877,7 +922,7 @@ program files
 database backups
 ```
 
-### Lossy Compression
+#### Lossy Compression
 
 Lossy compression removes some data to reduce file size.
 
@@ -889,13 +934,13 @@ MP3 audio
 streaming video
 ```
 
-### Important
+#### Important
 
 Compression can make file size much smaller than raw bitmap or raw sound calculations.
 
 ---
 
-## 24. Worked Example: Text Message
+### 24. Worked Example: Text Message
 
 Message:
 
@@ -918,9 +963,9 @@ The computer stores the message as binary patterns.
 
 ---
 
-## 25. Worked Example: Image Size
+### 25. Worked Example: Image Size
 
-### Image file size example
+#### Image file size example
 
 A small image has:
 
@@ -952,9 +997,9 @@ using 1 KB ≈ 1000 bytes for simple estimation.
 
 ---
 
-## 26. Worked Example: Sound Size
+### 26. Worked Example: Sound Size
 
-### Sound file size example
+#### Sound file size example
 
 A sound file has:
 

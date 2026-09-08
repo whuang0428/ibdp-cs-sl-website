@@ -26,7 +26,11 @@ See the [PantryTrack Criterion D example](./worked-evidence-example#criterion-d-
 | Justification of techniques | Why the chosen technique is suitable | Shows decision-making, not just coding |
 | Testing evidence | Implemented tests with actual results | Shows the product was checked |
 | Video evidence | Product functionality and testing examples | Supports the written documentation |
-| Full source code appendix | Complete source code outside the main word count | Gives full technical evidence |
+| Full source code appendix | Required complete source code outside the main word count | Supports completeness; it is not used to award marks |
+
+## Evaluate the chosen techniques
+
+Criterion D carries 12 marks. Explain why the chosen algorithm and implementation suit the problem, and use evidence to judge correctness, reliability and efficiency. Compare a relevant alternative when it clarifies the choice. A list of programming features or screenshots without analysis is insufficient. Essential assessed explanations and selected code excerpts belong in the main report, not only in the unassessed appendix.
 
 ## 3. Development Is Not a Process Journal
 
@@ -193,7 +197,7 @@ The video should not be only a tour of the interface. It should demonstrate func
 
 The full source code should be included in the appendix, while Criterion D should use selected excerpts in the main documentation.
 
-Confirm the final appendix structure and upload packaging against the latest official guidance provided by your school. The public subject brief does not specify these detailed packaging rules.
+Submit full source code in the separate appendix PDF. The appendix is not assessed, so keep the selected excerpts and explanations needed to assess development in the main report. Follow your school’s final upload instructions.
 
 - Full source code belongs in the appendix.
 - Code excerpts in the main report should be selected and explained.

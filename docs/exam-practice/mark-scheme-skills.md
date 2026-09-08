@@ -1,4 +1,8 @@
-﻿# Mark Scheme Skills
+---
+outline: [2, 2]
+---
+
+# Mark Scheme Skills
 
 ## 1. Page Purpose
 
@@ -594,7 +598,7 @@ Test data should be separate so the model is evaluated on examples it has not se
 
 ## 15. For Compare Questions
 
-Compare questions require both sides.
+Compare and contrast questions require both sides.
 
 ### Weak
 

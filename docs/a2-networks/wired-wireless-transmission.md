@@ -1,11 +1,15 @@
-﻿# Wired and Wireless Transmission
+---
+outline: [2, 2]
+---
+
+# Wired and Wireless Transmission
 
 ## Page map
 
-- [Lesson goals](#1-lesson-goals)
-- [Syllabus mapping](#2-syllabus-mapping)
+- [Lesson goals](#_1-lesson-goals)
+- [Syllabus mapping](#_2-syllabus-mapping)
 - [Core checklist](#core-checklist)
-- [Key terms and detailed lesson](#3-key-terms)
+- [Key terms and detailed lesson](#_3-key-terms)
 
 ---
 
@@ -29,6 +33,8 @@ By the end of this lesson, students should be able to:
 ---
 
 ## Start here: choose by scenario
+
+[Detailed explanations](#detailed-explanations-and-worked-examples) · [Find the syllabus skill](../course-overview/syllabus-checklist)
 
 Transmission method questions often ask students to choose the most suitable option for a situation.
 
@@ -97,7 +103,11 @@ Wired and wireless transmission describe how data physically travels between dev
 
 ---
 
-## 3. Key Terms
+## Detailed explanations and worked examples
+
+Use these sections when you need another explanation or a different example. For a first pass, complete the core route above and then attempt the practice below.
+
+### 3. Key Terms
 
 | English Term | 中文解释 | Exam-style meaning |
 |---|---|---|
@@ -124,12 +134,12 @@ Wired and wireless transmission describe how data physically travels between dev
 
 ---
 
-## 4. Concept Explanation
+### 4. Concept Explanation
 
 <LangBlock>
 <template #cn>
 
-### 中文讲解
+#### 中文讲解
 
 网络中的数据必须通过某种方式从一个设备传到另一个设备。  
 这个过程叫做：
@@ -187,7 +197,7 @@ wireless headphones → Bluetooth is suitable
 
 <template #en>
 
-### English Explanation
+#### English Explanation
 
 Data in a network must travel from one device to another in some way.  
 This process is called:
@@ -246,13 +256,13 @@ wireless headphones → Bluetooth is suitable
 
 ---
 
-## 5. What Is Network Transmission?
+### 5. What Is Network Transmission?
 
 Network transmission means sending data between devices.
 
 Data is represented as signals as it travels.
 
-### Signal Examples
+#### Signal Examples
 
 | Transmission Type | Signal |
 |---|---|
@@ -262,7 +272,7 @@ Data is represented as signals as it travels.
 | Bluetooth | short-range radio waves |
 | mobile network | cellular radio signals |
 
-### Basic Process
+#### Basic Process
 
 ```text
 data
@@ -272,7 +282,7 @@ data
 → signal converted back into data
 ```
 
-### Diagram
+#### Diagram
 
 ```mermaid
 flowchart LR
@@ -284,7 +294,7 @@ flowchart LR
 
 ---
 
-## 6. Wired Transmission
+### 6. Wired Transmission
 
 Wired transmission uses physical cables to carry data signals.
 
@@ -298,7 +308,7 @@ fibre optic cable
 
 In many school and office LANs, the most common wired connection is Ethernet over twisted pair copper cable.
 
-### General Advantages
+#### General Advantages
 
 ```text
 stable connection
@@ -309,7 +319,7 @@ more difficult to intercept without physical access
 good for fixed devices
 ```
 
-### General Disadvantages
+#### General Disadvantages
 
 ```text
 requires cables
@@ -321,13 +331,13 @@ limited by cable length and infrastructure
 
 ---
 
-## 7. Ethernet Cable
+### 7. Ethernet Cable
 
 Ethernet cable is commonly used in wired LANs.
 
 It often uses twisted pair copper cable.
 
-### Common Uses
+#### Common Uses
 
 ```text
 desktop computers
@@ -340,7 +350,7 @@ routers
 gaming PCs
 ```
 
-### Why Ethernet Is Useful
+#### Why Ethernet Is Useful
 
 Ethernet is often preferred when:
 
@@ -352,9 +362,9 @@ high throughput is needed
 wireless signal is unreliable
 ```
 
-### Ethernet example
+#### Ethernet example
 
-### Example
+#### Example
 
 A school computer lab may connect desktop computers to a switch using Ethernet cables.
 
@@ -364,11 +374,11 @@ PC → Ethernet cable → switch → school LAN
 
 ---
 
-## 8. Copper Cable
+### 8. Copper Cable
 
 Copper cables carry data using electrical signals.
 
-### Advantages
+#### Advantages
 
 ```text
 widely available
@@ -377,7 +387,7 @@ easy to install for short/local distances
 suitable for many LANs
 ```
 
-### Disadvantages
+#### Disadvantages
 
 ```text
 affected by electromagnetic interference
@@ -386,7 +396,7 @@ lower maximum distance than fibre
 can be tapped if physically accessed
 ```
 
-### Twisted Pair
+#### Twisted Pair
 
 Twisted pair cable twists pairs of wires together to reduce interference.
 
@@ -394,11 +404,11 @@ Common Ethernet cables use twisted pair copper wiring.
 
 ---
 
-## 9. Fibre Optic Cable
+### 9. Fibre Optic Cable
 
 Fibre optic cable transmits data as pulses of light through thin glass or plastic fibres.
 
-### Advantages
+#### Advantages
 
 ```text
 very high bandwidth
@@ -409,7 +419,7 @@ lower signal loss over distance
 useful for backbone and long-distance links
 ```
 
-### Disadvantages
+#### Disadvantages
 
 ```text
 more expensive to install
@@ -418,7 +428,7 @@ can be harder to repair
 fragile if bent or damaged badly
 ```
 
-### Common Uses
+#### Common Uses
 
 ```text
 internet backbone
@@ -429,7 +439,7 @@ long-distance WAN connections
 school or campus backbone
 ```
 
-### Fibre optic example
+#### Fibre optic example
 
 ::: tip Exam Phrase
 Fibre optic cable uses pulses of light to transmit data and is suitable for high-speed, long-distance communication.
@@ -437,7 +447,7 @@ Fibre optic cable uses pulses of light to transmit data and is suitable for high
 
 ---
 
-## 10. Coaxial Cable Preview
+### 10. Coaxial Cable Preview
 
 Coaxial cable is a copper-based cable with shielding.
 
@@ -449,7 +459,7 @@ some broadband internet connections
 older networks
 ```
 
-### Characteristics
+#### Characteristics
 
 ```text
 better shielding than simple copper wire
@@ -461,7 +471,7 @@ For most school exam answers, Ethernet copper cable and fibre optic cable are mo
 
 ---
 
-## 11. Wireless Transmission
+### 11. Wireless Transmission
 
 Wireless transmission sends data without physical cables.
 
@@ -477,7 +487,7 @@ satellite communication
 infrared in some devices
 ```
 
-### General Advantages
+#### General Advantages
 
 ```text
 mobility
@@ -488,7 +498,7 @@ supports many device types
 useful where cables are difficult
 ```
 
-### General Disadvantages
+#### General Disadvantages
 
 ```text
 interference
@@ -502,11 +512,11 @@ latency may be higher or less stable
 
 ---
 
-## 12. Wi-Fi
+### 12. Wi-Fi
 
 Wi-Fi is a wireless technology used to connect devices to a LAN.
 
-### Common Uses
+#### Common Uses
 
 ```text
 phones
@@ -518,7 +528,7 @@ home networks
 office networks
 ```
 
-### Wi-Fi Needs
+#### Wi-Fi Needs
 
 Wi-Fi usually requires:
 
@@ -529,15 +539,15 @@ radio signal coverage
 security settings such as WPA2/WPA3
 ```
 
-### Wi-Fi example
+#### Wi-Fi example
 
-### Example
+#### Example
 
 ```text
 student laptop → Wi-Fi access point → switch/router → school network
 ```
 
-### Advantages
+#### Advantages
 
 ```text
 mobility
@@ -546,7 +556,7 @@ less cabling
 easy access in classrooms and public spaces
 ```
 
-### Disadvantages
+#### Disadvantages
 
 ```text
 interference from other networks/devices
@@ -558,11 +568,11 @@ speed shared by users
 
 ---
 
-## 13. Bluetooth
+### 13. Bluetooth
 
 Bluetooth is a short-range wireless technology.
 
-### Common Uses
+#### Common Uses
 
 ```text
 wireless headphones
@@ -575,7 +585,7 @@ game controllers
 short-range file/device communication
 ```
 
-### Advantages
+#### Advantages
 
 ```text
 low power
@@ -584,7 +594,7 @@ good for short-range personal devices
 does not need Wi-Fi router
 ```
 
-### Disadvantages
+#### Disadvantages
 
 ```text
 short range
@@ -594,15 +604,15 @@ security risks if pairing is weak
 not suitable for large high-speed networks
 ```
 
-### Bluetooth example
+#### Bluetooth example
 
-### Example
+#### Example
 
 Bluetooth is suitable for wireless headphones, but not for connecting an entire school computer lab to a server.
 
 ---
 
-## 14. Mobile Networks
+### 14. Mobile Networks
 
 Mobile networks use cellular infrastructure.
 
@@ -615,7 +625,7 @@ mobile data
 cellular networks
 ```
 
-### Components
+#### Components
 
 ```text
 mobile device
@@ -624,7 +634,7 @@ mobile provider network
 internet connection
 ```
 
-### Advantages
+#### Advantages
 
 ```text
 wide area mobility
@@ -633,7 +643,7 @@ useful for phones and mobile devices
 supports travel and remote work
 ```
 
-### Disadvantages
+#### Disadvantages
 
 ```text
 depends on coverage
@@ -645,11 +655,11 @@ network congestion can affect performance
 
 ---
 
-## 15. Satellite Communication Preview
+### 15. Satellite Communication Preview
 
 Satellite communication sends data through satellites.
 
-### Uses
+#### Uses
 
 ```text
 remote areas
@@ -660,14 +670,14 @@ GPS-related systems
 emergency communication
 ```
 
-### Advantages
+#### Advantages
 
 ```text
 wide coverage
 useful where cables and mobile networks are unavailable
 ```
 
-### Disadvantages
+#### Disadvantages
 
 ```text
 higher latency for some satellite types
@@ -678,7 +688,7 @@ bandwidth may be limited compared with fibre
 
 ---
 
-## 16. Wired vs Wireless Core Comparison
+### 16. Wired vs Wireless Core Comparison
 
 | Feature | Wired | Wireless |
 |---|---|---|
@@ -694,9 +704,9 @@ bandwidth may be limited compared with fibre
 
 ---
 
-## 17. Bandwidth and Throughput
+### 17. Bandwidth and Throughput
 
-### Bandwidth
+#### Bandwidth
 
 Bandwidth is the maximum data transfer capacity of a connection.
 
@@ -707,7 +717,7 @@ Example:
 100 Mbps broadband
 ```
 
-### Throughput
+#### Throughput
 
 Throughput is the actual data transfer rate achieved.
 
@@ -723,19 +733,19 @@ server limits
 number of users
 ```
 
-### Example
+#### Example
 
 A Wi-Fi network may advertise high bandwidth, but actual throughput may be lower if many students are connected.
 
 ---
 
-## 18. Latency
+### 18. Latency
 
 Latency is the delay in communication.
 
 It affects how quickly a response is received.
 
-### Low-latency Applications
+#### Low-latency Applications
 
 ```text
 online gaming
@@ -745,7 +755,7 @@ voice calls
 live streaming interaction
 ```
 
-### High Latency Causes Problems
+#### High Latency Causes Problems
 
 High latency may cause:
 
@@ -756,18 +766,18 @@ slow response in remote desktop
 poor real-time control
 ```
 
-### Wired vs Wireless
+#### Wired vs Wireless
 
 Wired connections often have lower and more stable latency.  
 Wireless latency can vary due to interference, signal strength, and congestion.
 
 ---
 
-## 19. Interference
+### 19. Interference
 
 Interference is unwanted signal disruption.
 
-### Wireless Interference Sources
+#### Wireless Interference Sources
 
 ```text
 other Wi-Fi networks
@@ -778,7 +788,7 @@ many users sharing same channel
 electrical devices
 ```
 
-### Wired Interference Sources
+#### Wired Interference Sources
 
 Copper cables can be affected by electromagnetic interference from:
 
@@ -793,11 +803,11 @@ Fibre optic cable is much less affected by electromagnetic interference because 
 
 ---
 
-## 20. Attenuation
+### 20. Attenuation
 
 Attenuation means signal weakening over distance.
 
-### Examples
+#### Examples
 
 ```text
 Wi-Fi signal becomes weaker far from access point
@@ -805,7 +815,7 @@ copper cable signal weakens over long distance
 fibre optic signal also weakens but can travel much further
 ```
 
-### Effects
+#### Effects
 
 Attenuation can cause:
 
@@ -817,7 +827,7 @@ more errors
 need for repeaters/amplifiers/access points
 ```
 
-### How to Reduce It
+#### How to Reduce It
 
 ```text
 shorter cable runs
@@ -830,7 +840,7 @@ better antenna/access point placement
 
 ---
 
-## 21. Range
+### 21. Range
 
 Range is the useful distance over which a transmission method works.
 
@@ -843,7 +853,7 @@ Range is the useful distance over which a transmission method works.
 | Mobile network | wide area through cell towers |
 | Satellite | very wide coverage |
 
-### Important
+#### Important
 
 Actual range depends on:
 
@@ -859,9 +869,9 @@ equipment quality
 
 ---
 
-## 22. Security Comparison
+### 22. Security Comparison
 
-### Wired Security
+#### Wired Security
 
 Wired networks may be more difficult to access remotely because an attacker often needs physical access to a cable or port.
 
@@ -876,7 +886,7 @@ physical security
 port security
 ```
 
-### Wireless Security
+#### Wireless Security
 
 Wireless signals can travel beyond walls, so they need strong protection.
 
@@ -891,16 +901,16 @@ disable weak encryption
 network monitoring
 ```
 
-### Important
+#### Important
 
 Wireless is not automatically unsafe, and wired is not automatically secure.  
 Both require proper security controls.
 
 ---
 
-## 23. Choosing Wired or Wireless
+### 23. Choosing Wired or Wireless
 
-### Use Wired When
+#### Use Wired When
 
 ```text
 device is fixed in place
@@ -911,7 +921,7 @@ security and reliability are priorities
 server or desktop lab connection is needed
 ```
 
-### Use Wireless When
+#### Use Wireless When
 
 ```text
 mobility is needed
@@ -922,9 +932,9 @@ phones/tablets/laptops are used
 public or flexible spaces are involved
 ```
 
-### Scenario choice example
+#### Scenario choice example
 
-### Scenario Table
+#### Scenario Table
 
 | Scenario | Better Choice | Reason |
 |---|---|---|
@@ -938,11 +948,11 @@ public or flexible spaces are involved
 
 ---
 
-## 24. Mixed Networks
+### 24. Mixed Networks
 
 Many real networks use both wired and wireless transmission.
 
-### Example: School Network
+#### Example: School Network
 
 ```text
 servers connect with wired Ethernet/fibre
@@ -952,7 +962,7 @@ students connect to access points using Wi-Fi
 router connects school network to ISP
 ```
 
-### Why Mix?
+#### Why Mix?
 
 A mixed design gives:
 
@@ -966,7 +976,7 @@ coverage across different spaces
 
 ---
 
-## 25. Worked Example: Home Network
+### 25. Worked Example: Home Network
 
 A home network may use:
 
@@ -978,7 +988,7 @@ Wi-Fi to phones/laptops
 Bluetooth for headphones/controller
 ```
 
-### Explanation
+#### Explanation
 
 ```text
 fibre/cable provides internet connection
@@ -990,7 +1000,7 @@ Bluetooth connects short-range personal devices
 
 ---
 
-## 26. Worked Example: School Network
+### 26. Worked Example: School Network
 
 A school may use:
 
@@ -1002,7 +1012,7 @@ Wi-Fi access points for student laptops/tablets
 firewall for security
 ```
 
-### Why This Design?
+#### Why This Design?
 
 ```text
 fibre supports high bandwidth
@@ -1014,7 +1024,7 @@ access points extend wireless coverage
 
 ---
 
-## 27. Worked Example: Hospital Network
+### 27. Worked Example: Hospital Network
 
 A hospital may need:
 
@@ -1027,7 +1037,7 @@ low latency for some medical systems
 high reliability
 ```
 
-### Why Wired for Critical Systems?
+#### Why Wired for Critical Systems?
 
 ```text
 more stable
@@ -1036,7 +1046,7 @@ more predictable latency
 easier to control physical access
 ```
 
-### Why Wireless Still Useful?
+#### Why Wireless Still Useful?
 
 ```text
 doctors/nurses use mobile devices
@@ -1046,11 +1056,11 @@ temporary devices may move between rooms
 
 ---
 
-## 28. Worked Example: Online Gaming
+### 28. Worked Example: Online Gaming
 
 A student plays an online FPS game.
 
-### Wired Ethernet
+#### Wired Ethernet
 
 Advantages:
 
@@ -1061,7 +1071,7 @@ less packet loss
 less interference
 ```
 
-### Wi-Fi
+#### Wi-Fi
 
 Advantages:
 
@@ -1071,17 +1081,17 @@ no cable needed
 works from different rooms
 ```
 
-### Recommendation
+#### Recommendation
 
 For competitive gaming, wired Ethernet is often preferred because latency and stability matter more than mobility.
 
 ---
 
-## 29. Connection to TCP/IP and Packet Switching
+### 29. Connection to TCP/IP and Packet Switching
 
 Transmission media carry the signals used by TCP/IP communication.
 
-### Relationship
+#### Relationship
 
 ```text
 Application creates data
@@ -1091,7 +1101,7 @@ network access layer transmits packets as signals
 wired or wireless media carry those signals
 ```
 
-### Example
+#### Example
 
 When opening a website over Wi-Fi:
 
@@ -1105,11 +1115,11 @@ HTTPS request
 
 ---
 
-## 30. Connection to Network Security
+### 30. Connection to Network Security
 
 Transmission method affects security planning.
 
-### Wireless Risks
+#### Wireless Risks
 
 ```text
 signal can be detected outside building
@@ -1118,7 +1128,7 @@ evil twin access points can trick users
 traffic can be intercepted if not encrypted
 ```
 
-### Wired Risks
+#### Wired Risks
 
 ```text
 unsecured wall ports can be used by unauthorized devices
@@ -1126,7 +1136,7 @@ cables/equipment can be physically accessed
 network closets can be tampered with
 ```
 
-### Protection
+#### Protection
 
 ```text
 encryption
@@ -1255,11 +1265,11 @@ Define wireless transmission.
 
 ### Question 3
 
-Compare copper cable and fibre optic cable.
+Compare and contrast copper cable and fibre optic cable.
 
 ### Question 4
 
-Compare Wi-Fi and Bluetooth.
+Compare and contrast Wi-Fi and Bluetooth.
 
 ### Question 5
 

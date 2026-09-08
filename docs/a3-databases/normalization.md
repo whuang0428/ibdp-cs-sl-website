@@ -1,11 +1,15 @@
-﻿# Normalization
+---
+outline: [2, 2]
+---
+
+# Normalization
 
 ## Page map
 
-- [Lesson goals](#1-lesson-goals)
-- [Syllabus mapping](#2-syllabus-mapping)
+- [Lesson goals](#_1-lesson-goals)
+- [Syllabus mapping](#_2-syllabus-mapping)
 - [Core checklist](#core-checklist)
-- [Key terms and detailed lesson](#3-key-terms)
+- [Key terms and detailed lesson](#_3-key-terms)
 
 ---
 
@@ -46,6 +50,8 @@ Normalization is a design process. It helps split data into well-structured rela
 ---
 
 ## Start here: normalization reduces repeated data
+
+[Detailed explanations](#detailed-explanations-and-worked-examples) · [Find the syllabus skill](../course-overview/syllabus-checklist)
 
 Normalization is used to organize data into well-structured tables.
 
@@ -136,7 +142,11 @@ When you meet a normalization or database design question, use this order:
 
 ---
 
-## 3. Key Terms
+## Detailed explanations and worked examples
+
+Use these sections when you need another explanation or a different example. For a first pass, complete the core route above and then attempt the practice below.
+
+### 3. Key Terms
 
 | English Term | 中文解释 | Exam-style meaning |
 |---|---|---|
@@ -162,12 +172,12 @@ When you meet a normalization or database design question, use this order:
 
 ---
 
-## 4. Concept Explanation
+### 4. Concept Explanation
 
 <LangBlock>
 <template #cn>
 
-### 中文讲解
+#### 中文讲解
 
 **Normalization（规范化）** 是整理 database tables 的过程。  
 它的目的不是让表格看起来更复杂，而是让数据更干净、更少重复、更不容易出错。
@@ -225,7 +235,7 @@ goal = reduce redundancy and improve consistency
 
 <template #en>
 
-### English Explanation
+#### English Explanation
 
 **Normalization** is the process of organizing database tables.  
 Its purpose is not to make tables more complicated, but to make data cleaner, less repeated, and less likely to become inconsistent.
@@ -284,11 +294,11 @@ goal = reduce redundancy and improve consistency
 
 ---
 
-## 5. What Is Normalization?
+### 5. What Is Normalization?
 
 Normalization is the process of organizing data in a relational database to reduce redundancy and improve data integrity.
 
-### Main Goals
+#### Main Goals
 
 ```text
 reduce unnecessary duplicated data
@@ -300,7 +310,7 @@ make tables focused on one entity
 improve data consistency
 ```
 
-### What Normalization Usually Does
+#### What Normalization Usually Does
 
 It often changes one large table into several smaller related tables.
 
@@ -327,11 +337,11 @@ Normalization is the process of organizing database tables to reduce data redund
 
 ---
 
-## 6. Why Normalization Is Needed
+### 6. Why Normalization Is Needed
 
 Poorly designed tables can cause serious data problems.
 
-### Example Poor Table
+#### Example Poor Table
 
 | StudentID | StudentName | CourseName | TeacherName | TeacherEmail |
 |---:|---|---|---|---|
@@ -339,7 +349,7 @@ Poorly designed tables can cause serious data problems.
 | 102 | Ben Wang | CS | Mr Lee | lee@school.edu |
 | 103 | Cara Liu | CS | Mr Lee | lee@school.edu |
 
-### Problem
+#### Problem
 
 Teacher data is repeated:
 
@@ -352,7 +362,7 @@ If the teacher email changes, every row must be updated.
 
 If one row is missed, the database becomes inconsistent.
 
-### Better Direction
+#### Better Direction
 
 Separate teacher data:
 
@@ -365,11 +375,11 @@ Enrollment(StudentID, CourseID)
 
 ---
 
-## 7. Redundancy
+### 7. Redundancy
 
 Redundancy means unnecessary duplication of data.
 
-### Example
+#### Example
 
 | OrderID | CustomerName | CustomerEmail | ProductName |
 |---:|---|---|---|
@@ -379,7 +389,7 @@ Redundancy means unnecessary duplication of data.
 
 The customer name and email are repeated for every order.
 
-### Why Redundancy Is Bad
+#### Why Redundancy Is Bad
 
 Redundancy can cause:
 
@@ -391,7 +401,7 @@ more difficult maintenance
 higher chance of human error
 ```
 
-### Normalized Direction
+#### Normalized Direction
 
 ```text
 Customer(CustomerID, CustomerName, CustomerEmail)
@@ -402,11 +412,11 @@ OrderItem(OrderID, ProductID, Quantity)
 
 ---
 
-## 8. Data Inconsistency
+### 8. Data Inconsistency
 
 Data inconsistency happens when the same data is stored in multiple places with different values.
 
-### Example
+#### Example
 
 | OrderID | CustomerName | CustomerEmail |
 |---:|---|---|
@@ -416,7 +426,7 @@ Data inconsistency happens when the same data is stored in multiple places with 
 
 Now the database has conflicting emails for the same customer.
 
-### Why It Happens
+#### Why It Happens
 
 It often happens because:
 
@@ -426,7 +436,7 @@ one copy is updated
 another copy is not updated
 ```
 
-### How Normalization Helps
+#### How Normalization Helps
 
 Normalization stores customer email once in Customer table.
 
@@ -438,11 +448,11 @@ CustomerID
 
 ---
 
-## 9. Anomalies Overview
+### 9. Anomalies Overview
 
 An anomaly is a problem caused by poor database design.
 
-### Main Types
+#### Main Types
 
 | Anomaly | Meaning |
 |---|---|
@@ -450,7 +460,7 @@ An anomaly is a problem caused by poor database design.
 | Update anomaly | repeated data must be updated in many places |
 | Deletion anomaly | deleting a row accidentally removes other useful data |
 
-### Simple Memory
+#### Simple Memory
 
 ```text
 insertion = problem adding data
@@ -460,11 +470,11 @@ deletion = problem removing data
 
 ---
 
-## 10. Update Anomaly
+### 10. Update Anomaly
 
 An update anomaly happens when the same data is repeated and must be updated in many places.
 
-### Example
+#### Example
 
 | StudentID | StudentName | CourseName | TeacherEmail |
 |---:|---|---|---|
@@ -483,7 +493,7 @@ If one row is missed:
 
 Now the data is inconsistent.
 
-### Normalization Fix
+#### Normalization Fix
 
 Store teacher email once:
 
@@ -494,11 +504,11 @@ Course(CourseID, CourseName, TeacherID)
 
 ---
 
-## 11. Insertion Anomaly
+### 11. Insertion Anomaly
 
 An insertion anomaly happens when you cannot add one type of data unless another unrelated type of data also exists.
 
-### Example
+#### Example
 
 Suppose this table stores courses only when at least one student enrolls:
 
@@ -514,7 +524,7 @@ Cannot add a new course unless a student is enrolled in it.
 
 If a new course "Economics" exists but no student has enrolled yet, where do we store it?
 
-### Normalization Fix
+#### Normalization Fix
 
 Separate Course table:
 
@@ -526,11 +536,11 @@ Now a course can be added even if no student is enrolled yet.
 
 ---
 
-## 12. Deletion Anomaly
+### 12. Deletion Anomaly
 
 A deletion anomaly happens when deleting one record accidentally removes other useful data.
 
-### Example
+#### Example
 
 | StudentID | StudentName | CourseName | TeacherName |
 |---:|---|---|---|
@@ -545,7 +555,7 @@ TeacherName = Mr Lee
 
 This is a problem because deleting an enrollment should not delete course or teacher information.
 
-### Normalization Fix
+#### Normalization Fix
 
 Store course and teacher in separate tables:
 
@@ -557,11 +567,11 @@ Enrollment(StudentID, CourseID)
 
 ---
 
-## 13. Normal Forms Overview
+### 13. Normal Forms Overview
 
 Normal forms are stages/rules used in normalization.
 
-### Common Student-Level Normal Forms
+#### Common Student-Level Normal Forms
 
 | Normal Form | Main Idea |
 |---|---|
@@ -569,7 +579,7 @@ Normal forms are stages/rules used in normalization.
 | 2NF | remove partial dependency on part of a composite key |
 | 3NF | remove dependency between non-key fields |
 
-### Simple Learning Version
+#### Simple Learning Version
 
 ```text
 1NF = each field stores one value, no repeated groups
@@ -583,7 +593,7 @@ Different courses may teach normalization depth differently. For SL-level unders
 
 ---
 
-## 14. First Normal Form: 1NF
+### 14. First Normal Form: 1NF
 
 A table is in first normal form if:
 
@@ -593,7 +603,7 @@ there are no repeating groups
 each record can be uniquely identified
 ```
 
-### Atomic Value
+#### Atomic Value
 
 Core example: a field that stores several course names in one cell is not atomic.
 
@@ -625,18 +635,18 @@ Enrollment(StudentID, CourseID)
 
 ---
 
-## 15. Repeating Groups
+### 15. Repeating Groups
 
 Repeating groups are repeated similar fields in the same table.
 
-### Core example: repeated course fields
+#### Core example: repeated course fields
 
 | StudentID | StudentName | Course1 | Course2 | Course3 |
 |---:|---|---|---|---|
 | 101 | Amy | CS | Math | English |
 | 102 | Ben | CS | Physics | null |
 
-### Problems
+#### Problems
 
 ```text
 limits number of courses
@@ -646,7 +656,7 @@ hard to add Course4
 hard to store course-specific details
 ```
 
-### 1NF Fix
+#### 1NF Fix
 
 Create separate rows or, better, related tables.
 
@@ -660,11 +670,11 @@ Enrollment(StudentID, CourseID)
 
 ---
 
-## 16. Non-atomic Fields
+### 16. Non-atomic Fields
 
 A non-atomic field stores multiple pieces of data in one field.
 
-### Useful extra example: splitting stored details
+#### Useful extra example: splitting stored details
 
 | StudentID | FullName | Address |
 |---:|---|---|
@@ -673,19 +683,19 @@ A non-atomic field stores multiple pieces of data in one field.
 `FullName` contains first and last name.  
 `Address` contains multiple pieces.
 
-### Possible Better Design
+#### Possible Better Design
 
 | StudentID | FirstName | LastName | Street | City | State |
 |---:|---|---|---|---|---|
 | 101 | Amy | Chen | 12 Green Street | Sydney | NSW |
 
-### Important
+#### Important
 
 You only split fields when the system needs to search, sort, validate, or update the parts separately.
 
 ---
 
-## 17. Second Normal Form: 2NF
+### 17. Second Normal Form: 2NF
 
 A table is in second normal form if:
 
@@ -696,7 +706,7 @@ and every non-key field depends on the whole primary key
 
 2NF mainly matters when a table has a composite key.
 
-### Core example: composite key
+#### Core example: composite key
 
 | StudentID | CourseID | StudentName | CourseName | FinalGrade |
 |---:|---|---|---|---|
@@ -717,7 +727,7 @@ CourseName depends only on CourseID
 FinalGrade depends on both StudentID and CourseID
 ```
 
-### 2NF Fix
+#### 2NF Fix
 
 Split into:
 
@@ -731,11 +741,11 @@ Now non-key fields depend on the correct key.
 
 ---
 
-## 18. Partial Dependency
+### 18. Partial Dependency
 
 A partial dependency happens when a non-key field depends on only part of a composite primary key.
 
-### Example
+#### Example
 
 Table:
 
@@ -763,7 +773,7 @@ So:
 StudentName and CourseName are partial dependencies
 ```
 
-### Fix
+#### Fix
 
 Move them to their own tables:
 
@@ -775,7 +785,7 @@ Enrollment(StudentID, CourseID, FinalGrade)
 
 ---
 
-## 19. Third Normal Form: 3NF
+### 19. Third Normal Form: 3NF
 
 A table is in third normal form if:
 
@@ -784,7 +794,7 @@ it is already in 2NF
 and non-key fields do not depend on other non-key fields
 ```
 
-### Core example: tutor details
+#### Core example: tutor details
 
 | StudentID | StudentName | TutorID | TutorName | TutorEmail |
 |---:|---|---:|---|---|
@@ -806,7 +816,7 @@ TutorID is not the primary key of this table
 
 This is a transitive dependency.
 
-### 3NF Fix
+#### 3NF Fix
 
 Split into:
 
@@ -819,7 +829,7 @@ Now tutor details are stored once.
 
 ---
 
-## 20. Transitive Dependency
+### 20. Transitive Dependency
 
 A transitive dependency happens when:
 
@@ -828,7 +838,7 @@ primary key determines non-key field
 and that non-key field determines another non-key field
 ```
 
-### Example
+#### Example
 
 ```text
 StudentID → TutorID
@@ -841,7 +851,7 @@ This means:
 TutorName depends on TutorID, not directly on StudentID
 ```
 
-### Fix
+#### Fix
 
 Move tutor details to Tutor table.
 
@@ -852,7 +862,7 @@ Tutor(TutorID, TutorName, TutorEmail)
 
 ---
 
-## 21. Simple Normalization Process
+### 21. Simple Normalization Process
 
 When normalizing a table:
 
@@ -868,7 +878,7 @@ When normalizing a table:
 9. Check whether the design reduces redundancy and anomalies.
 ```
 
-### Practical Exam Approach
+#### Practical Exam Approach
 
 For most scenario questions, you can explain:
 
@@ -881,11 +891,11 @@ avoid repeating groups and duplicated data
 
 ---
 
-## 22. Worked Example: Student Course Table
+### 22. Worked Example: Student Course Table
 
 Core example: use this first when revising how to split student, course, and teacher data.
 
-### Poor Table
+#### Poor Table
 
 | StudentID | StudentName | CourseID | CourseName | TeacherName |
 |---:|---|---|---|---|
@@ -893,7 +903,7 @@ Core example: use this first when revising how to split student, course, and tea
 | 102 | Ben | CS | Computer Science | Mr Lee |
 | 101 | Amy | MATH | Mathematics | Ms Smith |
 
-### Problems
+#### Problems
 
 ```text
 StudentName repeated
@@ -904,7 +914,7 @@ deletion anomaly if last student in course is removed
 mixed student, course, and teacher data
 ```
 
-### Normalized Tables
+#### Normalized Tables
 
 ```text
 Student(StudentID, StudentName)
@@ -913,7 +923,7 @@ Course(CourseID, CourseName, TeacherID)
 Enrollment(StudentID, CourseID)
 ```
 
-### Links
+#### Links
 
 ```text
 Enrollment.StudentID → Student.StudentID
@@ -923,18 +933,18 @@ Course.TeacherID → Teacher.TeacherID
 
 ---
 
-## 23. Worked Example: Library Loan Table
+### 23. Worked Example: Library Loan Table
 
 Core example: this is a clear anomaly example for repeated member and book details.
 
-### Poor Table
+#### Poor Table
 
 | LoanID | MemberName | MemberEmail | BookTitle | Author | LoanDate |
 |---:|---|---|---|---|---|
 | 1 | Amy | amy@email.com | Dune | Frank Herbert | 2026-05-01 |
 | 2 | Amy | amy@email.com | Foundation | Isaac Asimov | 2026-05-03 |
 
-### Problems
+#### Problems
 
 ```text
 member details repeated
@@ -944,7 +954,7 @@ cannot easily store book if never borrowed
 deleting loan may remove book/member details
 ```
 
-### Normalized Tables
+#### Normalized Tables
 
 ```text
 Member(MemberID, MemberName, MemberEmail)
@@ -952,7 +962,7 @@ Book(BookID, Title, Author)
 Loan(LoanID, MemberID, BookID, LoanDate, ReturnDate)
 ```
 
-### Links
+#### Links
 
 ```text
 Loan.MemberID → Member.MemberID
@@ -961,11 +971,11 @@ Loan.BookID → Book.BookID
 
 ---
 
-## 24. Worked Example: Online Shop
+### 24. Worked Example: Online Shop
 
 Useful extra example: this shows how a linking table can store quantities in an order.
 
-### Poor Table
+#### Poor Table
 
 | OrderID | CustomerName | CustomerEmail | ProductName | ProductPrice | Quantity |
 |---:|---|---|---|---:|---:|
@@ -973,7 +983,7 @@ Useful extra example: this shows how a linking table can store quantities in an 
 | 1 | Amy | amy@email.com | Mouse | 19.99 | 2 |
 | 2 | Amy | amy@email.com | Monitor | 179.99 | 1 |
 
-### Problems
+#### Problems
 
 ```text
 customer details repeated
@@ -983,7 +993,7 @@ updating product price may require many rows
 deleting an order may remove product information
 ```
 
-### Normalized Tables
+#### Normalized Tables
 
 ```text
 Customer(CustomerID, CustomerName, CustomerEmail)
@@ -992,24 +1002,24 @@ Product(ProductID, ProductName, ProductPrice)
 OrderItem(OrderID, ProductID, Quantity)
 ```
 
-### Explanation
+#### Explanation
 
 `OrderItem` resolves the relationship between orders and products.
 
 ---
 
-## 25. Worked Example: Hospital Appointment Table
+### 25. Worked Example: Hospital Appointment Table
 
 Useful extra example: this shows why repeated staff or department details can cause update problems.
 
-### Poor Table
+#### Poor Table
 
 | AppointmentID | PatientName | PatientDOB | DoctorName | DoctorDepartment | AppointmentDate |
 |---:|---|---|---|---|---|
 | 1 | Amy Chen | 2010-04-12 | Dr Singh | Cardiology | 2026-05-20 |
 | 2 | Ben Wang | 2009-09-03 | Dr Singh | Cardiology | 2026-05-21 |
 
-### Problems
+#### Problems
 
 ```text
 doctor details repeated
@@ -1019,7 +1029,7 @@ update anomaly if doctor changes department
 privacy and access control harder
 ```
 
-### Normalized Tables
+#### Normalized Tables
 
 ```text
 Patient(PatientID, PatientName, PatientDOB)
@@ -1030,18 +1040,18 @@ Appointment(AppointmentID, PatientID, DoctorID, AppointmentDate, AppointmentTime
 
 ---
 
-## 26. Worked Example: Game Match Table
+### 26. Worked Example: Game Match Table
 
 Useful extra example: this shows how normalization can avoid fixed fields such as Player1 and Player2.
 
-### Poor Table
+#### Poor Table
 
 | MatchID | Player1 | Player1Score | Player2 | Player2Score | MapName |
 |---:|---|---:|---|---:|---|
 | 1 | Alpha | 20 | Beta | 18 | Desert |
 | 2 | Alpha | 25 | Gamma | 21 | City |
 
-### Problems
+#### Problems
 
 ```text
 fixed number of players
@@ -1051,7 +1061,7 @@ hard to store player details consistently
 cannot support squad matches easily
 ```
 
-### Normalized Tables
+#### Normalized Tables
 
 ```text
 Player(PlayerID, Username, Rank)
@@ -1059,29 +1069,29 @@ Match(MatchID, MatchDate, MapName)
 MatchPlayer(MatchID, PlayerID, Score, Result)
 ```
 
-### Explanation
+#### Explanation
 
 `MatchPlayer` links players to matches and supports any number of players.
 
 ---
 
-## 27. Normalization and ERDs
+### 27. Normalization and ERDs
 
 Normalization often changes the ERD.
 
-### Poor ERD Idea
+#### Poor ERD Idea
 
 ```text
 Student has Course1, Course2, Course3
 ```
 
-### Improved ERD
+#### Improved ERD
 
 ```text
 Student --- Enrollment --- Course
 ```
 
-### Why?
+#### Why?
 
 The improved ERD:
 
@@ -1092,7 +1102,7 @@ uses keys to link tables
 reduces duplicated course data
 ```
 
-### Key Idea
+#### Key Idea
 
 Normalization and ERD design work together.
 
@@ -1100,11 +1110,11 @@ A good ERD often already avoids many normalization problems.
 
 ---
 
-## 28. Normalization and SQL
+### 28. Normalization and SQL
 
 Normalized tables often require joins when querying.
 
-### Example
+#### Example
 
 Tables:
 
@@ -1123,7 +1133,7 @@ JOIN Enrollment ON Student.StudentID = Enrollment.StudentID
 JOIN Course ON Enrollment.CourseID = Course.CourseID;
 ```
 
-### Trade-off
+#### Trade-off
 
 Normalization reduces redundancy but may require more joins.
 
@@ -1131,7 +1141,7 @@ This is usually acceptable because it improves data consistency and design quali
 
 ---
 
-## 29. Benefits of Normalization
+### 29. Benefits of Normalization
 
 | Benefit | Explanation |
 |---|---|
@@ -1146,7 +1156,7 @@ This is usually acceptable because it improves data consistency and design quali
 
 ---
 
-## 30. Possible Disadvantages or Trade-offs
+### 30. Possible Disadvantages or Trade-offs
 
 Normalization is useful, but there are trade-offs.
 
@@ -1158,7 +1168,7 @@ Normalization is useful, but there are trade-offs.
 | Performance considerations | many joins may affect performance in very large systems |
 | Design time | careful analysis is needed |
 
-### Important
+#### Important
 
 These trade-offs do not mean normalization is bad.  
 They mean database design must balance:
@@ -1173,11 +1183,11 @@ exam/system requirements
 
 ---
 
-## 31. Denormalization Preview
+### 31. Denormalization and Performance
 
 Denormalization means intentionally adding some redundancy back into a database.
 
-### Why It Might Be Done
+#### Why It Might Be Done
 
 ```text
 improve query performance
@@ -1187,7 +1197,7 @@ support data warehousing
 cache frequently used values
 ```
 
-### Risk
+#### Risk
 
 Denormalization can reintroduce:
 
@@ -1197,16 +1207,15 @@ inconsistency
 update anomalies
 ```
 
-### Level Control
+#### Level Control
 
-For this course, normalization is the main focus.  
-Denormalization is only a useful preview for understanding trade-offs.
+Evaluating denormalization is SL core (A3.2.7). Start with a correct normalized design, then judge whether a measured query-performance need justifies controlled redundancy. Explain how duplicated values will be kept consistent; extra storage and update work are part of the trade-off.
 
 ---
 
-## 32. Scenario Answer Bank
+### 32. Scenario Answer Bank
 
-### If Asked: “Why normalize?”
+#### If Asked: “Why normalize?”
 
 Use this structure:
 
@@ -1214,7 +1223,7 @@ Use this structure:
 Normalization reduces unnecessary duplicated data and helps prevent insertion, update, and deletion anomalies. It organizes data into related tables with primary and foreign keys, improving data consistency and integrity.
 ```
 
-### If Asked: “Identify poor design”
+#### If Asked: “Identify poor design”
 
 Use this structure:
 
@@ -1222,7 +1231,7 @@ Use this structure:
 This table is poorly designed because it stores data about multiple entities in one table / contains repeating groups / repeats the same data many times. This can cause redundancy and anomalies.
 ```
 
-### If Asked: “Suggest normalized tables”
+#### If Asked: “Suggest normalized tables”
 
 Use this structure:
 
@@ -1230,7 +1239,7 @@ Use this structure:
 The data should be split into separate tables such as [A], [B], and [C]. Each table should have a primary key, and foreign keys should be used to link related tables.
 ```
 
-### If Asked: “Explain anomaly”
+#### If Asked: “Explain anomaly”
 
 Use this structure:
 
@@ -1240,7 +1249,7 @@ This is a [update/insertion/deletion] anomaly because [explain what operation ca
 
 ---
 
-## 33. Detailed misconception table
+### 33. Detailed misconception table
 
 | Mistake | Why it is wrong | Better understanding |
 |---|---|---|
@@ -1335,13 +1344,17 @@ Suitable tables include `Student`, `Course`, and a linking table such as `Enroll
 
 ## 35. Independent Practice
 
-### Question 1
+### Question 1 (Review)
 
-Define normalization.
+[Review: Define normalization](../exam-practice/a3-a4-practice#review-e5e80c4534). Attempt the linked question again from memory before checking the explanation. This returns to the original exercise rather than introducing a new question.
 
-### Question 2
+---
 
-Explain why normalization is useful.
+### Question 2 (Review)
+
+[Review: Explain why normalization is useful](../exam-practice/a3-a4-practice#review-ad2e9f61a5). Attempt the linked question again from memory before checking the explanation. This returns to the original exercise rather than introducing a new question.
+
+---
 
 ### Question 3
 

@@ -1,11 +1,25 @@
-﻿# A1 and A2 Practice
+---
+outline: [2, 2]
+---
+
+# A1 and A2 Practice
+
+::: tip Choose a practice mode
+This collection mixes new exercises with explicit Review links for retrieval practice. It is not a single timed paper. For a self-contained test, use the [original mock bank](./mini-mock-exam-bank) or the [Paper 2 integrated set](./paper-2-integrated-practice).
+:::
+
+## SL practice route
+
+SL starts with CPU/memory, binary/hexadecimal, logic, OS functions, cloud, network types, devices, packets, transmission, firewalls and encryption. Also practise compression, three-variable Boolean simplification, scheduling and network addressing through the linked lessons. Full TCP/IP layer-model analysis and compiler/interpreter detail are labelled further study.
+
+[Compression practice](../a1-computer-fundamentals/compression) · [Network addressing practice](../a2-networks/network-architecture-addressing) · [SL syllabus checklist](../course-overview/syllabus-checklist)
 
 ## Page map
 
-- [Page purpose](#1-page-purpose)
-- [Practice targets](#2-a1-and-a2-practice-targets)
-- [Quick revision map](#4-quick-revision-map)
-- [Exam technique](#5-exam-technique-for-a1-and-a2)
+- [Page purpose](#_1-page-purpose)
+- [Practice targets](#_2-a1-and-a2-practice-targets)
+- [Quick revision map](#_4-quick-revision-map)
+- [Exam technique](#_5-exam-technique-for-a1-and-a2)
 
 ---
 
@@ -183,6 +197,8 @@ Encryption protects data during transmission by converting it into unreadable ci
 
 ## 6. Practice Set 1: CPU and Registers
 
+<a id="review-22f022a133"></a>
+
 ### Question 1 [2 marks]
 
 Define CPU.
@@ -250,16 +266,9 @@ The accumulator is a CPU register used to store intermediate results during arit
 
 ## 7. Practice Set 2: Fetch-Decode-Execute Cycle
 
-### Question 1 [3 marks]
+### Question 1 (Review)
 
-Describe the fetch stage of the fetch-decode-execute cycle.
-
-<details>
-<summary>Mark Scheme Style Answer</summary>
-
-During the fetch stage, the CPU uses the program counter to identify the address of the next instruction. The address is copied to the memory address register, and the instruction is fetched from memory into the memory data register/current instruction register. The program counter is then updated to point to the next instruction.
-
-</details>
+[Review: Describe the fetch stage of the fetch-decode-execute cycle](../a1-computer-fundamentals/fetch-decode-execute#review-29882ccb3f). Attempt the linked question again from memory before checking the explanation. This returns to the original exercise rather than introducing a new question.
 
 ---
 
@@ -304,16 +313,9 @@ Registers are used because they provide very fast storage inside the CPU. The pr
 
 ## 8. Practice Set 3: Memory and Storage
 
-### Question 1 [4 marks]
+### Question 1 (Review)
 
-Distinguish between RAM and ROM.
-
-<details>
-<summary>Mark Scheme Style Answer</summary>
-
-RAM is volatile primary memory used to store data and instructions currently in use. Its contents are lost when power is switched off. ROM is non-volatile memory that stores permanent instructions, such as startup instructions, and retains its contents without power.
-
-</details>
+[Review: Distinguish between RAM and ROM](../a1-computer-fundamentals/primary-memory#review-356b4f58ca). Attempt the linked question again from memory before checking the explanation. This returns to the original exercise rather than introducing a new question.
 
 ---
 
@@ -332,7 +334,7 @@ Cache memory is small, fast memory located close to or inside the CPU. It stores
 
 ### Question 3 [4 marks]
 
-Compare primary memory and secondary storage.
+Compare and contrast primary memory and secondary storage.
 
 <details>
 <summary>Mark Scheme Style Answer</summary>
@@ -505,6 +507,8 @@ Construct a truth table for `A OR B`.
 
 ---
 
+<a id="review-c9b4150a65"></a>
+
 ### Question 4 [4 marks]
 
 Explain the difference between AND and OR.
@@ -519,6 +523,8 @@ AND outputs 1 only when both inputs are 1. OR outputs 1 when at least one input 
 ---
 
 ## 11. Practice Set 6: Operating Systems
+
+<a id="review-86c94b02e8"></a>
 
 ### Question 1 [2 marks]
 
@@ -545,6 +551,8 @@ An operating system manages memory by allocating memory to programs and freeing 
 </details>
 
 ---
+
+<a id="review-2f8c0592e1"></a>
 
 ### Question 3 [3 marks]
 
@@ -574,6 +582,10 @@ A user interface allows users to interact with the computer system without direc
 
 ## 12. Practice Set 7: Cloud Computing and Software Translation
 
+::: info Study scope
+Cloud computing is SL core. Compiler/interpreter questions in this set are HL extension.
+:::
+
 ### Question 1 [3 marks]
 
 Distinguish between IaaS, PaaS, and SaaS.
@@ -600,9 +612,11 @@ PaaS provides a ready-made development and deployment environment, so developers
 
 ---
 
+<a id="review-290f28b590"></a>
+
 ### Question 3 [4 marks]
 
-Compare compiled and interpreted code.
+Compare and contrast compiled and interpreted code.
 
 <details>
 <summary>Mark Scheme Style Answer</summary>
@@ -669,7 +683,7 @@ A router forwards packets between different networks using IP addresses, allowin
 
 ### Question 4 [4 marks]
 
-Compare a router and a switch.
+Compare and contrast a router and a switch.
 
 <details>
 <summary>Mark Scheme Style Answer</summary>
@@ -708,20 +722,17 @@ In a peer-to-peer network, devices communicate directly and can share resources 
 
 ---
 
-### Question 3 [6 marks]
+### Question 3 (Review)
 
-Compare client-server and peer-to-peer networks.
-
-<details>
-<summary>Mark Scheme Style Answer</summary>
-
-Client-server networks use a central server to provide services and manage resources, while peer-to-peer networks allow devices to share resources directly. Client-server networks can be easier to manage centrally and secure, but the server may become a single point of failure. Peer-to-peer networks can be cheaper and simpler for small groups but may be harder to manage and secure as they grow.
-
-</details>
+[Review: Compare and contrast client-server and peer-to-peer networks](../a2-networks/client-server-peer-to-peer#review-c1ecde445d). Attempt the linked question again from memory before checking the explanation. This returns to the original exercise rather than introducing a new question.
 
 ---
 
 ## 15. Practice Set 10: TCP/IP Model
+
+::: info Study scope
+HL extension: full layer-model analysis. SL still needs the device/layer associations and named protocol roles.
+:::
 
 ### Question 1 [4 marks]
 
@@ -780,6 +791,8 @@ Protocols are needed because they define agreed rules for communication between 
 
 ## 16. Practice Set 11: Packet Switching
 
+<a id="review-fd8271c9c1"></a>
+
 ### Question 1 [4 marks]
 
 Describe packet switching.
@@ -793,16 +806,9 @@ Packet switching splits data into smaller packets before transmission. Each pack
 
 ---
 
-### Question 2 [3 marks]
+### Question 2 (Review)
 
-Explain one advantage of packet switching.
-
-<details>
-<summary>Mark Scheme Style Answer</summary>
-
-Packet switching uses network resources efficiently because packets from different communications can share the same network links. If one route is unavailable, packets may be sent by another route.
-
-</details>
+[Review: Explain one advantage of packet switching](../interactive-demos/packet-switching#review-f36299771b). Attempt the linked question again from memory before checking the explanation. This returns to the original exercise rather than introducing a new question.
 
 ---
 
@@ -860,6 +866,8 @@ The browser uses DNS to resolve the domain name into an IP address. It sends a r
 
 ---
 
+<a id="review-7819e34b3e"></a>
+
 ### Question 3 [3 marks]
 
 Explain the role of a web server.
@@ -877,7 +885,7 @@ A web server stores or generates web pages and resources. It responds to request
 
 ### Question 1 [4 marks]
 
-Compare fiber-optic cable and twisted-pair cable.
+Compare and contrast fiber-optic cable and twisted-pair cable.
 
 <details>
 <summary>Mark Scheme Style Answer</summary>
@@ -887,6 +895,8 @@ Fiber-optic cable transmits data using light through glass or plastic fibers, wh
 </details>
 
 ---
+
+<a id="review-a924a6e465"></a>
 
 ### Question 2 [3 marks]
 
@@ -1031,6 +1041,8 @@ NAT maps private IP addresses used inside a local network to a public IP address
 
 ---
 
+<a id="review-74cb27133c"></a>
+
 ### Question 4 [4 marks]
 
 Distinguish between authentication and authorization.
@@ -1046,9 +1058,13 @@ Authentication verifies the identity of a user or device, such as checking a use
 
 ## 21. Practice Set 16: Mixed A1 Exam Questions
 
+::: info Study scope
+Use the syllabus checklist: compiler/interpreter questions in this mixed set are HL extension.
+:::
+
 ### Question 1 [4 marks]
 
-Compare RAM and cache memory.
+Compare and contrast RAM and cache memory.
 
 <details>
 <summary>Mark Scheme Style Answer</summary>
@@ -1157,7 +1173,7 @@ Allowing personal devices can reduce hardware costs and improve convenience beca
 
 ---
 
-## 23. Mini Mock: A1 Computer Fundamentals
+## 23. Mixed Topic Review: A1 Computer Fundamentals
 
 ### Instructions
 
@@ -1253,16 +1269,9 @@ An operating system manages memory by allocating memory to running programs and 
 
 ---
 
-### Question 6 [6 marks]
+### Question 6 (Review)
 
-Compare compiled and interpreted code.
-
-<details>
-<summary>Mark Scheme Style Answer</summary>
-
-Compiled code is translated into machine code before execution, often producing an executable file. Interpreted code is translated and executed line by line at runtime. Compiled programs may execute faster after compilation, while interpreted programs may be easier to test and debug because errors can be found line by line.
-
-</details>
+[Review: Compare and contrast compiled and interpreted code](#review-290f28b590). Attempt the linked question again from memory before checking the explanation. This returns to the original exercise rather than introducing a new question.
 
 ---
 
@@ -1279,7 +1288,7 @@ One advantage of cloud storage is accessibility because users can access files f
 
 ---
 
-## 24. Mini Mock: A2 Networks
+## 24. Mixed Topic Review: A2 Networks
 
 ### Instructions
 
@@ -1288,6 +1297,8 @@ Attempt the questions before checking the mark scheme.
 Total: 30 marks.
 
 ---
+
+<a id="review-de476ac431"></a>
 
 ### Question 1 [2 marks]
 
@@ -1337,16 +1348,9 @@ DNS translates a human-readable domain name into an IP address. This allows a br
 
 ---
 
-### Question 4 [5 marks]
+### Question 4 (Review)
 
-Describe packet switching.
-
-<details>
-<summary>Mark Scheme Style Answer</summary>
-
-Packet switching splits data into smaller packets before transmission. Each packet includes addressing information and may travel independently across the network. Packets may take different routes and are reassembled at the destination.
-
-</details>
+[Review: Describe packet switching](#review-fd8271c9c1). Attempt the linked question again from memory before checking the explanation. This returns to the original exercise rather than introducing a new question.
 
 ---
 
@@ -1363,16 +1367,9 @@ Encryption converts data into unreadable ciphertext using a key. If the data is 
 
 ---
 
-### Question 6 [6 marks]
+### Question 6 (Review)
 
-Compare client-server and peer-to-peer networks.
-
-<details>
-<summary>Mark Scheme Style Answer</summary>
-
-A client-server network uses central servers to provide services or resources to client devices. A peer-to-peer network allows devices to share resources directly without a central server. Client-server networks can be easier to manage and secure centrally, while peer-to-peer networks can be cheaper and simpler for small networks but harder to control as they grow.
-
-</details>
+[Review: Compare and contrast client-server and peer-to-peer networks](../a2-networks/client-server-peer-to-peer#review-c1ecde445d). Attempt the linked question again from memory before checking the explanation. This returns to the original exercise rather than introducing a new question.
 
 ---
 

@@ -1,11 +1,15 @@
-﻿# Core Vocabulary CN-EN
+---
+outline: [2, 2]
+---
+
+# Core Vocabulary CN-EN
 
 ## Page map
 
-- [Lesson goals](#1-lesson-goals)
-- [How to use this page](#2-how-to-use-this-page)
-- [Bilingual explanation](#3-bilingual-explanation)
-- [Core answer formula](#4-core-answer-formula)
+- [Lesson goals](#_1-lesson-goals)
+- [How to use this page](#_2-how-to-use-this-page)
+- [Bilingual explanation](#_3-bilingual-explanation)
+- [Core answer formula](#_4-core-answer-formula)
 
 ---
 
@@ -531,7 +535,8 @@ A firewall monitors incoming and outgoing network traffic and blocks traffic tha
 |---|---|
 | Give reason | because, since, as a result |
 | Show effect | therefore, so, this means that |
-| Compare | both, whereas, while, however |
+| Compare | both, similarly, in both cases |
+| Compare and contrast | both, whereas, while, however |
 | Add point | also, another reason is, in addition |
 | Give example | for example, such as, this could include |
 | Show limitation | however, although, a limitation is |

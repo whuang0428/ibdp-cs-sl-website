@@ -1,11 +1,15 @@
-﻿# Database Security and Privacy
+---
+outline: [2, 2]
+---
+
+# Database Security and Privacy
 
 ## Page map
 
-- [Lesson goals](#1-lesson-goals)
-- [Syllabus mapping](#2-syllabus-mapping)
+- [Lesson goals](#_1-lesson-goals)
+- [Syllabus mapping](#_2-syllabus-mapping)
 - [Core checklist](#core-checklist)
-- [Key terms and detailed lesson](#3-key-terms)
+- [Key terms and detailed lesson](#_3-key-terms)
 
 ---
 
@@ -47,6 +51,8 @@ Database security protects data from unauthorized access, damage, loss, and misu
 ---
 
 ## Start here: security vs privacy
+
+[Detailed explanations](#detailed-explanations-and-worked-examples) · [Find the syllabus skill](../course-overview/syllabus-checklist)
 
 Start this page by separating two ideas.
 
@@ -129,7 +135,11 @@ The school, hospital, online shop, and cloud examples later in this page are use
 
 ---
 
-## 3. Key Terms
+## Detailed explanations and worked examples
+
+Use these sections when you need another explanation or a different example. For a first pass, complete the core route above and then attempt the practice below.
+
+### 3. Key Terms
 
 | English Term | 中文解释 | Exam-style meaning |
 |---|---|---|
@@ -159,12 +169,12 @@ The school, hospital, online shop, and cloud examples later in this page are use
 
 ---
 
-## 4. Concept Explanation
+### 4. Concept Explanation
 
 <LangBlock>
 <template #cn>
 
-### 中文讲解
+#### 中文讲解
 
 数据库经常保存非常重要的数据，例如：
 
@@ -232,7 +242,7 @@ privacy = use personal data properly and responsibly
 
 <template #en>
 
-### English Explanation
+#### English Explanation
 
 Databases often store very important data, such as:
 
@@ -301,7 +311,7 @@ privacy = use personal data properly and responsibly
 
 ---
 
-## 5. Security vs Privacy
+### 5. Security vs Privacy
 
 Security and privacy are related, but not the same.
 
@@ -310,7 +320,7 @@ Security and privacy are related, but not the same.
 | Security | How do we protect data from threats? | use authentication and encryption |
 | Privacy | How should personal data be collected and used? | collect only necessary data and get consent |
 
-### Example
+#### Example
 
 A school database may be secure if:
 
@@ -330,17 +340,17 @@ student data is shared with unrelated companies
 users are not told how data is used
 ```
 
-### Key Idea
+#### Key Idea
 
 Good systems need both security and privacy.
 
 ---
 
-## 6. Why Databases Need Protection
+### 6. Why Databases Need Protection
 
 Databases are valuable targets because they may contain large amounts of useful or sensitive data.
 
-### Risks
+#### Risks
 
 ```text
 personal data may be stolen
@@ -353,7 +363,7 @@ trust may be damaged
 financial loss may occur
 ```
 
-### Example: School Database
+#### Example: School Database
 
 A school database may contain:
 
@@ -373,7 +383,7 @@ If this data is leaked or changed, students and the school may be harmed.
 
 ---
 
-## 7. Common Database Threats
+### 7. Common Database Threats
 
 | Threat | Meaning |
 |---|---|
@@ -392,11 +402,11 @@ If this data is leaked or changed, students and the school may be harmed.
 
 ---
 
-## 8. Unauthorized Access
+### 8. Unauthorized Access
 
 Unauthorized access means someone accesses a database, table, record, or function without permission.
 
-### Causes
+#### Causes
 
 ```text
 weak passwords
@@ -409,7 +419,7 @@ publicly exposed database
 lost or stolen device
 ```
 
-### Impacts
+#### Impacts
 
 ```text
 data theft
@@ -421,7 +431,7 @@ loss of trust
 legal consequences
 ```
 
-### Protection
+#### Protection
 
 ```text
 strong authentication
@@ -436,11 +446,11 @@ regular permission review
 
 ---
 
-## 9. Data Breach
+### 9. Data Breach
 
 A data breach happens when data is accessed, disclosed, copied, or lost without authorization.
 
-### Examples
+#### Examples
 
 ```text
 student records leaked online
@@ -450,7 +460,7 @@ cloud database accidentally made public
 backup drive is lost
 ```
 
-### Effects
+#### Effects
 
 ```text
 privacy harm
@@ -462,7 +472,7 @@ identity theft
 loss of user trust
 ```
 
-### Protection
+#### Protection
 
 ```text
 access control
@@ -476,11 +486,11 @@ incident response plan
 
 ---
 
-## 10. SQL Injection
+### 10. SQL Injection
 
 SQL injection is an attack where malicious SQL is inserted into user input.
 
-### Example Idea
+#### Example Idea
 
 A login form expects:
 
@@ -491,7 +501,7 @@ password
 
 An attacker enters input designed to change the SQL query.
 
-### Why It Is Dangerous
+#### Why It Is Dangerous
 
 SQL injection may allow attackers to:
 
@@ -504,7 +514,7 @@ create admin accounts
 extract full database
 ```
 
-### Protection
+#### Protection
 
 ```text
 input validation
@@ -522,9 +532,9 @@ SQL injection can occur when user input is included in an SQL query without prop
 
 ---
 
-## 11. Simple SQL Injection Example
+### 11. Simple SQL Injection Example
 
-### Unsafe Idea
+#### Unsafe Idea
 
 ```sql
 SELECT *
@@ -535,7 +545,7 @@ AND Password = 'inputPassword';
 
 If user input is inserted directly into the query, malicious input can change the meaning of the query.
 
-### Safer Idea
+#### Safer Idea
 
 Use parameterized queries / prepared statements:
 
@@ -545,7 +555,7 @@ user input is treated as data
 input cannot easily become SQL code
 ```
 
-### Student-Level Understanding
+#### Student-Level Understanding
 
 You do not need to write secure backend code here.  
 You should understand:
@@ -559,7 +569,7 @@ limit database permissions
 
 ---
 
-## 12. Insider Misuse
+### 12. Insider Misuse
 
 An insider is someone who already has legitimate access.
 
@@ -573,7 +583,7 @@ admin exports database for personal use
 developer uses production data for testing without permission
 ```
 
-### Protection
+#### Protection
 
 ```text
 least privilege
@@ -586,13 +596,13 @@ staff training
 monitor unusual activity
 ```
 
-### Key Idea
+#### Key Idea
 
 Not all threats come from outside attackers.
 
 ---
 
-## 13. Accidental Data Loss
+### 13. Accidental Data Loss
 
 Not all database problems are caused by attackers.
 
@@ -609,7 +619,7 @@ software bug
 power failure
 ```
 
-### Protection
+#### Protection
 
 ```text
 regular backups
@@ -621,14 +631,14 @@ audit logs
 recovery procedures
 ```
 
-### Example
+#### Example
 
 A staff member accidentally deletes all attendance records for a term.  
 A recent backup and transaction log may help restore the data.
 
 ---
 
-## 14. Malware and Ransomware
+### 14. Malware and Ransomware
 
 Malware can affect database systems by:
 
@@ -641,11 +651,11 @@ logging keystrokes
 disrupting services
 ```
 
-### Ransomware
+#### Ransomware
 
 Ransomware may encrypt database files or backups and demand payment.
 
-### Protection
+#### Protection
 
 ```text
 anti-malware
@@ -660,11 +670,11 @@ user training
 
 ---
 
-## 15. Database Misconfiguration
+### 15. Database Misconfiguration
 
 Misconfiguration means incorrect settings that expose data or weaken protection.
 
-### Examples
+#### Examples
 
 ```text
 database server open to public internet
@@ -676,7 +686,7 @@ debug error messages reveal SQL structure
 cloud storage set to public
 ```
 
-### Protection
+#### Protection
 
 ```text
 secure configuration checklist
@@ -690,7 +700,7 @@ least privilege
 
 ---
 
-## 16. Authentication
+### 16. Authentication
 
 Authentication checks user identity.
 
@@ -700,7 +710,7 @@ It answers:
 Who are you?
 ```
 
-### Examples
+#### Examples
 
 ```text
 username and password
@@ -710,7 +720,7 @@ biometric login
 single sign-on
 ```
 
-### Strong Authentication
+#### Strong Authentication
 
 Good authentication may include:
 
@@ -722,14 +732,14 @@ account lockout after failed attempts
 secure password reset process
 ```
 
-### Important
+#### Important
 
 Authentication alone is not enough.  
 After identifying the user, the system still needs authorization.
 
 ---
 
-## 17. Authorization
+### 17. Authorization
 
 Authorization decides what an authenticated user can access or do.
 
@@ -739,7 +749,7 @@ It answers:
 What are you allowed to do?
 ```
 
-### Example
+#### Example
 
 In a school database:
 
@@ -751,7 +761,7 @@ In a school database:
 | Admin | manage user accounts and system settings |
 | Parent | view own child's records |
 
-### Key Idea
+#### Key Idea
 
 Different users should have different permissions.
 
@@ -761,11 +771,11 @@ Authentication verifies identity, while authorization controls what data or acti
 
 ---
 
-## 18. Access Control
+### 18. Access Control
 
 Access control manages who can access data and what operations they can perform.
 
-### Common Permissions
+#### Common Permissions
 
 ```text
 read
@@ -778,7 +788,7 @@ backup
 restore
 ```
 
-### Example
+#### Example
 
 A receptionist in a hospital may be allowed to:
 
@@ -796,17 +806,17 @@ delete audit logs
 change database schema
 ```
 
-### Least Privilege
+#### Least Privilege
 
 Users should only have the minimum access needed to do their work.
 
 ---
 
-## 19. Role-Based Access Control
+### 19. Role-Based Access Control
 
 Role-based access control assigns permissions to roles rather than individual users.
 
-### Example Roles
+#### Example Roles
 
 ```text
 Student
@@ -818,7 +828,7 @@ Manager
 CustomerSupport
 ```
 
-### Benefits
+#### Benefits
 
 ```text
 easier permission management
@@ -828,17 +838,17 @@ simpler onboarding and offboarding
 helps enforce least privilege
 ```
 
-### Example
+#### Example
 
 Instead of giving each teacher permissions one by one, the system gives the `Teacher` role access to relevant class records.
 
 ---
 
-## 20. Password Storage
+### 20. Password Storage
 
 Databases should not store passwords as plain text.
 
-### Bad
+#### Bad
 
 ```text
 Password = myPassword123
@@ -846,7 +856,7 @@ Password = myPassword123
 
 If the database leaks, attackers can immediately read the passwords.
 
-### Better
+#### Better
 
 Passwords should be stored using:
 
@@ -856,22 +866,22 @@ salt
 strong password algorithms
 ```
 
-### Student-Level Meaning
+#### Student-Level Meaning
 
 The system should store a protected version of the password, not the original password itself.
 
-### Important
+#### Important
 
 Encryption and hashing are different.  
 Hashing is one-way and commonly used for password storage.
 
 ---
 
-## 21. Encryption
+### 21. Encryption
 
 Encryption converts readable data into unreadable form using a key.
 
-### Data in Transit
+#### Data in Transit
 
 Data moving across a network should be protected.
 
@@ -881,7 +891,7 @@ Example:
 HTTPS/TLS protects data between browser and server
 ```
 
-### Data at Rest
+#### Data at Rest
 
 Stored database data or backups may also be encrypted.
 
@@ -893,7 +903,7 @@ encrypted backup storage
 encrypted disk
 ```
 
-### What Encryption Helps Protect
+#### What Encryption Helps Protect
 
 ```text
 confidentiality
@@ -903,18 +913,18 @@ data on stolen devices
 data intercepted in transit
 ```
 
-### Limitation
+#### Limitation
 
 Encryption does not control who is allowed to access data after they log in.  
 Permissions are still needed.
 
 ---
 
-## 22. Backup and Recovery
+### 22. Backup and Recovery
 
 Backups are copies of data used to restore the database after loss or damage.
 
-### Backups Help Against
+#### Backups Help Against
 
 ```text
 accidental deletion
@@ -925,7 +935,7 @@ failed updates
 disaster
 ```
 
-### Good Backup Practice
+#### Good Backup Practice
 
 ```text
 regular backups
@@ -937,17 +947,17 @@ multiple versions
 documented recovery plan
 ```
 
-### Key Exam Point
+#### Key Exam Point
 
 A backup is only useful if it can be restored successfully.
 
 ---
 
-## 23. Audit Logs
+### 23. Audit Logs
 
 Audit logs record database activity.
 
-### Logs May Record
+#### Logs May Record
 
 ```text
 who logged in
@@ -960,7 +970,7 @@ data exports
 permission changes
 ```
 
-### Benefits
+#### Benefits
 
 ```text
 detect suspicious activity
@@ -971,17 +981,17 @@ identify misuse
 improve future security
 ```
 
-### Privacy Note
+#### Privacy Note
 
 Logs may also contain personal data, so they must be protected.
 
 ---
 
-## 24. Input Validation
+### 24. Input Validation
 
 Input validation checks whether input is acceptable before it is processed or stored.
 
-### Examples
+#### Examples
 
 ```text
 email must contain @
@@ -992,7 +1002,7 @@ required fields cannot be blank
 username length must be reasonable
 ```
 
-### Security Benefit
+#### Security Benefit
 
 Input validation can reduce:
 
@@ -1003,21 +1013,21 @@ some injection attempts
 data integrity problems
 ```
 
-### Important
+#### Important
 
 Input validation helps, but SQL injection protection should also use parameterized queries.
 
 ---
 
-## 25. Software Updates and Patches
+### 25. Software Updates and Patches
 
 Database systems, servers, and applications need updates.
 
-### Why?
+#### Why?
 
 Attackers may exploit known vulnerabilities in outdated software.
 
-### Systems to Update
+#### Systems to Update
 
 ```text
 DBMS
@@ -1030,7 +1040,7 @@ cloud services
 backup tools
 ```
 
-### Good Practice
+#### Good Practice
 
 ```text
 apply security patches
@@ -1061,11 +1071,11 @@ monitor vulnerability announcements
 
 ---
 
-## 27. Privacy Principles
+### 27. Privacy Principles
 
 Database privacy focuses on responsible handling of personal data.
 
-### Common Privacy Principles
+#### Common Privacy Principles
 
 | Principle | Meaning |
 |---|---|
@@ -1081,9 +1091,9 @@ Database privacy focuses on responsible handling of personal data.
 
 ---
 
-## 28. Personal Data and Sensitive Data
+### 28. Personal Data and Sensitive Data
 
-### Personal Data
+#### Personal Data
 
 Personal data can identify a person.
 
@@ -1100,7 +1110,7 @@ photo
 account username
 ```
 
-### Sensitive Data
+#### Sensitive Data
 
 Sensitive data may cause greater harm if exposed.
 
@@ -1117,17 +1127,17 @@ password-related data
 location history
 ```
 
-### Key Idea
+#### Key Idea
 
 More sensitive data usually needs stronger protection and stricter access control.
 
 ---
 
-## 29. Data Minimization
+### 29. Data Minimization
 
 Data minimization means collecting only the data needed for a clear purpose.
 
-### Example
+#### Example
 
 A school lunch ordering system may need:
 
@@ -1148,7 +1158,7 @@ parent income
 unrelated family details
 ```
 
-### Why It Matters
+#### Why It Matters
 
 Collecting less data reduces:
 
@@ -1162,15 +1172,15 @@ misuse risk
 
 ---
 
-## 30. Purpose Limitation
+### 30. Purpose Limitation
 
 Purpose limitation means data should only be used for the reason it was collected.
 
-### Example
+#### Example
 
 If a school collects parent phone numbers for emergency contact, it should not use them for unrelated advertising without proper permission.
 
-### Good Practice
+#### Good Practice
 
 ```text
 state why data is collected
@@ -1181,11 +1191,11 @@ limit internal access to relevant staff
 
 ---
 
-## 31. Retention and Deletion
+### 31. Retention and Deletion
 
 Retention means how long data is kept.
 
-### Good Practice
+#### Good Practice
 
 ```text
 keep data only as long as needed
@@ -1195,19 +1205,19 @@ have retention schedules
 securely delete data
 ```
 
-### Example
+#### Example
 
 A shop may not need to keep old customer support chat logs forever.
 
-### Risk
+#### Risk
 
 Keeping unnecessary old data increases the damage if a breach happens.
 
 ---
 
-## 32. Anonymization and Pseudonymization
+### 32. Anonymization and Pseudonymization
 
-### Anonymization
+#### Anonymization
 
 Anonymization removes identifying information so individuals cannot reasonably be identified.
 
@@ -1218,7 +1228,7 @@ remove name, ID, email, address
 aggregate results by group
 ```
 
-### Pseudonymization
+#### Pseudonymization
 
 Pseudonymization replaces identifying details with codes.
 
@@ -1228,20 +1238,20 @@ Example:
 Student 101 → Participant A17
 ```
 
-### Difference
+#### Difference
 
 | Method | Meaning |
 |---|---|
 | anonymization | identity cannot reasonably be recovered |
 | pseudonymization | identity can be recovered if mapping key exists |
 
-### Use
+#### Use
 
 These methods can reduce privacy risk when analyzing or sharing data.
 
 ---
 
-## 33. School Database Example
+### 33. School Database Example
 
 A school database may store:
 
@@ -1255,7 +1265,7 @@ discipline records
 LMS login data
 ```
 
-### Threats
+#### Threats
 
 ```text
 student tries to view teacher grade records
@@ -1265,7 +1275,7 @@ teacher sees records outside their class
 old student data kept too long
 ```
 
-### Controls
+#### Controls
 
 ```text
 role-based access control
@@ -1280,7 +1290,7 @@ student/teacher privacy rules
 
 ---
 
-## 34. Hospital Database Example
+### 34. Hospital Database Example
 
 A hospital database may store:
 
@@ -1294,7 +1304,7 @@ insurance details
 doctor notes
 ```
 
-### Requirements
+#### Requirements
 
 ```text
 very strong privacy
@@ -1306,11 +1316,11 @@ backup and recovery
 encryption
 ```
 
-### Why?
+#### Why?
 
 Incorrect or leaked medical data can seriously harm patients.
 
-### Example Access Control
+#### Example Access Control
 
 ```text
 doctor can view patient records for treatment
@@ -1321,7 +1331,7 @@ not everyone can view all medical notes
 
 ---
 
-## 35. Online Shop Database Example
+### 35. Online Shop Database Example
 
 An online shop database may store:
 
@@ -1335,7 +1345,7 @@ delivery tracking
 support messages
 ```
 
-### Threats
+#### Threats
 
 ```text
 SQL injection steals customer data
@@ -1345,7 +1355,7 @@ payment data exposed
 backup not encrypted
 ```
 
-### Controls
+#### Controls
 
 ```text
 parameterized queries
@@ -1361,11 +1371,11 @@ regular updates
 
 ---
 
-## 36. Cloud Database Example
+### 36. Cloud Database Example
 
 A cloud database may be managed by a provider, but the organization still has responsibilities.
 
-### Provider May Handle
+#### Provider May Handle
 
 ```text
 physical data centre security
@@ -1374,7 +1384,7 @@ some infrastructure availability
 some platform security
 ```
 
-### User/Organization Must Handle
+#### User/Organization Must Handle
 
 ```text
 access permissions
@@ -1388,13 +1398,13 @@ monitoring logs
 privacy compliance
 ```
 
-### Common Risk
+#### Common Risk
 
 ```text
 database or storage bucket accidentally made public
 ```
 
-### Protection
+#### Protection
 
 ```text
 least privilege
@@ -1407,11 +1417,11 @@ restrict network access
 
 ---
 
-## 37. Database Security and SQL
+### 37. Database Security and SQL
 
 SQL is powerful, so access must be controlled.
 
-### Risky Actions
+#### Risky Actions
 
 ```sql
 DELETE FROM Student;
@@ -1420,7 +1430,7 @@ UPDATE Grade SET Score = 100;
 SELECT * FROM MedicalRecord;
 ```
 
-### Protection
+#### Protection
 
 ```text
 ordinary users should not have admin permissions
@@ -1429,17 +1439,17 @@ applications should use accounts with limited permissions
 dangerous operations should require approval or admin role
 ```
 
-### Key Idea
+#### Key Idea
 
 Database accounts should only have the SQL permissions they need.
 
 ---
 
-## 38. Database Security and Transactions
+### 38. Database Security and Transactions
 
 Transactions can help protect database consistency.
 
-### Example
+#### Example
 
 A bank transfer needs:
 
@@ -1450,7 +1460,7 @@ add money to Account B
 
 Both operations must complete, or neither should be saved.
 
-### Security/Recovery Link
+#### Security/Recovery Link
 
 Transactions help with:
 
@@ -1465,11 +1475,11 @@ Transactions and recovery are covered in the next page.
 
 ---
 
-## 39. Incident Response
+### 39. Incident Response
 
 If a database security incident happens, the organization should respond properly.
 
-### Basic Steps
+#### Basic Steps
 
 ```text
 1. Detect the incident.
@@ -1481,7 +1491,7 @@ If a database security incident happens, the organization should respond properl
 7. Review and improve controls.
 ```
 
-### Example
+#### Example
 
 If SQL injection exposed customer data:
 
@@ -1497,7 +1507,7 @@ improve testing
 
 ---
 
-## 40. Common Misconceptions
+### 40. Common Misconceptions
 
 | Mistake | Why it is wrong | Better understanding |
 |---|---|---|

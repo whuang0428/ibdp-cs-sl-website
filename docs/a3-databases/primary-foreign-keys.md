@@ -1,11 +1,15 @@
-﻿# Primary and Foreign Keys
+---
+outline: [2, 2]
+---
+
+# Primary and Foreign Keys
 
 ## Page map
 
-- [Lesson goals](#1-lesson-goals)
-- [Syllabus mapping](#2-syllabus-mapping)
+- [Lesson goals](#_1-lesson-goals)
+- [Syllabus mapping](#_2-syllabus-mapping)
 - [Core checklist](#core-checklist)
-- [Key terms and detailed lesson](#3-key-terms)
+- [Key terms and detailed lesson](#_3-key-terms)
 
 ---
 
@@ -31,6 +35,8 @@ By the end of this lesson, students should be able to:
 ---
 
 ## Start here: identify key roles
+
+[Detailed explanations](#detailed-explanations-and-worked-examples) · [Find the syllabus skill](../course-overview/syllabus-checklist)
 
 A primary key uniquely identifies each record in a table.
 
@@ -116,7 +122,11 @@ A primary key uniquely identifies each record in its own table. A foreign key st
 
 ---
 
-## 3. Key Terms
+## Detailed explanations and worked examples
+
+Use these sections when you need another explanation or a different example. For a first pass, complete the core route above and then attempt the practice below.
+
+### 3. Key Terms
 
 | English Term | 中文解释 | Exam-style meaning |
 |---|---|---|
@@ -139,12 +149,12 @@ A primary key uniquely identifies each record in its own table. A foreign key st
 
 ---
 
-## 4. Concept Explanation
+### 4. Concept Explanation
 
 <LangBlock>
 <template #cn>
 
-### 中文讲解
+#### 中文讲解
 
 在 database table 中，每一条 record 都需要被清楚地区分。  
 如果没有唯一标识，系统可能不知道你说的是哪一条记录。
@@ -206,7 +216,7 @@ foreign key = links to primary key in another table
 
 <template #en>
 
-### English Explanation
+#### English Explanation
 
 In a database table, each record needs to be clearly identified.  
 Without a unique identifier, the system may not know which record is being referred to.
@@ -269,11 +279,11 @@ foreign key = links to primary key in another table
 
 ---
 
-## 5. Why Keys Are Needed
+### 5. Why Keys Are Needed
 
 Keys are needed because databases must identify and link records accurately.
 
-### Without Keys
+#### Without Keys
 
 A database may have problems such as:
 
@@ -286,7 +296,7 @@ orphan records
 inconsistent data
 ```
 
-### With Keys
+#### With Keys
 
 A database can:
 
@@ -299,7 +309,7 @@ enforce data integrity
 make queries more accurate
 ```
 
-### Example
+#### Example
 
 If two students are both called Amy Chen, `StudentID` avoids confusion.
 
@@ -312,11 +322,11 @@ The system can clearly identify the correct student.
 
 ---
 
-## 6. Primary Key
+### 6. Primary Key
 
 A primary key is a field, or combination of fields, that uniquely identifies each record in a table.
 
-### Primary Key Rules
+#### Primary Key Rules
 
 A primary key should be:
 
@@ -328,9 +338,9 @@ simple
 clear
 ```
 
-### Primary key example
+#### Primary key example
 
-### Example
+#### Example
 
 | StudentID | FirstName | LastName |
 |---:|---|---|
@@ -352,7 +362,7 @@ A primary key is a field or set of fields that uniquely identifies each record i
 
 ---
 
-## 7. Good Primary Key Features
+### 7. Good Primary Key Features
 
 | Feature | Explanation |
 |---|---|
@@ -363,7 +373,7 @@ A primary key is a field or set of fields that uniquely identifies each record i
 | Minimal | no unnecessary extra fields |
 | Non-sensitive | should not expose private information if possible |
 
-### Good Examples
+#### Good Examples
 
 ```text
 StudentID
@@ -375,7 +385,7 @@ AppointmentID
 PlayerID
 ```
 
-### Risky Examples
+#### Risky Examples
 
 ```text
 FirstName
@@ -390,11 +400,11 @@ These may change, repeat, or be sensitive.
 
 ---
 
-## 8. Why Names Are Poor Primary Keys
+### 8. Why Names Are Poor Primary Keys
 
 Names are often poor primary keys because they are not guaranteed to be unique.
 
-### Example
+#### Example
 
 | FirstName | LastName | GradeLevel |
 |---|---|---:|
@@ -410,7 +420,7 @@ Amy Chen
 
 matches two records.
 
-### Other Problems
+#### Other Problems
 
 Names can:
 
@@ -422,7 +432,7 @@ include different formats
 be entered incorrectly
 ```
 
-### Better Choice
+#### Better Choice
 
 Use a unique ID:
 
@@ -432,15 +442,15 @@ StudentID
 
 ---
 
-## 9. Candidate Key
+### 9. Candidate Key
 
 A candidate key is a field or combination of fields that could uniquely identify records.
 
-### Example
+#### Example
 
 In a Student table:
 
-### Candidate key example
+#### Candidate key example
 
 ```text
 StudentID
@@ -454,7 +464,7 @@ These are candidate keys.
 
 The database designer chooses one candidate key to be the primary key.
 
-### Simple Memory
+#### Simple Memory
 
 ```text
 candidate key = possible primary key
@@ -463,9 +473,9 @@ primary key = chosen main unique identifier
 
 ---
 
-## 10. Natural Key and Surrogate Key
+### 10. Natural Key and Surrogate Key
 
-### Natural Key
+#### Natural Key
 
 A natural key is a real-world value used as a key.
 
@@ -478,7 +488,7 @@ passport number
 vehicle registration number
 ```
 
-### Surrogate Key
+#### Surrogate Key
 
 A surrogate key is an artificial ID created by the database.
 
@@ -491,7 +501,7 @@ OrderID
 AppointmentID
 ```
 
-### Comparison
+#### Comparison
 
 | Natural Key | Surrogate Key |
 |---|---|
@@ -500,19 +510,19 @@ AppointmentID
 | may change or be sensitive | easier to control |
 | example: ISBN | example: BookID |
 
-### Exam Level
+#### Exam Level
 
 You usually only need primary key and foreign key, but knowing this helps explain why IDs are often used.
 
 ---
 
-## 11. Composite Key
+### 11. Composite Key
 
 A composite key uses more than one field to uniquely identify a record.
 
-### Composite key example
+#### Composite key example
 
-### Example: Enrollment Table
+#### Example: Enrollment Table
 
 | StudentID | CourseID | EnrollDate |
 |---:|---|---|
@@ -528,11 +538,11 @@ StudentID + CourseID
 
 could uniquely identify each enrollment if a student can enroll in a course only once.
 
-### Why Composite Keys Are Used
+#### Why Composite Keys Are Used
 
 They are useful when one field alone is not enough.
 
-### Alternative
+#### Alternative
 
 A table may also use a surrogate key:
 
@@ -544,13 +554,13 @@ and still store `StudentID` and `CourseID` as foreign keys.
 
 ---
 
-## 12. Foreign Key
+### 12. Foreign Key
 
 A foreign key is a field in one table that refers to the primary key in another table.
 
-### Foreign key example
+#### Foreign key example
 
-### Example
+#### Example
 
 Student table:
 
@@ -581,7 +591,7 @@ A foreign key is a field in one table that refers to the primary key of another 
 
 ---
 
-## 13. Parent Table and Child Table
+### 13. Parent Table and Child Table
 
 When one table references another:
 
@@ -590,7 +600,7 @@ parent table = table with primary key being referenced
 child table = table with foreign key
 ```
 
-### Example
+#### Example
 
 Student table:
 
@@ -613,17 +623,17 @@ Student.StudentID = primary key
 Grade.StudentID = foreign key
 ```
 
-### Why This Matters
+#### Why This Matters
 
 The child table depends on the parent table for valid references.
 
 ---
 
-## 14. How Foreign Keys Link Tables
+### 14. How Foreign Keys Link Tables
 
 Foreign keys allow related information to be stored in separate tables and linked when needed.
 
-### Example
+#### Example
 
 Student table:
 
@@ -647,7 +657,7 @@ Enrollment table:
 | 2 | 101 | MATH |
 | 3 | 102 | CS |
 
-### Links
+#### Links
 
 ```text
 Enrollment.StudentID → Student.StudentID
@@ -663,13 +673,13 @@ Ben is enrolled in CS
 
 ---
 
-## 15. Referential Integrity
+### 15. Referential Integrity
 
 Referential integrity means foreign key values must refer to existing primary key values.
 
-### Referential integrity example
+#### Referential integrity example
 
-### Example
+#### Example
 
 Student table:
 
@@ -693,7 +703,7 @@ StudentID 999 does not exist in Student table
 
 This breaks referential integrity.
 
-### Why It Matters
+#### Why It Matters
 
 Referential integrity prevents:
 
@@ -710,11 +720,11 @@ Referential integrity ensures that a foreign key value matches an existing prima
 
 ---
 
-## 16. Orphan Records
+### 16. Orphan Records
 
 An orphan record is a record that refers to a missing related record.
 
-### Example
+#### Example
 
 Order table:
 
@@ -730,7 +740,7 @@ CustomerID = 10
 
 This order is an orphan record because it refers to a customer that does not exist.
 
-### Why Orphan Records Are Bad
+#### Why Orphan Records Are Bad
 
 They can cause:
 
@@ -744,11 +754,11 @@ business errors
 
 ---
 
-## 17. Updating and Deleting Related Records
+### 17. Updating and Deleting Related Records
 
 Foreign keys affect what happens when records are updated or deleted.
 
-### Example
+#### Example
 
 If a student has grades, what should happen when the student record is deleted?
 
@@ -761,18 +771,18 @@ set foreign key to null
 archive the student instead of deleting
 ```
 
-### School Example
+#### School Example
 
 Usually, deleting a student record with grades should be controlled carefully because grades need to remain accurate and auditable.
 
-### Level Control
+#### Level Control
 
 You do not need deep database administration here.  
 Just understand that foreign keys help protect valid links.
 
 ---
 
-## 18. Primary Key vs Foreign Key
+### 18. Primary Key vs Foreign Key
 
 | Feature | Primary Key | Foreign Key |
 |---|---|---|
@@ -783,7 +793,7 @@ Just understand that foreign keys help protect valid links.
 | Example | Student.StudentID | Grade.StudentID |
 | Purpose | identification | relationship/link |
 
-### Important
+#### Important
 
 A foreign key can repeat.
 
@@ -797,11 +807,11 @@ may appear many times in Grade table because one student can have many grades.
 
 ---
 
-## 19. Same Field Name, Different Role
+### 19. Same Field Name, Different Role
 
 The same field name can appear in two tables with different roles.
 
-### Example
+#### Example
 
 Student table:
 
@@ -815,12 +825,12 @@ Grade table:
 StudentID = foreign key
 ```
 
-### Why?
+#### Why?
 
 In Student table, `StudentID` identifies a student record.  
 In Grade table, `StudentID` links a grade record to a student.
 
-### Memory
+#### Memory
 
 ```text
 Primary key: own table identity
@@ -829,11 +839,11 @@ Foreign key: link to another table
 
 ---
 
-## 20. One-to-Many Relationship Preview
+### 20. One-to-Many Relationship Preview
 
 Foreign keys often represent one-to-many relationships.
 
-### Example
+#### Example
 
 One student can have many grades.
 
@@ -865,7 +875,7 @@ and it can repeat because one student has many grades.
 
 ---
 
-## 21. Many-to-Many Relationship Preview
+### 21. Many-to-Many Relationship Preview
 
 Sometimes two entities have a many-to-many relationship.
 
@@ -878,7 +888,7 @@ courses can have many students
 
 This is usually handled with a linking table.
 
-### Tables
+#### Tables
 
 ```text
 Student(StudentID, FirstName)
@@ -886,7 +896,7 @@ Course(CourseID, CourseName)
 Enrollment(EnrollmentID, StudentID, CourseID)
 ```
 
-### Foreign Keys
+#### Foreign Keys
 
 ```text
 Enrollment.StudentID → Student.StudentID
@@ -899,11 +909,11 @@ Relationships are covered in more detail in the next pages.
 
 ---
 
-## 22. Keys and Reducing Redundancy
+### 22. Keys and Reducing Redundancy
 
 Keys allow data to be stored once and referenced many times.
 
-### Poor Design
+#### Poor Design
 
 | StudentName | CourseName | TeacherName | TeacherEmail |
 |---|---|---|---|
@@ -913,7 +923,7 @@ Keys allow data to be stored once and referenced many times.
 
 Teacher details are repeated many times.
 
-### Better Design
+#### Better Design
 
 ```text
 Teacher(TeacherID, TeacherName, TeacherEmail)
@@ -928,18 +938,18 @@ This reduces duplicate teacher data.
 
 ---
 
-## 23. Keys and SQL Preview
+### 23. Keys and SQL Preview
 
 SQL uses keys to join related tables.
 
-### Example Tables
+#### Example Tables
 
 ```text
 Student(StudentID, FirstName)
 Grade(GradeID, StudentID, Subject, Score)
 ```
 
-### Query Idea
+#### Query Idea
 
 ```sql
 SELECT Student.FirstName, Grade.Subject, Grade.Score
@@ -948,7 +958,7 @@ JOIN Grade
 ON Student.StudentID = Grade.StudentID;
 ```
 
-### Meaning
+#### Meaning
 
 The database matches:
 
@@ -968,11 +978,11 @@ SQL joins are covered later, but the key idea is that keys make table linking po
 
 ---
 
-## 24. Keys and ERD Preview
+### 24. Keys and ERD Preview
 
 In an ERD, keys help show how entities are related.
 
-### Example
+#### Example
 
 ```text
 Student 1 ----- many Grade
@@ -985,7 +995,7 @@ Student(StudentID primary key)
 Grade(GradeID primary key, StudentID foreign key)
 ```
 
-### ERD Notation
+#### ERD Notation
 
 Different diagrams show keys differently, for example:
 
@@ -998,7 +1008,7 @@ or underlining primary key attributes.
 
 ---
 
-## 25. Choosing a Primary Key
+### 25. Choosing a Primary Key
 
 When choosing a primary key, ask:
 
@@ -1011,7 +1021,7 @@ Is it stable?
 Does it avoid sensitive information?
 ```
 
-### Good Choice
+#### Good Choice
 
 ```text
 StudentID
@@ -1021,7 +1031,7 @@ OrderID
 AppointmentID
 ```
 
-### Poor Choice
+#### Poor Choice
 
 ```text
 FirstName
@@ -1031,7 +1041,7 @@ DateOfBirth
 CourseName
 ```
 
-### Depends
+#### Depends
 
 Some natural keys may be valid in certain contexts, but IDs are often safer.
 
@@ -1051,29 +1061,29 @@ to identify each physical copy.
 
 ---
 
-## 26. Worked Example: School Grades
+### 26. Worked Example: School Grades
 
-### Tables
+#### Tables
 
 ```text
 Student(StudentID, FirstName, LastName)
 Grade(GradeID, StudentID, Subject, Score)
 ```
 
-### Primary Keys
+#### Primary Keys
 
 ```text
 Student.StudentID
 Grade.GradeID
 ```
 
-### Foreign Key
+#### Foreign Key
 
 ```text
 Grade.StudentID → Student.StudentID
 ```
 
-### Explanation
+#### Explanation
 
 Each student is identified by `StudentID`.  
 Each grade record is identified by `GradeID`.  
@@ -1081,9 +1091,9 @@ Each grade record is identified by `GradeID`.
 
 ---
 
-## 27. Worked Example: Library Loans
+### 27. Worked Example: Library Loans
 
-### Tables
+#### Tables
 
 ```text
 Book(BookID, Title, ISBN)
@@ -1091,7 +1101,7 @@ Member(MemberID, MemberName, Email)
 Loan(LoanID, BookID, MemberID, LoanDate, ReturnDate)
 ```
 
-### Primary Keys
+#### Primary Keys
 
 ```text
 Book.BookID
@@ -1099,23 +1109,23 @@ Member.MemberID
 Loan.LoanID
 ```
 
-### Foreign Keys
+#### Foreign Keys
 
 ```text
 Loan.BookID → Book.BookID
 Loan.MemberID → Member.MemberID
 ```
 
-### Explanation
+#### Explanation
 
 A loan record must refer to a valid book and a valid member.  
 Foreign keys make these links clear.
 
 ---
 
-## 28. Worked Example: Online Shop Orders
+### 28. Worked Example: Online Shop Orders
 
-### Tables
+#### Tables
 
 ```text
 Customer(CustomerID, CustomerName, Email)
@@ -1124,7 +1134,7 @@ Product(ProductID, ProductName, Price)
 OrderItem(OrderItemID, OrderID, ProductID, Quantity)
 ```
 
-### Primary Keys
+#### Primary Keys
 
 ```text
 Customer.CustomerID
@@ -1133,7 +1143,7 @@ Product.ProductID
 OrderItem.OrderItemID
 ```
 
-### Foreign Keys
+#### Foreign Keys
 
 ```text
 Order.CustomerID → Customer.CustomerID
@@ -1141,16 +1151,16 @@ OrderItem.OrderID → Order.OrderID
 OrderItem.ProductID → Product.ProductID
 ```
 
-### Explanation
+#### Explanation
 
 An order belongs to a customer.  
 An order item belongs to an order and refers to a product.
 
 ---
 
-## 29. Worked Example: Hospital Appointments
+### 29. Worked Example: Hospital Appointments
 
-### Tables
+#### Tables
 
 ```text
 Patient(PatientID, PatientName, DateOfBirth)
@@ -1158,7 +1168,7 @@ Doctor(DoctorID, DoctorName, Department)
 Appointment(AppointmentID, PatientID, DoctorID, AppointmentDate, AppointmentTime)
 ```
 
-### Primary Keys
+#### Primary Keys
 
 ```text
 Patient.PatientID
@@ -1166,22 +1176,22 @@ Doctor.DoctorID
 Appointment.AppointmentID
 ```
 
-### Foreign Keys
+#### Foreign Keys
 
 ```text
 Appointment.PatientID → Patient.PatientID
 Appointment.DoctorID → Doctor.DoctorID
 ```
 
-### Explanation
+#### Explanation
 
 Each appointment must refer to a valid patient and a valid doctor.
 
 ---
 
-## 30. Worked Example: Game Players and Matches
+### 30. Worked Example: Game Players and Matches
 
-### Tables
+#### Tables
 
 ```text
 Player(PlayerID, Username, Rank)
@@ -1189,7 +1199,7 @@ Match(MatchID, MatchDate, MapName)
 MatchPlayer(MatchID, PlayerID, Score, Result)
 ```
 
-### Possible Composite Key
+#### Possible Composite Key
 
 For MatchPlayer, the combination:
 
@@ -1199,22 +1209,22 @@ MatchID + PlayerID
 
 could uniquely identify one player's participation in one match.
 
-### Foreign Keys
+#### Foreign Keys
 
 ```text
 MatchPlayer.MatchID → Match.MatchID
 MatchPlayer.PlayerID → Player.PlayerID
 ```
 
-### Explanation
+#### Explanation
 
 This linking table connects players and matches.
 
 ---
 
-## 31. Scenario Answer Bank
+### 31. Scenario Answer Bank
 
-### If Asked: “Identify primary key”
+#### If Asked: “Identify primary key”
 
 Use this structure:
 
@@ -1222,7 +1232,7 @@ Use this structure:
 The primary key is [field] because it uniquely identifies each record in the [table] table and should not be repeated or null.
 ```
 
-### If Asked: “Identify foreign key”
+#### If Asked: “Identify foreign key”
 
 Use this structure:
 
@@ -1230,7 +1240,7 @@ Use this structure:
 The foreign key is [field] in the [child table] because it refers to [field] in the [parent table] and links the two tables.
 ```
 
-### If Asked: “Explain why a key is unsuitable”
+#### If Asked: “Explain why a key is unsuitable”
 
 Use this structure:
 
@@ -1238,7 +1248,7 @@ Use this structure:
 [Field] is unsuitable as a primary key because it may not be unique / may change / may be null / may contain sensitive information. A better choice is [ID field].
 ```
 
-### If Asked: “Explain referential integrity”
+#### If Asked: “Explain referential integrity”
 
 Use this structure:
 
@@ -1376,13 +1386,17 @@ Email may change, may be entered incorrectly, and may be considered personal dat
 
 ## 34. Independent Practice
 
-### Question 1
+### Question 1 (Review)
 
-Define primary key.
+[Review: Define primary key](../exam-practice/a3-a4-practice#review-4965107fd2). Attempt the linked question again from memory before checking the explanation. This returns to the original exercise rather than introducing a new question.
 
-### Question 2
+---
 
-Define foreign key.
+### Question 2 (Review)
+
+[Review: Define foreign key](../exam-practice/a3-a4-practice#review-aae789470d). Attempt the linked question again from memory before checking the explanation. This returns to the original exercise rather than introducing a new question.
+
+---
 
 ### Question 3
 

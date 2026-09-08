@@ -1,4 +1,8 @@
-﻿# Recursion
+---
+outline: [2, 2]
+---
+
+# Recursion
 
 ::: warning Extension / enrichment content
 This page is for extension learning or HL-related enrichment. It is not a required SL core topic unless your teacher tells you to study it.
@@ -1043,7 +1047,7 @@ A recursive case is the part of the algorithm where the function calls itself wi
 Each recursive call must move closer to the base case so the recursion eventually terminates.
 ```
 
-### If Asked: “Compare recursion and iteration”
+### If Asked: “Compare and contrast recursion and iteration”
 
 ```text
 Recursion repeats by calling a function again, while iteration repeats using a loop.
@@ -1058,6 +1062,8 @@ Each recursive call is added to the call stack, so too many calls or missing ter
 ---
 
 ## 29. Exam-style Questions
+
+<a id="review-2917db8800"></a>
 
 ### Question 1 [2 marks]
 
@@ -1156,9 +1162,11 @@ Final return value:
 
 ---
 
+<a id="review-f5cdcf8d48"></a>
+
 ### Question 5 [5 marks]
 
-Compare recursion and iteration.
+Compare and contrast recursion and iteration.
 
 <details>
 <summary>Mark Scheme Style Answer</summary>
@@ -1327,9 +1335,11 @@ Each recursive call is stored on the call stack until it returns, so many recurs
 
 ## 31. Independent Practice
 
-### Question 1
+### Question 1 (Review)
 
-Define recursion.
+[Review: Define recursion](#review-2917db8800). Attempt the linked question again from memory before checking the explanation. This returns to the original exercise rather than introducing a new question.
+
+---
 
 ### Question 2
 
@@ -1347,9 +1357,11 @@ Trace `sumTo(5)`.
 
 Write recursive pseudocode for counting down from `n` to 1.
 
-### Question 6
+### Question 6 (Review)
 
-Compare recursion and iteration.
+[Review: Compare and contrast recursion and iteration](#review-f5cdcf8d48). Attempt the linked question again from memory before checking the explanation. This returns to the original exercise rather than introducing a new question.
+
+---
 
 ### Question 7
 

@@ -19,7 +19,7 @@ Your work must be your own. External sources, libraries, tutorials, images, data
 At SL, the public 2027 subject brief allocates **35 hours** to the computational solution and gives it a weighting of **30%**.
 
 ::: info Source boundary
-The 35-hour allocation, 30% SL weighting, real-world problem, and computational-thinking focus were checked on **22 July 2026** against the [IB Computer Science subject brief for first assessment 2027](https://www.ibo.org/globalassets/new-structure/university-admission/pdfs/dp_comp_sci_subjectbrief_en.pdf). The public brief does not contain every detailed submission instruction. Criteria wording, report/video limits, appendix packaging, permitted tools, and final upload format must therefore be confirmed against the latest official guidance available through your school.
+The 35-hour allocation, 30% SL weighting, real-world problem, and computational-thinking focus follow the [IB Computer Science subject brief for first assessment 2027](https://www.ibo.org/globalassets/new-structure/university-admission/pdfs/dp_comp_sci_subjectbrief_en.pdf). The public brief does not contain every detailed submission instruction. Criteria wording, report/video limits, appendix packaging, permitted tools, and final upload format must therefore be confirmed against the latest official guidance available through your school.
 :::
 
 ## 2. What You Submit

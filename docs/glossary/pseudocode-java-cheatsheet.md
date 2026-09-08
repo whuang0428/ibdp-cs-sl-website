@@ -1,11 +1,15 @@
-﻿# Pseudocode and Java Cheatsheet
+---
+outline: [2, 2]
+---
+
+# Pseudocode and Java Cheatsheet
 
 ## Page map
 
-- [Lesson goals](#1-lesson-goals)
-- [How to use this cheatsheet](#2-how-to-use-this-cheatsheet)
-- [Bilingual explanation](#3-bilingual-explanation)
-- [Quick mapping table](#4-quick-mapping-table)
+- [Lesson goals](#_1-lesson-goals)
+- [How to use this cheatsheet](#_2-how-to-use-this-cheatsheet)
+- [Bilingual explanation](#_3-bilingual-explanation)
+- [Quick mapping table](#_4-quick-mapping-table)
 
 ---
 
