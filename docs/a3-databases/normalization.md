@@ -4,54 +4,11 @@ outline: [2, 2]
 
 # Normalization
 
-## Page map
-
-- [Lesson goals](#_1-lesson-goals)
-- [Syllabus mapping](#_2-syllabus-mapping)
-- [Core checklist](#core-checklist)
-- [Key terms and detailed lesson](#_3-key-terms)
-
----
-
-## 1. Lesson Goals
-
-By the end of this lesson, students should be able to:
-
-- explain what normalization is
-- explain why normalization is used in relational database design
-- identify data redundancy and update problems in poorly designed tables
-- explain insertion, update, and deletion anomalies at a basic level
-- explain first normal form, second normal form, and third normal form at a student-friendly level
-- identify repeating groups and non-atomic fields
-- explain how to split poorly designed tables into related tables
-- use primary keys and foreign keys when normalizing data
-- explain how normalization improves data consistency and integrity
-- apply normalization to school, library, shop, hospital, and game examples
-- avoid common misconceptions about normalization
-- answer exam-style questions about normalization
-
----
-
-## 2. Syllabus Mapping
-
-| Item | Detail |
-|---|---|
-| Unit | A3 Databases |
-| Label | SL Core |
-| Main skill | Improving relational database design by reducing redundancy and dependency problems |
-| Connected topics | Tables, records and fields, primary/foreign keys, relationships, ERDs, SQL SELECT, database integrity |
-| Practical focus | Taking a poorly designed table and turning it into related tables |
-| Exam relevance | Redundancy, anomalies, 1NF/2NF/3NF concepts, table decomposition, justification |
-
-::: tip Learning Focus
-Normalization is a design process. It helps split data into well-structured related tables so that data is not unnecessarily repeated and updates are less likely to cause inconsistency.
-:::
-
----
+**SL · A3.2.5, A3.2.6, A3.2.7** · [Checklist](#core-checklist) · [Details](#detailed-explanations-and-worked-examples) · [Try it](#independent-practice) · [Recap](#one-page-revision-summary)
 
 ## Start here: normalization reduces repeated data
 
-[Detailed explanations](#detailed-explanations-and-worked-examples) · [Find the syllabus skill](../course-overview/syllabus-checklist)
+**Interactive** · [Split a table](../interactive-demos/normalization-demo#interactive-demo)
 
 Normalization is used to organize data into well-structured tables.
 
@@ -69,7 +26,7 @@ By the end of this page, you should be able to:
 - identify repeated data
 - explain data redundancy
 - describe update, insert, and delete anomalies
-- explain the purpose of 1NF, 2NF, and 3NF at a simple level
+- construct a 3NF design and weigh faster reads against repeated data when denormalizing
 - identify when a table should be split
 - use primary keys and foreign keys to link normalized tables
 - explain how normalization improves database design
@@ -142,9 +99,26 @@ When you meet a normalization or database design question, use this order:
 
 ---
 
+## Syllabus mapping
+
+| Item | Detail |
+|---|---|
+| Unit | A3 Databases |
+| Label | SL Core |
+| Main skill | Improving relational database design by reducing redundancy and dependency problems |
+| Connected topics | Tables, records and fields, primary/foreign keys, relationships, ERDs, SQL SELECT, database integrity |
+| Practical focus | Taking a poorly designed table and turning it into related tables |
+| Exam relevance | Redundancy, anomalies, 1NF/2NF/3NF concepts, table decomposition, justification |
+
+::: tip Learning Focus
+Normalization is a design process. It helps split data into well-structured related tables so that data is not unnecessarily repeated and updates are less likely to cause inconsistency.
+:::
+
+---
+
 ## Detailed explanations and worked examples
 
-Use these sections when you need another explanation or a different example. For a first pass, complete the core route above and then attempt the practice below.
+Use the examples below for extra help, or [try the independent practice](#independent-practice) now.
 
 ### 3. Key Terms
 
@@ -588,7 +562,7 @@ Normal forms are stages/rules used in normalization.
 ```
 
 ::: warning Exam Focus
-Different courses may teach normalization depth differently. For SL-level understanding, focus on identifying redundancy, anomalies, repeating groups, and splitting tables logically with keys.
+For SL, identify the dependencies and construct a design through 3NF. Label keys and [explain a denormalization trade-off](#practice-a3-2-7) only after the normalized design works.
 :::
 
 ---
@@ -1342,55 +1316,49 @@ Suitable tables include `Student`, `Course`, and a linking table such as `Enroll
 
 ---
 
-## 35. Independent Practice
+## Independent practice
 
-### Question 1 (Review)
+### A3.2.5 — Inspect a recipe table {#practice-a3-2-5}
 
-[Review: Define normalization](../exam-practice/a3-a4-practice#review-e5e80c4534). Attempt the linked question again from memory before checking the explanation. This returns to the original exercise rather than introducing a new question.
+A recipe starts with a single field containing a list of ingredients. After splitting the list into rows, the key is `(RecipeID, IngredientID)`. RecipeTitle depends only on RecipeID. Quantity depends on both IDs. UnitName depends on UnitID, which is determined by the pair. Identify a problem addressed by each of 1NF, 2NF and 3NF.
 
----
+<details><summary>Check your answer</summary>
 
-### Question 2 (Review)
+1. **1NF** requires a single value per field in this design. Give each recipe–ingredient combination its own row and identify it with the pair.
+2. **2NF** removes partial dependencies. Put RecipeTitle in Recipe because RecipeID alone determines it. Quantity stays with the pair.
+3. **3NF** removes the transitive dependency of UnitName on the key through UnitID. Put UnitID and UnitName in Unit, keeping UnitID as a foreign key in the ingredient line.
 
-[Review: Explain why normalization is useful](../exam-practice/a3-a4-practice#review-ad2e9f61a5). Attempt the linked question again from memory before checking the explanation. This returns to the original exercise rather than introducing a new question.
+</details>
 
----
+### A3.2.6 — Rebuild a bicycle-hire register {#practice-a3-2-6}
 
-### Question 3
+Each hire may include several bikes, each listed once. The register holds `HireID, HireDate, RiderID, RiderName, BikeID, BikeType, AgreedFee`. Each hire has one date and rider, a rider ID fixes the name, a bike ID fixes the type and the agreed fee depends on the hire–bike pair. Construct a 3NF design.
 
-Define redundancy and give one example.
-
-### Question 4
-
-Explain insertion, update, and deletion anomalies.
-
-### Question 5
-
-Explain first normal form using an example.
-
-### Question 6
-
-Explain why `Course1`, `Course2`, and `Course3` are poor design.
-
-### Question 7
-
-Normalize this table idea:
+<details><summary>Check your answer</summary>
 
 ```text
-StudentID, StudentName, CourseID, CourseName, TeacherName
+Rider(RiderID PK, RiderName)
+Hire(HireID PK, HireDate, RiderID FK)
+Bike(BikeID PK, BikeType)
+HireBike(HireID FK, BikeID FK, AgreedFee)
+    PK (HireID, BikeID)
 ```
 
-### Question 8
+Start with one row per hire–bike pair. Move hire details and bike details out because each depends on only part of the key. Remove the dependency from HireID through RiderID to RiderName by creating Rider. The fee remains with the whole pair. Changing a rider's name now affects one row.
 
-Explain how primary and foreign keys are used after normalization.
+</details>
 
-### Question 9
+### A3.2.7 — A frequently refreshed scoreboard {#practice-a3-2-7}
 
-Explain one benefit and one trade-off of normalization.
+An app recalculates a team total from thousands of results every time a spectator refreshes. A developer proposes storing the total on the team record. Evaluate this decision if reads are frequent, results are corrected and the current response time is acceptable.
 
-### Question 10
+<details><summary>Check your answer</summary>
 
-A shop stores customer, order, product, and quantity in one table. Suggest normalized tables.
+A stored total can reduce repeated calculations and speed reads. It duplicates information that can already be derived. A corrected result may leave the total stale and every update needs more work. With acceptable response times, keep the normalized design and measure performance first. If demand later makes recalculation too slow, update the total together with the changed score and check it against a fresh calculation periodically.
+
+</details>
+
+**Review from memory** · [Review: Define normalization](../exam-practice/a3-a4-practice#review-e5e80c4534) · [Review: Explain why normalization is useful](../exam-practice/a3-a4-practice#review-ad2e9f61a5)
 
 ---
 
@@ -1471,52 +1439,7 @@ The table should be split into related tables such as `Customer(CustomerID, Cust
 
 ---
 
-## 37. Independent practice
-### Independent practice part A: Concept Explanation
-
-In 6-8 sentences, explain what normalization is and why it is useful.
-
----
-
-### Independent practice part B: Anomaly Examples
-
-For each anomaly, write one example using a school, library, or online shop database:
-
-```text
-insertion anomaly
-update anomaly
-deletion anomaly
-```
-
----
-
-### Independent practice part C: Normalize a Table
-
-Normalize this poor table:
-
-```text
-MemberName, MemberEmail, BookTitle, BookAuthor, LoanDate, ReturnDate
-```
-
-Suggest suitable tables, primary keys, and foreign keys.
-
----
-
-### Independent practice part D: Misconception Correction
-
-Correct these statements:
-
-```text
-Normalization means sorting records alphabetically.
-Repeating groups are good because they keep all data in one row.
-Normalization removes the need for primary keys.
-A normalized database always has only one table.
-Deleting one row can never remove unrelated information.
-```
-
----
-
-## 38. One-page Revision Summary
+## One-page Revision Summary
 
 | Point | Summary |
 |---|---|
@@ -1541,9 +1464,9 @@ Deleting one row can never remove unrelated information.
 
 ---
 
-## 39. Quick Self-test
+## Quick Self-test
 
-Before moving on, students should be able to answer these:
+Cover the [revision summary](#one-page-revision-summary). Answer from memory, then use the summary to check your terms.
 
 1. What is normalization?
 2. What is redundancy?

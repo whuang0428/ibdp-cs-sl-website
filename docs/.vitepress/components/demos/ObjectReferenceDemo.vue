@@ -232,16 +232,6 @@ OUTPUT studentA.getScore()
         </table>
       </div>
     </div>
-
-    <details class="exam-box">
-      <summary>Exam-style explanation</summary>
-      <p>
-        An object variable may store a reference to an object rather than storing the whole object directly.
-        If two variables reference the same object, changing the object through one variable will also be visible through the other variable.
-        This is because both variables point to the same object in memory. If two variables reference separate objects, changing one object does
-        not change the other object.
-      </p>
-    </details>
   </section>
 </template>
 
@@ -507,8 +497,7 @@ function clearTrace() {
 .memory-panel,
 .result-panel,
 .code-panel,
-.trace-panel,
-.exam-box {
+.trace-panel {
   border: 1px solid var(--vp-c-divider);
   border-radius: 16px;
   padding: 14px 16px;
@@ -737,15 +726,6 @@ th {
 .empty-cell {
   text-align: center;
   color: var(--vp-c-text-2);
-}
-
-.exam-box summary {
-  cursor: pointer;
-  font-weight: 900;
-}
-
-.exam-box p {
-  margin-bottom: 0;
 }
 
 @media (max-width: 900px) {

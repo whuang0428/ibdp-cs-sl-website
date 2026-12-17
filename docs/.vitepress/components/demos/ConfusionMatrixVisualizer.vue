@@ -137,7 +137,7 @@
       <article class="metric-card">
         <p class="metric-name">F1 Score</p>
         <p class="metric-value">{{ formatPercent(f1) }}</p>
-        <p class="formula">2 × precision × recall / (precision + recall)</p>
+        <p class="formula">2TP / (2TP + FP + FN)</p>
         <p class="meaning">A combined score balancing precision and recall.</p>
       </article>
     </div>
@@ -158,7 +158,7 @@
         </li>
         <li>
           Accuracy =
-          ({{ safeTp }} + {{ safeTn }}) / {{ total || 1 }} =
+          ({{ safeTp }} + {{ safeTn }}) / {{ total }} =
           <strong>{{ formatPercent(accuracy) }}</strong>
         </li>
         <li>
@@ -173,16 +173,6 @@
         </li>
       </ol>
     </div>
-
-    <details class="exam-box">
-      <summary>Exam-style explanation</summary>
-      <p>
-        A confusion matrix compares predicted classes with actual classes. True positives and true negatives are correct predictions,
-        while false positives and false negatives are incorrect predictions. Accuracy measures the proportion of all predictions that
-        are correct. Precision measures how many predicted positives are actually positive. Recall measures how many actual positives
-        were correctly identified.
-      </p>
-    </details>
   </section>
 </template>
 
@@ -204,17 +194,18 @@ const total = computed(() => safeTp.value + safeFp.value + safeFn.value + safeTn
 const accuracy = computed(() => safeDivide(safeTp.value + safeTn.value, total.value))
 const precision = computed(() => safeDivide(safeTp.value, safeTp.value + safeFp.value))
 const recall = computed(() => safeDivide(safeTp.value, safeTp.value + safeFn.value))
-const f1 = computed(() => {
-  if (precision.value + recall.value === 0) {
-    return 0
-  }
-
-  return (2 * precision.value * recall.value) / (precision.value + recall.value)
-})
+const f1 = computed(() => safeDivide(2 * safeTp.value, 2 * safeTp.value + safeFp.value + safeFn.value))
 
 const interpretation = computed(() => {
   if (total.value === 0) {
     return 'Enter some values to calculate the model evaluation metrics.'
+  }
+
+  if (recall.value === null) {
+    return 'There are no actual phishing emails. Recall is undefined. Test with real positives before judging detection.'
+  }
+  if (precision.value === null) {
+    return 'No emails were flagged. Precision is undefined. Every actual phishing email was missed.'
   }
 
   if (accuracy.value > 0.9 && recall.value < 0.5) {
@@ -247,14 +238,13 @@ function cleanNumber(value) {
 }
 
 function safeDivide(numerator, denominator) {
-  if (denominator === 0) {
-    return 0
-  }
+  if (denominator === 0) return null
 
   return numerator / denominator
 }
 
 function formatPercent(value) {
+  if (value === null) return 'Undefined'
   return `${(value * 100).toFixed(1)}%`
 }
 
@@ -335,8 +325,7 @@ function scenarioHighAccuracyTrap() {
 .scenario-panel,
 .panel,
 .interpretation-panel,
-.worked-panel,
-.exam-box {
+.worked-panel {
   border: 1px solid var(--vp-c-divider);
   border-radius: 16px;
   padding: 14px 16px;
@@ -476,15 +465,6 @@ input[type='number'] {
 
 .worked-panel li {
   margin: 8px 0;
-}
-
-.exam-box summary {
-  cursor: pointer;
-  font-weight: 900;
-}
-
-.exam-box p {
-  margin-bottom: 0;
 }
 
 @media (max-width: 820px) {

@@ -8,6 +8,8 @@ import EncapsulationDemo from '../.vitepress/components/demos/EncapsulationDemo.
 
 # Encapsulation Demo
 
+[Lesson · Encapsulation](../b3-oop/encapsulation) · [Run the demo](#interactive-demo) · [Test yourself](#quick-practice)
+
 ## Learning Goals
 
 By the end of this demo, students should be able to:
@@ -86,3 +88,4 @@ Encapsulation helps data integrity because public methods can validate changes b
 
 </details>
 
+[Apply this in the lesson practice](../b3-oop/encapsulation#independent-practice) · [All demos](./)

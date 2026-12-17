@@ -4,41 +4,9 @@ outline: [2, 2]
 
 # Selection
 
-## 1. Lesson Goals
-
-By the end of this lesson, students should be able to:
-
-- explain what selection is and why it is used
-- write `IF`, `IF ELSE`, and `ELSE IF` structures in learning pseudocode and Java
-- use comparison operators and Boolean operators correctly
-- trace selection code and predict which branch will run
-- write nested selection statements
-- use selection for input validation and range checking
-- identify common mistakes such as `=` vs `==` and incorrect Boolean logic
-- answer exam-style tracing, debugging, and explanation questions
-
----
-
-## 2. Syllabus Mapping
-
-| Item | Detail |
-|---|---|
-| Unit | B2 Programming |
-| Label | SL Core |
-| Main skill | Making decisions in algorithms and programs |
-| Connected topics | Variables, data types, loops, arrays, searching, testing, OOP setters |
-| Programming language focus | learning pseudocode + Java |
-| Exam relevance | Trace tables, output prediction, algorithm writing, validation, code correction |
-
-::: tip Learning Focus
-Selection is the foundation of decision-making in programs. Searching, validation, counting values, sorting comparisons, and OOP setters all depend on correct selection logic.
-:::
-
----
-
 ## Start here: selection means choosing a path
 
-[Detailed explanations](#detailed-explanations-and-worked-examples) · [Find the syllabus skill](../course-overview/syllabus-checklist)
+[Run the example](#run-example) · [Try it](#independent-practice) · [Detailed explanations](#detailed-explanations-and-worked-examples) · [Find the syllabus skill](../course-overview/syllabus-checklist)
 
 Selection allows a program to choose different actions depending on a condition.
 
@@ -122,9 +90,42 @@ When you meet a selection trace or debug question, use this order:
 
 ---
 
+<details>
+<summary>Lesson goals and syllabus mapping</summary>
+
+### 1. Lesson Goals
+
+By the end of this lesson, students should be able to:
+
+- explain what selection is and why it is used
+- write `IF`, `IF ELSE`, and `ELSE IF` structures in learning pseudocode and Java
+- use comparison operators and Boolean operators correctly
+- trace selection code and predict which branch will run
+- write nested selection statements
+- use selection for input validation and range checking
+- identify common mistakes such as `=` vs `==` and incorrect Boolean logic
+- answer exam-style tracing, debugging, and explanation questions
+
+### 2. Syllabus Mapping
+
+| Item | Detail |
+|---|---|
+| Unit | B2 Programming |
+| Label | SL Core |
+| Main skill | Making decisions in algorithms and programs |
+| Connected topics | Variables, data types, loops, arrays, searching, testing, OOP setters |
+| Programming language focus | learning pseudocode + Java |
+| Exam relevance | Trace tables, output prediction, algorithm writing, validation, code correction |
+
+::: tip Learning Focus
+Selection is the foundation of decision-making in programs. Searching, validation, counting values, sorting comparisons, and OOP setters all depend on correct selection logic.
+:::
+
+</details>
+
 ## Detailed explanations and worked examples
 
-Use these sections when you need another explanation or a different example. For a first pass, complete the core route above and then attempt the practice below.
+Ready to try it? [Go to independent practice](#independent-practice). If you need another explanation or a worked example, keep reading.
 
 ### 3. Key Terms
 
@@ -270,6 +271,8 @@ Comparison operators are used to create Boolean conditions.
 ::: warning Java Warning
 In Java, `=` means assignment, while `==` means comparison.
 
+*Syntax comparison · read only*
+
 ```java
 score = 50;   // assignment
 score == 50;  // comparison
@@ -291,6 +294,8 @@ END IF
 ```
 
 #### 7.2 Java Code Example
+
+<p id="run-example"><em>Complete program · BasicIfExample.java</em></p>
 
 ```java
 public class BasicIfExample {
@@ -341,6 +346,8 @@ END IF
 ```
 
 #### 8.2 Java Code
+
+*Complete program · IfElseExample.java*
 
 ```java
 public class IfElseExample {
@@ -404,6 +411,8 @@ END IF
 
 #### 9.3 Java Code
 
+*Complete program · ElseIfExample.java*
+
 ```java
 public class ElseIfExample {
     public static void main(String[] args) {
@@ -453,6 +462,8 @@ Common exam trap: a broad condition placed too early can stop a later, more spec
 
 #### 10.1 Wrong Order
 
+*Debugging exercise · fragment*
+
 ```java
 int mark = 85;
 
@@ -476,6 +487,8 @@ mark >= 50 is true first, so the later mark >= 80 condition is never reached.
 ```
 
 #### 10.2 Correct Order
+
+*Inside main · fragment*
 
 ```java
 int mark = 85;
@@ -519,6 +532,8 @@ Boolean condition example: both parts must be true for the whole condition to be
 
 A mark is valid if it is between 0 and 100 inclusive.
 
+*Inside main · fragment*
+
 ```java
 if (mark >= 0 && mark <= 100) {
     System.out.println("Valid mark");
@@ -541,6 +556,8 @@ Both conditions must be true.
 
 Boolean condition example: only one part needs to be true for the whole condition to be true.
 
+*Inside main · fragment*
+
 ```java
 if (day.equals("Saturday") || day.equals("Sunday")) {
     System.out.println("Weekend");
@@ -558,11 +575,15 @@ At least one condition must be true.
 ::: warning String Comparison
 In Java, compare Strings using `.equals()`.
 
+*Syntax fragment · read only*
+
 ```java
 day.equals("Saturday")
 ```
 
 Do not use:
+
+*Debugging exercise · fragment*
 
 ```java
 day == "Saturday"
@@ -574,6 +595,8 @@ day == "Saturday"
 ### 14. NOT Operator `!`
 
 #### 14.1 Example
+
+*Inside main · fragment*
 
 ```java
 boolean loggedIn = false;
@@ -621,6 +644,8 @@ END IF
 ```
 
 #### 15.3 Java Code
+
+*Complete program · MarkValidation.java*
 
 ```java
 import java.util.Scanner;
@@ -674,6 +699,8 @@ A student can join an advanced programming club if:
 
 #### 16.2 Java Code
 
+*Complete program · NestedIfExample.java*
+
 ```java
 public class NestedIfExample {
     public static void main(String[] args) {
@@ -707,6 +734,8 @@ public class NestedIfExample {
 
 This nested IF:
 
+*Inside main · fragment*
+
 ```java
 if (mark >= 80) {
     if (completedBasicCourse) {
@@ -716,6 +745,8 @@ if (mark >= 80) {
 ```
 
 Can also be written as:
+
+*Inside main · fragment*
 
 ```java
 if (mark >= 80 && completedBasicCourse) {
@@ -735,6 +766,8 @@ if (mark >= 80 && completedBasicCourse) {
 Sometimes many exact-value choices can be written using `switch`.
 
 #### Java Example
+
+*Inside main · fragment*
 
 ```java
 int option = 2;
@@ -790,6 +823,8 @@ This page focuses mainly on IF structures. Switch can be used for exact menu-sty
 
 What is the output?
 
+*Inside main · fragment*
+
 ```java
 int mark = 45;
 
@@ -818,6 +853,8 @@ Because `45 >= 50` is false, the ELSE branch runs.
 ### Practice 2: ELSE IF Chain
 
 What is the output?
+
+*Inside main · fragment*
 
 ```java
 int mark = 72;
@@ -852,6 +889,8 @@ B
 
 For each mark, decide whether the output is `"Valid"`.
 
+*Inside main · fragment*
+
 ```java
 if (mark >= 0 && mark <= 100) {
     System.out.println("Valid");
@@ -881,6 +920,8 @@ Values:
 
 ### Practice 4: Find the Error
 
+*Debugging exercise · fragment*
+
 ```java
 String password = "abc123";
 
@@ -896,6 +937,8 @@ In Java, Strings should be compared using `.equals()`.
 
 Correct version:
 
+*Inside main · fragment*
+
 ```java
 if (password.equals("abc123")) {
     System.out.println("Correct");
@@ -909,6 +952,8 @@ if (password.equals("abc123")) {
 ### Practice 5: Wrong Condition Order
 
 What is wrong with this code?
+
+*Debugging exercise · fragment*
 
 ```java
 int mark = 90;
@@ -927,6 +972,8 @@ The condition `mark >= 50` is checked first and is true for 90, so the program o
 
 Correct version:
 
+*Inside main · fragment*
+
 ```java
 if (mark >= 80) {
     System.out.println("Excellent");
@@ -942,6 +989,8 @@ if (mark >= 80) {
 ### Practice 6: Nested IF Trace
 
 What is the output?
+
+*Inside main · fragment*
 
 ```java
 int age = 16;
@@ -973,94 +1022,41 @@ Minor with permission
 
 ---
 
-## 21. Independent Practice
+## 21. Independent practice {#independent-practice}
 
-### Question 1
+### B2.3.2 · Choose a swimming session {#practice-b2-3-2}
 
-Write Java code that outputs `"Even"` if a number is even, otherwise outputs `"Odd"`.
+A pool accepts ages 8 through 17 inclusive. Swimmers below 12 need an adult present. Print exactly one message, choosing `Outside age range`, `Adult required` or `Admitted`. Write Java code using an integer age and a Boolean flag. Test both age limits and age 12.
 
-### Question 2
+<details>
+<summary>Check the order of the conditions</summary>
 
-Write learning pseudocode that checks whether a password is equal to `"open123"`.
-
-### Question 3
-
-Write Java code that validates an age. The age is valid if it is between 0 and 120 inclusive.
-
-### Question 4
-
-Write Java code that outputs:
-
-```text
-A if mark >= 80
-B if mark >= 70
-C if mark >= 60
-D if mark >= 50
-F otherwise
-```
-
-### Question 5
-
-Trace the output:
+*Inside main · fragment*
 
 ```java
-int x = 12;
-
-if (x > 10 && x < 20) {
-    System.out.println("Middle");
+int age = 11;
+boolean adultPresent = false;
+if (age < 8 || age > 17) {
+    System.out.println("Outside age range");
+} else if (age < 12 && !adultPresent) {
+    System.out.println("Adult required");
 } else {
-    System.out.println("Outside");
+    System.out.println("Admitted");
 }
 ```
 
-### Question 6
+| Age | Adult present? | Output |
+|---:|---|---|
+| 7 | No | Outside age range |
+| 8 | Yes | Admitted |
+| 11 | No | Adult required |
+| 12 | No | Admitted |
+| 17 | No | Admitted |
+| 18 | Yes | Outside age range |
 
-Explain the difference between `&&` and `||`.
+Either out-of-range test is sufficient to reject a swimmer. Checking adult supervision first would tell a seven-year-old that bringing an adult is enough.
 
-### Question 7
-
-Find and correct the error:
-
-```java
-int mark = 75;
-
-if (mark => 50) {
-    System.out.println("Pass");
-}
-```
-
-### Question 8
-
-Write a nested IF statement for this rule:
-
-```text
-If username is correct, then check password.
-If both are correct, output "Login successful".
-Otherwise output a suitable error message.
-```
-
-### Question 9
-
-Rewrite the nested IF below using `&&`.
-
-```java
-if (mark >= 80) {
-    if (completedProject) {
-        System.out.println("Award");
-    }
-}
-```
-
-### Question 10
-
-Write a switch statement for a menu:
-
-```text
-1 = Start
-2 = Help
-3 = Exit
-other = Invalid
-```
+</details>
 
 ---
 
@@ -1069,6 +1065,8 @@ other = Invalid
 ### Question 1 [4 marks]
 
 Trace the following code and state the output.
+
+*Inside main · fragment*
 
 ```java
 int mark = 68;
@@ -1109,6 +1107,8 @@ Once `mark >= 60` is true, the ELSE IF chain stops.
 
 Explain why the following code does not correctly output `"Excellent"` for a mark of 90.
 
+*Debugging exercise · fragment*
+
 ```java
 int mark = 90;
 
@@ -1134,6 +1134,8 @@ Write Java code to validate a mark. A valid mark is between 0 and 100 inclusive.
 
 <details>
 <summary>Mark Scheme Style Answer</summary>
+
+*Inside main · fragment*
 
 ```java
 if (mark >= 0 && mark <= 100) {
@@ -1182,60 +1184,7 @@ Selection can be used to compare the input username and password with the stored
 
 ---
 
-## 23. Independent practice
-### Independent practice part A: Trace
-
-Trace this code:
-
-```java
-int mark = 81;
-
-if (mark >= 90) {
-    System.out.println("A*");
-} else if (mark >= 80) {
-    System.out.println("A");
-} else if (mark >= 70) {
-    System.out.println("B");
-} else {
-    System.out.println("C");
-}
-```
-
-Explain why the output is produced.
-
----
-
-### Independent practice part B: Write Code
-
-Write Java code for this rule:
-
-```text
-If temperature is below 0, output "Freezing".
-If temperature is from 0 to 25 inclusive, output "Normal".
-If temperature is above 25, output "Hot".
-```
-
----
-
-### Independent practice part C: Validation
-
-Write Java code that checks whether a username has a length of at least 5 characters.
-
-Hint:
-
-```java
-username.length()
-```
-
----
-
-### Independent practice part D: Explanation
-
-In 4-5 sentences, explain why the order of conditions matters in an `ELSE IF` chain.
-
----
-
-## 24. One-page Revision Summary
+## 23. One-page Revision Summary
 
 | Point | Summary |
 |---|---|
@@ -1256,18 +1205,21 @@ In 4-5 sentences, explain why the order of conditions matters in an `ELSE IF` ch
 
 ---
 
-## 25. Quick Self-test
+## 24. Quick Self-test
 
-Before moving to Searching, students should be able to answer these:
+Answer from memory, then check your reasoning.
 
-1. What is selection?
-2. What is a Boolean condition?
-3. What is the difference between `IF` and `IF ELSE`?
-4. Why does condition order matter in an `ELSE IF` chain?
-5. What is the difference between `=` and `==` in Java?
-6. When should you use `&&`?
-7. When should you use `||`?
-8. Why should Strings be compared using `.equals()`?
-9. How can selection be used for input validation?
-10. Why is selection needed in searching algorithms?
+1. Why does condition order matter in an `ELSE IF` chain?
+2. When should you use `&&`?
+3. When should you use `||`?
+4. Why should Strings be compared using `.equals()`?
 
+<details>
+<summary>Check your answers</summary>
+
+1. The first true branch runs. A broad test placed first can hide a more specific case.
+2. Use `&&` when both conditions must be true.
+3. Use the logical OR operator when either condition being true is sufficient.
+4. For two strings, `.equals()` compares content while `==` compares references.
+
+</details>

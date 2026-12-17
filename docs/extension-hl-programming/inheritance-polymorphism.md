@@ -402,6 +402,8 @@ Cat-specific features
 
 ### Superclass
 
+*Companion file · Animal.java*
+
 ```java
 public class Animal {
     protected String name;
@@ -421,6 +423,8 @@ public class Animal {
 ```
 
 ### Subclass
+
+*Companion file · Dog.java*
 
 ```java
 public class Dog extends Animal {
@@ -526,6 +530,8 @@ Method overriding occurs when a subclass provides its own version of a method in
 
 ### Superclass
 
+*Class member · outside main*
+
 ```java
 public void makeSound() {
     System.out.println("Some sound");
@@ -533,6 +539,8 @@ public void makeSound() {
 ```
 
 ### Dog Subclass
+
+*Class member · outside main*
 
 ```java
 @Override
@@ -542,6 +550,8 @@ public void makeSound() {
 ```
 
 ### Cat Subclass
+
+*Class member · outside main*
 
 ```java
 @Override
@@ -590,6 +600,8 @@ Polymorphism allows objects of different subclasses to be treated as superclass 
 
 ### Example
 
+*Inside main · fragment*
+
 ```java
 Animal a1 = new Dog("Rex");
 Animal a2 = new Cat("Mimi");
@@ -619,6 +631,8 @@ Polymorphism allows the same method call to execute different overridden methods
 Dynamic dispatch means the program chooses the correct overridden method at runtime.
 
 ### Example
+
+*Inside main · fragment*
 
 ```java
 Animal animal = new Dog("Rex");
@@ -654,6 +668,8 @@ The object type, not only the variable type, determines the overridden method us
 Polymorphism is useful when storing different subclass objects in one collection.
 
 ### Example
+
+*Inside main · import java.util.ArrayList above the class*
 
 ```java
 ArrayList<Animal> animals = new ArrayList<Animal>();
@@ -736,6 +752,8 @@ A subclass constructor often calls the superclass constructor.
 
 ### Example
 
+*Companion file · Animal.java*
+
 ```java
 public class Animal {
     protected String name;
@@ -745,6 +763,8 @@ public class Animal {
     }
 }
 ```
+
+*Companion file · Dog.java*
 
 ```java
 public class Dog extends Animal {
@@ -802,6 +822,8 @@ Inheritance should still respect encapsulation.
 
 ### Poor Design
 
+*Class member · outside main*
+
 ```java
 public int balance;
 ```
@@ -809,6 +831,8 @@ public int balance;
 This allows uncontrolled changes.
 
 ### Better Design
+
+*Class member · outside main*
 
 ```java
 private int balance;
@@ -832,6 +856,8 @@ An abstract class can define shared features but may not be directly instantiate
 
 ### Example
 
+*Companion file · Shape.java*
+
 ```java
 public abstract class Shape {
     public abstract double area();
@@ -839,6 +865,8 @@ public abstract class Shape {
 ```
 
 Subclasses:
+
+*Illustration · read only*
 
 ```java
 Circle extends Shape
@@ -868,6 +896,8 @@ An interface defines methods that implementing classes must provide.
 
 ### Example
 
+*Companion file · Drawable.java*
+
 ```java
 public interface Drawable {
     void draw();
@@ -875,6 +905,8 @@ public interface Drawable {
 ```
 
 Classes:
+
+*Illustration · read only*
 
 ```java
 Circle implements Drawable
@@ -911,6 +943,8 @@ Car has an Engine
 ```
 
 ### Example
+
+*Companion file · Car.java*
 
 ```java
 public class Car {
@@ -1367,109 +1401,87 @@ It allows the same method call to work with different subclass objects, making c
 
 ---
 
-## 33. Independent Practice
+<a id="_33-independent-practice"></a>
+<a id="_34-independent-practice"></a>
 
-### Question 1 (Review)
+## 33. Independent practice {#independent-practice}
 
-[Review: Define inheritance](#review-94938bab7f). Attempt the linked question again from memory before checking the explanation. This returns to the original exercise rather than introducing a new question.
+Review the ideas of inheritance and polymorphism at SL. Designing and implementing the following multi-class hierarchies is HL extension work.
+
+### Model relationships
+
+Give three is-a relationships and three has-a relationships. Explain why a car should not inherit from an engine. Identify one benefit and one maintenance cost of inheritance.
+
+<details>
+<summary>Check the relationship test</summary>
+
+A student member is a library member, a bus is a vehicle and a video is a media file. A car has an engine, a library has a catalogue and a game character has an inventory. A car cannot stand in for an engine, so store an engine reference in the car. Subclasses can reuse shared methods and add their own. A change high in a deep hierarchy can affect many subclasses, making the result harder to trace.
+
+</details>
+
+### Design two small hierarchies
+
+Design one library user hierarchy and one game enemy hierarchy. In each, name a superclass, two subclasses, three shared attributes, two shared methods and a method whose behaviour varies. Try adapting a design to vehicles, school users, bank accounts or media files.
+
+<details>
+<summary>Compare two possible designs</summary>
+
+| Design | Library | Game |
+|---|---|---|
+| Superclass | `Member` | `Enemy` |
+| Subclasses | `StudentMember`, `StaffMember` | `FlyingEnemy`, `GroundEnemy` |
+| Shared state | ID, name, active loans | health, x, y |
+| Shared methods | `getName()`, `returnBook()` | `getHealth()`, `takeDamage()` |
+| Overridden method | `loanLimit()` gives a limit for each role | `move()` uses flight or a ground path |
+
+Check that callers can use the superclass operation for either subclass. Inheritance defines a relationship between classes. Creating a subclass does not copy an existing object.
+
+</details>
+
+### Predict and test a method call
+
+Write a Java superclass with a loan limit of 3 and a subclass with a limit of 6. Call the method through a superclass reference. Predict the result, then explain how overriding differs from overloading.
+
+<details>
+<summary>Check the output and the selected method</summary>
+
+**Complete program** — save as `LoanDemo.java`. Compile with `javac LoanDemo.java`, then run `java LoanDemo`. This selects the class containing `main`.
+
+```java
+class Member {
+    int loanLimit() {
+        return 3;
+    }
+}
+
+class StaffMember extends Member {
+    @Override
+    int loanLimit() {
+        return 6;
+    }
+}
+
+public class LoanDemo {
+    public static void main(String[] args) {
+        Member reader = new StaffMember();
+        System.out.println(reader.loanLimit());
+    }
+}
+```
+
+The program prints `6`. The actual object is a `StaffMember`, so Java selects its override of the same instance method at runtime. Change the object to `new Member()` and the same call prints `3`. This lets one caller handle different member types. Overloading uses a different parameter list, such as `loanLimit(int year)`.
+
+</details>
+
+**Recall check.** Answer from memory before opening the linked solutions.
+
+[Review: Define inheritance](#review-94938bab7f) · [Review: Define polymorphism](#review-9e7e9ca624)
 
 ---
 
-### Question 2 (Review)
+<a id="_35-one-page-revision-summary"></a>
 
-[Review: Define polymorphism](#review-9e7e9ca624). Attempt the linked question again from memory before checking the explanation. This returns to the original exercise rather than introducing a new question.
-
----
-
-### Question 3
-
-Give three examples of is-a relationships.
-
-### Question 4
-
-Give three examples of has-a relationships.
-
-### Question 5
-
-Design a class hierarchy for a library system with different types of users.
-
-### Question 6
-
-Design a class hierarchy for a game with different enemy types.
-
-### Question 7
-
-Explain how method overriding supports polymorphism.
-
-### Question 8
-
-Compare and contrast inheritance and composition.
-
-### Question 9
-
-Explain one advantage and one limitation of inheritance.
-
-### Question 10
-
-Write a Java-style example with a superclass and one subclass.
-
----
-
-## 34. Independent practice
-### Independent practice part A
-
-Explain inheritance and polymorphism in 8-10 sentences using your own example.
-
-### Independent practice part B
-
-Create a class hierarchy for one of these:
-
-```text
-game characters
-vehicles
-school users
-bank accounts
-media files
-```
-
-Include:
-
-```text
-superclass
-at least two subclasses
-three shared attributes
-two shared methods
-one overridden method
-```
-
-### Independent practice part C
-
-Answer:
-
-```text
-1. Why does inheritance reduce code duplication?
-2. Why should inheritance model an is-a relationship?
-3. What is method overriding?
-4. How does polymorphism make code more flexible?
-5. Why can deep inheritance hierarchies be hard to maintain?
-```
-
-### Independent practice part D
-
-Correct these misconceptions:
-
-```text
-Inheritance means copying an object.
-A subclass cannot add new methods.
-Polymorphism means only having many classes.
-Overriding and overloading are the same.
-Inheritance should be used for every relationship.
-Car is an Engine is a good inheritance relationship.
-```
-
----
-
-## 35. One-page Revision Summary
+## 34. One-page Revision Summary
 
 | Point | Summary |
 |---|---|

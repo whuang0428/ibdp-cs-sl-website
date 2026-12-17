@@ -244,15 +244,6 @@
         </ul>
       </article>
     </div>
-
-    <details class="exam-box">
-      <summary>Exam-style explanation</summary>
-      <p>
-        Normalization organizes data into related tables to reduce redundancy and improve consistency.
-        Repeated data is moved into separate tables, and primary and foreign keys are used to link the records.
-        This reduces update anomalies because a fact such as a customer's email address or a product price only needs to be stored once.
-      </p>
-    </details>
   </section>
 </template>
 
@@ -463,7 +454,6 @@ function toggleUpdate() {
 .table-section,
 .table-card,
 .comparison-card,
-.exam-box,
 .warning-box,
 .note-box {
   border: 1px solid var(--vp-c-divider);
@@ -634,15 +624,6 @@ tr.changed {
 
 .note-box {
   background: var(--vp-c-bg-soft);
-}
-
-.exam-box summary {
-  cursor: pointer;
-  font-weight: 900;
-}
-
-.exam-box p {
-  margin-bottom: 0;
 }
 
 @media (max-width: 860px) {

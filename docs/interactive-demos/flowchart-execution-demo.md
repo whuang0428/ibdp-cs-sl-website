@@ -8,6 +8,8 @@ import FlowchartExecutionDemo from '../.vitepress/components/demos/FlowchartExec
 
 # Flowchart Execution Demo
 
+[Lesson · Flowcharts](../b1-computational-thinking/flowcharts) · [Run the demo](#interactive-demo) · [Test yourself](#quick-practice)
+
 ## Learning Goals
 
 By the end of this demo, students should be able to:
@@ -87,3 +89,4 @@ The arrows show the order in which the algorithm executes. If they are not follo
 
 </details>
 
+[Apply this in the lesson practice](../b1-computational-thinking/flowcharts#independent-practice) · [All demos](./)

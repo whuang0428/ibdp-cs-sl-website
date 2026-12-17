@@ -4,54 +4,9 @@ outline: [2, 2]
 
 # Cloud Computing
 
-## Page map
-
-- [Lesson goals](#_1-lesson-goals)
-- [Syllabus mapping](#_2-syllabus-mapping)
-- [Core checklist](#core-checklist)
-- [Key terms and detailed lesson](#_3-key-terms)
-
----
-
-## 1. Lesson Goals
-
-By the end of this lesson, students should be able to:
-
-- explain what cloud computing is
-- distinguish local computing and cloud computing
-- explain the role of remote servers and data centres
-- describe common cloud services such as storage, software, platforms, and infrastructure
-- distinguish SaaS, PaaS, and IaaS at a basic level
-- explain advantages of cloud computing
-- explain disadvantages and risks of cloud computing
-- explain public cloud, private cloud, and hybrid cloud at a basic level
-- apply cloud computing ideas to real-world scenarios
-- explain cloud security, privacy, and reliability concerns
-- avoid common misconceptions about cloud computing
-- answer exam-style questions about cloud computing
-
----
-
-## 2. Syllabus Mapping
-
-| Item | Detail |
-|---|---|
-| Unit | A1 Computer Fundamentals |
-| Label | SL Core |
-| Main skill | Understanding how computing resources can be provided through remote networked services |
-| Connected topics | Secondary storage, networks, databases, security, privacy, operating systems |
-| Practical focus | Explaining benefits, risks, and suitable uses of cloud-based services |
-| Exam relevance | Definitions, comparison, advantages/disadvantages, scenario evaluation |
-
-::: tip Learning Focus
-Cloud computing does not mean data is stored “in the air”. It means computing resources are provided by remote servers accessed through a network, usually the internet.
-:::
-
----
+**SL · A1.1.9** · [Checklist](#core-checklist) · [Details](#detailed-explanations-and-worked-examples) · [Try it](#independent-practice) · [Recap](#one-page-revision-summary)
 
 ## Start here: cloud means remote resources over the internet
-
-[Detailed explanations](#detailed-explanations-and-worked-examples) · [Find the syllabus skill](../course-overview/syllabus-checklist)
 
 **Cloud computing** means using computing resources over the internet instead of relying only on local hardware. These resources may include **storage**, **software applications**, **development platforms**, **virtual servers**, databases, or processing power.
 
@@ -205,7 +160,10 @@ The user accesses cloud services through the internet. The provider runs real se
 
 ---
 
-## Exam focus
+<details>
+<summary>Exam phrasing, common mistakes and extra questions</summary>
+
+### Exam focus
 
 | Command term | What to write |
 |---|---|
@@ -237,7 +195,7 @@ Better answers name the service model and explain what the provider gives, what 
 
 ---
 
-## Reusable mark-scheme style phrases
+### Reusable mark-scheme style phrases
 
 - "Cloud computing provides computing resources over the internet."
 - "Cloud storage stores data on remote servers managed by a provider."
@@ -250,7 +208,7 @@ Better answers name the service model and explain what the provider gives, what 
 
 ---
 
-## Common mistakes table
+### Common mistakes table
 
 | Mistake | Why it is wrong | Better understanding |
 |---|---|---|
@@ -265,7 +223,7 @@ Better answers name the service model and explain what the provider gives, what 
 
 ---
 
-## Quick-check questions with short answers
+### Quick-check questions with short answers
 
 1. What is cloud computing?  
    **Answer:** Using computing resources over the internet from remote servers.
@@ -299,7 +257,7 @@ Better answers name the service model and explain what the provider gives, what 
 
 ---
 
-## Exam-style practice: cloud computing
+### Exam-style practice: cloud computing
 
 ### Question A [6 marks]
 
@@ -344,11 +302,28 @@ PaaS may be suitable because it provides a platform and tools for developing, te
 
 </details>
 
+</details>
+
+## Syllabus mapping
+
+| Item | Detail |
+|---|---|
+| Unit | A1 Computer Fundamentals |
+| Label | SL Core |
+| Main skill | Understanding how computing resources can be provided through remote networked services |
+| Connected topics | Secondary storage, networks, databases, security, privacy, operating systems |
+| Practical focus | Explaining benefits, risks, and suitable uses of cloud-based services |
+| Exam relevance | Definitions, comparison, advantages/disadvantages, scenario evaluation |
+
+::: tip Learning Focus
+Cloud computing does not mean data is stored “in the air”. It means computing resources are provided by remote servers accessed through a network, usually the internet.
+:::
+
 ---
 
 ## Detailed explanations and worked examples
 
-Use these sections when you need another explanation or a different example. For a first pass, complete the core route above and then attempt the practice below.
+Use the examples below for extra help, or [try the independent practice](#independent-practice) now.
 
 ### 3. Key Terms
 
@@ -1334,47 +1309,17 @@ Cloud resources can be scaled up to handle more users during the sale and scaled
 
 ---
 
-## 31. Independent Practice
+## Independent practice
 
-### Question 1
+### A1.1.9 — Three cloud accounts {#practice-a1-1-9}
 
-Define cloud computing.
+A festival needs a ready-made shared calendar, a place to deploy its own ticketing app without managing the operating system, and a machine where an engineer can install a custom operating system. Match the three needs to cloud services. Give one consequence of losing connectivity.
 
-### Question 2
+<details><summary>Check your answer</summary>
 
-Explain the difference between local storage and cloud storage.
+Use **SaaS** for the hosted calendar, **PaaS** for the team's application on a managed runtime and **IaaS** for a configurable virtual machine. Greater control over the operating system also brings responsibility for updates and configuration. An outage can block access to the live ticket list, so an agreed offline check-in procedure may be needed.
 
-### Question 3
-
-Give three examples of cloud services.
-
-### Question 4
-
-Explain the role of data centres in cloud computing.
-
-### Question 5
-
-Distinguish between SaaS, PaaS, and IaaS.
-
-### Question 6
-
-Give three advantages of cloud computing.
-
-### Question 7
-
-Give three disadvantages or risks of cloud computing.
-
-### Question 8
-
-Explain why cloud sync is not always the same as backup.
-
-### Question 9
-
-A school wants to use cloud storage for student work. Explain two benefits and two concerns.
-
-### Question 10
-
-A company has highly sensitive data but also wants scalable web hosting. Explain how a hybrid cloud approach could help.
+</details>
 
 ---
 
@@ -1497,56 +1442,7 @@ collaboration
 
 ---
 
-## 34. Independent practice
-### Independent practice part A: Concept Explanation
-
-In 5-6 sentences, explain what cloud computing is and how it is different from local computing.
-
----
-
-### Independent practice part B: Comparison Table
-
-Create a comparison table for:
-
-```text
-local storage
-cloud storage
-```
-
-Include:
-
-```text
-access
-cost
-control
-security
-internet dependence
-best use
-```
-
----
-
-### Independent practice part C: Scenario Analysis
-
-A small game company wants to host online multiplayer servers.
-
-Explain:
-
-```text
-how cloud computing could help
-what risks it creates
-what security concerns should be considered
-```
-
----
-
-### Independent practice part D: Written Answer
-
-Explain why cloud computing is useful for collaboration but can create privacy concerns.
-
----
-
-## 35. One-page Revision Summary
+## One-page Revision Summary
 
 | Point | Summary |
 |---|---|
@@ -1568,9 +1464,9 @@ Explain why cloud computing is useful for collaboration but can create privacy c
 
 ---
 
-## 36. Quick Self-test
+## Quick Self-test
 
-Before moving on, students should be able to answer these:
+Cover the [revision summary](#one-page-revision-summary). Answer from memory, then use the summary to check your terms.
 
 1. What is cloud computing?
 2. What is cloud storage?

@@ -4,43 +4,9 @@ outline: [2, 2]
 
 # Accessors and Mutators
 
-## 1. Lesson Goals
-
-By the end of this lesson, students should be able to:
-
-- explain what an **accessor** method is
-- explain what a **mutator** method is
-- identify getter and setter methods in Java code
-- explain why accessors and mutators are used with private attributes
-- write getter methods that return private attribute values
-- write setter methods that update private attributes safely
-- add validation inside setter methods
-- distinguish read-only, write-only, and read-write attributes
-- trace how setter calls change object state
-- answer exam-style questions about getters, setters, and encapsulation
-
----
-
-## 2. Syllabus Mapping
-
-| Item | Detail |
-|---|---|
-| Unit | B3 Object-Oriented Programming |
-| Label | SL Core, with Java support |
-| Main skill | Controlled access to private object attributes |
-| Connected topics | Classes, objects, attributes, methods, constructors, encapsulation, UML |
-| Programming language focus | Java |
-| Exam relevance | Encapsulation, method writing, code interpretation, object state tracing |
-
-::: tip Learning Focus
-Accessors and mutators are the practical Java tools used to support encapsulation. They let outside code read or update private attributes in a controlled way.
-:::
-
----
-
 ## Start here: controlled access to private state
 
-[Detailed explanations](#detailed-explanations-and-worked-examples) · [Find the syllabus skill](../course-overview/syllabus-checklist)
+[Run two files](#run-example) · [Try it](#independent-practice) · [Detailed explanations](#detailed-explanations-and-worked-examples) · [Find the syllabus skill](../course-overview/syllabus-checklist)
 
 An **accessor** or getter returns a private attribute without changing it. A **mutator** or setter requests a change and can validate the new value before updating the object's state.
 
@@ -59,9 +25,44 @@ After studying this page, you should be able to:
 
 ---
 
+<details>
+<summary>Lesson goals and syllabus mapping</summary>
+
+### 1. Lesson Goals
+
+By the end of this lesson, students should be able to:
+
+- explain what an **accessor** method is
+- explain what a **mutator** method is
+- identify getter and setter methods in Java code
+- explain why accessors and mutators are used with private attributes
+- write getter methods that return private attribute values
+- write setter methods that update private attributes safely
+- add validation inside setter methods
+- distinguish read-only, write-only, and read-write attributes
+- trace how setter calls change object state
+- answer exam-style questions about getters, setters, and encapsulation
+
+### 2. Syllabus Mapping
+
+| Item | Detail |
+|---|---|
+| Unit | B3 Object-Oriented Programming |
+| Label | SL Core, with Java support |
+| Main skill | Controlled access to private object attributes |
+| Connected topics | Classes, objects, attributes, methods, constructors, encapsulation, UML |
+| Programming language focus | Java |
+| Exam relevance | Encapsulation, method writing, code interpretation, object state tracing |
+
+::: tip Learning Focus
+Accessors and mutators are the practical Java tools used to support encapsulation. They let outside code read or update private attributes in a controlled way.
+:::
+
+</details>
+
 ## Detailed explanations and worked examples
 
-Use these sections when you need another explanation or a different example. For a first pass, complete the core route above and then attempt the practice below.
+Ready to try it? [Go to independent practice](#independent-practice). If you need another explanation or a worked example, keep reading.
 
 ### 3. Key Terms
 
@@ -91,12 +92,16 @@ Use these sections when you need another explanation or a different example. For
 
 在 encapsulation 中，attributes 通常会设置为 `private`：
 
+*Class member · outside main*
+
 ```java
 private String name;
 private int mark;
 ```
 
 这样外部代码不能直接访问：
+
+*Debugging exercise · fragment*
 
 ```java
 s1.mark = 150;      // 不允许
@@ -108,6 +113,8 @@ System.out.println(s1.mark);  // 不允许
 
 **Accessor（getter）** 用来读取 private attribute：
 
+*Class member · outside main*
+
 ```java
 public int getMark() {
     return mark;
@@ -115,6 +122,8 @@ public int getMark() {
 ```
 
 **Mutator（setter）** 用来修改 private attribute：
+
+*Class member · outside main*
 
 ```java
 public void setMark(int mark) {
@@ -141,12 +150,16 @@ Setter 最重要的价值是可以加入 validation，避免 object 进入不合
 
 In encapsulation, attributes are usually declared as `private`:
 
+*Class member · outside main*
+
 ```java
 private String name;
 private int mark;
 ```
 
 This means outside code cannot directly access them:
+
+*Debugging exercise · fragment*
 
 ```java
 s1.mark = 150;      // not allowed
@@ -158,6 +171,8 @@ This is where **accessors** and **mutators** are used.
 
 An **accessor**, also called a getter, reads a private attribute:
 
+*Class member · outside main*
+
 ```java
 public int getMark() {
     return mark;
@@ -165,6 +180,8 @@ public int getMark() {
 ```
 
 A **mutator**, also called a setter, changes a private attribute:
+
+*Class member · outside main*
 
 ```java
 public void setMark(int mark) {
@@ -196,6 +213,8 @@ A student's mark should be protected.
 
 Poor design:
 
+*Debugging exercise · fragment*
+
 ```java
 s1.mark = 150;
 ```
@@ -207,6 +226,8 @@ Problem:
 ```
 
 Better design:
+
+*Inside main · fragment*
 
 ```java
 s1.setMark(85);
@@ -232,6 +253,8 @@ An accessor method returns the value of a private attribute.
 
 ##### Pattern
 
+*Class member · outside main*
+
 ```java
 public DataType getAttributeName() {
     return attributeName;
@@ -239,6 +262,8 @@ public DataType getAttributeName() {
 ```
 
 ##### Example
+
+*Class member · outside main*
 
 ```java
 public int getMark() {
@@ -261,6 +286,8 @@ public int getMark() {
 
 #### Student.java
 
+<p id="run-example"><em>Companion file · Student.java</em></p>
+
 ```java
 public class Student {
     private String name;
@@ -282,6 +309,8 @@ public class Student {
 ```
 
 #### TestStudent.java
+
+*Run TestStudent.java with Student.java*
 
 ```java
 public class TestStudent {
@@ -313,6 +342,8 @@ A mutator method changes the value of a private attribute.
 
 ##### Pattern
 
+*Class member · outside main*
+
 ```java
 public void setAttributeName(DataType newValue) {
     attributeName = newValue;
@@ -321,6 +352,8 @@ public void setAttributeName(DataType newValue) {
 
 ##### Example Without Validation
 
+*Class member · outside main*
+
 ```java
 public void setName(String name) {
     this.name = name;
@@ -328,6 +361,8 @@ public void setName(String name) {
 ```
 
 ##### Example With Validation
+
+*Class member · outside main*
 
 ```java
 public void setMark(int mark) {
@@ -353,6 +388,8 @@ public void setMark(int mark) {
 
 #### Student.java
 
+*Companion file · Student.java*
+
 ```java
 public class Student {
     private String name;
@@ -376,6 +413,8 @@ public class Student {
 ```
 
 #### TestStudent.java
+
+*Run TestStudent.java with Student.java*
 
 ```java
 public class TestStudent {
@@ -408,6 +447,8 @@ The invalid mark `150` is rejected, so the mark stays at `90`.
 ### 10. Object State Trace with Setter
 
 #### Code
+
+*Inside main · fragment*
 
 ```java
 Student s1 = new Student("Alice", 85);
@@ -466,6 +507,8 @@ Getter methods usually start with `get`.
 
 For Boolean attributes, Java often uses `is`.
 
+*Class member · outside main*
+
 ```java
 private boolean active;
 
@@ -475,6 +518,8 @@ public boolean isActive() {
 ```
 
 Both ideas are common:
+
+*Syntax fragment · read only*
 
 ```java
 getActive()
@@ -509,6 +554,8 @@ If an attribute should not be changed after object creation, do not provide a se
 A read-only attribute can be read but not changed from outside the class.
 
 #### Example: Student ID
+
+*Companion file · Student.java*
 
 ```java
 public class Student {
@@ -551,6 +598,8 @@ Sometimes an attribute should be changed but not read directly.
 
 Example: password.
 
+*Class member · outside main*
+
 ```java
 private String password;
 
@@ -562,6 +611,8 @@ public void setPassword(String password) {
 ```
 
 A program may avoid providing:
+
+*Syntax fragment · read only*
 
 ```java
 getPassword()
@@ -576,6 +627,8 @@ This is a simple teaching example. Real password handling needs hashing and stro
 ---
 
 ### 16. Complete Student Class
+
+*Companion file · Student.java*
 
 ```java
 public class Student {
@@ -631,6 +684,8 @@ public class Student {
 
 ### 17. Test Program
 
+*Run TestStudent.java with Student.java*
+
 ```java
 public class TestStudent {
     public static void main(String[] args) {
@@ -674,6 +729,8 @@ The invalid mark `150` is rejected.
 
 Setters often use parameter names that match attribute names.
 
+*Class member · outside main*
+
 ```java
 private int mark;
 
@@ -688,6 +745,8 @@ public void setMark(int mark) {
 | `mark` | the parameter received by the method |
 
 Without `this`, this code is wrong:
+
+*Debugging exercise · fragment*
 
 ```java
 public void setMark(int mark) {
@@ -763,6 +822,8 @@ UML will be explained in detail later.
 
 Classify each method.
 
+*Declaration · read only*
+
 ```java
 public int getMark()
 public void setMark(int mark)
@@ -788,12 +849,16 @@ public void setName(String name)
 
 Write a getter for:
 
+*Class member · outside main*
+
 ```java
 private double balance;
 ```
 
 <details>
 <summary>Suggested Answer</summary>
+
+*Class member · outside main*
 
 ```java
 public double getBalance() {
@@ -809,6 +874,8 @@ public double getBalance() {
 
 Write a setter for:
 
+*Class member · outside main*
+
 ```java
 private int health;
 ```
@@ -817,6 +884,8 @@ Valid health is 0 to 100 inclusive.
 
 <details>
 <summary>Suggested Answer</summary>
+
+*Class member · outside main*
 
 ```java
 public void setHealth(int health) {
@@ -833,6 +902,8 @@ public void setHealth(int health) {
 ### Practice 4: Trace Setter Calls
 
 Given a setter that only accepts 0-100:
+
+*Inside main · fragment*
 
 ```java
 Player p1 = new Player("Hero", 80);
@@ -867,6 +938,8 @@ Trace:
 
 ### Practice 5: Find the Mistake
 
+*Debugging exercise · fragment*
+
 ```java
 public void getMark() {
     return mark;
@@ -882,6 +955,8 @@ The getter has return type `void`, but it tries to return `mark`. It should retu
 
 Correct:
 
+*Class member · outside main*
+
 ```java
 public int getMark() {
     return mark;
@@ -892,86 +967,44 @@ public int getMark() {
 
 ---
 
-## 22. Independent Practice
+## 22. Independent practice {#independent-practice}
 
-### Question 1
+### Change the volume safely
 
-Define accessor and mutator.
+An audio player starts at volume 5. Write a getter and a setter that accepts values from 0 to 10 inclusive. Reject other values by preserving the previous setting. Test the sequence `10, 11, -1, 0`. Explain why the getter needs no parameter.
 
-### Question 2
+<details>
+<summary>Run Player.java and check the two rejected values</summary>
 
-Explain why getters and setters support encapsulation.
-
-### Question 3
-
-Write getters and setters for a `Book` class with private attributes:
-
-```text
-title
-author
-pages
-```
-
-The pages setter should only accept values greater than 0.
-
-### Question 4
-
-Design a `BankAccount` class with:
-
-```text
-private accountNumber
-private balance
-```
-
-The account number should be read-only.  
-The balance should not have a direct `setBalance()` method. Use `deposit()` and `withdraw()` instead.
-
-### Question 5
-
-Explain why not every private attribute should have a setter.
-
-### Question 6
-
-Trace this code:
+*Complete program · Player.java*
 
 ```java
-Student s1 = new Student("S001", "Alice", 80);
-s1.setMark(95);
-s1.setMark(-10);
-System.out.println(s1.getMark());
-```
+public class Player {
+    private int volume = 5;
 
-### Question 7
+    public int getVolume() {
+        return volume;
+    }
 
-Correct this setter:
+    public void setVolume(int volume) {
+        if (volume >= 0 && volume <= 10) {
+            this.volume = volume;
+        }
+    }
 
-```java
-public void setName(String name) {
-    name = name;
+    public static void main(String[] args) {
+        Player player = new Player();
+        for (int level : new int[]{10, 11, -1, 0}) {
+            player.setVolume(level);
+            System.out.println(player.getVolume());
+        }
+    }
 }
 ```
 
-### Question 8
+Expect `10, 10, 10, 0` on separate lines. The getter reads the current object's field. The setter needs the proposed value, so it takes a parameter. If the second output is 11, check that both bounds must hold simultaneously.
 
-Write a Boolean getter for:
-
-```java
-private boolean active;
-```
-
-### Question 9
-
-Convert this design to UML-style text:
-
-```java
-private int mark;
-public int getMark()
-public void setMark(int mark)
-```
-
-### Question 10
-
-Explain why a password should usually not have a normal getter.
+</details>
 
 ---
 
@@ -1007,6 +1040,8 @@ Accessors and mutators support encapsulation by allowing attributes to remain pr
 
 Write a getter and a validated setter for a private attribute:
 
+*Class member · outside main*
+
 ```java
 private int mark;
 ```
@@ -1015,6 +1050,8 @@ A valid mark is from 0 to 100 inclusive.
 
 <details>
 <summary>Mark Scheme Style Answer</summary>
+
+*Class member · outside main*
 
 ```java
 public int getMark() {
@@ -1061,6 +1098,8 @@ Trace the final object state.
 
 Assume `setMark()` only accepts values from 0 to 100 inclusive.
 
+*Inside main · fragment*
+
 ```java
 Student s1 = new Student("S001", "Alice", 70);
 s1.setMark(88);
@@ -1090,68 +1129,7 @@ mark = 88
 
 ---
 
-## 24. Independent practice
-### Independent practice part A: Concept Explanation
-
-In 5-6 sentences, explain why getters and setters are used instead of public attributes.
-
----
-
-### Independent practice part B: Java Code
-
-Create a `Book` class with private attributes:
-
-```text
-title
-author
-pages
-```
-
-Add:
-
-```text
-constructor
-getters
-setTitle()
-setAuthor()
-setPages() with validation
-displayInfo()
-```
-
-`pages` must be greater than 0.
-
----
-
-### Independent practice part C: Design Task
-
-Design a `Player` class with:
-
-```text
-private username
-private score
-private health
-```
-
-Decide which attributes should have getters, which should have setters, and what validation each setter needs.
-
----
-
-### Independent practice part D: Trace
-
-Trace the final state:
-
-```java
-Player p1 = new Player("Hero", 50, 80);
-p1.setScore(120);
-p1.setHealth(110);
-p1.setHealth(60);
-```
-
-Assume score cannot be negative and health must be 0-100.
-
----
-
-## 25. One-page Revision Summary
+## 24. One-page Revision Summary
 
 | Point | Summary |
 |---|---|
@@ -1171,17 +1149,21 @@ Assume score cannot be negative and health must be 0-100.
 
 ---
 
-## 26. Quick Self-test
+## 25. Quick Self-test
 
-Before moving on, students should be able to answer these:
+Answer from memory, then check your reasoning.
 
 1. What is an accessor?
-2. What is a getter?
-3. What is a mutator?
-4. What is a setter?
-5. Why are getters and setters used?
-6. What should a getter return?
-7. Why does a setter usually have return type `void`?
-8. Why should setters include validation?
-9. Why might an attribute have a getter but no setter?
-10. What does `this.mark = mark;` mean?
+2. What is a mutator?
+3. Why might an attribute have a getter but no setter?
+4. What does `this.mark = mark;` mean?
+
+<details>
+<summary>Check your answers</summary>
+
+1. A method that provides information about an object without changing it.
+2. A method that changes object state.
+3. Some values, such as an issued ticket ID, must be readable but should remain fixed.
+4. The right-hand `mark` is the parameter. Its value is stored in the current object’s `mark` field.
+
+</details>

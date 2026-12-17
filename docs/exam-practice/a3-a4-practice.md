@@ -4,83 +4,25 @@ outline: [2, 2]
 
 # A3 and A4 Practice
 
-::: tip Choose a practice mode
-This collection mixes new exercises with explicit Review links for retrieval practice. It is not a single timed paper. For a self-contained test, use the [original mock bank](./mini-mock-exam-bank) or the [Paper 2 integrated set](./paper-2-integrated-practice).
-:::
-
 ## SL practice route
 
-For SL, focus on relational design, 3NF/denormalization, SQL operations, the five ML learning approaches, ML hardware, ethics and emerging technology. The collection also retains clearly marked further study. For new core scenarios use the relational SQL and ML hardware lessons linked below.
+Choose a task and write your own answer first. Compare your result with the worked answer and record one correction. **Review** links return to earlier questions. For a timed paper, use [Mock 10](./mini-mock-exam-bank).
 
-[SL syllabus checklist](../course-overview/syllabus-checklist) · [Relational SQL practice](../a3-databases/sql-relational-operations) · [ML hardware practice](../a4-machine-learning/ml-hardware-deployment)
+| Area | Try a new problem |
+|---|---|
+| A3 design | [Schemas](../a3-databases/database-fundamentals#practice-a3-2-1) · [Draw an ERD](../a3-databases/erd-basics#practice-a3-2-2) · [Design a link table](../a3-databases/primary-foreign-keys#practice-a3-2-4) |
+| Normalization | [Reach 3NF](../a3-databases/normalization#practice-a3-2-6) · [Judge denormalization](../a3-databases/normalization#practice-a3-2-7) |
+| SQL | [Setup data](../a3-databases/sql-relational-operations#ddl-dml-and-a-small-dataset) · [JOIN, GROUP BY and HAVING](../a3-databases/sql-relational-operations#practice-a3-3-2) · [Change records](../a3-databases/sql-relational-operations#practice-a3-3-3) · [DDL and DML](../a3-databases/sql-relational-operations#practice-a3-3-1) |
+| A4 approaches and resources | [Five approaches, including transfer learning](../a4-machine-learning/ml-fundamentals#practice-a4-1-1) · [Choose hardware](../a4-machine-learning/ml-hardware-deployment#practice-a4-1-2) |
+| Ethics | [Fairness and review](../a4-machine-learning/bias-ethics-privacy#practice-a4-4-1) · [Changing technology](../a4-machine-learning/bias-ethics-privacy#practice-a4-4-2) |
 
-## Page map
+## Choose a set
 
-- [Page purpose](#_1-page-purpose)
-- [Practice targets](#_2-a3-and-a4-practice-targets)
-- [Quick revision map](#_4-quick-revision-map)
-- [Exam technique](#_5-exam-technique-for-a3-and-a4)
+Start with sets 1–6 for database design and simple queries, then try the two-table task above. For ML use sets 9, 11, 16 and 17 with the five-approach and hardware tasks. Sets 7, 10 and 12 add context and vocabulary. Sets 8 and 13–15 are HL or further study.
 
----
+[All SL skills and questions](../course-overview/syllabus-checklist) · [Start A3](#a3-practice) · [Start A4](#a4-practice)
 
-## 1. Page Purpose
-
-This page provides exam-style practice for **A3 Databases** and **A4 Machine Learning**.
-
-It focuses on:
-
-```text
-database fundamentals
-tables, records, fields
-primary keys and foreign keys
-relationships
-ERD basics
-normalization
-SQL SELECT queries
-SQL conditions and sorting
-database security and privacy
-transactions and recovery
-machine learning fundamentals
-data, features and labels
-supervised and unsupervised learning
-training, validation and testing
-classification and regression
-model evaluation
-overfitting and underfitting
-bias, ethics and privacy
-ML applications and limitations
-```
-
-The goal is to help students answer Paper 1-style questions using accurate technical vocabulary, clear scenario links, and mark scheme style answers.
-
----
-
-## 2. A3 and A4 Practice Targets
-
-By the end of this practice page, students should be able to:
-
-- define database, table, record, field, primary key, foreign key, relationship, normalization, transaction, and SQL
-- distinguish primary keys and foreign keys
-- identify entities, attributes, and relationships from a scenario
-- explain one-to-one, one-to-many, and many-to-many relationships
-- explain the purpose of normalization and 1NF/2NF/3NF at a basic level
-- write simple SQL `SELECT` queries
-- use `WHERE`, comparison operators, `LIKE`, `DISTINCT`, and `ORDER BY`
-- explain database security and privacy controls
-- explain atomicity, rollback, backup, and recovery
-- define machine learning and related key terms
-- distinguish features and labels
-- distinguish supervised and unsupervised learning
-- distinguish classification and regression
-- explain training, validation, and testing data
-- explain model evaluation using accuracy, precision, recall, F1 score, and confusion matrix ideas
-- explain overfitting and underfitting
-- discuss bias, ethics, privacy, and limitations of ML systems
-- answer scenario-based database and ML questions
-
----
-
-## 3. Key Mark Scheme Phrases
+## Useful terms
 
 | Topic | Mark Scheme Style Phrase |
 |---|---|
@@ -97,59 +39,21 @@ By the end of this practice page, students should be able to:
 | 2NF | non-key fields depend on the whole primary key |
 | 3NF | non-key fields depend only on the key, not other non-key fields |
 | SQL | language used to query and manage relational databases |
-| Transaction | sequence of database operations treated as one unit |
-| Atomicity | all transaction operations complete or none are applied |
-| Rollback | undoing changes after a failed transaction |
 | ML | system learns patterns from data and uses a trained model to make predictions |
 | Feature | input variable used by a model |
 | Label | correct output/target used in supervised learning |
 | Model | trained system used to make predictions |
 | Training data | data used to teach the model |
-| Testing data | unseen data used to evaluate the final model |
-| Validation data | data used to tune/select the model |
 | Classification | predicts a category/class |
 | Regression | predicts a numerical value |
-| Accuracy | proportion of correct predictions |
-| Precision | of predicted positives, how many are actually positive |
-| Recall | of actual positives, how many are found |
-| F1 score | measure combining precision and recall |
-| Overfitting | high training performance but poor testing performance |
-| Underfitting | poor training and testing performance |
+| Reinforcement learning | actions are guided by rewards |
+| Deep learning | multiple neural-network layers learn representations |
+| Transfer learning | adapt a previously trained model to a related task |
 | Bias | systematic unfairness or distortion in data/model/outcomes |
 
 ---
 
-## 4. Quick Revision Map
-
-```text
-A3 and A4 Practice
-├── A3 Databases
-│   ├── database fundamentals
-│   ├── tables / records / fields
-│   ├── primary keys / foreign keys
-│   ├── relationships
-│   ├── ERD basics
-│   ├── normalization
-│   ├── SQL SELECT
-│   ├── SQL conditions / sorting
-│   ├── database security / privacy
-│   └── transactions / recovery
-└── A4 Machine Learning
-    ├── ML fundamentals
-    ├── data / features / labels
-    ├── supervised learning
-    ├── unsupervised learning
-    ├── training / validation / testing
-    ├── classification / regression
-    ├── model evaluation
-    ├── overfitting / underfitting
-    ├── bias / ethics / privacy
-    └── applications / limitations
-```
-
----
-
-## 5. Exam Technique for A3 and A4
+## Exam Technique for A3 and A4
 
 ### For Database Questions
 
@@ -181,10 +85,12 @@ Use the query checklist:
 ```text
 SELECT correct fields
 FROM correct table
+JOIN related rows on the correct key if needed
 WHERE correct condition
 use quotes for text values
 use LIKE for partial text matches
 use DISTINCT if duplicates should be removed
+use GROUP BY for groups and HAVING for group conditions
 use ORDER BY if sorting is required
 ```
 
@@ -213,7 +119,7 @@ In a student risk model, attendance and past scores may be features, while at-ri
 
 ---
 
-## 6. Practice Set 1: Database Fundamentals
+## Practice Set 1: Database Fundamentals {#a3-practice}
 
 <a id="review-8550012ff1"></a>
 
@@ -272,11 +178,11 @@ S001, Ali Chen, 2009-04-12, 10A
 
 ### Question 4 (Review)
 
-[Review: Explain two advantages of using a database instead of separate files](../a3-databases/database-fundamentals#review-bf986a73e8). Attempt the linked question again from memory before checking the explanation. This returns to the original exercise rather than introducing a new question.
+[Review: Explain two advantages of using a database instead of separate files](../a3-databases/database-fundamentals#review-bf986a73e8).
 
 ---
 
-## 7. Practice Set 2: Primary and Foreign Keys
+## Practice Set 2: Primary and Foreign Keys
 
 <a id="review-4965107fd2"></a>
 
@@ -355,7 +261,7 @@ BORROWING.BookID references BOOK.BookID
 
 ---
 
-## 8. Practice Set 3: Relationships and ERD Basics
+## Practice Set 3: Relationships and ERD Basics
 
 ### Question 1 [3 marks]
 
@@ -419,7 +325,7 @@ An ERD shows the entities, attributes, and relationships in a database. It helps
 
 ---
 
-## 9. Practice Set 4: Normalization
+## Practice Set 4: Normalization
 
 <a id="review-e5e80c4534"></a>
 
@@ -481,7 +387,7 @@ Explain the basic purpose of 1NF, 2NF, and 3NF.
 
 ---
 
-## 10. Practice Set 5: SQL SELECT Basics
+## Practice Set 5: SQL SELECT Basics
 
 Assume a table:
 
@@ -554,7 +460,7 @@ WHERE Class = '10A';
 
 ---
 
-## 11. Practice Set 6: SQL Conditions and Sorting
+## Practice Set 6: SQL Conditions and Sorting
 
 Assume a table:
 
@@ -647,7 +553,7 @@ WHERE ProductName LIKE '%Pro%';
 
 ---
 
-## 12. Practice Set 7: Database Security and Privacy
+## Practice Set 7: Database Security and Privacy
 
 ### Question 1 [4 marks]
 
@@ -701,7 +607,7 @@ Access control should be used so only authorized staff can view or change patien
 
 ---
 
-## 13. Practice Set 8: Transactions and Recovery
+## Practice Set 8: Transactions and Recovery (HL)
 
 ::: info Study scope
 HL extension (A3.3.6): transactions and ACID.
@@ -761,7 +667,7 @@ Atomicity is important because both the debit from Account A and the credit to A
 
 ---
 
-## 14. Practice Set 9: ML Fundamentals
+## Practice Set 9: ML Fundamentals {#a4-practice}
 
 <a id="review-450434afea"></a>
 
@@ -817,7 +723,7 @@ Machine learning models learn patterns from training data. If the data is inaccu
 
 ---
 
-## 15. Practice Set 10: Data, Features and Labels
+## Practice Set 10: Data, Features and Labels
 
 <a id="review-dd818e7cac"></a>
 
@@ -906,7 +812,7 @@ house price
 
 ---
 
-## 16. Practice Set 11: Supervised and Unsupervised Learning
+## Practice Set 11: Supervised and Unsupervised Learning
 
 <a id="review-3fb6b04ba2"></a>
 
@@ -976,7 +882,7 @@ Clustering can group similar data items without labels. For example, customers c
 
 ---
 
-## 17. Practice Set 12: Classification and Regression
+## Practice Set 12: Classification and Regression
 
 <a id="review-8fcb9e8dbc"></a>
 
@@ -1046,7 +952,7 @@ It is classification because the model predicts a category, such as disease/no d
 
 ---
 
-## 18. Practice Set 13: Training, Validation and Testing
+## Practice Set 13: Training, Validation and Testing (further study)
 
 ::: info Study scope
 Further study supporting the HL training and evaluation content.
@@ -1106,7 +1012,7 @@ Data leakage happens when information from outside the training process, such as
 
 ---
 
-## 19. Practice Set 14: Model Evaluation
+## Practice Set 14: Model Evaluation (HL)
 
 ::: info Study scope
 HL extension (A4.3): metrics and confusion matrices.
@@ -1177,7 +1083,7 @@ A false positive occurs when the model predicts that a patient has the condition
 
 ---
 
-## 20. Practice Set 15: Overfitting and Underfitting
+## Practice Set 15: Overfitting and Underfitting (HL)
 
 ::: info Study scope
 HL extension: detailed model fitting and evaluation.
@@ -1239,7 +1145,7 @@ The model is likely underfitting. It performs poorly on both training and testin
 
 ---
 
-## 21. Practice Set 16: Bias, Ethics and Privacy
+## Practice Set 16: Bias, Ethics and Privacy
 
 ### Question 1 [3 marks]
 
@@ -1293,7 +1199,7 @@ One ethical concern is unfair labelling if the model wrongly identifies a studen
 
 ---
 
-## 22. Practice Set 17: ML Applications and Limitations
+## Practice Set 17: ML Applications and Limitations
 
 ### Question 1 [4 marks]
 
@@ -1347,7 +1253,7 @@ One benefit is that ML can analyse many transactions quickly and identify unusua
 
 ---
 
-## 23. Practice Set 18: Mixed A3 Exam Questions
+## Practice Set 18: Mixed A3 Exam Questions
 
 ### Question 1 [4 marks]
 
@@ -1426,7 +1332,7 @@ ORDER BY DateOfBirth ASC;
 
 ---
 
-## 24. Practice Set 19: Mixed A4 Exam Questions
+## Practice Set 19: Mixed A4 Exam Questions
 
 ::: info Study scope
 Mixed-level review. Detailed training/test separation and fitting questions are further study.
@@ -1501,7 +1407,7 @@ ML can help process many medical images quickly and may identify patterns that s
 
 ---
 
-## 25. Mixed Topic Review: A3 Databases
+## Mixed Topic Review: A3 Databases
 
 ### Instructions
 
@@ -1513,13 +1419,13 @@ Total: 30 marks.
 
 ### Question 1 (Review)
 
-[Review: Define foreign key](#review-aae789470d). Attempt the linked question again from memory before checking the explanation. This returns to the original exercise rather than introducing a new question.
+[Review: Define foreign key](#review-aae789470d).
 
 ---
 
 ### Question 2 (Review)
 
-[Review: Distinguish between a record and a field](#review-12108abacb). Attempt the linked question again from memory before checking the explanation. This returns to the original exercise rather than introducing a new question.
+[Review: Distinguish between a record and a field](#review-12108abacb).
 
 ---
 
@@ -1587,7 +1493,7 @@ Access control should restrict student records to authorized staff only, such as
 
 ---
 
-## 26. Mixed Topic Review: A4 Machine Learning
+## Mixed Topic Review: A4 Machine Learning
 
 ::: info Study scope
 Mixed-level review. Model metrics and overfitting are further study; choose Mock 7 or Mock 10 in the mock bank for an SL attempt.
@@ -1603,13 +1509,13 @@ Total: 30 marks.
 
 ### Question 1 (Review)
 
-[Review: Define feature](#review-dd818e7cac). Attempt the linked question again from memory before checking the explanation. This returns to the original exercise rather than introducing a new question.
+[Review: Define feature](#review-dd818e7cac).
 
 ---
 
 ### Question 2 (Review)
 
-[Review: Distinguish between classification and regression](../a4-machine-learning/classification-regression#review-bdcc558698). Attempt the linked question again from memory before checking the explanation. This returns to the original exercise rather than introducing a new question.
+[Review: Distinguish between classification and regression](../a4-machine-learning/classification-regression#review-bdcc558698).
 
 ---
 
@@ -1650,7 +1556,7 @@ final exam score
 
 ### Question 4 (Review)
 
-[Review: Explain why testing data should be separate from training data](#review-bfad7d4577). Attempt the linked question again from memory before checking the explanation. This returns to the original exercise rather than introducing a new question.
+[Review: Explain why testing data should be separate from training data](#review-bfad7d4577).
 
 ---
 
@@ -1686,7 +1592,7 @@ Overall, the system could be useful as a decision-support tool, but it should no
 
 ---
 
-## 27. Common A3 and A4 Mistakes
+## Common A3 and A4 Mistakes
 
 | Mistake | Why It Loses Marks | Fix |
 |---|---|---|
@@ -1698,45 +1604,22 @@ Overall, the system could be useful as a decision-support tool, but it should no
 | text values not quoted in SQL | syntax issue | use quotes around strings |
 | DISTINCT forgotten | duplicates remain | use when question says once/unique |
 | LIKE forgotten for partial text | exact match only | use LIKE with `%` |
-| transaction described as one query only | incomplete | sequence of operations as one unit |
 | feature and label confused | ML task unclear | feature=input, label=target |
 | supervised and unsupervised confused | labels misunderstood | supervised uses labelled data |
 | classification/regression confused | output type ignored | category vs number |
-| testing data used for training | evaluation invalid | keep unseen test data |
-| accuracy used alone for imbalanced data | hides errors | use confusion matrix, precision, recall |
-| overfitting described as low training accuracy | wrong pattern | high training, low testing |
 | bias described only as error | incomplete | unfair/systematic distortion |
 
 ---
 
-## 28. A3 and A4 Exam Checklist
+## SL self-check
 
-Before an A3/A4 test, students should be able to:
+- [ ] Draw an ERD with minimum and maximum participation, then identify keys and data types.
+- [ ] Explain dependencies, build a 3NF design and justify any repeated fields.
+- [ ] Write a two-table query, predict the rows and explain changes to indexed data.
+- [ ] Describe supervised, unsupervised, reinforcement, deep and transfer learning in context.
+- [ ] Choose hardware for training and deployment. Explain a risk to people, a safeguard and a reason to review it.
 
-- [ ] define database, table, record, field
-- [ ] define primary key and foreign key
-- [ ] explain relationships and referential integrity
-- [ ] identify entities and attributes
-- [ ] explain one-to-many and many-to-many relationships
-- [ ] explain normalization and redundancy
-- [ ] identify simple normalization problems
-- [ ] write SQL SELECT queries
-- [ ] use WHERE, AND, OR, LIKE, DISTINCT, ORDER BY
-- [ ] explain database security and privacy controls
-- [ ] explain transactions, atomicity, rollback, and recovery
-- [ ] define machine learning
-- [ ] distinguish feature and label
-- [ ] distinguish supervised and unsupervised learning
-- [ ] distinguish classification and regression
-- [ ] explain training, validation, and testing data
-- [ ] explain accuracy, precision, recall, F1, and confusion matrix
-- [ ] identify overfitting and underfitting
-- [ ] explain bias, ethics, privacy, and human oversight
-- [ ] evaluate ML applications and limitations
-
----
-
-## 29. One-page A3 and A4 Practice Summary
+## One-page A3 and A4 Practice Summary
 
 | Skill | What to Remember |
 |---|---|
@@ -1753,8 +1636,6 @@ Before an A3/A4 test, students should be able to:
 | SQL WHERE | filter records |
 | SQL DISTINCT | remove duplicates |
 | SQL ORDER BY | sort results |
-| Transaction | operations treated as one unit |
-| Atomicity | all or nothing |
 | ML | learns patterns from data |
 | Feature | input variable |
 | Label | target/correct output |
@@ -1762,7 +1643,5 @@ Before an A3/A4 test, students should be able to:
 | Unsupervised | unlabelled data |
 | Classification | category output |
 | Regression | numerical output |
-| Testing data | unseen final evaluation |
-| Overfitting | high training, low testing |
 | Bias | unfair/systematic distortion |
 | Best exam habit | identify data/tables/features, then explain with scenario link |

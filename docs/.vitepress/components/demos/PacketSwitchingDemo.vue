@@ -120,16 +120,6 @@
         Reset
       </button>
     </div>
-
-    <details class="exam-box">
-      <summary>Exam-style explanation</summary>
-      <p>
-        In packet switching, the message is split into smaller packets. Each packet contains part of the data and header
-        information such as its sequence number and destination address. Packets may travel through different routes and may
-        arrive out of order. The receiving device uses the sequence numbers to reorder the packets and reassemble the original
-        message.
-      </p>
-    </details>
   </section>
 </template>
 
@@ -425,8 +415,7 @@ function useExample() {
 
 .message-panel,
 .step-card,
-.reassembly-panel,
-.exam-box {
+.reassembly-panel {
   border: 1px solid var(--vp-c-divider);
   border-radius: 16px;
   padding: 14px 16px;
@@ -642,15 +631,6 @@ function useExample() {
 .secondary-button:disabled {
   opacity: 0.45;
   cursor: not-allowed;
-}
-
-.exam-box summary {
-  cursor: pointer;
-  font-weight: 900;
-}
-
-.exam-box p {
-  margin-bottom: 0;
 }
 
 @media (max-width: 720px) {

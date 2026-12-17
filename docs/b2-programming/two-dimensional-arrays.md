@@ -4,56 +4,11 @@ outline: [2, 2]
 
 # Two-dimensional Arrays
 
-::: info Programming practice
-Pseudocode tasks on this page are algorithm-planning drills. Paper 2 programming questions use your chosen Java or Python option. After planning an answer, implement it in that language; use the [integrated practice set](../exam-practice/paper-2-integrated-practice) for paired Java/Python questions.
-:::
-
-::: info SL core
-This lesson is part of B2 Programming. Study the core checklist first; any implementation material labelled optional is additional practice.
-:::
-
-## 1. Lesson Goals
-
-By the end of this lesson, students should be able to:
-
-- define an array
-- explain why arrays are useful
-- access and update array elements using indexes
-- process arrays using loops
-- calculate total, average, maximum, and minimum values in an array
-- search an array for a target value
-- explain what a 2D array is
-- use row and column indexes in a 2D array
-- process a 2D array using nested loops
-- apply 2D arrays to grids, tables, seats, maps, matrices, and game boards
-- identify common index and boundary errors
-- write pseudocode or Java-style logic involving arrays and 2D arrays
-- answer exam-style questions about arrays and 2D arrays
-
----
-
-## 2. Syllabus Mapping
-
-| Item | Detail |
-|---|---|
-| Section | B2 Programming — SL core |
-| Topic | Advanced Arrays and 2D Arrays |
-| Main skill | Storing and processing multiple related values using indexed structures |
-| Connected topics | Loops, searching, sorting, trace tables, lists, algorithms, Java arrays |
-| Practical focus | Array traversal, nested loops, row/column processing |
-| Exam relevance | Definitions, code tracing, algorithm writing, boundary errors, scenario choice |
-
-::: tip Learning Focus
-An array stores multiple values under one name. A 2D array stores values in rows and columns, so it is useful for table-like or grid-like data.
-:::
-
----
-
 ## Start here: rows, columns and traversal
 
-[Detailed explanations](#detailed-explanations-and-worked-examples) · [Find the syllabus skill](../course-overview/syllabus-checklist)
+[Run the example](#run-example) · [Try it](#independent-practice) · [Detailed explanations](#detailed-explanations-and-worked-examples) · [Find the syllabus skill](../course-overview/syllabus-checklist)
 
-**B2.2.2 — SL core.** Learn one-dimensional [arrays](./arrays) and [loops](./loops) first. Read `grid[row][column]` as two indexing operations. Use the current row's length when traversing; Java arrays of arrays and Python nested lists can contain rows of different lengths.
+**B2.2.2 — SL core.** Learn one-dimensional [arrays](./arrays) and [loops](./loops) first. Read `grid[row][column]` as two indexing operations. Use the current row’s length when traversing. Each row of a Java array can have a different length.
 
 ### Core checklist
 
@@ -62,11 +17,11 @@ An array stores multiple values under one name. A 2D array stores values in rows
 - Calculate a row total and a whole-grid total.
 - Explain and test index boundaries.
 
-### Equivalent Java and Python example
+### Add a row in Java
 
 The grid records two days of sales for three products. The following statements total the second day's sales.
 
-::: code-group
+*Inside main · fragment*
 
 ```java
 int[][] sales = {{3, 1, 4}, {2, 5, 0}};
@@ -76,16 +31,6 @@ for (int col = 0; col < sales[1].length; col++) {
 }
 System.out.println(total); // 7
 ```
-
-```python
-sales = [[3, 1, 4], [2, 5, 0]]
-total = 0
-for col in range(len(sales[1])):
-    total += sales[1][col]
-print(total)  # 7
-```
-
-:::
 
 **Practice:** Change the second row's first value to 6. What is the new row total and the whole-grid total?
 
@@ -97,9 +42,39 @@ Assign `sales[1][0] = 6`. The row total is 11; the first row totals 8, so the wh
 
 ---
 
+<details>
+<summary>Lesson goals and syllabus mapping</summary>
+
+### 1. Lesson Goals
+
+By the end of this lesson, students should be able to:
+
+- read a cell using a row index and a column index
+- update one value without changing the rest of the row
+- use nested loops to calculate row totals and a whole-grid total
+- test an empty row and rows of different lengths
+- explain why a seating plan or a table can use two indexes
+
+### 2. Syllabus Mapping
+
+| Item | Detail |
+|---|---|
+| Section | B2 Programming — SL core |
+| Topic | Two-dimensional arrays |
+| Main skill | Storing and processing multiple related values using indexed structures |
+| Connected topics | Loops, searching, sorting, trace tables, lists, algorithms, Java arrays |
+| Practical focus | Array traversal, nested loops, row/column processing |
+| Exam relevance | Definitions, code tracing, algorithm writing, boundary errors, scenario choice |
+
+::: tip Learning Focus
+An array stores multiple values under one name. A 2D array stores values in rows and columns, so it is useful for table-like or grid-like data.
+:::
+
+</details>
+
 ## Detailed explanations and worked examples
 
-Use these sections when you need another explanation or a different example. For a first pass, complete the core route above and then attempt the practice below.
+Ready to try it? [Go to independent practice](#independent-practice). If you need another explanation or a worked example, keep reading.
 
 ### 3. Key Terms
 
@@ -268,320 +243,31 @@ array = one line of values
 
 ---
 
-### 5. What Is an Array?
+### 5. What Is a 2D Array?
 
-An array is a data structure that stores multiple values under one name.
+Review [one-dimensional arrays](./arrays) if you need to practise finding a total or a maximum first. In Java, each row of a two-dimensional array is itself an array. The outer loop chooses a row. The inner loop visits the cells in that row.
 
-#### Simple Definition
-
-```text
-An array stores multiple values of the same type, with each value accessed using an index.
-```
-
-#### Example
-
-```text
-scores = [72, 85, 91, 64]
-```
-
-| Index | Element |
-|---:|---:|
-| 0 | 72 |
-| 1 | 85 |
-| 2 | 91 |
-| 3 | 64 |
-
-#### Mark Scheme Phrase
-
-```text
-An array is an indexed data structure that stores multiple values, usually of the same type, under one name.
-```
-
----
-
-### 6. Why Arrays Are Useful
-
-Arrays are useful because they allow a program to store and process many related values.
-
-#### Benefits
-
-| Benefit | Explanation |
-|---|---|
-| Organized storage | related values stored under one name |
-| Easy access | values accessed using indexes |
-| Loop processing | same operation can be applied to every element |
-| Less repeated code | no need for many separate variables |
-| Supports algorithms | useful for searching, sorting, totals, averages |
-| Table/grid support | 2D arrays represent rows and columns |
-
-#### Weak Design
-
-```text
-score1, score2, score3, score4, score5
-```
-
-#### Better Design
-
-```text
-scores[0], scores[1], scores[2], scores[3], scores[4]
-```
-
----
-
-### 7. Array Indexing
-
-An index identifies the position of an element.
-
-#### Zero-based Indexing
-
-Many languages, including Java, use zero-based indexing.
-
-For an array of length 5:
-
-```text
-valid indexes = 0, 1, 2, 3, 4
-```
-
-The last index is:
-
-```text
-length - 1
-```
-
-#### Common Error
-
-```text
-scores[5]
-```
-
-is invalid if the array length is 5.
-
-#### Exam Warning
-
-Always check whether the question uses zero-based or one-based indexing.
-
----
-
-### 8. Accessing and Updating Elements
-
-#### Accessing
-
-```text
-OUTPUT scores[2]
-```
-
-outputs the value at index 2.
-
-#### Updating
-
-```text
-scores[2] ← 95
-```
-
-changes the value at index 2.
-
-#### Example
-
-Before:
-
-```text
-scores = [72, 85, 91, 64]
-```
-
-After:
-
-```text
-scores[2] ← 95
-```
-
-Result:
-
-```text
-scores = [72, 85, 95, 64]
-```
-
----
-
-### 9. Traversing an Array
-
-Traversal means visiting each element.
-
-#### Pseudocode
-
-```text
-FOR index ← 0 TO length(scores) - 1
-    OUTPUT scores[index]
-ENDFOR
-```
-
-#### Java-style Example
+<p id="run-example"><em>Complete program · RowTotals.java</em></p>
 
 ```java
-for (int index = 0; index < scores.length; index++) {
-    System.out.println(scores[index]);
+public class RowTotals {
+    public static void main(String[] args) {
+        int[][] sales = {{3, 1, 4}, {2, 5}, {}};
+        int total = 0;
+        for (int row = 0; row < sales.length; row++) {
+            int rowTotal = 0;
+            for (int col = 0; col < sales[row].length; col++) {
+                rowTotal += sales[row][col];
+            }
+            total += rowTotal;
+            System.out.println("Row " + row + " = " + rowTotal);
+        }
+        System.out.println("Total = " + total);
+    }
 }
 ```
 
-#### Key Idea
-
-The loop index is used to access each element.
-
----
-
-### 10. Calculating Total and Average
-
-#### Pseudocode
-
-```text
-total ← 0
-
-FOR index ← 0 TO length(scores) - 1
-    total ← total + scores[index]
-ENDFOR
-
-average ← total / length(scores)
-OUTPUT average
-```
-
-#### Java-style Example
-
-```java
-int total = 0;
-
-for (int index = 0; index < scores.length; index++) {
-    total = total + scores[index];
-}
-
-double average = (double) total / scores.length;
-System.out.println(average);
-```
-
-#### Mark Scheme Phrase
-
-```text
-An accumulator is initialized to 0 and each array element is added to it during traversal.
-```
-
----
-
-### 11. Finding Maximum Value
-
-#### Better Method
-
-Use the first element as the starting maximum.
-
-```text
-maximum ← scores[0]
-
-FOR index ← 1 TO length(scores) - 1
-    IF scores[index] > maximum THEN
-        maximum ← scores[index]
-    ENDIF
-ENDFOR
-
-OUTPUT maximum
-```
-
-#### Why Not Start at 0?
-
-If all values are negative, starting at 0 gives the wrong answer.
-
-Example:
-
-```text
-scores = [-8, -3, -10]
-```
-
-The maximum is `-3`, not `0`.
-
-#### Mark Scheme Phrase
-
-```text
-Initialize maximum to the first element, then compare each remaining element with the current maximum.
-```
-
----
-
-### 12. Finding Minimum Value
-
-#### Pseudocode
-
-```text
-minimum ← scores[0]
-
-FOR index ← 1 TO length(scores) - 1
-    IF scores[index] < minimum THEN
-        minimum ← scores[index]
-    ENDIF
-ENDFOR
-
-OUTPUT minimum
-```
-
-#### Key Idea
-
-The algorithm keeps the smallest value found so far.
-
----
-
-### 13. Counting Values That Meet a Condition
-
-#### Example
-
-Count how many scores are at least 50.
-
-```text
-passCount ← 0
-
-FOR index ← 0 TO length(scores) - 1
-    IF scores[index] >= 50 THEN
-        passCount ← passCount + 1
-    ENDIF
-ENDFOR
-
-OUTPUT passCount
-```
-
-#### Mark Scheme Phrase
-
-```text
-Use a counter variable and increment it each time an array element satisfies the condition.
-```
-
----
-
-### 14. Searching an Array
-
-#### Linear Search
-
-```text
-found ← false
-index ← 0
-
-WHILE index < length(names) AND found = false
-    IF names[index] = target THEN
-        found ← true
-    ELSE
-        index ← index + 1
-    ENDIF
-ENDWHILE
-
-OUTPUT found
-```
-
-#### Key Idea
-
-Linear search checks each element one by one until the item is found or the array ends.
-
-#### Mark Scheme Phrase
-
-```text
-Linear search checks each element sequentially and can be used even if the array is unsorted.
-```
-
----
-
-### 15. What Is a 2D Array?
+The row totals are 8, 7 and 0. The whole grid totals 15. Reset `rowTotal` at the start of each row. Keep `total` outside both loops. The empty row has length 0, so its inner loop never runs.
 
 A 2D array stores data in rows and columns.
 
@@ -618,7 +304,7 @@ A 2D array stores values in rows and columns and is useful for table-like or gri
 
 ---
 
-### 16. Rows and Columns
+### 6. Rows and Columns
 
 For a 2D array:
 
@@ -659,7 +345,7 @@ seats[column][row]
 
 ---
 
-### 17. Traversing a 2D Array
+### 7. Traversing a 2D Array
 
 A 2D array usually needs nested loops.
 
@@ -674,6 +360,8 @@ ENDFOR
 ```
 
 #### Java-style Example
+
+*Inside main · fragment*
 
 ```java
 for (int row = 0; row < grid.length; row++) {
@@ -690,7 +378,7 @@ The inner loop processes columns in each row.
 
 ---
 
-### 18. 2D Array Example: Seating Plan
+### 8. 2D Array Example: Seating Plan
 
 A theatre seating plan can be represented as:
 
@@ -734,7 +422,7 @@ OUTPUT availableCount
 
 ---
 
-### 19. 2D Array Example: Game Board
+### 9. 2D Array Example: Game Board
 
 A game board may be stored as:
 
@@ -770,7 +458,7 @@ ENDFOR
 
 ---
 
-### 20. 2D Array Example: Student Marks Table
+### 10. 2D Array Example: Student Marks Table
 
 A marks table:
 
@@ -817,7 +505,7 @@ ENDFOR
 
 ---
 
-### 21. 2D Array Example: Matrix Total
+### 11. 2D Array Example: Matrix Total
 
 #### Problem
 
@@ -843,7 +531,7 @@ The accumulator is outside both loops so it stores the total across the whole 2D
 
 ---
 
-### 22. Common Array Errors
+### 12. Common Array Errors
 
 | Error | Why It Happens | Fix |
 |---|---|---|
@@ -860,7 +548,7 @@ The accumulator is outside both loops so it stores the total across the whole 2D
 
 ---
 
-### 23. Arrays vs Dynamic Lists
+### 13. Arrays vs Dynamic Lists
 
 | Feature | Array | Dynamic List / ArrayList |
 |---|---|---|
@@ -879,7 +567,7 @@ An array is suitable when the number of elements is known, while a dynamic list 
 
 ---
 
-### 24. Worked Example: Trace an Array Algorithm
+### 14. Worked Example: Trace an Array Algorithm
 
 #### Algorithm
 
@@ -912,7 +600,7 @@ Final output:
 
 ---
 
-### 25. Worked Example: Trace a 2D Array
+### 15. Worked Example: Trace a 2D Array
 
 #### Array
 
@@ -954,7 +642,7 @@ Final output:
 
 ---
 
-### 26. Scenario Answer Bank
+### 16. Scenario Answer Bank
 
 #### If Asked: “Define array”
 
@@ -988,7 +676,7 @@ An index outside the valid range causes an error because array indexes usually g
 
 ---
 
-## 27. Exam-style Questions
+## 17. Exam-style Questions
 
 <a id="review-92ccf70839"></a>
 
@@ -1103,7 +791,7 @@ A game board has a grid structure with rows and columns. A 2D array can represen
 
 ---
 
-## 28. Guided Practice
+## 18. Guided Practice
 
 ### Practice 1
 
@@ -1184,100 +872,49 @@ If all values are negative, starting at 0 would give an incorrect maximum that m
 
 ---
 
-## 29. Independent Practice
+## 19. Independent practice {#independent-practice}
 
-### Question 1 (Review)
+### B2.2.2 · Count tickets in uneven rows {#practice-b2-2-2}
 
-[Review: Define array](#review-92ccf70839). Attempt the linked question again from memory before checking the explanation. This returns to the original exercise rather than introducing a new question.
+A theatre stores a 1 for each sold seat and a 0 for each empty seat. Rows can have different lengths. For `{ {1, 0, 1}, {1}, {}, {0, 1} }`, write Java code to store the number sold in each row in a one-dimensional array. Collect the indexes of rows with a free seat in an `ArrayList`, then remove the first suggested row if it has been reserved. Print both results.
+
+If you have just learned arrays, first work out the counts. Return after [dynamic lists](./dynamic-lists) to add and remove suggestions.
+
+<details>
+<summary>Check the row lengths, counts and removal</summary>
+
+*Inside main · fragment*
+
+```java
+int[][] seats = {{1, 0, 1}, {1}, {}, {0, 1}};
+int[] sold = new int[seats.length];
+java.util.ArrayList<Integer> freeRows = new java.util.ArrayList<>();
+for (int r = 0; r < seats.length; r++) {
+    for (int c = 0; c < seats[r].length; c++) {
+        sold[r] += seats[r][c];
+    }
+    if (sold[r] < seats[r].length) {
+        freeRows.add(r);
+    }
+}
+for (int count : sold) {
+    System.out.println(count);
+}
+if (!freeRows.isEmpty()) {
+    freeRows.remove(0);
+}
+for (int row : freeRows) {
+    System.out.println("Free row " + row);
+}
+```
+
+Sold counts are `2, 1, 0, 1`. Rows 0 and 3 initially have free seats. Removing the first suggestion leaves `Free row 3`. An empty row has no free seat. With `{ {1}, {1, 1} }` there is no suggestion to remove, so only `1` and `2` are printed.
+
+</details>
 
 ---
 
-### Question 2
-
-Explain why arrays reduce repeated code.
-
-### Question 3
-
-Write pseudocode to output all values in an array `names`.
-
-### Question 4
-
-Write pseudocode to count how many values in `temperatures` are above 30.
-
-### Question 5
-
-Write pseudocode to find the smallest value in `numbers`.
-
-### Question 6
-
-Define 2D array.
-
-### Question 7
-
-Explain why a 2D array is suitable for a seating plan.
-
-### Question 8
-
-Write pseudocode to output every value in `grid[row][col]`.
-
-### Question 9
-
-Explain one common boundary error with arrays.
-
-### Question 10
-
-Compare and contrast arrays and dynamic lists.
-
----
-
-## 30. Independent practice
-### Independent practice part A
-
-Explain arrays and 2D arrays in 8-10 sentences using your own example.
-
-### Independent practice part B
-
-Write pseudocode for:
-
-```text
-1. total of an array
-2. average of an array
-3. largest value in an array
-4. count values over 100
-5. search for a target value
-```
-
-### Independent practice part C
-
-A school stores marks in:
-
-```text
-marks[student][subject]
-```
-
-Write pseudocode to:
-
-```text
-1. output every mark
-2. calculate total for one student
-3. calculate average for every student
-```
-
-### Independent practice part D
-
-Correct these misconceptions:
-
-```text
-An array can only store one value.
-The last index of an array is always length.
-A 2D array is only for maths.
-Nested loops are never needed.
-Starting maximum at 0 always works.
-```
-
----
-
-## 31. One-page Revision Summary
+## 20. One-page Revision Summary
 
 | Point | Summary |
 |---|---|

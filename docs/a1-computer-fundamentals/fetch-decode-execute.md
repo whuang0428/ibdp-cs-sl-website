@@ -4,43 +4,9 @@ outline: [2, 2]
 
 # Fetch-Decode-Execute Cycle
 
-## 1. Lesson Goals
-
-By the end of this lesson, students should be able to:
-
-- explain what the fetch-decode-execute cycle is
-- describe the main steps of the cycle
-- explain the role of the Program Counter, MAR, MDR, and CIR during the cycle
-- explain how the CPU communicates with memory
-- describe the roles of the address bus, data bus, and control bus at a basic level
-- explain how the Control Unit and ALU are used during instruction execution
-- trace a simple instruction through the cycle
-- explain why the cycle repeats continuously while a program is running
-- avoid common misconceptions about instruction processing
-- answer exam-style questions about the fetch-decode-execute cycle
-
----
-
-## 2. Syllabus Mapping
-
-| Item | Detail |
-|---|---|
-| Unit | A1 Computer Fundamentals |
-| Label | SL Core |
-| Main skill | Understanding how the CPU executes instructions |
-| Connected topics | CPU components, primary memory, registers, buses, operating systems, machine instructions |
-| Practical focus | Step-by-step tracing of instruction processing |
-| Exam relevance | Process explanation, register roles, CPU-memory interaction, sequence questions |
-
-::: tip Learning Focus
-The fetch-decode-execute cycle is the repeated process the CPU uses to run program instructions. Students must understand the order and the role of CPU registers, not just memorize the phrase.
-:::
-
----
+**SL · A1.1.5** · [Checklist](#core-checklist) · [Details](#detailed-explanations-and-worked-examples) · [Try it](#independent-practice) · [Recap](#one-page-revision-summary)
 
 ## Start here: the CPU instruction cycle
-
-[Detailed explanations](#detailed-explanations-and-worked-examples) · [Find the syllabus skill](../course-overview/syllabus-checklist)
 
 The fetch-decode-execute cycle is the repeated process the CPU uses to run program instructions.
 
@@ -139,9 +105,26 @@ When answering a fetch-decode-execute question, use this order:
 
 ---
 
+## Syllabus mapping
+
+| Item | Detail |
+|---|---|
+| Unit | A1 Computer Fundamentals |
+| Label | SL Core |
+| Main skill | Understanding how the CPU executes instructions |
+| Connected topics | CPU components, primary memory, registers, buses, operating systems, machine instructions |
+| Practical focus | Step-by-step tracing of instruction processing |
+| Exam relevance | Process explanation, register roles, CPU-memory interaction, sequence questions |
+
+::: tip Learning Focus
+The fetch-decode-execute cycle is the repeated process the CPU uses to run program instructions. Students must understand the order and the role of CPU registers, not just memorize the phrase.
+:::
+
+---
+
 ## Detailed explanations and worked examples
 
-Use these sections when you need another explanation or a different example. For a first pass, complete the core route above and then attempt the practice below.
+Use the examples below for extra help, or [try the independent practice](#independent-practice) now.
 
 ### 3. Key Terms
 
@@ -690,6 +673,8 @@ This connects CPU instruction processing to programming logic.
 
 High-level code like Java:
 
+*Inside main · fragment*
+
 ```java
 if (score >= 50) {
     System.out.println("Pass");
@@ -783,6 +768,8 @@ Interrupts may be covered more deeply later with operating systems. Here, studen
 ### 21. Worked Example: Running a Print Statement
 
 Java code:
+
+*Inside main · fragment*
 
 ```java
 System.out.println("Hello");
@@ -934,54 +921,23 @@ The instruction fetched from memory is held in the MDR and then copied to the CI
 
 ---
 
-## 25. Independent Practice
+## Independent practice
 
-### Question 1
+### A1.1.5 — Trace an adding machine {#practice-a1-1-5}
 
-Define fetch-decode-execute cycle.
+On a machine with one word per instruction, PC is 14, ACC is 8, location 14 contains `ADD 60`, and location 60 holds 5. Trace the fetch, decode and execute stages. Give the final PC and ACC.
 
-### Question 2
+<details><summary>Check your answer</summary>
 
-Describe the fetch step.
+| Stage | Register and memory activity |
+|---|---|
+| Fetch | Copy 14 to MAR. Send 14 on the address bus and a read signal on the control bus. The data bus carries `ADD 60` to MDR, then the CPU copies it to IR. Advance PC to 15. |
+| Decode | The control unit interprets ADD and identifies 60 as the operand address. |
+| Execute | Put 60 into MAR, signal another read and receive 5 in MDR. The ALU adds 5 to 8 and stores 13 in ACC. |
 
-### Question 3
+PC ends at 15 and ACC at 13. The address 60 and the value 5 have different roles.
 
-Describe the decode step.
-
-### Question 4
-
-Describe the execute step.
-
-### Question 5
-
-Explain the role of the PC during the cycle.
-
-### Question 6
-
-Explain the roles of MAR, MDR, and CIR during fetch.
-
-### Question 7
-
-Explain the difference between the address bus and the data bus.
-
-### Question 8
-
-Trace this simplified example:
-
-```text
-PC = 120
-Memory[120] = ADD R1, R2
-```
-
-What happens during fetch?
-
-### Question 9
-
-Explain how a jump instruction can change the Program Counter.
-
-### Question 10
-
-Explain why the CPU usually fetches instructions from RAM rather than directly from SSD.
+</details>
 
 ---
 
@@ -1054,62 +1010,7 @@ This is incorrect because a program contains many instructions. The CPU uses the
 
 ---
 
-## 27. Independent practice
-### Independent practice part A: Process Explanation
-
-In 6-8 sentences, explain the fetch-decode-execute cycle.
-
----
-
-### Independent practice part B: Register Table
-
-Complete a table for:
-
-```text
-PC
-MAR
-MDR
-CIR
-```
-
-Include:
-
-```text
-full name
-what it stores
-how it is used during the cycle
-```
-
----
-
-### Independent practice part C: Misconception Correction
-
-Correct these statements:
-
-```text
-The PC stores the current instruction.
-The MAR stores data from memory.
-The MDR stores memory addresses.
-The Control Unit performs addition.
-The cycle runs only once per program.
-```
-
----
-
-### Independent practice part D: Trace Task
-
-Given:
-
-```text
-PC = 400
-Memory[400] = LOAD X
-```
-
-Describe what happens during the fetch stage.
-
----
-
-## 28. One-page Revision Summary
+## One-page Revision Summary
 
 | Point | Summary |
 |---|---|
@@ -1130,9 +1031,9 @@ Describe what happens during the fetch stage.
 
 ---
 
-## 29. Quick Self-test
+## Quick Self-test
 
-Before moving on, students should be able to answer these:
+Cover the [revision summary](#one-page-revision-summary). Answer from memory, then use the summary to check your terms.
 
 1. What are the three main stages of the cycle?
 2. What happens during fetch?

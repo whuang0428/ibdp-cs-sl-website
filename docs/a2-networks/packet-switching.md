@@ -4,28 +4,11 @@ outline: [2, 2]
 
 # Packet Switching
 
-## 1. Lesson Goals
-
-By the end of this lesson, students should be able to:
-
-- define packet switching
-- explain why data is split into packets
-- describe the structure of a packet at a basic level
-- explain packet headers and payloads
-- explain how packets are routed across a network
-- explain that packets may take different routes
-- explain how packets are reassembled at the destination
-- explain packet sequence numbers and error checking at a basic level
-- distinguish packet switching from circuit switching at an introductory level
-- explain advantages and disadvantages of packet switching
-- connect packet switching to TCP/IP, routers, web access, and network security
-- answer exam-style questions about packet switching
-
----
+**SL · A2.3.3** · [Checklist](#core-checklist) · [Details](#detailed-explanations-and-worked-examples) · [Try it](#independent-practice) · [Recap](#one-page-revision-summary)
 
 ## Start here: packet switching is a journey
 
-[Detailed explanations](#detailed-explanations-and-worked-examples) · [Find the syllabus skill](../course-overview/syllabus-checklist)
+**Interactive** · [Reassemble the packets](../interactive-demos/packet-switching#interactive-demo)
 
 Packet switching breaks data into smaller packets before transmission.
 
@@ -117,7 +100,7 @@ Disadvantages may include:
 
 ---
 
-## 2. Syllabus Mapping
+## Syllabus mapping
 
 | Item | Detail |
 |---|---|
@@ -136,7 +119,7 @@ Packet switching is a key idea behind internet communication. Data is split into
 
 ## Detailed explanations and worked examples
 
-Use these sections when you need another explanation or a different example. For a first pass, complete the core route above and then attempt the practice below.
+Use the examples below for extra help, or [try the independent practice](#independent-practice) now.
 
 ### 3. Key Terms
 
@@ -1057,49 +1040,19 @@ They may take different routes or experience different delays due to congestion 
 
 ---
 
-## 30. Independent Practice
+## Independent practice
 
-### Question 1 (Review)
+### A2.3.3 — Delivering a design file {#practice-a2-3-3}
 
-[Review: Define packet switching](#review-1cebddd7ad). Attempt the linked question again from memory before checking the explanation. This returns to the original exercise rather than introducing a new question.
+A design app sends a file over TCP. Parts numbered 1, 2 and 3 arrive in the order 3, 1, with 2 initially missing. Explain how switches, routers, headers and the receiving computer contribute to correct delivery.
 
----
+<details><summary>Check your answer</summary>
 
-### Question 2
+TCP divides the byte stream into segments and numbers the bytes. IP sends packets with routing information such as destination IP addresses. A switch uses a frame's destination MAC address on the local link. A router checks the IP destination to choose a next hop. Different delays or routes can change arrival order. TCP can buffer later data, detect a gap and recover missing bytes through retransmission. The app receives ordered bytes. IP alone does not guarantee this.
 
-Explain why data is split into packets.
+</details>
 
-### Question 3
-
-Describe three pieces of information that may be found in a packet header.
-
-### Question 4
-
-Explain the difference between header and payload.
-
-### Question 5
-
-Explain how routers handle packets.
-
-### Question 6
-
-Explain why packets may take different routes.
-
-### Question 7
-
-Explain how packets are reassembled at the destination.
-
-### Question 8
-
-Explain two advantages of packet switching.
-
-### Question 9
-
-Explain two disadvantages of packet switching.
-
-### Question 10
-
-Explain why packet switching is suitable for internet communication.
+**Review from memory** · [Review: Define packet switching](#review-1cebddd7ad)
 
 ---
 
@@ -1172,58 +1125,7 @@ This is incorrect because packet switching allows packets to be routed independe
 
 ---
 
-## 32. Independent practice
-### Independent practice part A: Concept Explanation
-
-In 5-6 sentences, explain packet switching using the example of sending a photo.
-
----
-
-### Independent practice part B: Packet Table
-
-Create a table explaining:
-
-```text
-header
-payload
-source address
-destination address
-sequence number
-error checking
-```
-
-For each, include:
-
-```text
-meaning
-why it is needed
-```
-
----
-
-### Independent practice part C: Scenario Question
-
-A video call is experiencing delay and occasional frozen frames.
-
-Explain how packet loss, latency, and retransmission choices may affect the call.
-
----
-
-### Independent practice part D: Misconception Correction
-
-Correct these statements:
-
-```text
-A packet is always a complete file.
-Routers rebuild the original message.
-All packets must follow the same route.
-The header contains only the user data.
-Packet switching reserves one fixed path for the whole session.
-```
-
----
-
-## 33. One-page Revision Summary
+## One-page Revision Summary
 
 | Point | Summary |
 |---|---|
@@ -1246,9 +1148,9 @@ Packet switching reserves one fixed path for the whole session.
 
 ---
 
-## 34. Quick Self-test
+## Quick Self-test
 
-Before moving on, students should be able to answer these:
+Cover the [revision summary](#one-page-revision-summary). Answer from memory, then use the summary to check your terms.
 
 1. What is packet switching?
 2. What is a packet?

@@ -181,16 +181,6 @@
         </ul>
       </article>
     </div>
-
-    <details class="exam-box">
-      <summary>Exam-style explanation</summary>
-      <p>
-        Bias in training data occurs when the training data is not representative of the real data the model will face.
-        If one condition is under-represented, the model may learn patterns that work well for the majority condition but poorly
-        for the minority condition. This can lead to unfair or unreliable predictions. The problem can be reduced by collecting
-        more representative data and evaluating model performance across different groups or conditions.
-      </p>
-    </details>
   </section>
 </template>
 
@@ -423,8 +413,7 @@ function presetVeryBiased() {
 .model-panel,
 .prediction-panel,
 .interpretation-panel,
-.improvement-card,
-.exam-box {
+.improvement-card {
   border: 1px solid var(--vp-c-divider);
   border-radius: 16px;
   padding: 14px 16px;
@@ -539,15 +528,6 @@ input[type='range'] {
 }
 
 .improvement-card ul {
-  margin-bottom: 0;
-}
-
-.exam-box summary {
-  cursor: pointer;
-  font-weight: 900;
-}
-
-.exam-box p {
   margin-bottom: 0;
 }
 

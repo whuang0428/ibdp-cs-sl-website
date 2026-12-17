@@ -4,45 +4,9 @@ outline: [2, 2]
 
 # Relationships
 
-## 1. Lesson Goals
-
-By the end of this lesson, students should be able to:
-
-- explain what a relationship is in a relational database
-- identify one-to-one, one-to-many, and many-to-many relationships
-- explain how primary keys and foreign keys create relationships
-- distinguish parent and child tables
-- explain why many-to-many relationships usually need a linking table
-- identify relationship types from real-world scenarios
-- design simple related tables for a scenario
-- explain why relationships reduce data redundancy
-- explain referential integrity in relationships
-- avoid common relationship design mistakes
-- apply relationships to school, library, shop, hospital, and game examples
-- answer exam-style questions about database relationships
-
----
-
-## 2. Syllabus Mapping
-
-| Item | Detail |
-|---|---|
-| Unit | A3 Databases |
-| Label | SL Core |
-| Main skill | Understanding how tables are linked in relational databases |
-| Connected topics | Tables, records and fields, primary/foreign keys, ERDs, normalization, SQL joins |
-| Practical focus | Identifying and designing relationships between tables |
-| Exam relevance | Relationship type identification, table design, key explanation, scenario-based questions |
-
-::: tip Learning Focus
-A relationship connects records in different tables. In a relational database, relationships are usually implemented using primary keys and foreign keys.
-:::
-
----
+**SL relationship practice · A3.2.2** · [Checklist](#core-checklist) · [Details](#detailed-explanations-and-worked-examples) · [Try it](#independent-practice) · [Recap](#one-page-revision-summary)
 
 ## Start here: identify the entities before the relationship
-
-[Detailed explanations](#detailed-explanations-and-worked-examples) · [Find the syllabus skill](../course-overview/syllabus-checklist)
 
 First identify the real-world entities, then decide how many records on each side may be connected. Use a **primary key** to identify a record and a **foreign key** to store the reference in the related table.
 
@@ -60,9 +24,26 @@ After studying this page, you should be able to:
 
 ---
 
+## Syllabus mapping
+
+| Item | Detail |
+|---|---|
+| Unit | A3 Databases |
+| Label | SL Core |
+| Main skill | Understanding how tables are linked in relational databases |
+| Connected topics | Tables, records and fields, primary/foreign keys, ERDs, normalization, SQL joins |
+| Practical focus | Identifying and designing relationships between tables |
+| Exam relevance | Relationship type identification, table design, key explanation, scenario-based questions |
+
+::: tip Learning Focus
+A relationship connects records in different tables. In a relational database, relationships are usually implemented using primary keys and foreign keys.
+:::
+
+---
+
 ## Detailed explanations and worked examples
 
-Use these sections when you need another explanation or a different example. For a first pass, complete the core route above and then attempt the practice below.
+Use the examples below for extra help, or [try the independent practice](#independent-practice) now.
 
 ### 3. Key Terms
 
@@ -552,9 +533,9 @@ optional = may exist
 mandatory = must exist
 ```
 
-#### Level Control
+#### Check both ends
 
-At SL level, focus mainly on relationship type and key placement. Optional/mandatory details help with ERDs but should not distract from the core.
+For [SL A3.2.2](./erd-basics#practice-a3-2-2), show both cardinality and modality. Ask how many records are allowed at most and whether zero is possible at each end.
 
 ---
 
@@ -1256,47 +1237,17 @@ It creates repeating groups and limits the number of courses. A separate Enrollm
 
 ---
 
-## 34. Independent Practice
+## Independent practice
 
-### Question 1
+### A club with optional mentors
 
-Define database relationship.
+Each member can have at most one mentor. A mentor can support many members or none. Give the minimum and maximum at both ends and place the foreign key.
 
-### Question 2
+<details><summary>Check your answer</summary>
 
-Explain one-to-one, one-to-many, and many-to-many relationships.
+A member has zero or one mentor, and a mentor has zero or many members. Put a nullable MentorID foreign key in Member. Repeated MentorID values let several members share one mentor. A missing value represents a member awaiting assignment.
 
-### Question 3
-
-Explain how primary keys and foreign keys create relationships.
-
-### Question 4
-
-For `Customer` and `Order`, identify the relationship type and foreign key placement.
-
-### Question 5
-
-For `Student` and `Course`, explain why a linking table is needed.
-
-### Question 6
-
-Design tables for a library loan system with `Book`, `Member`, and `Loan`.
-
-### Question 7
-
-Explain referential integrity using a hospital appointment example.
-
-### Question 8
-
-Explain how relationships reduce redundancy.
-
-### Question 9
-
-Identify the problems with storing `Product1`, `Product2`, and `Product3` inside an Order table.
-
-### Question 10
-
-Design relationships for a game database with players and matches.
+</details>
 
 ---
 
@@ -1417,58 +1368,7 @@ They explain the relationship problem and propose better related tables.
 
 ---
 
-## 37. Independent practice
-### Independent practice part A: Concept Explanation
-
-In 6-8 sentences, explain how primary keys and foreign keys create relationships between tables.
-
----
-
-### Independent practice part B: Relationship Identification
-
-Identify the relationship type for each:
-
-```text
-1. one teacher teaches many classes
-2. students join many clubs, clubs have many students
-3. one person has one school ID card
-4. one customer places many orders
-5. one order contains many products, and products appear in many orders
-```
-
-Explain each answer.
-
----
-
-### Independent practice part C: Table Design
-
-Design related tables for a hospital appointment system with:
-
-```text
-Patient
-Doctor
-Appointment
-```
-
-Include primary keys, foreign keys, and relationship types.
-
----
-
-### Independent practice part D: Misconception Correction
-
-Correct these statements:
-
-```text
-A many-to-many relationship can always be stored using Course1, Course2, Course3.
-A foreign key must be unique.
-Relationships do not need primary keys.
-Referential integrity means data is encrypted.
-The foreign key in a one-to-many relationship usually goes in the one-side table.
-```
-
----
-
-## 38. One-page Revision Summary
+## One-page Revision Summary
 
 | Point | Summary |
 |---|---|
@@ -1490,9 +1390,9 @@ The foreign key in a one-to-many relationship usually goes in the one-side table
 
 ---
 
-## 39. Quick Self-test
+## Quick Self-test
 
-Before moving on, students should be able to answer these:
+Cover the [revision summary](#one-page-revision-summary). Answer from memory, then use the summary to check your terms.
 
 1. What is a database relationship?
 2. What is a one-to-one relationship?

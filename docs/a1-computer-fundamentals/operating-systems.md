@@ -4,54 +4,9 @@ outline: [2, 2]
 
 # Operating Systems
 
-## Page map
-
-- [Lesson goals](#_1-lesson-goals)
-- [Syllabus mapping](#_2-syllabus-mapping)
-- [Core checklist](#core-checklist)
-- [Key terms and detailed lesson](#_3-key-terms)
-
----
-
-## 1. Lesson Goals
-
-By the end of this lesson, students should be able to:
-
-- define operating system
-- explain why a computer needs an operating system
-- distinguish system software and application software
-- describe key functions of an operating system
-- explain user interface, file management, memory management, process management, device management, and security management
-- explain how an operating system manages hardware resources
-- explain multitasking at a basic level
-- explain the role of device drivers
-- compare command-line interface and graphical user interface
-- apply operating system functions to real-world scenarios
-- avoid common misconceptions about operating systems
-- answer exam-style questions about operating systems
-
----
-
-## 2. Syllabus Mapping
-
-| Item | Detail |
-|---|---|
-| Unit | A1 Computer Fundamentals |
-| Label | SL Core |
-| Main skill | Understanding how system software manages computer resources |
-| Connected topics | Hardware, CPU, memory, storage, utility software, security, user interfaces |
-| Practical focus | Explaining OS functions using everyday computer scenarios |
-| Exam relevance | Definitions, function explanation, comparison, scenario questions |
-
-::: tip Learning Focus
-An operating system is not just the desktop screen. It is system software that manages hardware, software, files, memory, processes, devices, users, and security.
-:::
-
----
+**SL · A1.3.1, A1.3.2, A1.3.3, A1.3.4** · [Checklist](#core-checklist) · [Details](#detailed-explanations-and-worked-examples) · [Try it](#independent-practice) · [Recap](#one-page-revision-summary)
 
 ## Start here: the OS manages the computer system
-
-[Detailed explanations](#detailed-explanations-and-worked-examples) · [Find the syllabus skill](../course-overview/syllabus-checklist)
 
 An **operating system** is **system software** that manages the computer's hardware and software resources. It acts as an interface between the **user**, **application software**, **hardware**, and system resources.
 
@@ -67,6 +22,7 @@ By the end of this page, you should be able to:
 
 - define **operating system**
 - describe the main functions of an OS
+- compare scheduling approaches and justify polling or interrupts for a device
 - explain why a computer needs an OS
 - distinguish **system software** from **application software**
 - explain how the OS manages memory, CPU time, files, devices, and users
@@ -199,7 +155,10 @@ The user normally works through application software. The application asks the O
 
 ---
 
-## Exam focus
+<details>
+<summary>Exam phrasing, common mistakes and extra questions</summary>
+
+### Exam focus
 
 | Command term | What to write |
 |---|---|
@@ -230,7 +189,7 @@ Better answers name the exact function, such as file management, memory manageme
 
 ---
 
-## Reusable mark-scheme style phrases
+### Reusable mark-scheme style phrases
 
 - "An operating system is system software that manages hardware and software resources."
 - "The OS provides an interface between the user and the computer system."
@@ -243,7 +202,7 @@ Better answers name the exact function, such as file management, memory manageme
 
 ---
 
-## Common mistakes table
+### Common mistakes table
 
 | Mistake | Why it is wrong | Better understanding |
 |---|---|---|
@@ -258,7 +217,7 @@ Better answers name the exact function, such as file management, memory manageme
 
 ---
 
-## Quick-check questions with short answers
+### Quick-check questions with short answers
 
 1. What is an operating system?  
    **Answer:** System software that manages hardware and software resources.
@@ -292,7 +251,7 @@ Better answers name the exact function, such as file management, memory manageme
 
 ---
 
-## Exam-style practice: operating systems
+### Exam-style practice: operating systems
 
 ### Question A [6 marks]
 
@@ -331,7 +290,7 @@ The OS manages processor scheduling by allocating CPU time to each running proce
 
 </details>
 
----
+</details>
 
 ## Scheduling and event handling
 
@@ -375,9 +334,26 @@ A battery-powered device receiving occasional button presses can save energy by 
 
 ---
 
+## Syllabus mapping
+
+| Item | Detail |
+|---|---|
+| Unit | A1 Computer Fundamentals |
+| Label | SL Core |
+| Main skill | Understanding how system software manages computer resources |
+| Connected topics | Hardware, CPU, memory, storage, utility software, security, user interfaces |
+| Practical focus | Explaining OS functions using everyday computer scenarios |
+| Exam relevance | Definitions, function explanation, comparison, scenario questions |
+
+::: tip Learning Focus
+An operating system is not just the desktop screen. It is system software that manages hardware, software, files, memory, processes, devices, users, and security.
+:::
+
+---
+
 ## Detailed explanations and worked examples
 
-Use these sections when you need another explanation or a different example. For a first pass, complete the core route above and then attempt the practice below.
+Use the examples below for extra help, or [try the independent practice](#independent-practice) now.
 
 ### 3. Key Terms
 
@@ -1246,53 +1222,49 @@ CLI is often better because commands can be scripted and repeated efficiently.
 
 ---
 
-## 27. Independent Practice
+## Independent practice
 
-### Question 1 (Review)
+### A1.3.1 — Two printers, one app {#practice-a1-3-1}
 
-[Review: Define operating system](../exam-practice/a1-a2-practice#review-86c94b02e8). Attempt the linked question again from memory before checking the explanation. This returns to the original exercise rather than introducing a new question.
+A label app prints to a USB printer today and a network printer tomorrow. Explain how operating-system abstraction lets the same app work with both devices.
 
----
+<details><summary>Check your answer</summary>
 
-### Question 2
+The app sends a job through a common printing interface. The OS queues it and selects the configured device. A driver or print service translates the request into commands for that printer and communicates over the appropriate connection. The app can use the same print operation even when the hardware changes.
 
-Explain why a computer needs an operating system.
+</details>
 
-### Question 3 (Review)
+### A1.3.2 — Shared editing workstation {#practice-a1-3-2}
 
-[Review: Distinguish between system software and application software](#review-d16b44bc1f). Attempt the linked question again from memory before checking the explanation. This returns to the original exercise rather than introducing a new question.
+Two students are logged in. A video export needs more memory, a microphone becomes available, a document is saved and one student tries to read the other's private files. Identify an OS service for each event. How could the school track heavy use?
 
----
+<details><summary>Check your answer</summary>
 
-### Question 4 (Review)
+Memory management allocates working space and protects each process. Device management provides access to the microphone through a driver. The file system records the document and its location. Access control checks the user's permissions before allowing a read. Accounting can record resource use such as CPU time and storage by account.
 
-[Review: Compare and contrast GUI and CLI](#review-22b68c665e). Attempt the linked question again from memory before checking the explanation. This returns to the original exercise rather than introducing a new question.
+</details>
 
----
+### A1.3.3 — An interactive kiosk {#practice-a1-3-3}
 
-### Question 5
+A 9 ms print job arrives just before a 2 ms touch response. Assume both are ready at time zero, print goes first, and switching is free. Compare completion of the touch response under FCFS and round robin with a 3 ms time slice. How could priority and multilevel queues help?
 
-Explain file management using an example.
+<details><summary>Check your answer</summary>
 
-### Question 6
+FCFS runs print from 0 to 9 ms and touch from 9 to 11 ms. Round robin runs print from 0 to 3 ms and touch from 3 to 5 ms. The response finishes 6 ms earlier. Real switching takes time. Priority can favour user input, while separate queues can use round robin for interactive jobs and FCFS for printing. Reserve some CPU time for printing to prevent starvation.
 
-Explain memory management using an example.
+</details>
 
-### Question 7
+### A1.3.4 — Two environmental sensors {#practice-a1-3-4}
 
-Explain process management and multitasking.
+A battery-powered alarm may wait hours for a leak. A mains-powered controller checks a temperature every 20 ms. Recommend polling or interrupts for each. Explain one risk if the leak sensor starts sending thousands of events.
 
-### Question 8
+<details><summary>Check your answer</summary>
 
-Explain why device drivers are needed.
+An interrupt lets the alarm sleep between rare leaks, reducing energy use. Regular polling suits the predictable temperature interval if each check finishes in time. A leak signal that repeats rapidly could consume CPU time and delay other tasks. Coalescing repeated signals can reduce the overhead while preserving the initial alert.
 
-### Question 9
+</details>
 
-Explain how an OS helps protect a computer system.
-
-### Question 10
-
-Describe what happens when a computer boots.
+**Review from memory** · [Review: Define operating system](../exam-practice/a1-a2-practice#review-86c94b02e8) · [Review: Distinguish between system software and application software](#review-d16b44bc1f) · [Review: Compare and contrast GUI and CLI](#review-22b68c665e)
 
 ---
 
@@ -1367,58 +1339,7 @@ The operating system receives the print request from the application software an
 
 ---
 
-## 29. Independent practice
-### Independent practice part A: Concept Explanation
-
-In 5-6 sentences, explain what an operating system is and why it is needed.
-
----
-
-### Independent practice part B: Function Table
-
-Create a table for these OS functions:
-
-```text
-user interface
-file management
-memory management
-process management
-device management
-security management
-```
-
-For each, give:
-
-```text
-meaning
-one example
-```
-
----
-
-### Independent practice part C: Scenario Explanation
-
-A student opens a browser, joins a video call, downloads a file, and saves a screenshot.
-
-Explain at least four OS functions involved.
-
----
-
-### Independent practice part D: Misconception Correction
-
-Correct these statements:
-
-```text
-The operating system is just the desktop background.
-A browser is an operating system.
-The CPU alone manages all running programs.
-A printer driver is hardware.
-Every user should have administrator permissions.
-```
-
----
-
-## 30. One-page Revision Summary
+## One-page Revision Summary
 
 | Point | Summary |
 |---|---|
@@ -1439,9 +1360,9 @@ Every user should have administrator permissions.
 
 ---
 
-## 31. Quick Self-test
+## Quick Self-test
 
-Before moving on, students should be able to answer these:
+Cover the [revision summary](#one-page-revision-summary). Answer from memory, then use the summary to check your terms.
 
 1. What is an operating system?
 2. Is an OS system software or application software?

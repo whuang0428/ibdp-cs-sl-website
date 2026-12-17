@@ -4,268 +4,41 @@ outline: [2, 2]
 
 # Paper 1 Overview
 
-## 1. Page Purpose
+## 1. Start here
 
-This page explains how to prepare for **IBDP Computer Science SL Paper 1** using an exam-practice mindset.
+**SL Paper 1 · 75 minutes · 50 marks · 35% of the final SL grade**
 
-Students should use this page to understand:
+| Section | Marks | Your task |
+|---|---:|---|
+| A | 38 | Answer all Theme A questions, including extended responses. |
+| B | 12 | Answer three short questions about the case study for your examination session. |
 
-```text
-what Paper 1 tests
-how the paper is structured
-how Section A and Section B feel different
-how command terms affect answer style
-how many details are expected for different mark values
-how to approach short questions and longer case-study questions
-how to manage time
-how to self-mark and improve answers
-```
+The [IB subject brief for first assessment 2027](https://www.ibo.org/globalassets/new-structure/university-admission/pdfs/dp_comp_sci_subjectbrief_en.pdf) gives the time, weighting, Theme A focus and number of case-study questions. Use the latest guide, specimen and session instructions from your school for the detailed format and permitted materials.
 
-Paper 1 is not only a memory test.  
-It checks whether students can apply computer science ideas to realistic systems and scenarios.
+1. Check your [Theme A skills](../course-overview/syllabus-checklist#a1-computer-fundamentals) against the topic map below.
+2. Prepare your case study with the [independent research routine](./case-study-answering-skills#independent-research).
+3. Try [Harbour Wildlife Centre](./mini-mock-exam-bank#paper-1-timed-1) under timed conditions. Review mistakes before using [RiverSound](./paper-1-timed-practice) for a fresh attempt.
 
-## How to use this page
+## 2. Paper 1 topic map
 
-This page is long because it combines Paper 1 overview, exam strategy, common traps, and practice sets. Use it in stages:
-
-1. Read the overview sections first to understand what Paper 1 tests.
-2. Use [Paper 1 Case Study Answering Skills](./case-study-answering-skills) for a focused annotation workflow, evidence grid, original worked scenario, and case-linked practice.
-3. Review [Command Terms](./command-terms) before writing longer answers.
-4. Use [Mark Scheme Skills](./mark-scheme-skills) to improve point, expansion, and scenario-link wording.
-5. Return to this page for timing strategy, topic traps, and Paper 1 practice sets.
-
----
-
-## 2. Important Format Note
-
-For this website, the planning focus is the **new syllabus / specimen-style Paper 1**.
-
-The 2027 specimen SL Paper 1 shows this structure:
-
-| Item | Detail |
+| Area | Practice task |
 |---|---|
-| Level | Standard level |
-| Duration | 1 hour 15 minutes |
-| Weighting | 35% of the final SL grade |
-| Maximum mark | 50 marks |
-| Case study | Paper 1 includes questions connected to the externally provided case study; the 2027 specimen requires a clean copy |
-| Section A | answer all questions |
-| Section B | answer the question |
-| Answer format | answers written in answer boxes |
+| [A1 Computer fundamentals](../a1-computer-fundamentals/) | Trace an instruction, compare memory or storage, convert data, simplify logic, explain scheduling and choose a cloud service. |
+| [A2 Networks](../a2-networks/) | Select devices, topologies and protocols, explain packet delivery and addressing, judge a firewall or encryption choice. |
+| [A3 Databases](../a3-databases/) | Design a schema, normalize it, judge a denormalization trade-off and write SQL to retrieve or change data. |
+| [A4 Machine learning](../a4-machine-learning/) | Choose a learning approach and hardware, then consider who benefits or could be harmed as an application changes. |
 
-The duration, weighting, Theme A focus, and inclusion of case-study questions were checked on **22 July 2026** against the [IB Computer Science subject brief for first assessment 2027](https://www.ibo.org/globalassets/new-structure/university-admission/pdfs/dp_comp_sci_subjectbrief_en.pdf). Use the latest session instructions from your school for permitted materials and answer-booklet details.
+Use [Paper 2](./paper-2-theme-b-skills) for Theme B programming and OOP. Full TCP/IP model analysis, database transactions, control systems and detailed ML metrics belong to further study here. Research unfamiliar terms when they appear in your session’s case study.
 
-::: warning Do Not Mix Old and New Formats
-Older 2025 SL Paper 1 papers may have different timing and total marks. Use those older papers for topic-style practice if helpful, but use the new syllabus/specimen format when building this website’s exam strategy.
-:::
+## 3. Choosing an answer format
 
----
+- **Short response.** Identify exactly what the question asks. Give the requested number of facts or linked explanations.
+- **Construction.** Show your working. For a truth table, include all input combinations. For SQL, check each field, condition, join and output order.
+- **Extended response in Section A.** Develop the alternatives using the scenario. If asked to evaluate, explain which constraint determines your recommendation.
 
-## 3. What Paper 1 Tests
+Use [Command Terms](./command-terms) and [Mark Scheme Skills](./mark-scheme-skills) to check the depth of an answer.
 
-Paper 1 tests conceptual understanding and scenario application across the course.
-
-It may include:
-
-```text
-short factual questions
-definition questions
-outline/describe/explain questions
-truth tables
-data representation
-hardware and system concepts
-networking and security scenarios
-database design and SQL
-machine learning concepts
-ethical and social issues
-case-study linked questions
-longer evaluate/discuss/to what extent questions
-```
-
-### Main Skill
-
-Students need to turn topic knowledge into mark-scheme style answers.
-
-That means:
-
-```text
-use correct technical vocabulary
-write enough detail for the marks
-link to the scenario
-avoid vague statements
-answer the command term
-```
-
----
-
-## 4. Paper 1 Big Picture
-
-A useful way to think about Paper 1:
-
-```text
-Section A = broad syllabus application
-Section B = case-study application and longer reasoning
-```
-
-### Section A
-
-Usually contains shorter questions from multiple topics.
-
-Students may need to:
-
-```text
-state
-identify
-outline
-describe
-explain
-construct
-write SQL
-complete truth tables
-apply concepts to a small scenario
-```
-
-### Section B
-
-Usually refers to the case study.
-
-Students may need to:
-
-```text
-apply knowledge to the organization/system in the case study
-explain security, ethical, technical, or social issues
-write longer balanced answers
-support points with scenario details
-draw a reasoned conclusion for longer questions
-```
-
----
-
-## 5. Paper 1 Topic Coverage Map
-
-Paper 1 can combine content from several parts of the course.
-
-| Course Area | Possible Paper 1 Question Style |
-|---|---|
-| A1 Computer Fundamentals | CPU, memory, storage, OS, logic gates, data representation, cloud |
-| A2 Networks | LAN/WAN, TCP/IP, packet switching, DNS/web access, devices, security |
-| A3 Databases | tables, keys, relationships, normalization, SQL, transactions, security |
-| A4 Machine Learning | data/features/labels, supervised/unsupervised, evaluation, bias/privacy |
-| B1 Computational Thinking | algorithms, accumulators, truth tables, tracing, flowcharts |
-| B2 Programming | programming concepts, compiled/interpreted code, arrays, testing |
-| B3 OOP | classes, objects, methods, encapsulation, UML, design ideas |
-| Case Study | applied system, risks, stakeholders, evidence, evaluation |
-
----
-
-## 6. Paper 1 Question Types
-
-### Short Answer
-
-Example command terms:
-
-```text
-state
-identify
-list
-define
-```
-
-Typical marks:
-
-```text
-1-2 marks
-```
-
-Strategy:
-
-```text
-give direct answer
-do not over-write
-use exact term
-```
-
----
-
-### Developed Explanation
-
-Example command terms:
-
-```text
-outline
-describe
-explain
-justify
-```
-
-Typical marks:
-
-```text
-2-4 marks
-```
-
-Strategy:
-
-```text
-point + expansion
-use technical vocabulary
-link to scenario if given
-```
-
----
-
-### Construction / Practical Skill
-
-Possible tasks:
-
-```text
-construct truth table
-write SQL query
-construct normalized database design
-complete algorithm
-trace values
-describe flowchart logic
-```
-
-Strategy:
-
-```text
-be precise
-check syntax/structure
-show all required fields/values
-```
-
----
-
-### Extended Response
-
-Example command terms:
-
-```text
-discuss
-evaluate
-to what extent
-```
-
-Typical marks:
-
-```text
-5-12 marks
-```
-
-Strategy:
-
-```text
-balanced answer
-multiple developed points
-scenario link
-possible limitations
-reasoned conclusion
-```
-
----
-
-## 7. Command Term Strategy
+## 4. Command Term Strategy
 
 | Command Term | What It Means in Paper 1 | Answer Strategy |
 |---|---|---|
@@ -284,7 +57,7 @@ reasoned conclusion
 
 ---
 
-## 8. Mark Value Strategy
+## 5. Mark Value Strategy
 
 | Marks | Expected Answer Depth |
 |---:|---|
@@ -294,7 +67,7 @@ reasoned conclusion
 | 4 | usually two developed points |
 | 5 | several points with scenario link |
 | 6 | structured explanation with examples/context |
-| 12 | balanced extended response with analysis and conclusion |
+| Extended response | develop evidence and give a supported judgement when asked |
 
 ### Example
 
@@ -325,7 +98,7 @@ expansion/scenario = more data across hospital network
 
 ---
 
-## 9. Section A Strategy
+## 6. Section A Strategy
 
 Section A often moves quickly across topics.
 
@@ -341,66 +114,13 @@ Section A often moves quickly across topics.
 7. Leave space and return if stuck.
 ```
 
-### Common Section A Topics
+## 7. Section B Strategy
 
-```text
-accumulator / registers / CPU cycle
-binary and hexadecimal conversion
-logic gates and truth tables
-operating system roles
-cloud service models
-compiled vs interpreted code
-LAN / router / switch / TCP/IP
-fiber-optic vs copper cable
-NAT / firewall / VPN / encryption
-SQL SELECT queries
-normalization and 3NF
-transactions and atomicity
-spatial databases
-machine learning model evaluation
-CNN / GPU / F1 score
-reinforcement learning vs supervised learning
-```
+Before the exam, identify unfamiliar terms in the released case, investigate them independently and record which claims come from the case and which come from research. Check a source against a second source or a small example you can explain.
 
----
+During the exam, answer each short question separately. Use a precise detail from the case and explain what a relevant technology does in that setting. **The 12 marks cover the section as a whole.** Budget time for all three responses.
 
-## 10. Section B Strategy
-
-Section B is linked to the case study.
-
-### Student Strategy
-
-```text
-1. Identify the case-study organization/system.
-2. Use names/details from the case study.
-3. Answer the command term.
-4. Make separate developed points.
-5. Include technical detail.
-6. For long answers, consider both prevention and limitation.
-7. Include a reasoned conclusion if asked to evaluate or discuss.
-```
-
-### Section B Often Tests
-
-```text
-security threats
-malware
-phishing
-ransomware
-rootkits
-BYOD
-access control
-cyber resilience
-incident response
-backup and recovery
-ethical and social issues
-cost and feasibility
-stakeholder impact
-```
-
----
-
-## 11. The Case Study Mindset
+## 8. The Case Study Mindset
 
 For case-study questions, students should not write generic textbook answers only.
 
@@ -413,7 +133,7 @@ A firewall is useful because it is secure.
 ### Stronger Case-study Answer
 
 ```text
-A firewall can filter incoming and outgoing network traffic to reduce unauthorized access to TaylorMade Healthcare's internal systems. This is important because hospital patient records are sensitive and a breach could disrupt clinical services.
+A firewall can filter incoming and outgoing network traffic to reduce unauthorized access to a hospital's internal systems. This is important because hospital patient records are sensitive and a breach could disrupt clinical services.
 ```
 
 ### Case Study Formula
@@ -425,11 +145,11 @@ Technical point
 → possible impact
 ```
 
-For a complete worked method, use [Paper 1 Case Study Answering Skills](./case-study-answering-skills). It separates case-study reading, evidence selection, short-response development, extended-response planning, and self-marking.
+For a complete worked method, use [Paper 1 Case Study Answering Skills](./case-study-answering-skills). It includes a research example, a worked short answer and three questions you can mark yourself.
 
 ---
 
-## 12. Paper 1 Timing Strategy
+## 9. Paper 1 Timing Strategy
 
 For a 50-mark paper in 75 minutes:
 
@@ -437,105 +157,30 @@ For a 50-mark paper in 75 minutes:
 75 minutes / 50 marks = about 1.5 minutes per mark
 ```
 
-### Suggested Timing
+### Suggested timing for one practice attempt
 
-| Part | Time |
+| Task | Minutes |
 |---|---:|
-| Quick scan | 2 minutes |
-| Section A shorter questions | 35-40 minutes |
-| Section B shorter parts | 10-15 minutes |
-| Section B extended response | 15-18 minutes |
-| Review | 3-5 minutes |
+| Section A including longer responses | 55 |
+| Section B short answers | 17 |
+| Check both sections | 3 |
 
-### Practical Rule
+This is a practice schedule. Adjust it if a task takes longer and move on if you get stuck.
 
-```text
-1 mark ≈ 1.5 minutes
-4 marks ≈ 6 minutes
-12 marks ≈ 18 minutes
-```
+## 10. Plan a Section A extended response
 
-Do not spend 8 minutes on a 2-mark question.
+A library must choose between local and cloud storage. It has several branches, unreliable internet at one branch and a small support team.
 
----
+| Step | Example |
+|---|---|
+| State a benefit in context | Central cloud storage could let several branches work on one catalogue. |
+| Explain a limitation | When the connection drops, the affected branch may lose access during a loan. |
+| Consider an alternative | A locally cached copy could support lookup, but it may show old availability. |
+| Justify a decision | Use a shared catalogue with a clearly dated local lookup copy. Delay conflicting loan updates until connected, because two branches could otherwise promise the same item. |
 
-## 13. Answer Planning for 12-mark Questions
+A useful judgement names the constraint that determined your choice. Practise a longer decision with the [GreenLoop planning example](./case-study-answering-skills#worked-extended-response-plan).
 
-A 12-mark question usually needs more than a list.
-
-### Suggested Structure
-
-```text
-short introduction / judgement
-point 1 with explanation and scenario link
-point 2 with explanation and scenario link
-point 3 with limitation or opposing view
-point 4 with cost/practical/ethical issue
-reasoned conclusion
-```
-
-### Example Structure
-
-Question type:
-
-```text
-To what extent can institutions prevent and respond to cybersecurity attacks?
-```
-
-Possible answer structure:
-
-```text
-1. They can reduce risk using prevention measures.
-2. They can respond using backups, incident response, and recovery planning.
-3. However, they cannot fully prevent all attacks because attackers adapt and humans make mistakes.
-4. Strong cyber resilience needs investment, training, monitoring, and external support.
-5. Conclusion: they can reduce likelihood and impact, but cannot guarantee complete prevention.
-```
-
----
-
-## 14. 12-mark Answer Quality Levels
-
-### Weak Answer
-
-```text
-mostly list
-little technical vocabulary
-no case-study link
-no analysis
-no conclusion
-```
-
-### Medium Answer
-
-```text
-some relevant points
-some explanation
-some case-study reference
-limited balance
-basic conclusion
-```
-
-### Strong Answer
-
-```text
-detailed technical understanding
-multiple developed points
-clear case-study links
-balanced analysis
-mentions limitations/costs/stakeholders
-reasoned conclusion
-```
-
-### Strong Closing Sentence
-
-```text
-Overall, the hospital can reduce the likelihood and impact of cyberattacks through layered security and response planning, but it cannot completely eliminate risk because threats change, staff may make mistakes, and resilience requires ongoing investment.
-```
-
----
-
-## 15. Common Paper 1 Mistakes
+## 11. Common Paper 1 Mistakes
 
 | Mistake | Why It Loses Marks | Better Approach |
 |---|---|---|
@@ -552,7 +197,7 @@ Overall, the hospital can reduce the likelihood and impact of cyberattacks throu
 
 ---
 
-## 16. Common Topic Traps
+## 12. Common Topic Traps
 
 ### CPU and Registers
 
@@ -622,7 +267,7 @@ Students often confuse:
 router vs switch
 LAN vs WAN
 IP address vs MAC address
-TCP/IP layers
+roles of TCP, UDP and IP
 firewall vs NAT
 VPN vs encryption
 ```
@@ -640,7 +285,7 @@ primary key vs foreign key
 1NF / 2NF / 3NF
 table vs record vs field
 SQL SELECT vs UPDATE/INSERT
-atomicity vs consistency
+normalization vs denormalization
 ```
 
 Use table names and field names from the scenario.
@@ -655,8 +300,8 @@ Students often confuse:
 feature vs label
 supervised vs unsupervised
 classification vs regression
-accuracy vs precision/recall
-overfitting vs underfitting
+transfer learning vs supervised learning from scratch
+training hardware vs deployment hardware
 bias vs error
 ```
 
@@ -664,7 +309,7 @@ Use output type and data type to decide.
 
 ---
 
-## 17. SQL in Paper 1
+## 13. SQL in Paper 1
 
 Paper 1 may include SQL construction.
 
@@ -710,7 +355,7 @@ semicolon optional depending on mark scheme, but good habit
 
 ---
 
-## 18. Truth Tables in Paper 1
+## 14. Truth Tables in Paper 1
 
 For truth tables:
 
@@ -738,91 +383,17 @@ If the circuit has multiple outputs, create a column for each output.
 
 ---
 
-## 19. ML Evaluation in Paper 1
+## 15. Machine learning in Paper 1
 
-Machine learning evaluation questions may ask about:
+Explain which data is available, what the model must do and why a particular approach fits. A group with a small labelled set of leaf photographs might adapt a model trained on related images. It must check whether that model works for leaves photographed under local conditions. If some species are underrepresented, errors may affect conservation decisions.
 
-```text
-accuracy
-precision
-recall
-F1 score
-confusion matrix
-training data
-testing data
-bias
-privacy
-model limitations
-```
+For SL revision use [ML hardware and deployment](../a4-machine-learning/ml-hardware-deployment) and [bias, ethics and privacy](../a4-machine-learning/bias-ethics-privacy). Detailed performance measures such as F1 are [HL extension](../a4-machine-learning/model-evaluation).
 
-### F1 Score Explanation Pattern
+## 16. Security in Paper 1
 
-```text
-F1 score combines precision and recall.
-Precision measures how many predicted positives are actually positive.
-Recall measures how many actual positives are found.
-A higher F1 score suggests a better balance between false positives and false negatives.
-```
+A school permits guest internet access but keeps student records on a staff server. A firewall can block guest traffic to that server while allowing external web access. A poorly configured rule could still allow unwanted connections. Encryption protects data in transit even if traffic is intercepted. Each control addresses a different problem.
 
-### Scenario Link
-
-For medical screening:
-
-```text
-This matters because missing pneumonia cases could delay treatment, while false alarms could cause unnecessary checks.
-```
-
----
-
-## 20. Security in Paper 1
-
-Security questions often reward:
-
-```text
-specific threat
-specific control
-how the control works
-scenario impact
-limitations/costs
-```
-
-### Example Controls
-
-```text
-firewall
-VPN
-multi-factor authentication
-encryption
-access control
-staff training
-anti-malware
-patching
-network segmentation
-backups
-incident response plan
-auditing/logging
-least privilege
-device management
-```
-
-### BYOD Answer Pattern
-
-```text
-Policy/control
-→ how it works
-→ why it matters for personal devices
-→ possible limitation
-```
-
-Example:
-
-```text
-Mobile device management can enforce security settings such as screen locks, encryption, and remote wipe on employee-owned devices. This reduces the risk of hospital data being exposed if a device is lost, although it may raise privacy concerns for employees.
-```
-
----
-
-## 21. Discuss / Evaluate Answer Pattern
+## 17. Discuss / Evaluate Answer Pattern
 
 For longer questions:
 
@@ -860,40 +431,15 @@ Computer science systems usually have trade-offs.
 
 ---
 
-## 22. Paper 1 Revision Checklist
+## 18. Paper 1 Revision Checklist
 
-Students should be able to answer questions on:
+- [ ] A1 — CPU, memory, storage, compression, data representation, logic, operating systems and cloud services
+- [ ] A2 — network types, infrastructure, topology, addressing, devices, protocols, packets, firewalls and encryption
+- [ ] A3 — relationships, keys, normalization, denormalization, SQL queries, updates and indexes
+- [ ] A4 — learning approaches, hardware, bias, privacy, responsibilities and emerging applications
+- [ ] Case study — independent research, technical evidence, constraints and effects on people
 
-- [ ] CPU registers and fetch-decode-execute cycle
-- [ ] accumulator and ALU
-- [ ] binary/hex conversion
-- [ ] logic gates and truth tables
-- [ ] operating system roles
-- [ ] cloud computing service models
-- [ ] compiled vs interpreted code
-- [ ] LAN/WAN and network devices
-- [ ] TCP/IP model
-- [ ] packet switching
-- [ ] DNS and web access
-- [ ] wired/wireless transmission
-- [ ] network security
-- [ ] encryption, VPN, NAT
-- [ ] relational databases
-- [ ] SQL SELECT queries
-- [ ] primary and foreign keys
-- [ ] normalization to 3NF
-- [ ] transactions and atomicity
-- [ ] spatial databases
-- [ ] ML data/features/labels
-- [ ] supervised/unsupervised learning
-- [ ] classification/regression
-- [ ] model evaluation metrics
-- [ ] bias, ethics, and privacy
-- [ ] case-study security and stakeholder analysis
-
----
-
-## 23. Paper 1 Self-marking Checklist
+## 19. Paper 1 Self-marking Checklist
 
 After answering, check:
 
@@ -912,7 +458,7 @@ Did I include a conclusion for long evaluate questions?
 
 ---
 
-## 24. Mini Diagnostic Questions
+## 20. Mini Diagnostic Questions
 
 ### Question 1
 
@@ -968,7 +514,7 @@ A generic answer gives textbook information only. A scenario-linked answer appli
 
 ### Question 5
 
-What should a 12-mark evaluate/to what extent answer usually include?
+What should an extended evaluation in Section A include?
 
 <details>
 <summary>Suggested Answer</summary>
@@ -979,7 +525,7 @@ Several developed points, balance, scenario links, limitations or trade-offs, an
 
 ---
 
-## 25. Practice Set A: Short Knowledge Questions
+## 21. Practice Set A: Short Knowledge Questions
 
 ### Question 1 [1 mark]
 
@@ -1028,7 +574,7 @@ PaaS provides a ready-made development environment, including tools, runtime, an
 
 ---
 
-## 26. Practice Set B: Network Scenario Questions
+## 22. Practice Set B: Network Scenario Questions
 
 ### Question 1 [1 mark]
 
@@ -1045,12 +591,12 @@ Router.
 
 ### Question 2 [2 marks]
 
-Describe the function of the network interface layer of the TCP/IP model.
+Explain why a live audio call can use UDP when timely delivery matters more than recovering every lost packet.
 
 <details>
 <summary>Mark Scheme Style Answer</summary>
 
-The network interface layer handles the physical transmission of data over the local network. It is responsible for how packets are sent across the physical/link medium, such as Ethernet or Wi-Fi.
+UDP does not wait for transport-level retransmission of each lost packet [1]. The call can continue with a brief gap instead of waiting for audio that would arrive too late [1].
 
 </details>
 
@@ -1062,7 +608,7 @@ The network interface layer handles the physical transmission of data over the l
 
 ---
 
-## 27. Practice Set C: Database and SQL Questions
+## 23. Practice Set C: Database and SQL Questions
 
 ### Question 1 [3 marks]
 
@@ -1089,40 +635,36 @@ WHERE Treatment LIKE '%therapy%';
 
 ### Question 2 [3 marks]
 
-Describe how atomicity manages transactions across multiple nodes.
+A patient has many visits. Explain why storing the same patient address in every visit could cause an update anomaly.
 
 <details>
-<summary>Mark Scheme Style Answer</summary>
+<summary>Suggested answer</summary>
 
-Atomicity ensures that a transaction is treated as one complete unit. Across multiple nodes, either all required updates are completed successfully on all relevant nodes, or the transaction is rolled back so no partial update remains.
+The address repeats in many rows [1]. A change made in only one row leaves conflicting addresses [1]. Store the address once in a patient table linked by PatID [1].
 
 </details>
-
----
 
 ### Question 3 [3 marks]
 
-Outline why a spatial database could be used to store addresses of patients who contracted a virus.
+Explain one benefit and one cost of indexing PatID when staff look up past visits.
 
 <details>
-<summary>Mark Scheme Style Answer</summary>
+<summary>Suggested answer</summary>
 
-A spatial database can store location-based data such as addresses or coordinates. This allows the hospital or laboratory to map virus cases, analyse geographic clusters, and identify outbreak patterns by location.
+An index helps locate matching IDs [1] without scanning every visit [1]. Changing records may also require index updates [1].
 
 </details>
 
----
-
-## 28. Practice Set D: Machine Learning Questions
+## 24. Practice Set D: Machine Learning Questions
 
 ### Question 1 [1 mark]
 
-State one layer in a convolutional neural network.
+Identify a learning approach for grouping unlabelled photographs by similarity.
 
 <details>
 <summary>Mark Scheme Style Answer</summary>
 
-Possible answers include convolutional layer, pooling layer, fully connected layer, input layer, output layer.
+Unsupervised learning.
 
 </details>
 
@@ -1130,12 +672,12 @@ Possible answers include convolutional layer, pooling layer, fully connected lay
 
 ### Question 2 [1 mark]
 
-Identify one reason data cleaning is carried out before training an ML model.
+Name a learning approach in which an agent learns from rewards for actions.
 
 <details>
 <summary>Mark Scheme Style Answer</summary>
 
-To remove incorrect, missing, duplicate, noisy, or inconsistent data so the model learns from more reliable data.
+Reinforcement learning.
 
 </details>
 
@@ -1156,81 +698,35 @@ A GPU can perform many calculations in parallel, which speeds up the matrix and 
 
 ### Question 4 [3 marks]
 
-Describe how an F1 score can be used to evaluate a medical classification model.
+A clinic wants to reuse an appointment reminder model to set treatment priority. Explain why it should review the change. **[3]**
 
 <details>
-<summary>Mark Scheme Style Answer</summary>
+<summary>Suggested answer</summary>
 
-The F1 score combines precision and recall into one measure. Precision shows how many cases predicted as positive were actually positive, while recall shows how many actual positive cases were found. In a medical model, F1 score is useful when both false positives and false negatives matter.
+The purpose changes from predicting attendance to deciding access to care [1]. Missing an appointment may reflect transport difficulties [1]. Using that history to lower priority could unfairly delay care for those patients [1].
 
 </details>
 
----
+## 25. Practice Set E: Section B Style
 
-## 29. Practice Set E: Section B Style
+Use [GreenLoop questions 1–3](./case-study-answering-skills#original-practice-set). Research the scenario, answer three short questions in about 17 minutes and score them out of 12. The optional extended planning example is separate from this set.
 
-### Question 1 [4 marks]
-
-Outline two strategies a hospital could use to maintain security when employees use their own devices.
-
-<details>
-<summary>Mark Scheme Style Answer</summary>
-
-One strategy is multi-factor authentication, requiring employees to provide more than one form of verification before accessing hospital systems. This reduces the risk of unauthorized access if a password is stolen. Another strategy is mobile device management, which can enforce encryption, screen locks, updates, and remote wipe on devices that access hospital data.
-
-</details>
-
----
-
-### Question 2 [4 marks]
-
-Outline two advantages of a BYOD approach compared with the hospital providing devices.
-
-<details>
-<summary>Mark Scheme Style Answer</summary>
-
-One advantage is reduced hardware cost because the hospital does not need to buy as many devices for employees. Another advantage is user familiarity because employees may already know how to use their own devices, reducing training time and possibly improving productivity.
-
-</details>
-
----
-
-### Question 3 [12 marks]
-
-To what extent can institutions like a hospital prevent and respond to cybersecurity attacks?
-
-<details>
-<summary>Mark Scheme Style Answer</summary>
-
-Institutions can reduce the likelihood of cybersecurity attacks by using layered security controls such as firewalls, anti-malware, patching, access control, encryption, multi-factor authentication, and staff training. These controls make it harder for attackers to gain access and reduce the chance that phishing or malware will succeed.
-
-They can also improve their response by preparing backups, incident response plans, failover systems, monitoring, logging, and disaster recovery procedures. For a hospital, this is important because attacks may affect patient records, appointments, medical systems, and patient safety. Good response planning can reduce downtime and support recovery after an incident.
-
-However, institutions cannot fully prevent all cybersecurity attacks. Attackers continually change techniques, staff may make mistakes, zero-day vulnerabilities may exist, and strong security requires ongoing investment. Some measures may also be expensive or difficult to manage, especially when many systems and personal devices are involved.
-
-Overall, institutions can significantly reduce risk and improve resilience, but they cannot guarantee complete prevention. The strongest approach is to combine prevention, detection, response, recovery, staff training, and regular review.
-
-</details>
-
----
-
-## 30. One-page Paper 1 Summary
+## 26. One-page Paper 1 Summary
 
 | Area | Key Idea |
 |---|---|
 | Paper style | short and extended scenario-based questions |
-| Section A | broad syllabus questions |
-| Section B | case-study linked questions |
+| Section A | 38 marks across Theme A including extended responses |
+| Section B | 12 marks across three short case-study questions |
 | Command terms | control answer depth |
 | Marks | guide how much detail to write |
 | Scenario link | use organization/data/users from question |
 | 1 mark | direct answer |
 | 2 marks | point + expansion |
 | 4 marks | two developed points |
-| 12 marks | balanced analysis + conclusion |
 | SQL | SELECT / FROM / WHERE / DISTINCT / ORDER BY |
 | Truth table | list all input combinations |
-| ML evaluation | precision, recall, F1, false positives/negatives |
+| ML | learning approach, hardware, ethical effects and emerging uses |
 | Security | controls + how they work + scenario impact |
 | Time rule | about 1.5 minutes per mark |
 | Best habit | point → expansion → scenario link |

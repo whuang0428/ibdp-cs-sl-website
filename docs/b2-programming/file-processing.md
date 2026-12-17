@@ -4,26 +4,9 @@ outline: [2, 2]
 
 # File Processing
 
-## 1. Lesson Goals
-
-By the end of this lesson, students should be able to:
-
-- explain why files are used in programs
-- distinguish between temporary data in memory and persistent data in files
-- explain the difference between reading from a file and writing to a file
-- understand basic text file processing in learning pseudocode
-- read a text file line by line in Java
-- write output to a text file in Java
-- process file data using loops, selection, arrays, and variables
-- understand basic file-related errors, such as file not found
-- use `try` / `catch` or `throws` at a beginner level
-- answer exam-style questions about file input, file output, and data persistence
-
----
-
 ## Start here: file input and file output
 
-[Detailed explanations](#detailed-explanations-and-worked-examples) · [Find the syllabus skill](../course-overview/syllabus-checklist)
+[Run the example](#run-example) · [Try it](#independent-practice) · [Detailed explanations](#detailed-explanations-and-worked-examples) · [Find the syllabus skill](../course-overview/syllabus-checklist)
 
 File input means reading data from a file into a program.
 
@@ -77,7 +60,25 @@ After studying this page, you should be able to:
 
 ---
 
-## 2. Syllabus Mapping
+<details>
+<summary>Lesson goals and syllabus mapping</summary>
+
+### 1. Lesson Goals
+
+By the end of this lesson, students should be able to:
+
+- explain why files are used in programs
+- distinguish between temporary data in memory and persistent data in files
+- explain the difference between reading from a file and writing to a file
+- understand basic text file processing in learning pseudocode
+- read a text file line by line in Java
+- write output to a text file in Java
+- process file data using loops, selection, arrays, and variables
+- understand basic file-related errors, such as file not found
+- use `try` / `catch` or `throws` at a beginner level
+- answer exam-style questions about file input, file output, and data persistence
+
+### 2. Syllabus Mapping
 
 | Item | Detail |
 |---|---|
@@ -92,11 +93,11 @@ After studying this page, you should be able to:
 File processing allows a program to remember data after the program closes. Without files, most variable values disappear when the program ends.
 :::
 
----
+</details>
 
 ## Detailed explanations and worked examples
 
-Use these sections when you need another explanation or a different example. For a first pass, complete the core route above and then attempt the practice below.
+Ready to try it? [Go to independent practice](#independent-practice). If you need another explanation or a worked example, keep reading.
 
 ### 3. Key Terms
 
@@ -129,6 +130,8 @@ Use these sections when you need another explanation or a different example. For
 程序运行时，变量中的数据通常是临时的。程序关闭后，变量里的值就会消失。
 
 例如：
+
+*Inside main · fragment*
 
 ```java
 int score = 90;
@@ -163,6 +166,8 @@ append to file     追加到文件末尾
 Data stored in variables is usually temporary while the program is running. When the program closes, variable values disappear.
 
 For example:
+
+*Inside main · fragment*
 
 ```java
 int score = 90;
@@ -357,11 +362,11 @@ Writing to a file may overwrite existing content depending on the mode used.
 
 #### Reading example
 
-Java has several ways to read files. For beginner teaching, one clear method is using `File` and `Scanner`.
+Create a new folder for these examples. Run commands from that folder so the program can find its input files. The writing examples create or replace `summary.txt` there. Keep your own data in a different folder.
 
 #### Example File: `marks.txt`
 
-Put this file in the same project folder:
+Create `marks.txt` in your practice folder with these four lines.
 
 ```text
 80
@@ -371,6 +376,8 @@ Put this file in the same project folder:
 ```
 
 #### Java Code
+
+<p id="run-example"><em>Complete program · ReadMarks.java</em></p>
 
 ```java
 import java.io.File;
@@ -410,25 +417,9 @@ public class ReadMarks {
 | `reader.close()` | Closes the file reader |
 | `catch (...)` | Runs if the file cannot be found |
 
-#### Output
+Save the program as `ReadMarks.java`. Run `javac ReadMarks.java` and then `java ReadMarks`. Expect 80, 75, 90 and 62 on separate lines. If the program cannot find the file, check its name and the folder where you ran the command.
 
-For this file:
-
-```text
-80
-75
-90
-62
-```
-
-The output is:
-
-```text
-80
-75
-90
-62
-```
+In the next examples, `try (Scanner reader = ...)` automatically closes the scanner when the block ends, including when conversion fails. This is called **try-with-resources**.
 
 ---
 
@@ -440,6 +431,8 @@ If the file stores numbers, each line can be converted from `String` to `int`.
 
 #### Java Code
 
+*Complete program · ReadNumberMarks.java*
+
 ```java
 import java.io.File;
 import java.io.FileNotFoundException;
@@ -450,23 +443,23 @@ public class ReadNumberMarks {
         int total = 0;
         int count = 0;
 
-        try {
-            File file = new File("marks.txt");
-            Scanner reader = new Scanner(file);
-
+        File file = new File("marks.txt");
+        try (Scanner reader = new Scanner(file)) {
             while (reader.hasNextLine()) {
-                String line = reader.nextLine();
+                String line = reader.nextLine().trim();
                 int mark = Integer.parseInt(line);
-
-                total = total + mark;
+                total += mark;
                 count++;
             }
 
-            reader.close();
-
+            if (count == 0) {
+                System.out.println("No marks found.");
+                return;
+            }
             double average = (double) total / count;
             System.out.println("Average: " + average);
-
+        } catch (NumberFormatException e) {
+            System.out.println("Each line must contain one whole number.");
         } catch (FileNotFoundException e) {
             System.out.println("File not found.");
         }
@@ -475,6 +468,8 @@ public class ReadNumberMarks {
 ```
 
 #### Key Line
+
+*Inside main · fragment*
 
 ```java
 int mark = Integer.parseInt(line);
@@ -514,7 +509,7 @@ average = 307 / 4 = 76.75
 
 #### CSV-style record example
 
-A line may contain multiple values separated by commas.
+Here each line must have a name and a whole-number mark separated by one comma. This simple format assumes names do not contain commas or quotation marks.
 
 File: `students.txt`
 
@@ -526,6 +521,8 @@ Clara,90
 
 #### Java Code
 
+*Complete program · ReadStudents.java*
+
 ```java
 import java.io.File;
 import java.io.FileNotFoundException;
@@ -533,21 +530,23 @@ import java.util.Scanner;
 
 public class ReadStudents {
     public static void main(String[] args) {
-        try {
-            File file = new File("students.txt");
-            Scanner reader = new Scanner(file);
-
+        File file = new File("students.txt");
+        try (Scanner reader = new Scanner(file)) {
             while (reader.hasNextLine()) {
                 String line = reader.nextLine();
-                String[] parts = line.split(",");
-
-                String name = parts[0];
-                int mark = Integer.parseInt(parts[1]);
-
-                System.out.println(name + " scored " + mark);
+                String[] parts = line.split(",", -1);
+                if (parts.length != 2 || parts[0].trim().isEmpty()) {
+                    System.out.println("Expected a name and a mark.");
+                    continue;
+                }
+                String name = parts[0].trim();
+                try {
+                    int mark = Integer.parseInt(parts[1].trim());
+                    System.out.println(name + " scored " + mark);
+                } catch (NumberFormatException e) {
+                    System.out.println("Invalid mark for " + name);
+                }
             }
-
-            reader.close();
         } catch (FileNotFoundException e) {
             System.out.println("File not found.");
         }
@@ -559,10 +558,11 @@ public class ReadStudents {
 
 | Code | Meaning |
 |---|---|
-| `line.split(",")` | Splits the line at the comma |
+| `line.split(",", -1)` | Splits on commas and keeps a missing final field as empty text |
 | `parts[0]` | First value, the name |
 | `parts[1]` | Second value, the mark as text |
-| `Integer.parseInt(parts[1])` | Converts mark from text to integer |
+| `Integer.parseInt(parts[1].trim())` | Removes surrounding spaces and converts the mark to an integer |
+| `continue` | Skips the malformed record and starts the next iteration |
 
 ---
 
@@ -573,6 +573,8 @@ public class ReadStudents {
 To write to a file, Java can use `PrintWriter`.
 
 #### Java Code
+
+*Complete program · WriteSummary.java*
 
 ```java
 import java.io.FileNotFoundException;
@@ -618,6 +620,8 @@ Appending means adding new content to the end of the file.
 
 Java can use `FileWriter` with `true`.
 
+*Complete program · AppendResult.java*
+
 ```java
 import java.io.FileWriter;
 import java.io.IOException;
@@ -642,6 +646,8 @@ public class AppendResult {
 
 #### Key Line
 
+*Syntax fragment · read only*
+
 ```java
 new FileWriter("log.txt", true)
 ```
@@ -654,51 +660,60 @@ The `true` means append mode.
 
 #### Problem
 
-Read marks from `marks.txt`, calculate average, and write the result to `summary.txt`.
+Read the whole numbers in `marks.txt` and save their total, count and mean to `summary.txt`. Check every line before opening the output file. If the input is empty, missing or malformed, leave any existing summary alone.
 
-#### Java Code
+*Complete program · MarksSummary.java*
 
 ```java
 import java.io.File;
-import java.io.FileNotFoundException;
-import java.io.PrintWriter;
+import java.io.FileWriter;
+import java.io.IOException;
 import java.util.Scanner;
 
 public class MarksSummary {
     public static void main(String[] args) {
         int total = 0;
         int count = 0;
-
-        try {
-            File file = new File("marks.txt");
-            Scanner reader = new Scanner(file);
-
+        try (Scanner reader = new Scanner(new File("marks.txt"))) {
             while (reader.hasNextLine()) {
-                String line = reader.nextLine();
-                int mark = Integer.parseInt(line);
-
-                total = total + mark;
+                total += Integer.parseInt(reader.nextLine().trim());
                 count++;
             }
-
-            reader.close();
-
-            double average = (double) total / count;
-
-            PrintWriter writer = new PrintWriter("summary.txt");
-            writer.println("Total: " + total);
-            writer.println("Count: " + count);
-            writer.println("Average: " + average);
-            writer.close();
-
-            System.out.println("Summary created.");
-
-        } catch (FileNotFoundException e) {
-            System.out.println("File not found.");
+            if (reader.ioException() != null) {
+                System.out.println("Could not finish reading the file.");
+                return;
+            }
+        } catch (NumberFormatException e) {
+            System.out.println("Invalid mark on line " + (count + 1));
+            return;
+        } catch (IOException e) {
+            System.out.println("Could not open marks.txt.");
+            return;
         }
+
+        if (count == 0) {
+            System.out.println("No marks found.");
+            return;
+        }
+        double average = (double) total / count;
+        try (FileWriter writer = new FileWriter("summary.txt")) {
+            writer.write("Total: " + total + "\n");
+            writer.write("Count: " + count + "\n");
+            writer.write("Average: " + average + "\n");
+        } catch (IOException e) {
+            System.out.println("Could not save the summary.");
+            return;
+        }
+        System.out.println("Summary created.");
     }
 }
 ```
+
+| Input to test | Expected result |
+|---|---|
+| The original four marks | The file contains total 307, count 4 and average 76.75. |
+| An empty file | The program prints `No marks found.` and leaves the previous summary untouched. |
+| Replace line 2 with `absent` | The program reports line 2 and leaves the previous summary untouched. |
 
 ---
 
@@ -717,6 +732,8 @@ public class MarksSummary {
 
 #### Defensive Example: Avoid Divide by Zero
 
+*Inside main · fragment*
+
 ```java
 if (count > 0) {
     double average = (double) total / count;
@@ -725,21 +742,6 @@ if (count > 0) {
     System.out.println("No marks found.");
 }
 ```
-
----
-
-## Common mistakes
-
-Watch for these mistakes in file processing questions:
-
-- reading from a file when the task asks to write to a file
-- using write when append is needed
-- forgetting to close the file
-- treating text from a file as a number without conversion
-- overwriting existing data by mistake
-- confusing a file name with a variable name
-- reading only one line when all records should be processed
-- displaying output on screen instead of saving it to a file
 
 ---
 
@@ -836,6 +838,8 @@ count = 3
 
 Given:
 
+*Inside main · fragment*
+
 ```java
 String line = "Alice,85";
 String[] parts = line.split(",");
@@ -859,6 +863,8 @@ parts[1] = "85"
 
 Why is this needed?
 
+*Inside main · fragment*
+
 ```java
 int mark = Integer.parseInt(parts[1]);
 ```
@@ -876,6 +882,8 @@ int mark = Integer.parseInt(parts[1]);
 
 A program calculates:
 
+*Debugging exercise · fragment*
+
 ```java
 double average = (double) total / count;
 ```
@@ -885,60 +893,69 @@ What problem occurs if the file is empty?
 <details>
 <summary>Suggested Answer</summary>
 
-If the file is empty, `count` remains 0. Dividing by 0 causes an error or invalid result. The program should check `count > 0` before calculating the average.
+If the file is empty, `total` and `count` both remain 0. Casting the total to `double` makes this `0.0 / 0`, which gives `NaN` (not a number). Check `count > 0` before calculating the average.
 
 </details>
 
 ---
 
-## 22. Independent Practice
+## 22. Independent practice {#independent-practice}
 
-### Question 1
+### B2.5.1 · Keep a log of greenhouse readings {#practice-b2-5-1}
 
-Explain why files are useful in programs.
+In a new practice folder, create a text file named `practice-readings.txt` with readings 18 and 20 on separate lines. Append 19 without losing the first two readings. Reopen the file, count the readings and print their mean. Show where each file is closed.
 
-### Question 2
+The first operation replaces the contents of this practice file each time you run the program. Use a new file name if you already have a file with that name.
 
-Write learning pseudocode to open a file called `names.txt`, read all names, and output each name.
+<details>
+<summary>Run ReadingLog.java in the practice folder</summary>
 
-### Question 3
+*Complete program · ReadingLog.java*
 
-Write Java code to read each line from `names.txt` and output it.
+```java
+import java.io.File;
+import java.io.FileWriter;
+import java.io.IOException;
+import java.util.Scanner;
 
-### Question 4
-
-A file contains one mark per line. Write Java code to calculate the total of all marks.
-
-### Question 5
-
-A file contains:
-
-```text
-Alice,85
-Ben,72
+public class ReadingLog {
+    public static void main(String[] args) {
+        File file = new File("practice-readings.txt");
+        try {
+            try (FileWriter writer = new FileWriter(file)) {
+                writer.write("18\n20\n");
+            }
+            try (FileWriter writer = new FileWriter(file, true)) {
+                writer.write("19\n");
+            }
+            try (Scanner reader = new Scanner(file)) {
+                int total = 0;
+                int count = 0;
+                while (reader.hasNextLine()) {
+                    total += Integer.parseInt(reader.nextLine().trim());
+                    count++;
+                }
+                System.out.println("Count " + count);
+                if (count > 0) {
+                    System.out.println("Mean " + (double) total / count);
+                } else {
+                    System.out.println("No readings");
+                }
+            }
+        } catch (NumberFormatException error) {
+            System.out.println("Invalid reading");
+        } catch (IOException error) {
+            System.out.println("Check the practice folder and file access.");
+        }
+    }
+}
 ```
 
-Explain how `split(",")` can be used to separate the name and mark.
+Expect `Count 3` and `Mean 19.0`. The file should contain 18, 20 and 19, one per line. Each resource declared inside `try (...)` closes at the end of its block, even if an exception occurs. Passing `true` opens the second writer in append mode.
 
-### Question 6
+Try replacing `19` with `hot` in the appended text. Expect `Invalid reading`. For an empty file, keep the first writer but remove both `write` calls. Expect `Count 0` followed by `No readings`.
 
-Write Java code to write `"Hello"` and `"Goodbye"` to a file called `messages.txt`.
-
-### Question 7
-
-Explain the difference between write mode and append mode.
-
-### Question 8
-
-Explain why a file might not be found by a Java program.
-
-### Question 9
-
-Write Java code that checks `count > 0` before calculating an average.
-
-### Question 10
-
-Create a test plan for a program that reads marks from a file.
+</details>
 
 ---
 
@@ -976,6 +993,8 @@ Write Java code to read all lines from a file called `names.txt` and output each
 
 <details>
 <summary>Mark Scheme Style Answer</summary>
+
+*Inside main · import java.util.Scanner above the class*
 
 ```java
 try {
@@ -1038,47 +1057,7 @@ One possible error is that the file cannot be found because the filename or fold
 
 ---
 
-## 24. Independent practice
-### Independent practice part A: Pseudocode
-
-Write learning pseudocode to:
-
-1. open `marks.txt`
-2. read each mark
-3. calculate total and count
-4. calculate average
-5. output average
-6. close the file
-
----
-
-### Independent practice part B: Java Reading
-
-Write Java code that reads all lines from `items.txt` and outputs each line with a line number.
-
-Example:
-
-```text
-1: Pencil
-2: Notebook
-3: Calculator
-```
-
----
-
-### Independent practice part C: Java Writing
-
-Write Java code that writes three student names to `names.txt`.
-
----
-
-### Independent practice part D: Explanation
-
-In 4-5 sentences, explain why file processing often needs loops.
-
----
-
-## 25. One-page Revision Summary
+## 24. One-page Revision Summary
 
 | Point | Summary |
 |---|---|
@@ -1099,18 +1078,21 @@ In 4-5 sentences, explain why file processing often needs loops.
 
 ---
 
-## 26. Quick Self-test
+## 25. Quick Self-test
 
-Before finishing this topic, students should be able to answer these:
+Answer from memory, then check your reasoning.
 
-1. Why are files useful?
-2. What is the difference between reading and writing?
-3. What is persistent storage?
-4. Why does file reading often use a loop?
-5. What does `hasNextLine()` check?
-6. What does `nextLine()` do?
-7. Why might `Integer.parseInt()` be needed?
-8. What is a delimiter?
-9. What is the difference between write and append?
-10. What should a program do if a file is not found?
+1. What does `hasNextLine()` check?
+2. Why might `Integer.parseInt()` be needed?
+3. What is the difference between write and append?
+4. What should a program do if a file is not found?
 
+<details>
+<summary>Check your answers</summary>
+
+1. It checks whether another line is available without consuming it.
+2. A line of text must be converted before using it as an integer in a calculation.
+3. Opening in write mode can replace existing content. Append adds to the end.
+4. Explain which file could not be opened and stop or recover without overwriting saved work.
+
+</details>

@@ -4,55 +4,11 @@ outline: [2, 2]
 
 # Trace Tables
 
-## Page map
-
-- [Lesson goals](#_1-lesson-goals)
-- [Syllabus mapping](#_2-syllabus-mapping)
-- [Core checklist](#core-checklist)
-- [Key terms and detailed lesson](#_3-key-terms)
-
----
-
-## 1. Lesson Goals
-
-By the end of this lesson, students should be able to:
-
-- define trace table
-- explain why trace tables are useful
-- dry-run algorithms step by step
-- track variable values as an algorithm executes
-- record outputs in the correct order
-- trace sequence, selection, and iteration
-- complete trace tables for algorithms with counters and accumulators
-- trace algorithms with Boolean flags
-- predict final outputs from pseudocode or flowcharts
-- identify logic errors using trace tables
-- explain common tracing mistakes
-- apply trace tables to calculation, search, password, discount, and loop examples
-- answer exam-style questions about trace tables
-
----
-
-## 2. Syllabus Mapping
-
-| Item | Detail |
-|---|---|
-| Unit | B1 Computational Thinking |
-| Label | SL Core |
-| Main skill | Manually following an algorithm to track variable values and outputs |
-| Connected topics | Algorithms, flowcharts, sequence, selection, iteration, pseudocode, debugging |
-| Practical focus | Completing trace tables and predicting output |
-| Exam relevance | Dry runs, variables, loops, conditions, counters, accumulators, output prediction, logic errors |
-
-::: tip Learning Focus
-A trace table records the values of variables as an algorithm runs. It helps students predict output, understand loops, and find logic errors.
-:::
-
----
-
 ## Start here: how to learn trace tables
 
-[Detailed explanations](#detailed-explanations-and-worked-examples) · [Find the syllabus skill](../course-overview/syllabus-checklist)
+[Try the independent practice](#independent-practice) · [Detailed explanations](#detailed-explanations-and-worked-examples) · [Find the syllabus skill](../course-overview/syllabus-checklist)
+
+**Interactive** · [Trace a loop](../interactive-demos/trace-table-simulator#interactive-demo)
 
 Trace tables are not just about copying variable values. They are a way to follow an algorithm step by step.
 
@@ -119,9 +75,47 @@ When completing a trace table question, use this order:
 
 ---
 
+<details>
+<summary>Lesson goals and syllabus mapping</summary>
+
+### 1. Lesson Goals
+
+By the end of this lesson, students should be able to:
+
+- define trace table
+- explain why trace tables are useful
+- dry-run algorithms step by step
+- track variable values as an algorithm executes
+- record outputs in the correct order
+- trace sequence, selection, and iteration
+- complete trace tables for algorithms with counters and accumulators
+- trace algorithms with Boolean flags
+- predict final outputs from pseudocode or flowcharts
+- identify logic errors using trace tables
+- explain common tracing mistakes
+- apply trace tables to calculation, search, password, discount, and loop examples
+- answer exam-style questions about trace tables
+
+### 2. Syllabus Mapping
+
+| Item | Detail |
+|---|---|
+| Unit | B1 Computational Thinking |
+| Label | SL Core |
+| Main skill | Manually following an algorithm to track variable values and outputs |
+| Connected topics | Algorithms, flowcharts, sequence, selection, iteration, pseudocode, debugging |
+| Practical focus | Completing trace tables and predicting output |
+| Exam relevance | Dry runs, variables, loops, conditions, counters, accumulators, output prediction, logic errors |
+
+::: tip Learning Focus
+A trace table records the values of variables as an algorithm runs. It helps students predict output, understand loops, and find logic errors.
+:::
+
+</details>
+
 ## Detailed explanations and worked examples
 
-Use these sections when you need another explanation or a different example. For a first pass, complete the core route above and then attempt the practice below.
+Ready to try it? [Go to independent practice](#independent-practice). If you need another explanation or a worked example, keep reading.
 
 ### 3. Key Terms
 
@@ -1520,82 +1514,29 @@ The loop runs only 4 times, so it inputs one mark too few. It should use `FOR i 
 
 ---
 
-## 39. Independent Practice
+## 39. Independent practice {#independent-practice}
 
-### Question 1 (Review)
+### Trace a streak counter
 
-[Review: Define trace table](../exam-practice/b1-practice#review-9946369995). Attempt the linked question again from memory before checking the explanation. This returns to the original exercise rather than introducing a new question.
+A game awards a badge for three correct answers in a row. Start with a streak of 0. For each answer increase the streak by 1 if correct, otherwise reset it to 0. Stop as soon as the streak reaches 3 or the answers run out.
 
----
+Trace `correct, correct, wrong, correct, correct, correct, wrong`. Include the stopping test. Explain why counting every correct answer gives a different result.
 
-### Question 2
+<details>
+<summary>Compare one row per answer</summary>
 
-Explain why trace tables are useful.
+| Answer number | Correct? | Streak | Reached 3? |
+|---:|---|---:|---|
+| 1 | Yes | 1 | No |
+| 2 | Yes | 2 | No |
+| 3 | No | 0 | No |
+| 4 | Yes | 1 | No |
+| 5 | Yes | 2 | No |
+| 6 | Yes | 3 | Yes |
 
-### Question 3
+The badge appears at answer 6. Answer 7 is never processed. A running total would reach 3 at answer 4 because it fails to reset on answer 3. With just `correct, wrong, correct` the final streak is 1 and no badge is awarded.
 
-Trace this algorithm:
-
-```text
-x ← 2
-y ← x + 3
-x ← y * 2
-OUTPUT x
-```
-
-### Question 4
-
-Trace this algorithm with input `75`:
-
-```text
-INPUT mark
-IF mark >= 50 THEN
-    OUTPUT "Pass"
-ELSE
-    OUTPUT "Fail"
-ENDIF
-```
-
-### Question 5
-
-Trace this algorithm with inputs `3, 4, 5`:
-
-```text
-total ← 0
-FOR i ← 1 TO 3
-    INPUT n
-    total ← total + n
-ENDFOR
-OUTPUT total
-```
-
-### Question 6
-
-Trace this algorithm and state the output:
-
-```text
-count ← 1
-WHILE count <= 4
-    OUTPUT count * 2
-    count ← count + 1
-ENDWHILE
-```
-
-### Question 7
-
-Explain the difference between output inside a loop and output after a loop.
-
-### Question 8
-
-Give two examples of logic errors that trace tables can reveal.
-
-### Question 9
-
-Explain what an off-by-one error is.
-
-### Question 10
-
-Trace a password algorithm with a Boolean flag and explain when the flag changes.
+</details>
 
 ---
 
@@ -1729,56 +1670,7 @@ If `count` is never updated inside the loop, its value may remain the same each 
 
 ---
 
-## 41. Independent practice
-### Independent practice part A: Concept Explanation
-
-In 6-8 sentences, explain what a trace table is and how it helps test algorithms.
-
----
-
-### Independent practice part B: Trace Practice
-
-Complete trace tables for:
-
-```text
-1. x ← 3; x ← x * 2; OUTPUT x
-2. input score and output Pass/Fail
-3. input 4 prices and output total
-4. count from 1 to 5
-5. search for a target value in 5 inputs
-```
-
----
-
-### Independent practice part C: Debugging
-
-For each error, explain what is wrong and how to fix it:
-
-```text
-1. average of 5 numbers uses total / 4
-2. WHILE count <= 10 loop never changes count
-3. pass/fail algorithm uses score > 50 instead of score >= 50
-4. output total is inside loop but should only happen once
-5. largest value starts at 0 when numbers may be negative
-```
-
----
-
-### Independent practice part D: Misconception Correction
-
-Correct these statements:
-
-```text
-A trace table only needs the final output.
-Both IF and ELSE branches should be traced every time.
-Variables update automatically without assignment.
-OUTPUT happens whenever a variable changes.
-A WHILE loop cannot be infinite.
-```
-
----
-
-## 42. One-page Revision Summary
+## 41. One-page Revision Summary
 
 | Point | Summary |
 |---|---|
@@ -1802,17 +1694,21 @@ A WHILE loop cannot be infinite.
 
 ---
 
-## 43. Quick Self-test
+## 42. Quick Self-test
 
-Before moving on, students should be able to answer these:
+Answer from memory, then check your reasoning.
 
 1. What is a trace table?
-2. What is a dry run?
-3. Why are trace tables useful?
-4. When should output be recorded?
-5. What is a counter?
-6. What is an accumulator?
-7. What is a Boolean flag?
-8. How do you trace an IF statement?
-9. How do you trace a WHILE loop?
-10. What is an off-by-one error?
+2. When should output be recorded?
+3. How do you trace a WHILE loop?
+4. What is an off-by-one error?
+
+<details>
+<summary>Check your answers</summary>
+
+1. A table recording variable values, decisions and outputs as instructions run.
+2. Record output only when an output instruction runs.
+3. Test the condition before each pass. Update the state, return to the test and include the final false result.
+4. A boundary is one position or one iteration too early or too late.
+
+</details>

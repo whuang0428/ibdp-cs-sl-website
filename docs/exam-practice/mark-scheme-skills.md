@@ -799,8 +799,8 @@ remove repeated data
 reduce redundancy
 avoid update anomaly
 normalization
-atomicity
-transaction rollback
+denormalization
+primary and foreign keys
 ```
 
 ### Example
@@ -863,7 +863,7 @@ DNS translates a domain name into an IP address so the browser can send the requ
 
 ## 22. For Machine Learning Questions
 
-ML answers should identify data, features, labels, model, output, and evaluation.
+For SL, explain why a learning approach and hardware suit a problem. Connect ethical issues to people in the scenario. The metrics exercise below is an optional HL example.
 
 ### Key Mark Scheme Words
 
@@ -879,11 +879,10 @@ classification
 regression
 supervised learning
 unsupervised learning
-accuracy
-precision
-recall
-F1 score
-overfitting
+reinforcement learning
+transfer learning
+training hardware
+edge device
 bias
 privacy
 ```
@@ -893,7 +892,7 @@ privacy
 Question:
 
 ```text
-Explain why accuracy may be misleading in fraud detection. [3]
+Optional HL example. Explain why accuracy may be misleading in fraud detection. [3]
 ```
 
 Strong answer:
@@ -988,9 +987,8 @@ referential integrity
 normalization
 redundancy
 anomaly
-transaction
-atomicity
-rollback
+denormalization
+index
 SQL
 SELECT
 WHERE
@@ -1012,12 +1010,10 @@ prediction
 classification
 regression
 clustering
-accuracy
-precision
-recall
-F1 score
-overfitting
-underfitting
+reinforcement learning
+transfer learning
+training hardware
+edge device
 bias
 privacy
 fairness
@@ -1435,7 +1431,7 @@ Identify three mark-worthy points.
 ### Question 2
 
 ```text
-Explain why accuracy may be misleading for fraud detection. [3]
+Optional HL example. Explain why accuracy may be misleading for fraud detection. [3]
 ```
 
 Answer:

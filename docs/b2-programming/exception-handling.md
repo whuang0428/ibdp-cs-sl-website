@@ -4,15 +4,54 @@ outline: [2, 2]
 
 # Exception Handling and Robust Programs
 
-::: info Programming practice
-Pseudocode tasks on this page are algorithm-planning drills. Paper 2 programming questions use your chosen Java or Python option. After planning an answer, implement it in that language; use the [integrated practice set](../exam-practice/paper-2-integrated-practice) for paired Java/Python questions.
-:::
+## Start here: handle a specific failure
 
-::: info SL core
-This lesson is part of B2 Programming. Study the core checklist first; any implementation material labelled optional is additional practice.
-:::
+[Run the example](#run-example) · [Try it](#independent-practice) · [Detailed explanations](#detailed-explanations-and-worked-examples) · [Find the syllabus skill](../course-overview/syllabus-checklist)
 
-## 1. Lesson Goals
+**B2.1.3 — SL core.** Unexpected input, missing resources and some programming mistakes can interrupt normal execution. A handler should explain or recover from a failure without silently treating it as a successful operation. Testing is still needed: most wrong-answer logic errors do not automatically raise exceptions.
+
+### Core checklist
+
+- Identify a statement that could fail and its exception type.
+- Trace the normal path and the matching handler path.
+- Explain the purpose of finally for cleanup.
+- Distinguish validation, exception handling and debugging.
+
+<p id="run-example"><em>Complete program · ReadAge.java</em></p>
+
+```java
+public class ReadAge {
+    public static void main(String[] args) {
+        String text = "twelve";
+        try {
+            int age = Integer.parseInt(text);
+            System.out.println(age + 1);
+        } catch (NumberFormatException error) {
+            System.out.println("Enter a whole number.");
+        } finally {
+            System.out.println("Input attempt finished.");
+        }
+    }
+}
+```
+
+The program prints the error message and then the final message. With `text = "12"`, it prints `13` and then the final message. A finally block runs as control leaves the try/handler in ordinary execution; it cannot guarantee cleanup after a forced process termination or power failure. Use appropriate file-closing constructs for real resources.
+
+**Practice:** A program divides an integer total by a count and then reads a missing file. Explain one check and one exception response.
+
+<details>
+<summary>Check prevention and recovery</summary>
+
+Check for a zero count before dividing. Integer division by zero throws an `ArithmeticException`. Floating-point division can give infinity or `NaN`, so check the count even when casting to `double`. If the file is unavailable, catch the relevant file exception and report the problem without overwriting any data.
+
+</details>
+
+---
+
+<details>
+<summary>Lesson goals and syllabus mapping</summary>
+
+### 1. Lesson Goals
 
 By the end of this lesson, students should be able to:
 
@@ -29,9 +68,7 @@ By the end of this lesson, students should be able to:
 - identify common mistakes in exception handling
 - answer exam-style questions using mark scheme vocabulary
 
----
-
-## 2. Syllabus Mapping
+### 2. Syllabus Mapping
 
 | Item | Detail |
 |---|---|
@@ -46,57 +83,11 @@ By the end of this lesson, students should be able to:
 A robust program should not crash immediately when unexpected input or runtime errors occur. It should detect the problem, respond safely, and help the user continue or recover.
 :::
 
----
-
-## Start here: handle a specific failure
-
-[Detailed explanations](#detailed-explanations-and-worked-examples) · [Find the syllabus skill](../course-overview/syllabus-checklist)
-
-**B2.1.3 — SL core.** Unexpected input, missing resources and some programming mistakes can interrupt normal execution. A handler should explain or recover from a failure without silently treating it as a successful operation. Testing is still needed: most wrong-answer logic errors do not automatically raise exceptions.
-
-### Core checklist
-
-- Identify a statement that could fail and its exception type.
-- Trace the normal path and the matching handler path.
-- Explain the purpose of finally for cleanup.
-- Distinguish validation, exception handling and debugging.
-
-::: code-group
-
-```java
-String text = "twelve";
-try {
-    int age = Integer.parseInt(text);
-    System.out.println(age + 1);
-} catch (NumberFormatException error) {
-    System.out.println("Enter a whole number.");
-} finally {
-    System.out.println("Input attempt finished.");
-}
-```
-
-```python
-text = "twelve"
-try:
-    age = int(text)
-    print(age + 1)
-except ValueError:
-    print("Enter a whole number.")
-finally:
-    print("Input attempt finished.")
-```
-
-:::
-
-Both print the error message and then the final message. With `text = "12"`, both print `13` and then the final message. A finally block runs as control leaves the try/handler in ordinary execution; it cannot guarantee cleanup after a forced process termination or power failure. Use appropriate file-closing constructs for real resources.
-
-**Practice:** A program divides an integer total by a count and then reads a missing file. Explain one check and one exception response. Check for zero count before dividing. If a file is unavailable, catch the relevant file exception and report or recover; do not replace the user's data with an empty file and claim the read succeeded.
-
----
+</details>
 
 ## Detailed explanations and worked examples
 
-Use these sections when you need another explanation or a different example. For a first pass, complete the core route above and then attempt the practice below.
+Ready to try it? [Go to independent practice](#independent-practice). If you need another explanation or a worked example, keep reading.
 
 ### 3. Key Terms
 
@@ -159,6 +150,8 @@ robust program 应该做到：
 ```
 
 Java 里常见结构是：
+
+*Illustration · read only*
 
 ```java
 try {
@@ -224,6 +217,8 @@ close files or release resources safely
 ```
 
 In Java, the common structure is:
+
+*Illustration · read only*
 
 ```java
 try {
@@ -329,6 +324,8 @@ Exception handling improves robustness because the program can catch runtime err
 
 #### Example: Syntax Error
 
+*Debugging exercise · fragment*
+
 ```java
 System.out.println("Hello"
 ```
@@ -336,6 +333,8 @@ System.out.println("Hello"
 Missing closing bracket.
 
 #### Example: Runtime Error
+
+*Debugging exercise · fragment*
 
 ```java
 int result = 10 / 0;
@@ -393,6 +392,8 @@ Robustness is the ability of a program to continue operating safely or fail grac
 
 The `try` block contains code that might cause an exception.
 
+*Illustration · read only*
+
 ```java
 try {
     int result = 10 / number;
@@ -403,6 +404,8 @@ try {
 
 The `catch` block handles the exception.
 
+*Illustration · read only*
+
 ```java
 catch (ArithmeticException e) {
     System.out.println("Cannot divide by zero.");
@@ -412,6 +415,8 @@ catch (ArithmeticException e) {
 #### `finally`
 
 The `finally` block runs whether or not an exception occurs.
+
+*Illustration · read only*
 
 ```java
 finally {
@@ -428,6 +433,8 @@ The try block contains risky code, the catch block handles matching exceptions, 
 ---
 
 ### 10. Basic Java-style Example
+
+*Inside main · fragment*
 
 ```java
 try {
@@ -462,6 +469,8 @@ A user enters a value that cannot be converted to an integer.
 
 #### Java-style Example
 
+*Inside main · fragment*
+
 ```java
 try {
     int age = Integer.parseInt(inputText);
@@ -490,6 +499,8 @@ Instead, it gives a useful message.
 A program tries to open a file that does not exist.
 
 #### Java-style Example
+
+*Inside main · import java.util.Scanner above the class*
 
 ```java
 try {
@@ -586,6 +597,8 @@ catch error if input cannot be converted to integer
 
 #### Java-style Logic
 
+*Inside main · fragment*
+
 ```java
 try {
     int age = Integer.parseInt(inputText);
@@ -655,6 +668,8 @@ Defensive programming anticipates possible errors and includes checks or handlin
 
 #### Problem
 
+*Debugging exercise · fragment*
+
 ```java
 System.out.println(scores[index]);
 ```
@@ -662,6 +677,8 @@ System.out.println(scores[index]);
 If `index` is outside valid range, the program may crash.
 
 #### Better Defensive Check
+
+*Inside main · fragment*
 
 ```java
 if (index >= 0 && index < scores.length) {
@@ -672,6 +689,8 @@ if (index >= 0 && index < scores.length) {
 ```
 
 #### Exception Handling Option
+
+*Inside main · fragment*
 
 ```java
 try {
@@ -691,6 +710,8 @@ A validation-style boundary check is often better than relying only on catching 
 
 #### Problem
 
+*Debugging exercise · fragment*
+
 ```java
 student.displayDetails();
 ```
@@ -698,6 +719,8 @@ student.displayDetails();
 If `student` is `null`, this may cause an error.
 
 #### Defensive Check
+
+*Inside main · fragment*
 
 ```java
 if (student != null) {
@@ -920,6 +943,8 @@ Invalid and boundary test data help check whether the program handles unexpected
 
 #### Example 1
 
+*Debugging exercise · fragment*
+
 ```java
 System.out.println("Hello"
 ```
@@ -939,6 +964,8 @@ missing closing bracket/semicolon depending on language
 ---
 
 #### Example 2
+
+*Inside main · fragment*
 
 ```java
 int result = 10 / number;
@@ -1200,6 +1227,8 @@ The program should check that the index is within the valid range before accessi
 
 What type of error is this?
 
+*Debugging exercise · fragment*
+
 ```java
 int result = 10 / 0;
 ```
@@ -1271,164 +1300,46 @@ No. Users should see a clear safe message, while technical details can be logged
 
 ---
 
-## 33. Independent Practice
+## 33. Independent practice {#independent-practice}
 
-### Question 1 (Review)
+### B2.1.3 · Check a reading from a sensor {#practice-b2-1-3}
 
-[Review: Define exception](#review-dfff479702). Attempt the linked question again from memory before checking the explanation. This returns to the original exercise rather than introducing a new question.
+A device sends a text value. A valid reading is a whole number from 0 to 100. Print the reading, “Out of range” or “Whole number required”, then print “Checked” once per attempt. Explain which input causes an exception and why a wrong upper limit needs a different test.
+
+<details>
+<summary>Run SensorCheck.java and follow the three paths</summary>
+
+*Complete program · SensorCheck.java*
+
+```java
+public class SensorCheck {
+    public static void main(String[] args) {
+        String[] inputs = {"0", "100", "101", "high"};
+        for (String text : inputs) {
+            try {
+                int level = Integer.parseInt(text);
+                if (level < 0 || level > 100) {
+                    System.out.println("Out of range");
+                } else {
+                    System.out.println(level);
+                }
+            } catch (NumberFormatException error) {
+                System.out.println("Whole number required");
+            } finally {
+                System.out.println("Checked");
+            }
+        }
+    }
+}
+```
+
+Expect `0`, `100`, `Out of range` and `Whole number required`, each followed by `Checked` on a separate line. Conversion of `high` fails and transfers control to the matching handler. The value 101 converts successfully, so validation must reject it. Changing `> 100` to `>= 100` would reject 100 without throwing an exception. This is why the boundary test matters.
+
+</details>
 
 ---
 
-### Question 2 (Review)
-
-[Review: Define exception handling](#review-36419eea61). Attempt the linked question again from memory before checking the explanation. This returns to the original exercise rather than introducing a new question.
-
----
-
-### Question 3
-
-Compare and contrast validation and exception handling.
-
-### Question 4
-
-Give three examples of runtime errors.
-
-### Question 5
-
-Explain why clear error messages matter.
-
-### Question 6
-
-Write pseudocode to handle division by zero.
-
-### Question 7
-
-Write pseudocode to safely access an array using an index.
-
-### Question 8
-
-Explain why file handling should include exception handling.
-
-### Question 9
-
-Create test data for a program that accepts marks from 0 to 100.
-
-### Question 10
-
-Explain how exception handling can support database transaction recovery.
-
----
-
-## 34. Practice task
-### Activity 1: Error Sorting
-
-Students classify cards as:
-
-```text
-syntax error
-runtime error
-logic error
-```
-
-Example cards:
-
-```text
-missing bracket
-division by zero
-wrong average formula
-file not found
-index out of range
-incorrect IF condition
-```
-
----
-
-### Activity 2: Robust Input Design
-
-Students design an input routine for:
-
-```text
-age
-exam mark
-email address
-password
-file name
-```
-
-They must include:
-
-```text
-validation
-error message
-retry logic
-exception handling if needed
-```
-
----
-
-### Activity 3: Bad Error Message Rewrite
-
-Students rewrite weak messages:
-
-```text
-Error
-Invalid
-System failed
-NullPointerException at line 42
-Database connection password failure
-```
-
-into user-friendly and safe messages.
-
----
-
-## 35. Independent practice
-### Independent practice part A
-
-Explain exception handling and robustness in 8-10 sentences using one realistic example.
-
-### Independent practice part B
-
-Write pseudocode for:
-
-```text
-1. division by zero handling
-2. valid mark input from 0 to 100
-3. file not found handling
-4. safe array index access
-5. retry until valid integer input
-```
-
-### Independent practice part C
-
-Create test data for a program that accepts ages 12 to 18 inclusive.
-
-Include:
-
-```text
-normal valid
-boundary valid
-boundary invalid
-invalid type
-empty input
-```
-
-### Independent practice part D
-
-Correct these misconceptions:
-
-```text
-Exception handling prevents all errors from happening.
-Validation and exception handling are the same.
-A catch block should always be empty.
-Users should see full technical error messages.
-Logic errors are always caught by exception handling.
-Finally only runs when an error happens.
-```
-
----
-
-## 36. One-page Revision Summary
+## 34. One-page Revision Summary
 
 | Point | Summary |
 |---|---|

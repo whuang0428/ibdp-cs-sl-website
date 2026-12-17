@@ -4,54 +4,9 @@ outline: [2, 2]
 
 # Database Fundamentals
 
-## Page map
-
-- [Lesson goals](#_1-lesson-goals)
-- [Syllabus mapping](#_2-syllabus-mapping)
-- [Core checklist](#core-checklist)
-- [Key terms and detailed lesson](#_3-key-terms)
-
----
-
-## 1. Lesson Goals
-
-By the end of this lesson, students should be able to:
-
-- define data, information, database, and DBMS
-- explain why databases are used
-- distinguish file-based storage and database systems
-- explain the purpose of a relational database at a basic level
-- identify common database components such as tables, records, fields, queries, forms, and reports
-- explain the difference between data and information
-- explain advantages and disadvantages of using databases
-- explain common database problems such as redundancy, inconsistency, and data isolation
-- describe the role of a database management system
-- apply database concepts to school, shop, hospital, library, and website scenarios
-- connect database fundamentals to tables, keys, relationships, ERDs, normalization, SQL, privacy, and transactions
-- answer exam-style questions about database fundamentals
-
----
-
-## 2. Syllabus Mapping
-
-| Item | Detail |
-|---|---|
-| Unit | A3 Databases |
-| Label | SL Core |
-| Main skill | Understanding how data can be stored, organized, managed, searched, and protected |
-| Connected topics | Tables, records and fields, primary/foreign keys, relationships, ERDs, normalization, SQL, database security, transactions |
-| Practical focus | Explaining database use in real-world systems |
-| Exam relevance | Definitions, advantages/disadvantages, scenario explanation, DBMS role |
-
-::: tip Learning Focus
-A database is not just a table. A database is an organized collection of related data, usually managed by a DBMS so that data can be stored, searched, updated, controlled, and protected.
-:::
-
----
+**SL · A3.1.1, A3.2.1** · [Checklist](#core-checklist) · [Details](#detailed-explanations-and-worked-examples) · [Try it](#independent-practice) · [Recap](#one-page-revision-summary)
 
 ## Start here: databases organise related data
-
-[Detailed explanations](#detailed-explanations-and-worked-examples) · [Find the syllabus skill](../course-overview/syllabus-checklist)
 
 A **database** is an organised collection of related data. Students should first understand how data is stored in **tables**, where each **record** is a row and each **field** is a column.
 
@@ -70,23 +25,29 @@ By the end of this page, you should be able to:
 - identify **primary keys** and **foreign keys**
 - explain simple relationships between tables
 - explain why **data integrity** matters
-- explain basic advantages and limitations of databases
+- explain advantages and limitations of relational databases
+- distinguish conceptual, logical and physical schemas
 - answer scenario questions about schools, hospitals, shops, libraries, and booking systems
 
 ---
 
-## Special database contexts preview
+## Database schemas and relational trade-offs
 
-Some scenarios need a database design adapted to where data is stored or what the data represents.
+**SL focus: A3.1.1 and A3.2.1.** A schema describes how data is organized; it is not the current set of stored records.
 
-| Context | SL-level meaning | Example |
+| Level | Main question | Library example |
 |---|---|---|
-| Distributed database | One logical database has data stored across more than one networked location | A company keeps data close to offices in several countries while coordinating the records |
-| Spatial database | A database is designed to store and query location, shape, distance, or geographic relationships | A city system finds roads or hospitals within a selected area |
+| Conceptual schema | Which entities and relationships are needed? | Members borrow copies of books |
+| Logical schema | Which tables, fields, keys, types and constraints represent them? | `Loan(LoanID, MemberID, CopyID, DueDate)` with foreign keys |
+| Physical schema | How does a particular DBMS store and access them? | Indexes and storage organization chosen for frequent lookups |
 
-A distributed database may improve local access and resilience, but synchronization, consistency, security, and network failure become harder to manage. A spatial database supports location-based questions, but the stored geographic data must still be accurate, current, and protected.
+Changing an index affects the physical design without necessarily changing the logical columns. Adding a required field changes the logical design. Use an [ERD](./erd-basics) to develop the model before implementing tables.
 
-For SL answers, focus on the scenario and trade-off; you do not need advanced database algorithms.
+Relational databases support structured retrieval, constraints, consistency and controlled concurrent access. A mature DBMS may provide security tools, reliable updates and a large support community. These are capabilities that still need correct design and configuration.
+
+Their fixed schema can make rapidly changing or unstructured data awkward. Very large distributed workloads can be difficult to scale. Hierarchical data and program objects do not always map naturally to rows: **object-relational impedance mismatch** is the extra work needed to translate between an application's object model and relational tables. Choose based on the data and access requirements, rather than assuming one model is always best.
+
+**Quick check:** Adding an index for MemberID is a physical-design decision. Deciding that every loan links to one member is a conceptual relationship expressed as keys and constraints in the logical schema.
 
 ---
 
@@ -206,7 +167,10 @@ flowchart LR
 
 ---
 
-## Exam focus
+<details>
+<summary>Exam phrasing, common mistakes and extra questions</summary>
+
+### Exam focus
 
 | Command term | What to write |
 |---|---|
@@ -237,7 +201,7 @@ Better answers say **how** data is organised, **why** the key is unique, and **w
 
 ---
 
-## Reusable mark-scheme style phrases
+### Reusable mark-scheme style phrases
 
 - "A database is an organised collection of related data."
 - "A table stores data about one entity."
@@ -251,7 +215,7 @@ Better answers say **how** data is organised, **why** the key is unique, and **w
 
 ---
 
-## Common mistakes
+### Common mistakes
 
 | Mistake | Why it loses marks | Better exam wording |
 |---|---|---|
@@ -265,7 +229,7 @@ Better answers say **how** data is organised, **why** the key is unique, and **w
 
 ---
 
-## Quick-check questions with short answers
+### Quick-check questions with short answers
 
 1. What is a database?  
    **Answer:** An organised collection of related data.
@@ -299,7 +263,7 @@ Better answers say **how** data is organised, **why** the key is unique, and **w
 
 ---
 
-## Exam-style practice: database fundamentals
+### Exam-style practice: database fundamentals
 
 ### Question A [6 marks]
 
@@ -352,29 +316,41 @@ The shop has data redundancy because the same customer address is repeated in ma
 
 ---
 
-## Database schemas and relational trade-offs
+<details><summary>Optional HL A3.4 — spatial and distributed databases</summary>
 
-**SL focus: A3.1.1 and A3.2.1.** A schema describes how data is organized; it is not the current set of stored records.
+Some scenarios need a database design adapted to where data is stored or what the data represents.
 
-| Level | Main question | Library example |
+| Context | Meaning | Example |
 |---|---|---|
-| Conceptual schema | Which entities and relationships are needed? | Members borrow copies of books |
-| Logical schema | Which tables, fields, keys, types and constraints represent them? | `Loan(LoanID, MemberID, CopyID, DueDate)` with foreign keys |
-| Physical schema | How does a particular DBMS store and access them? | Indexes and storage organization chosen for frequent lookups |
+| Distributed database | One logical database has data stored across more than one networked location | A company keeps data close to offices in several countries while coordinating the records |
+| Spatial database | A database is designed to store and query location, shape, distance, or geographic relationships | A city system finds roads or hospitals within a selected area |
 
-Changing an index affects the physical design without necessarily changing the logical columns. Adding a required field changes the logical design. Use an [ERD](./erd-basics) to develop the model before implementing tables.
+A distributed database may improve local access and resilience, but synchronization, consistency, security, and network failure become harder to manage. A spatial database supports location-based questions, but the stored geographic data must still be accurate, current, and protected.
 
-Relational databases support structured retrieval, constraints, consistency and controlled concurrent access. A mature DBMS may provide security tools, reliable updates and a large support community. These are capabilities that still need correct design and configuration.
+</details>
 
-Their fixed schema can make rapidly changing or unstructured data awkward. Very large distributed workloads can be difficult to scale. Hierarchical data and program objects do not always map naturally to rows: **object-relational impedance mismatch** is the extra work needed to translate between an application's object model and relational tables. Choose based on the data and access requirements, rather than assuming one model is always best.
+</details>
 
-**Quick check:** Adding an index for MemberID is a physical-design decision. Deciding that every loan links to one member is a conceptual relationship expressed as keys and constraints in the logical schema.
+## Syllabus mapping
+
+| Item | Detail |
+|---|---|
+| Unit | A3 Databases |
+| Label | SL Core |
+| Main skill | Understanding how data can be stored, organized, managed, searched, and protected |
+| Connected topics | Tables, records and fields, primary/foreign keys, relationships, ERDs, normalization, SQL, database security, transactions |
+| Practical focus | Explaining database use in real-world systems |
+| Exam relevance | Definitions, advantages/disadvantages, scenario explanation, DBMS role |
+
+::: tip Learning Focus
+A database is not just a table. A database is an organized collection of related data, usually managed by a DBMS so that data can be stored, searched, updated, controlled, and protected.
+:::
 
 ---
 
 ## Detailed explanations and worked examples
 
-Use these sections when you need another explanation or a different example. For a first pass, complete the core route above and then attempt the practice below.
+Use the examples below for extra help, or [try the independent practice](#independent-practice) now.
 
 ### 3. Key Terms
 
@@ -1624,49 +1600,29 @@ An online shop has many related data items such as customers, products, orders, 
 
 ---
 
-## 34. Independent Practice
+## Independent practice
 
-### Question 1
+### A3.1.1 — Bookings at a climbing centre {#practice-a3-1-1}
 
-Define data and information.
+Two desks sell the last place on a course. Today each desk edits its own spreadsheet. Explain how a shared relational database could help with concurrent bookings and repeated customer details. Give one limitation.
 
-### Question 2 (Review)
+<details><summary>Check your answer</summary>
 
-[Review: Define database](../exam-practice/a3-a4-practice#review-8550012ff1). Attempt the linked question again from memory before checking the explanation. This returns to the original exercise rather than introducing a new question.
+Keep one customer record and reference it from each booking using a foreign key. A change to a phone number then needs one update. With a unique constraint on the course and seat combination, and updates performed together in a transaction, the database can reject a conflicting booking even if both desks try at once. Correct constraints and access rules require design and maintenance. Simply moving both spreadsheets into tables would not prevent double booking.
 
----
+</details>
 
-### Question 3
+### A3.2.1 — From a sketch to a database {#practice-a3-2-1}
 
-Define DBMS.
+A plant nursery says each batch belongs to a single species. A developer writes `Batch(BatchID, SpeciesID, SownOn)` with keys and later chooses an index on `SownOn`. Match each decision to a schema level. What could change without changing the relationship?
 
-### Question 4
+<details><summary>Check your answer</summary>
 
-Explain the difference between a database and a DBMS.
+The **conceptual schema** identifies batches, species and their relationship. The **logical schema** represents them with tables, primary keys and a foreign key in Batch. The **physical schema** includes storage and access choices such as the index. Replacing the index can change lookup and update costs without changing which species belongs to a batch.
 
-### Question 5
+</details>
 
-Give three reasons why organizations use databases.
-
-### Question 6
-
-Explain two problems with file-based storage.
-
-### Question 7
-
-Explain the meaning of table, record, and field.
-
-### Question 8
-
-Explain what a relational database is at a basic level.
-
-### Question 9
-
-A school wants to store student, teacher, course, and grade data. Explain why a database is suitable.
-
-### Question 10
-
-Explain two advantages and two challenges of using a database.
+**Review from memory** · [Review: Define database](../exam-practice/a3-a4-practice#review-8550012ff1)
 
 ---
 
@@ -1804,64 +1760,7 @@ why a database helps
 
 ---
 
-## 37. Independent practice
-### Independent practice part A: Concept Explanation
-
-In 6-8 sentences, explain what a database is, what a DBMS does, and why databases are useful.
-
----
-
-### Independent practice part B: Scenario Table
-
-Choose one scenario:
-
-```text
-school
-library
-hospital
-online shop
-bank
-game account system
-```
-
-Create a table with:
-
-```text
-possible entities
-possible attributes
-why a database is useful
-one security concern
-```
-
----
-
-### Independent practice part C: File-based Problems
-
-Explain these problems with examples:
-
-```text
-data redundancy
-data inconsistency
-data isolation
-```
-
----
-
-### Independent practice part D: Misconception Correction
-
-Correct these statements:
-
-```text
-A database is always just one table.
-A DBMS is the same as the data itself.
-Data and information mean exactly the same thing.
-Duplicating data in many files never causes problems.
-A database does not need security if it is only used by a school.
-```
-
----
-
-## 38. One-page Revision Summary
+## One-page Revision Summary
 
 | Point | Summary |
 |---|---|
@@ -1887,9 +1786,9 @@ A database does not need security if it is only used by a school.
 
 ---
 
-## 39. Quick Self-test
+## Quick Self-test
 
-Before moving on, students should be able to answer these:
+Cover the [revision summary](#one-page-revision-summary). Answer from memory, then use the summary to check your terms.
 
 1. What is data?
 2. What is information?

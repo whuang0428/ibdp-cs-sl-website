@@ -4,59 +4,15 @@ outline: [2, 2]
 
 # Supervised Learning
 
+**SL learning concept; optional HL model detail** · [Checklist](#study-checklist) · [Details](#detailed-explanations-and-worked-examples) · [Try it](#independent-practice) · [Recap](#one-page-revision-summary)
+
 ::: info Study scope
 The supervised-learning principle and applications support A4.1.1 (SL). Detailed named algorithms, training choices and evaluation belong to the HL model-approach material.
 :::
 
-## Page map
-
-- [Lesson goals](#_1-lesson-goals)
-- [Syllabus mapping](#_2-syllabus-mapping)
-- [Core checklist](#study-checklist)
-- [Key terms and detailed lesson](#_3-key-terms)
-
----
-
-## 1. Lesson Goals
-
-By the end of this lesson, students should be able to:
-
-- define supervised learning
-- explain how labelled data is used in supervised learning
-- distinguish features and labels in supervised learning tasks
-- describe the basic supervised learning process
-- explain the difference between training and prediction/inference
-- identify classification and regression as common supervised learning tasks
-- choose whether a scenario is classification or regression
-- explain why training data quality affects supervised learning
-- explain why a supervised model may make incorrect predictions
-- identify common supervised learning applications
-- explain limitations and risks of supervised learning
-- connect supervised learning to bias, privacy, evaluation, overfitting, and real-world decision-making
-- answer exam-style questions about supervised learning
-
----
-
-## 2. Syllabus Mapping
-
-| Item | Detail |
-|---|---|
-| Unit | A4 Machine Learning |
-| Label | SL learning concept; optional HL model detail |
-| Main skill | Understanding how labelled examples are used to train models for prediction |
-| Connected topics | ML fundamentals, data/features/labels, classification/regression, training/testing/validation, model evaluation, overfitting/underfitting, bias/ethics/privacy |
-| Practical focus | Explaining supervised learning using realistic examples |
-| Exam relevance | Definitions, labelled data, features/labels, classification vs regression, advantages/limitations, scenario explanation |
-
-::: tip Learning Focus
-Supervised learning uses labelled examples. The model learns the relationship between input features and known labels, then uses this learned pattern to predict labels for new data.
-:::
-
----
-
 ## Start here: supervised learning workflow
 
-[Detailed explanations](#detailed-explanations-and-worked-examples) · [Find the syllabus skill](../course-overview/syllabus-checklist)
+**Interactive** · [Change the neighbours (HL)](../interactive-demos/knn-classifier-demo#interactive-demo)
 
 Supervised learning uses labelled training data.
 
@@ -127,9 +83,26 @@ Avoid these supervised learning mistakes:
 
 ---
 
+## Syllabus mapping
+
+| Item | Detail |
+|---|---|
+| Unit | A4 Machine Learning |
+| Label | SL learning concept; optional HL model detail |
+| Main skill | Understanding how labelled examples are used to train models for prediction |
+| Connected topics | ML fundamentals, data/features/labels, classification/regression, training/testing/validation, model evaluation, overfitting/underfitting, bias/ethics/privacy |
+| Practical focus | Explaining supervised learning using realistic examples |
+| Exam relevance | Definitions, labelled data, features/labels, classification vs regression, advantages/limitations, scenario explanation |
+
+::: tip Learning Focus
+Supervised learning uses labelled examples. The model learns the relationship between input features and known labels, then uses this learned pattern to predict labels for new data.
+:::
+
+---
+
 ## Detailed explanations and worked examples
 
-Use these sections when you need another explanation or a different example. For a first pass, complete the core route above and then attempt the practice below.
+Use the examples below for extra help, or [try the independent practice](#independent-practice) now.
 
 ### 3. Key Terms
 
@@ -1446,55 +1419,19 @@ The model learns from labels as correct answers. Incorrect labels can teach the 
 
 ---
 
-## 43. Independent Practice
+## Independent practice
 
-### Question 1 (Review)
+### Sorting delivery requests
 
-[Review: Define supervised learning](../exam-practice/a3-a4-practice#review-3fb6b04ba2). Attempt the linked question again from memory before checking the explanation. This returns to the original exercise rather than introducing a new question.
+Past requests include address zone, parcel mass, dispatch time and whether delivery met a deadline. Design a supervised prediction task and explain how to test it.
 
----
+<details><summary>Check your answer</summary>
 
-### Question 2
+Use zone, mass and dispatch time to predict the labelled outcome on time or late. Learn from past labelled examples, then compare predictions with actual outcomes on later unseen deliveries. Keep information recorded only after arrival out of the features.
 
-Explain why labelled data is needed in supervised learning.
+</details>
 
-### Question 3
-
-Explain the difference between feature and label.
-
-### Question 4
-
-Explain the difference between training and prediction.
-
-### Question 5
-
-For spam detection, identify possible features and the label.
-
-### Question 6
-
-For house price prediction, identify possible features and the label.
-
-### Question 7 (Review)
-
-[Review: Explain the difference between classification and regression](./classification-regression#review-59ed919533). Attempt the linked question again from memory before checking the explanation. This returns to the original exercise rather than introducing a new question.
-
----
-
-### Question 8 (Review)
-
-[Review: Give three examples of classification tasks](./classification-regression#review-49db85b787). Attempt the linked question again from memory before checking the explanation. This returns to the original exercise rather than introducing a new question.
-
----
-
-### Question 9 (Review)
-
-[Review: Give three examples of regression tasks](./classification-regression#review-b15204c0cc). Attempt the linked question again from memory before checking the explanation. This returns to the original exercise rather than introducing a new question.
-
----
-
-### Question 10
-
-Explain two limitations or risks of supervised learning.
+**Review from memory** · [Review: Define supervised learning](../exam-practice/a3-a4-practice#review-3fb6b04ba2) · [Review: Explain the difference between classification and regression](./classification-regression#review-59ed919533) · [Review: Give three examples of classification tasks](./classification-regression#review-49db85b787) · [Review: Give three examples of regression tasks](./classification-regression#review-b15204c0cc)
 
 ---
 
@@ -1565,56 +1502,7 @@ One limitation is that supervised learning requires labelled data, which may be 
 
 ---
 
-## 45. Independent practice
-### Independent practice part A: Concept Explanation
-
-In 6-8 sentences, explain how supervised learning works and why labelled data is important.
-
----
-
-### Independent practice part B: Scenario Table
-
-Complete a table for five supervised learning scenarios:
-
-```text
-scenario
-features
-label
-classification or regression
-possible limitation
-```
-
----
-
-### Independent practice part C: Classification or Regression
-
-For each task, state whether it is classification or regression and explain why:
-
-```text
-1. predicting house price
-2. detecting spam email
-3. predicting exam score
-4. predicting whether a patient has a disease
-5. predicting delivery time in minutes
-```
-
----
-
-### Independent practice part D: Misconception Correction
-
-Correct these statements:
-
-```text
-Supervised learning does not need labels.
-Classification predicts numerical values.
-Regression means the model is bad.
-High training accuracy always means the model works well on new data.
-Incorrect labels do not affect model training.
-```
-
----
-
-## 46. One-page Revision Summary
+## One-page Revision Summary
 
 | Point | Summary |
 |---|---|
@@ -1639,9 +1527,9 @@ Incorrect labels do not affect model training.
 
 ---
 
-## 47. Quick Self-test
+## Quick Self-test
 
-Before moving on, students should be able to answer these:
+Cover the [revision summary](#one-page-revision-summary). Answer from memory, then use the summary to check your terms.
 
 1. What is supervised learning?
 2. What is labelled data?

@@ -4,54 +4,9 @@ outline: [2, 2]
 
 # Network Devices
 
-## Page map
-
-- [Lesson goals](#_1-lesson-goals)
-- [Syllabus mapping](#_2-syllabus-mapping)
-- [Core checklist](#core-checklist)
-- [Key terms and detailed lesson](#_3-key-terms)
-
----
-
-## 1. Lesson Goals
-
-By the end of this lesson, students should be able to:
-
-- identify common network devices
-- explain the role of a network interface card
-- explain the role of a switch
-- explain the role of a router
-- explain the role of a wireless access point
-- explain the role of a modem
-- explain the role of a firewall
-- distinguish switch, router, modem, and access point
-- explain how network devices work together in home and school networks
-- choose suitable network devices for different scenarios
-- avoid common misconceptions about network devices
-- answer exam-style questions about network devices
-
----
-
-## 2. Syllabus Mapping
-
-| Item | Detail |
-|---|---|
-| Unit | A2 Networks |
-| Label | SL Core |
-| Main skill | Understanding how devices connect, forward, and protect network communication |
-| Connected topics | Network fundamentals, LAN/WAN, TCP/IP, packet switching, DNS, web access, network security |
-| Practical focus | Explaining network device roles in home, school, and business networks |
-| Exam relevance | Definitions, device role explanation, comparison, scenario selection |
-
-::: tip Learning Focus
-Students often mix up routers, switches, modems, and wireless access points. The key is to explain what each device does in the path of network communication.
-:::
-
----
+**SL · A2.1.3, A2.1.4** · [Checklist](#core-checklist) · [Details](#detailed-explanations-and-worked-examples) · [Try it](#independent-practice) · [Recap](#one-page-revision-summary)
 
 ## Start here: each device has a network job
-
-[Detailed explanations](#detailed-explanations-and-worked-examples) · [Find the syllabus skill](../course-overview/syllabus-checklist)
 
 Network devices move, direct, connect, or protect data in a network.
 
@@ -132,7 +87,10 @@ When answering a network device question, use this order:
 
 ---
 
-## Exam focus
+<details>
+<summary>Exam phrasing and common mistakes</summary>
+
+### Exam focus
 
 | Command term | What to write | Mark strategy |
 |---|---|---|
@@ -156,7 +114,7 @@ A router connects different networks, such as a school LAN and the internet, and
 
 ---
 
-## Reusable mark-scheme phrases
+### Reusable mark-scheme phrases
 
 - "A switch forwards data within a LAN using MAC addresses."
 - "A router connects different networks and forwards packets using IP addresses."
@@ -168,7 +126,7 @@ A router connects different networks, such as a school LAN and the internet, and
 
 ---
 
-## Common mistakes table
+### Common mistakes table
 
 | Mistake | Why it is wrong | Better answer |
 |---|---|---|
@@ -181,7 +139,7 @@ A router connects different networks, such as a school LAN and the internet, and
 | Naming a device without explaining its role | Marks often require function and scenario link | State what it connects and how it handles data |
 | Treating hub as modern best choice | Hubs broadcast to all ports and are less efficient | A switch is normally preferred in modern LANs |
 
----
+</details>
 
 ## Devices, layers and DHCP
 
@@ -202,9 +160,26 @@ The SL task is to connect devices and protocols to their roles. The [full TCP/IP
 
 ---
 
+## Syllabus mapping
+
+| Item | Detail |
+|---|---|
+| Unit | A2 Networks |
+| Label | SL Core |
+| Main skill | Understanding how devices connect, forward, and protect network communication |
+| Connected topics | Network fundamentals, LAN/WAN, TCP/IP, packet switching, DNS, web access, network security |
+| Practical focus | Explaining network device roles in home, school, and business networks |
+| Exam relevance | Definitions, device role explanation, comparison, scenario selection |
+
+::: tip Learning Focus
+Students often mix up routers, switches, modems, and wireless access points. The key is to explain what each device does in the path of network communication.
+:::
+
+---
+
 ## Detailed explanations and worked examples
 
-Use these sections when you need another explanation or a different example. For a first pass, complete the core route above and then attempt the practice below.
+Use the examples below for extra help, or [try the independent practice](#independent-practice) now.
 
 ## Protocol roles for SL
 
@@ -1191,31 +1166,31 @@ Because it may combine several functions, such as router, switch, wireless acces
 
 ---
 
-## 32. Independent Practice
+## Independent practice
 
-### Question 1
+### A2.1.3 — Opening a new studio {#practice-a2-1-3}
 
-Define network interface card.
+A wireless tablet must reach an internet service through a studio switch, router and provider connection. Trace the path and match the NIC, access point, switch and router to TCP/IP layers. Where might the default gateway, modem and hardware firewall fit?
 
-### Question 2
+<details><summary>Check your answer</summary>
 
-Explain the role of a switch.
+The tablet's wireless NIC sends a frame to an access point, which bridges it to the wired network. The switch forwards the frame towards the router. These local jobs mainly use the network interface layer. The router acts as the default gateway and uses the destination IP address at the internet layer to forward packets between networks.
 
-### Question 3
+A modem can adapt signals for the provider link at the network interface layer. A hardware firewall on the path might filter at internet and transport layers using addresses and ports, and some inspect application data. One box may combine several roles.
 
-Explain the role of a router.
+</details>
 
-### Question 4
+### A2.1.4 — Live captions at a concert {#practice-a2-1-4}
 
-Explain the difference between a router and a modem.
+A laptop joins a network, opens a secure ticket page and streams live audio. Explain the jobs of DHCP, HTTP, HTTPS, TCP and UDP. Why might the page and the live stream make different transport choices?
 
-### Question 5
+<details><summary>Check your answer</summary>
 
-Explain the role of a wireless access point.
+DHCP can supply an IP address, default gateway and DNS settings. HTTP defines web requests and responses. HTTPS protects them with TLS and normally authenticates the server. A page using HTTP/1.1 or HTTP/2 over TCP benefits from reliable, ordered delivery. For live audio, a UDP-based stream can avoid waiting for late packets when a brief gap is preferable to delay. UDP alone gives no delivery guarantee. HTTP/3 uses QUIC over UDP, so HTTPS does not always imply TCP.
+
+</details>
 
 <a id="review-402f76db43"></a>
-
-### Question 6
 
 Explain the role of a firewall.
 
@@ -1225,24 +1200,6 @@ Explain the role of a firewall.
 A firewall checks network traffic against configured rules and allows or blocks it. For example, it can block unsolicited inbound connections while permitting an approved web service. It reduces unauthorized network access but cannot prevent every attack.
 
 </details>
-
----
-
-### Question 7
-
-Compare and contrast a hub and a switch.
-
-### Question 8
-
-A school wants to connect 40 computers in a computer lab. Which network device is suitable and why?
-
-### Question 9
-
-A school wants Wi-Fi across a large campus. Which devices are needed and what should be considered?
-
-### Question 10
-
-Describe the path data may take when a student laptop accesses a website from school Wi-Fi.
 
 ---
 
@@ -1313,60 +1270,7 @@ A switch can connect wired classroom computers and printers within the LAN. Wire
 
 ---
 
-## 34. Independent practice
-### Independent practice part A: Concept Explanation
-
-In 5-6 sentences, explain the difference between switch, router, modem, and wireless access point.
-
----
-
-### Independent practice part B: Device Table
-
-Create a table for:
-
-```text
-NIC
-switch
-router
-wireless access point
-modem
-firewall
-```
-
-Include:
-
-```text
-main role
-where it is used
-one example
-```
-
----
-
-### Independent practice part C: Network Diagram
-
-Draw a simple home or school network and label:
-
-```text
-clients
-switch
-router
-wireless access point
-modem
-firewall
-internet
-server or printer
-```
-
----
-
-### Independent practice part D: Written Answer
-
-Explain why a firewall is useful but is not enough by itself to fully secure a network.
-
----
-
-## 35. One-page Revision Summary
+## One-page Revision Summary
 
 | Device | Main Role |
 |---|---|
@@ -1390,9 +1294,9 @@ Explain why a firewall is useful but is not enough by itself to fully secure a n
 
 ---
 
-## 36. Quick Self-test
+## Quick Self-test
 
-Before moving on, students should be able to answer these:
+Cover the [revision summary](#one-page-revision-summary). Answer from memory, then use the summary to check your terms.
 
 1. What does a NIC do?
 2. What does a switch do?

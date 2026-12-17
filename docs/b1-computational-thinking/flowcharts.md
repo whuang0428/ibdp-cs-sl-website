@@ -6,7 +6,9 @@ outline: [2, 2]
 
 ## Start here
 
-[Detailed explanations](#detailed-explanations-and-worked-examples) · [Find the syllabus skill](../course-overview/syllabus-checklist)
+[Try the independent practice](#independent-practice) · [Detailed explanations](#detailed-explanations-and-worked-examples) · [Find the syllabus skill](../course-overview/syllabus-checklist)
+
+**Interactive** · [Follow a branch](../interactive-demos/flowchart-execution-demo#interactive-demo)
 
 A **flowchart** is a diagram that visually represents the steps and decisions in an **algorithm**. It uses standard symbols to show **sequence**, **selection**, **iteration**, input/output, processing, decisions, and the direction of control flow.
 
@@ -34,33 +36,20 @@ By the end of this page, you should be able to:
 - convert a flowchart into pseudocode
 - recognise sequence, selection, and iteration in a flowchart
 - explain what a decision symbol does
-- answer Paper 1 style flowchart tracing questions
+- answer Paper 2 style flowchart tracing questions
 
 ---
 
 ## Common flowchart symbols at SL
 
-| Symbol name | Simple Chinese explanation | English mark-scheme style phrase | Small example |
+| Symbol | Shape | Meaning | Check your drawing |
 |---|---|---|---|
-| Terminator / Start-End | 终止符；表示算法开始或结束。 | A terminator symbol shows where the algorithm starts or ends. | `Start`, `End` |
-| Process | 处理框；表示计算、赋值或更新变量。 | A process symbol represents a calculation or assignment. | `total = total + score` |
-| Input/Output | 输入/输出框；表示数据进入或离开算法。 | Input/output symbols show data entering or leaving the algorithm. | `Input mark`, `Output "Pass"` |
-| Decision | 判断框；表示一个 true/false 或 yes/no 条件。 | A decision symbol represents a condition with different branches. | `mark >= 50?` |
-| Flowline / Arrow | 流程线；表示步骤执行方向。 | Flowlines show the order in which steps are followed. | Arrow from input to decision |
-| Connector | 连接符；在较大流程图中连接分开的部分。 | A connector joins separated parts of a flowchart. | Link to another section of a large diagram |
-
----
-
-## Flowchart symbol comparison
-
-| Symbol name | Purpose | Typical text inside | Example | Common exam mistake |
-|---|---|---|---|---|
-| Terminator | Shows start or end | `Start`, `End` | Start of algorithm | Forgetting Start or End |
-| Process | Shows calculation, assignment, or update | `count = count + 1` | Update a loop counter | Putting input text in a process box |
-| Input/Output | Shows input or displayed output | `Input score`, `Output total` | User enters a mark | Confusing output with a calculation |
-| Decision | Shows a condition and branches | `score >= 50?` | Pass/fail branch | Putting assignment such as `score = 50` in a diamond |
-| Flowline / Arrow | Shows control flow direction | Usually no text, except branch labels | `Yes`, `No` branches | Drawing unclear arrow direction |
-| Connector | Connects separated chart parts | label or letter | `A` | Using connectors when arrows would be clearer |
+| Terminator 终止符 | Oval | Start or end | Show how every path finishes. |
+| Process 处理框 | Rectangle | Calculation or update | Put `count = count + 1` here. |
+| Input/output 输入输出 | Parallelogram | Read or display data | Keep a calculation separate from its output. |
+| Decision 判断框 | Diamond | Test a condition | Label both branches, for example Yes and No. |
+| Flowline 流程线 | Arrow | Point to the following step | Make the loop return to the correct test. |
+| Connector 连接符 | Small circle | Join two separated parts | Use matching labels on both ends. |
 
 ---
 
@@ -78,7 +67,7 @@ In exams, say **iteration is shown when arrows return to an earlier step**, not 
 
 ## Step-by-step tracing method
 
-Use this method for Paper 1 flowchart tracing questions:
+Use this method for Paper 2 flowchart tracing questions:
 
 1. Start at the terminator.
 2. Follow arrows in order.
@@ -120,7 +109,10 @@ Short explanation: start at `Start`, input the number, test the condition in the
 
 ---
 
-## Exam focus
+<details>
+<summary>Exam phrasing, common mistakes and extra questions</summary>
+
+### Exam focus
 
 Command terms you may see:
 
@@ -153,7 +145,7 @@ Better answers use technical wording: a decision symbol contains a condition wit
 
 ---
 
-## Common exam mistakes
+### Common exam mistakes
 
 | Mistake | Why it loses marks | Better answer habit |
 |---|---|---|
@@ -168,7 +160,7 @@ Better answers use technical wording: a decision symbol contains a condition wit
 
 ---
 
-## Reusable mark-scheme style phrases
+### Reusable mark-scheme style phrases
 
 - **A flowchart is a diagram that represents the steps of an algorithm.**
 - **A process symbol represents a calculation or assignment.**
@@ -181,7 +173,7 @@ Better answers use technical wording: a decision symbol contains a condition wit
 
 ---
 
-## Quick-check questions
+### Quick-check questions
 
 1. What is a flowchart?
 2. Which symbol shows Start or End?
@@ -212,7 +204,7 @@ Better answers use technical wording: a decision symbol contains a condition wit
 
 ---
 
-## Exam-style practice: flowcharts
+### Exam-style practice: flowcharts
 
 ### Question A [5 marks]
 
@@ -265,18 +257,12 @@ The flowchart should start with a terminator, then use a process symbol for `cou
 
 </details>
 
----
+</details>
 
-## Page map
+<details>
+<summary>Lesson goals and syllabus mapping</summary>
 
-- [Lesson goals](#_1-lesson-goals)
-- [Syllabus mapping](#_2-syllabus-mapping)
-- [Core checklist](#core-checklist)
-- [Key terms and detailed lesson](#_3-key-terms)
-
----
-
-## 1. Lesson Goals
+### 1. Lesson Goals
 
 By the end of this lesson, students should be able to:
 
@@ -293,9 +279,7 @@ By the end of this lesson, students should be able to:
 - explain how flowcharts support algorithm design and communication
 - answer exam-style questions about flowcharts
 
----
-
-## 2. Syllabus Mapping
+### 2. Syllabus Mapping
 
 | Item | Detail |
 |---|---|
@@ -310,11 +294,11 @@ By the end of this lesson, students should be able to:
 A flowchart is a graphical representation of an algorithm. It uses standard symbols and arrows to show the order of steps, decisions, and loops.
 :::
 
----
+</details>
 
 ## Detailed explanations and worked examples
 
-Use these sections when you need another explanation or a different example. For a first pass, complete the core route above and then attempt the practice below.
+Ready to try it? [Go to independent practice](#independent-practice). If you need another explanation or a worked example, keep reading.
 
 ### 3. Key Terms
 
@@ -453,34 +437,7 @@ flowchart = visual algorithm
 
 ---
 
-### 5. What Is a Flowchart?
-
-A flowchart is a graphical representation of an algorithm.
-
-It uses symbols and arrows to show:
-
-```text
-where the algorithm starts
-what input is needed
-what processing happens
-what decisions are made
-what output is produced
-where the algorithm ends
-```
-
-#### Simple Definition
-
-```text
-A flowchart is a diagram that shows the steps of an algorithm using standard symbols and arrows.
-```
-
-::: tip Exam Phrase
-A flowchart is a graphical representation of an algorithm that uses standard symbols and arrows to show the order of steps and decisions.
-:::
-
----
-
-### 6. Why Flowcharts Are Useful
+### 5. Why Flowcharts Are Useful
 
 Flowcharts are useful because they make algorithm logic easier to see.
 
@@ -503,36 +460,7 @@ A flowchart is useful when you want to see the structure of an algorithm clearly
 
 ---
 
-### 7. Common Flowchart Symbols
-
-| Symbol | Name | Purpose |
-|---|---|---|
-| Oval | Terminator | Start or End |
-| Rectangle | Process | Calculation or action |
-| Parallelogram | Input/Output | Input data or output result |
-| Diamond | Decision | True/false or Yes/No condition |
-| Arrow | Flowline | Direction of control flow |
-| Circle | Connector | Connects separated parts of a flowchart |
-
-#### Important
-
-Use the correct symbol for the correct purpose.
-
-Common mistake:
-
-```text
-using a rectangle for a decision
-```
-
-Better:
-
-```text
-use a diamond for conditions such as score >= 50?
-```
-
----
-
-### 8. Start and End Symbol
+### 6. Start and End Symbol
 
 The start/end symbol is usually an oval.
 
@@ -561,7 +489,7 @@ flowchart TD
 
 ---
 
-### 9. Process Symbol
+### 7. Process Symbol
 
 A process symbol is usually a rectangle.
 
@@ -595,7 +523,7 @@ flowchart TD
 
 ---
 
-### 10. Input/Output Symbol
+### 8. Input/Output Symbol
 
 Input/output is usually shown using a parallelogram.
 
@@ -628,7 +556,7 @@ flowchart TD
 
 ---
 
-### 11. Decision Symbol
+### 9. Decision Symbol
 
 A decision is usually shown using a diamond.
 
@@ -667,7 +595,7 @@ flowchart TD
 
 ---
 
-### 12. Arrows / Flowlines
+### 10. Arrows / Flowlines
 
 Arrows show the direction of control flow.
 
@@ -688,7 +616,7 @@ Always follow the arrow.
 
 ---
 
-### 13. Sequence in Flowcharts
+### 11. Sequence in Flowcharts
 
 Sequence means steps happen in order.
 
@@ -718,7 +646,7 @@ This is sequence because each step follows the previous one.
 
 ---
 
-### 14. Selection in Flowcharts
+### 12. Selection in Flowcharts
 
 Selection means the flowchart chooses a path based on a condition.
 
@@ -752,7 +680,7 @@ The diamond creates different branches.
 
 ---
 
-### 15. Iteration in Flowcharts
+### 13. Iteration in Flowcharts
 
 Iteration means steps are repeated.
 
@@ -785,7 +713,7 @@ An arrow goes back to the decision to repeat the loop.
 
 ---
 
-### 16. Flowchart for FOR Loop
+### 14. Flowchart for FOR Loop
 
 A FOR loop can be represented using a counter and decision.
 
@@ -814,7 +742,7 @@ score = input
 
 ---
 
-### 17. Flowchart for WHILE Loop
+### 15. Flowchart for WHILE Loop
 
 A WHILE loop checks the condition before the loop body.
 
@@ -836,7 +764,7 @@ If the condition is false, the loop repeats.
 
 ---
 
-### 18. Flowchart for REPEAT UNTIL
+### 16. Flowchart for REPEAT UNTIL
 
 A REPEAT UNTIL loop runs at least once.
 
@@ -862,7 +790,7 @@ In a flowchart, this usually means the input/action occurs before the decision.
 
 ---
 
-### 19. Nested Decisions
+### 17. Nested Decisions
 
 A flowchart may contain decisions inside other decisions.
 
@@ -890,7 +818,7 @@ Each decision should be checked only when the flow reaches it.
 
 ---
 
-### 20. Flowchart Reading Method
+### 18. Flowchart Reading Method
 
 To read a flowchart:
 
@@ -912,7 +840,7 @@ Most trace-table errors happen because students forget to update variables insid
 
 ---
 
-### 21. Converting Algorithm to Flowchart
+### 19. Converting Algorithm to Flowchart
 
 Use this mapping:
 
@@ -950,7 +878,7 @@ Start → Input score → score >= 50? → Yes: Output Pass → End
 
 ---
 
-### 22. Converting Flowchart to Pseudocode
+### 20. Converting Flowchart to Pseudocode
 
 To convert a flowchart to pseudocode:
 
@@ -985,7 +913,7 @@ ENDIF
 
 ---
 
-### 23. Worked Example: Rectangle Area
+### 21. Worked Example: Rectangle Area
 
 #### Problem
 
@@ -1022,7 +950,7 @@ output
 
 ---
 
-### 24. Worked Example: Pass or Fail
+### 22. Worked Example: Pass or Fail
 
 #### Problem
 
@@ -1060,7 +988,7 @@ selection
 
 ---
 
-### 25. Worked Example: Discount Calculator
+### 23. Worked Example: Discount Calculator
 
 #### Problem
 
@@ -1097,7 +1025,7 @@ OUTPUT finalPrice
 
 ---
 
-### 26. Worked Example: Add Five Scores
+### 24. Worked Example: Add Five Scores
 
 #### Problem
 
@@ -1135,7 +1063,7 @@ OUTPUT total
 
 ---
 
-### 27. Worked Example: Find Largest Number
+### 25. Worked Example: Find Largest Number
 
 #### Problem
 
@@ -1169,7 +1097,7 @@ Starting `largest` at 0 may fail if all numbers are negative.
 
 ---
 
-### 28. Worked Example: Password Attempts
+### 26. Worked Example: Password Attempts
 
 #### Problem
 
@@ -1205,7 +1133,7 @@ loggedIn = flag
 
 ---
 
-### 29. Worked Example: Linear Search
+### 27. Worked Example: Linear Search
 
 #### Problem
 
@@ -1236,7 +1164,7 @@ The loop continues while there are still items and the target has not been found
 
 ---
 
-### 30. Common Flowchart Errors
+### 28. Common Flowchart Errors
 
 | Error | Why It Is a Problem | Fix |
 |---|---|---|
@@ -1253,7 +1181,7 @@ The loop continues while there are still items and the target has not been found
 
 ---
 
-### 31. Flowchart Exam Strategy
+### 29. Flowchart Exam Strategy
 
 When answering flowchart questions:
 
@@ -1284,7 +1212,7 @@ clear End
 
 ---
 
-### 32. Scenario Answer Bank
+### 30. Scenario Answer Bank
 
 #### If Asked: “Define flowchart”
 
@@ -1323,7 +1251,7 @@ Decision diamonds become IF/ELSE or loop conditions.
 
 ---
 
-### 33. Common Misconceptions
+### 31. Common Misconceptions
 
 | Mistake | Why it is wrong | Better understanding |
 |---|---|---|
@@ -1340,7 +1268,7 @@ Decision diamonds become IF/ELSE or loop conditions.
 
 ---
 
-## 34. Guided Practice
+## 32. Guided Practice
 
 ### Practice 1: Symbol
 
@@ -1407,62 +1335,41 @@ The loop may never end because the condition may remain true forever.
 
 ---
 
-## 35. Independent Practice
+## 33. Independent practice {#independent-practice}
 
-### Question 1 (Review)
+### B1.1.4 · Trace a refill station {#practice-b1-1-4}
 
-[Review: Define flowchart](../exam-practice/b1-practice#review-3110bc0f79). Attempt the linked question again from memory before checking the explanation. This returns to the original exercise rather than introducing a new question.
+The station reads a whole number of empty bottles. It fills at most two at a time. Follow the arrows for `left = 5`. Record each decision and output. Repeat with `left = 0`. Find the statement that makes the loop finish.
 
----
-
-### Question 2
-
-List five common flowchart symbols and their meanings.
-
-### Question 3
-
-Explain how flowcharts show sequence, selection, and iteration.
-
-### Question 4
-
-Draw or describe a flowchart for inputting a score and outputting Pass or Fail.
-
-### Question 5
-
-Draw or describe a flowchart for inputting two numbers and outputting the larger number.
-
-### Question 6
-
-Draw or describe a flowchart for inputting five scores and outputting the total.
-
-### Question 7
-
-Convert this pseudocode into a flowchart description:
-
-```text
-INPUT age
-IF age >= 18 THEN
-    OUTPUT "Adult"
-ELSE
-    OUTPUT "Child"
-ENDIF
+```mermaid
+flowchart TD
+    A([Start]) --> B[/Read left/]
+    B --> C{"left >= 2?"}
+    C -->|Yes| D["left = left - 2"]
+    D --> E[/Output pair/]
+    E --> C
+    C -->|No| F{"left = 1?"}
+    F -->|Yes| G[/Output single/]
+    F -->|No| H([End])
+    G --> H
 ```
 
-### Question 8
+<details>
+<summary>Follow the final false branch as well</summary>
 
-Convert a simple pass/fail flowchart into pseudocode.
+| `left` at first decision | At least two? | `left` after processing | Output |
+|---:|---|---:|---|
+| 5 | Yes | 3 | pair |
+| 3 | Yes | 1 | pair |
+| 1 | No | 1 | single, because the second decision is true |
 
-### Question 9
+For 0 both decisions are false and there is no output. Subtracting 2 before looping back ensures the first condition eventually becomes false. If you got three pairs, check whether you tested the condition before processing.
 
-Explain two common mistakes when drawing flowcharts.
-
-### Question 10
-
-Explain why flowcharts help debug algorithms.
+</details>
 
 ---
 
-## 36. Exam-style Questions
+## 34. Exam-style Questions
 
 ### Question 1 [4 marks]
 
@@ -1529,118 +1436,7 @@ This is a problem because it is unclear which branch should be followed when the
 
 ---
 
-## 37. Practice task
-### Activity 1: Symbol Match
-
-Match symbols to meanings:
-
-```text
-oval
-rectangle
-parallelogram
-diamond
-arrow
-connector
-```
-
-Meanings:
-
-```text
-start/end
-process
-input/output
-decision
-flow direction
-connect parts
-```
-
----
-
-### Activity 2: Algorithm to Flowchart
-
-Convert these algorithms into flowchart descriptions:
-
-```text
-rectangle area
-pass/fail
-discount calculator
-count from 1 to 5
-add five scores
-```
-
----
-
-### Activity 3: Flowchart Debugging
-
-Check faulty flowcharts with:
-
-```text
-missing End
-unlabelled decision branches
-loop without counter update
-wrong symbol
-output in wrong place
-arrow pointing the wrong way
-```
-
-Identify and fix the issue.
-
----
-
-## 38. Independent practice
-### Independent practice part A: Concept Explanation
-
-In 6-8 sentences, explain what a flowchart is and how it can show sequence, selection, and iteration.
-
----
-
-### Independent practice part B: Flowchart Design
-
-Draw or describe flowcharts for:
-
-```text
-1. input two numbers and output their sum
-2. input a score and output Pass/Fail
-3. input 5 prices and output total
-4. input password until it is correct
-```
-
----
-
-### Independent practice part C: Conversion
-
-Convert this pseudocode into a flowchart description:
-
-```text
-INPUT total
-
-IF total > 100 THEN
-    discount ← total * 0.10
-ELSE
-    discount ← 0
-ENDIF
-
-finalPrice ← total - discount
-OUTPUT finalPrice
-```
-
----
-
-### Independent practice part D: Misconception Correction
-
-Correct these statements:
-
-```text
-A flowchart does not need arrows.
-A diamond is used for calculation.
-All branches after a decision are followed.
-A loop arrow means the flowchart is wrong.
-A flowchart does not need an End symbol.
-```
-
----
-
-## 39. One-page Revision Summary
+## 35. One-page Revision Summary
 
 | Point | Summary |
 |---|---|
@@ -1662,17 +1458,21 @@ A flowchart does not need an End symbol.
 
 ---
 
-## 40. Quick Self-test
+## 36. Quick Self-test
 
-Before moving on, students should be able to answer these:
+Answer from memory, then check your reasoning.
 
-1. What is a flowchart?
-2. What symbol is used for Start/End?
-3. What symbol is used for a process?
-4. What symbol is used for input/output?
-5. What symbol is used for a decision?
-6. What do arrows show?
-7. How does a flowchart show selection?
-8. How does a flowchart show iteration?
-9. Why should decision branches be labelled?
-10. What is one common flowchart error?
+1. What symbol is used for input/output?
+2. What symbol is used for a decision?
+3. How does a flowchart show iteration?
+4. Why should decision branches be labelled?
+
+<details>
+<summary>Check your answers</summary>
+
+1. Use a parallelogram.
+2. Use a diamond containing a condition.
+3. An arrow leads back to an earlier decision or step. A terminating loop also needs a way out.
+4. Labels tell you which arrow to follow when the condition is true or false.
+
+</details>

@@ -6,7 +6,7 @@ outline: [2, 2]
 
 ## Start here
 
-[Detailed explanations](#detailed-explanations-and-worked-examples) · [Find the syllabus skill](../course-overview/syllabus-checklist)
+[Try the independent practice](#independent-practice) · [Detailed explanations](#detailed-explanations-and-worked-examples) · [Find the syllabus skill](../course-overview/syllabus-checklist)
 
 **Decomposition** means breaking a complex problem into smaller, manageable **sub-problems**. Instead of trying to solve the whole problem at once, you identify the main **tasks**, solve each part, and then combine the parts into a full solution.
 
@@ -28,7 +28,7 @@ Do not only write "split the problem". A strong answer explains what the sub-pro
 
 By the end of this page, you should be able to:
 
-- define **decomposition**
+- define **decomposition** and explain how it differs from pattern recognition and abstraction
 - identify sensible **sub-problems** in a scenario
 - explain why decomposition makes a complex problem easier to solve
 - apply decomposition to programming and non-programming scenarios
@@ -50,6 +50,21 @@ By the end of this page, you should be able to:
 | Top-down design | 自顶向下设计；先看整体，再逐层拆分。 | Top-down design starts with the whole problem and breaks it into smaller levels of detail. | Start with "library system", then split into book records, loans, returns, and reports. |
 | Abstraction | 抽象；相关概念，只关注重要信息，忽略无关细节。 | Abstraction focuses on essential details and ignores unnecessary details. | In a route app, use road distance but ignore building colour. |
 | Algorithm | 算法；相关概念，用步骤解决问题。 | An algorithm is a step-by-step method for solving a problem or sub-problem. | Steps for checking whether a book is available. |
+
+---
+
+## Recognize patterns before writing steps
+
+**Pattern recognition** means noticing a repeated structure across problems. A school library lends books, and a science lab lends sensors. Both check an item ID, check availability and change the status after a loan. The pattern suggests one shared procedure. The loan period may still differ.
+
+| Thinking skill | Question | Example |
+|---|---|---|
+| Decomposition | Which jobs can I solve separately? | Look up an item, check eligibility, record the loan. |
+| Pattern recognition | What repeats in different jobs or systems? | Both desks check availability before lending. |
+| Abstraction | Which details change this decision? | Keep ID and availability. Ignore the item's colour. |
+| Algorithm design | In which order should I perform the checks? | Find the record, reject an unavailable item, otherwise record the loan. |
+
+Test the limit of the pattern. If sensors also require safety training, reuse the lookup but add the training check before accepting a loan.
 
 ---
 
@@ -137,7 +152,7 @@ This supports modular programming because:
 - useful modules can be reused
 - the full program is easier to read and maintain
 
-Keep the explanation SL-friendly: decomposition is not about advanced software engineering. It is about making a complex problem easier to design, code, test, debug, and maintain.
+For example, a wrong final score can be investigated by checking the answer test and the score update separately.
 
 ---
 
@@ -163,7 +178,10 @@ flowchart TD
 
 ---
 
-## Exam focus
+<details>
+<summary>Exam phrasing, common mistakes and extra questions</summary>
+
+### Exam focus
 
 Command terms you may see:
 
@@ -195,7 +213,7 @@ Better answers mention smaller sub-problems, separate solutions, separate testin
 
 ---
 
-## Common exam mistakes
+### Common exam mistakes
 
 | Mistake | Why it loses marks | Better answer habit |
 |---|---|---|
@@ -210,7 +228,7 @@ Better answers mention smaller sub-problems, separate solutions, separate testin
 
 ---
 
-## Reusable mark-scheme style phrases
+### Reusable mark-scheme style phrases
 
 - **Decomposition breaks a complex problem into smaller sub-problems.**
 - **Each sub-problem can be solved, tested, or debugged separately.**
@@ -222,7 +240,7 @@ Better answers mention smaller sub-problems, separate solutions, separate testin
 
 ---
 
-## Quick-check questions
+### Quick-check questions
 
 1. What is decomposition?
 2. What is a sub-problem?
@@ -253,7 +271,7 @@ Better answers mention smaller sub-problems, separate solutions, separate testin
 
 ---
 
-## Exam-style practice: decomposition
+### Exam-style practice: decomposition
 
 ### Question A [4 marks]
 
@@ -298,18 +316,12 @@ Decomposition divides the project into smaller modules or sub-problems. Each par
 
 </details>
 
----
+</details>
 
-## Page map
+<details>
+<summary>Lesson goals and syllabus mapping</summary>
 
-- [Lesson goals](#_1-lesson-goals)
-- [Syllabus mapping](#_2-syllabus-mapping)
-- [Core checklist](#core-checklist)
-- [Key terms and detailed lesson](#_3-key-terms)
-
----
-
-## 1. Lesson Goals
+### 1. Lesson Goals
 
 By the end of this lesson, students should be able to:
 
@@ -323,9 +335,7 @@ By the end of this lesson, students should be able to:
 - apply decomposition to school, shop, game, library, login, and calculator examples
 - write exam-style answers about decomposition
 
----
-
-## 2. Syllabus Mapping
+### 2. Syllabus Mapping
 
 | Item | Detail |
 |---|---|
@@ -340,32 +350,19 @@ By the end of this lesson, students should be able to:
 Decomposition means breaking a complex problem into smaller sub-problems. Each smaller part can be understood, designed, tested, and improved more easily.
 :::
 
----
+</details>
 
 ## Detailed explanations and worked examples
 
-Use these sections when you need another explanation or a different example. For a first pass, complete the core route above and then attempt the practice below.
+Ready to try it? [Go to independent practice](#independent-practice). If you need another explanation or a worked example, keep reading.
 
-### 3. Key Terms
+### 3. Extra terms for connecting sub-problems {#_3-key-terms}
 
-| English Term | 中文解释 | Exam-style meaning |
+| Term | Meaning | Library example |
 |---|---|---|
-| Decomposition | 分解 | Breaking a complex problem into smaller sub-problems |
-| Problem | 问题 | A task that needs to be solved |
-| Sub-problem | 子问题 | Smaller part of the main problem |
-| Module | 模块 | Separate section of a system or program |
-| Function | 函数 | Reusable block of code that performs a specific task |
-| Procedure | 过程 | Named set of steps that performs a task |
-| Algorithm | 算法 | Step-by-step method for solving a problem |
-| Input | 输入 | Data entering a system or algorithm |
-| Output | 输出 | Result produced by a system or algorithm |
-| Process | 处理 | Steps performed on input to produce output |
-| Complexity | 复杂度 | How difficult a problem/system is to understand or manage |
-| Testing | 测试 | Checking whether a part or whole solution works |
-| Maintenance | 维护 | Updating or fixing a system after it is built |
-| Teamwork | 团队合作 | Different people work on different sub-problems |
-| Dependency | 依赖关系 | When one part relies on another part |
-| Interface | 接口 | How parts of a system communicate or connect |
+| Dependency | One task needs a result from another. | The loan task needs the result of the availability check. |
+| Interface | A rule about the information tasks exchange. | The lookup receives a book ID and returns a status. |
+| Test case | An input with an expected result. | A missing ID should return “Unknown book”. |
 
 ---
 
@@ -493,65 +490,7 @@ decomposition = break down a big problem into smaller manageable parts
 
 ---
 
-### 5. What Is Decomposition?
-
-Decomposition is the process of breaking a complex problem into smaller, more manageable sub-problems.
-
-#### Simple Definition
-
-```text
-Decomposition breaks a large problem into smaller parts that are easier to solve.
-```
-
-#### Example
-
-Problem:
-
-```text
-Create a school attendance system.
-```
-
-Possible sub-problems:
-
-```text
-store student details
-record attendance
-check absent students
-generate attendance report
-send notification to parents
-allow teachers to edit records
-```
-
-::: tip Exam Phrase
-Decomposition is breaking a complex problem into smaller sub-problems so that each part can be solved, tested, and maintained more easily.
-:::
-
----
-
-### 6. Why Decomposition Is Useful
-
-Decomposition reduces complexity.
-
-#### Benefits
-
-| Benefit | Explanation |
-|---|---|
-| Easier to understand | small parts are easier than one large problem |
-| Easier to solve | each sub-problem can be solved separately |
-| Easier to test | each part can be checked independently |
-| Easier to debug | errors can be located in a smaller part |
-| Easier to maintain | one part can be changed without rewriting everything |
-| Better teamwork | different people can work on different parts |
-| Reuse | some parts can be reused in other systems |
-| Clear design | system structure becomes more organized |
-
-#### Key Idea
-
-A large problem becomes less scary when it is divided into smaller parts.
-
----
-
-### 7. Decomposition and Sub-problems
+### 5. Decomposition and Sub-problems
 
 A sub-problem is a smaller part of the main problem.
 
@@ -597,7 +536,7 @@ These are too vague.
 
 ---
 
-### 8. Decomposition vs Abstraction
+### 6. Decomposition vs Abstraction
 
 Students often confuse decomposition and abstraction.
 
@@ -634,7 +573,7 @@ abstraction = remove unnecessary details
 
 ---
 
-### 9. Decomposition and Algorithms
+### 7. Decomposition and Algorithms
 
 Decomposition helps design algorithms.
 
@@ -670,7 +609,7 @@ Each sub-problem can become part of the final algorithm.
 
 ---
 
-### 10. Decomposition and Functions
+### 8. Decomposition and Functions
 
 In programming, decomposition often leads to functions or procedures.
 
@@ -716,7 +655,7 @@ Even if the question is not asking for code, decomposition supports good program
 
 ---
 
-### 11. Decomposition and Teamwork
+### 9. Decomposition and Teamwork
 
 Large systems are often built by teams.
 
@@ -745,7 +684,7 @@ Teams need clear interfaces and communication.
 
 ---
 
-### 12. Decomposition and Testing
+### 10. Decomposition and Testing
 
 A decomposed problem is easier to test.
 
@@ -782,35 +721,7 @@ Decomposition makes testing and debugging easier because each sub-problem can be
 
 ---
 
-### 13. How to Decompose a Problem
-
-A practical method:
-
-```text
-1. Read the problem carefully.
-2. Identify the main goal.
-3. Identify inputs and outputs.
-4. Identify major tasks.
-5. Break each major task into smaller steps.
-6. Check if each sub-problem is clear and testable.
-7. Combine the sub-problems into a full solution.
-```
-
-#### Helpful Questions
-
-```text
-What must the system do first?
-What data is needed?
-What decisions are needed?
-What repeats?
-What output is needed?
-Can this part be solved separately?
-Can this part be tested separately?
-```
-
----
-
-### 14. Input-Process-Output Decomposition
+### 11. Input-Process-Output Decomposition
 
 Many problems can be decomposed using IPO:
 
@@ -845,7 +756,7 @@ IPO:
 
 ---
 
-### 15. Sequence-Based Decomposition
+### 12. Sequence-Based Decomposition
 
 Some problems can be decomposed by the order of actions.
 
@@ -878,7 +789,7 @@ Think about what happens first, next, and last.
 
 ---
 
-### 16. Feature-Based Decomposition
+### 13. Feature-Based Decomposition
 
 A system can be decomposed by features.
 
@@ -905,7 +816,7 @@ Feature-based decomposition is useful for large systems because each feature can
 
 ---
 
-### 17. Data-Based Decomposition
+### 14. Data-Based Decomposition
 
 A problem can also be decomposed by data.
 
@@ -938,7 +849,7 @@ If a system manages different types of data, those data groups often suggest sub
 
 ---
 
-### 18. Decision-Based Decomposition
+### 15. Decision-Based Decomposition
 
 Some problems involve decisions.
 
@@ -969,7 +880,7 @@ Each decision can become a smaller part of the algorithm.
 
 ---
 
-### 19. Loop-Based Decomposition
+### 16. Loop-Based Decomposition
 
 Some problems involve repetition.
 
@@ -1001,7 +912,7 @@ If a problem repeats the same action many times, isolate the repeated part.
 
 ---
 
-### 20. Worked Example: Login System
+### 17. Worked Example: Login System
 
 #### Problem
 
@@ -1045,7 +956,7 @@ The login problem is decomposed into input, validation, decision, and output so 
 
 ---
 
-### 21. Worked Example: Grade Calculator
+### 18. Worked Example: Grade Calculator
 
 #### Problem
 
@@ -1085,7 +996,7 @@ grade boundary logic
 
 ---
 
-### 22. Worked Example: Online Shop
+### 19. Worked Example: Online Shop
 
 #### Problem
 
@@ -1122,46 +1033,7 @@ Large systems often need multiple levels of decomposition.
 
 ---
 
-### 23. Worked Example: Library Loan System
-
-#### Problem
-
-Students borrow and return books.
-
-#### Decomposition
-
-```text
-store book records
-store student records
-check book availability
-record loan
-update book status
-record return
-calculate overdue fine
-generate report
-```
-
-#### Inputs
-
-```text
-student ID
-book ID
-borrow date
-return date
-```
-
-#### Outputs
-
-```text
-loan confirmation
-return confirmation
-fine amount
-availability status
-```
-
----
-
-### 24. Worked Example: Simple Game
+### 20. Worked Example: Simple Game
 
 #### Problem
 
@@ -1197,7 +1069,7 @@ test game over separately
 
 ---
 
-### 25. Worked Example: Password Strength Checker
+### 21. Worked Example: Password Strength Checker
 
 #### Problem
 
@@ -1230,7 +1102,7 @@ Each rule is a smaller sub-problem.
 
 ---
 
-### 26. Multi-Level Decomposition
+### 22. Multi-Level Decomposition
 
 Some sub-problems can be decomposed further.
 
@@ -1260,7 +1132,7 @@ Decomposition can happen at different levels of detail.
 
 ---
 
-### 27. Good vs Poor Decomposition
+### 23. Good vs Poor Decomposition
 
 #### Good Decomposition
 
@@ -1298,7 +1170,7 @@ Sub-problems should be specific enough to design and test.
 
 ---
 
-### 28. Decomposition in Exam Answers
+### 24. Decomposition in Exam Answers
 
 When asked to decompose a problem, do not only write one word.
 
@@ -1326,7 +1198,7 @@ This reduces complexity and makes testing/debugging easier because errors can be
 
 ---
 
-### 29. Scenario Answer Bank
+### 25. Scenario Answer Bank
 
 #### If Asked: “Define decomposition”
 
@@ -1362,7 +1234,7 @@ The system can be decomposed into [part 1], [part 2], [part 3], and [part 4]. Th
 
 ---
 
-### 30. Common Misconceptions
+### 26. Common Misconceptions
 
 | Mistake | Why it is wrong | Better understanding |
 |---|---|---|
@@ -1379,7 +1251,7 @@ The system can be decomposed into [part 1], [part 2], [part 3], and [part 4]. Th
 
 ---
 
-## 31. Guided Practice
+## 27. Guided Practice
 
 ### Practice 1: Define
 
@@ -1446,53 +1318,33 @@ No. It is too vague. Better sub-problems include player movement, scoring, colli
 
 ---
 
-## 32. Independent Practice
+## 28. Independent practice {#independent-practice}
 
-### Question 1 (Review)
+### B1.1.2 · Plan a lunch collection desk {#practice-b1-1-2}
 
-[Review: Define decomposition](../exam-practice/b1-practice#review-cda8d6bb57). Attempt the linked question again from memory before checking the explanation. This returns to the original exercise rather than introducing a new question.
+Students collect a meal or a sports kit by showing a collection code. Each code works once, and only at the correct desk. The school stores a portrait, year group, desk, code and collection status.
 
----
+1. Break the task into parts you could test separately.
+2. Identify the pattern shared by the two desks. Which details can you omit from the decision?
+3. Describe an algorithm for a second attempt with the same code.
 
-### Question 2
+<details>
+<summary>Check all four thinking skills</summary>
 
-Explain two benefits of decomposition.
+| Skill | Application |
+|---|---|
+| Decomposition | Separate code lookup, permission checks, status update and feedback. Test lookup with an unknown code before testing the full process. |
+| Pattern recognition | Both desks look up a code, check its desk and unused status, then record a successful collection. Only the required desk changes. |
+| Abstraction | Keep the code, desk and status. A student's portrait and year group do not change the decision under these rules. |
+| Algorithm design | Look up the code. Reject a missing record, wrong desk or used code. Otherwise mark it collected and confirm. A repeated attempt finds the used status and leaves it unchanged. |
 
-### Question 3
+Try a fresh meal code at the sports desk. It must still work at the meal desk afterwards. If it fails there, the status update happened too early.
 
-Decompose a school attendance system into at least five sub-problems.
-
-### Question 4
-
-Decompose a shopping discount calculator into smaller steps.
-
-### Question 5
-
-Explain the difference between decomposition and abstraction.
-
-### Question 6
-
-A library system records loans and returns. Identify at least five sub-problems.
-
-### Question 7
-
-Explain how decomposition supports teamwork.
-
-### Question 8
-
-Explain how decomposition supports testing and debugging.
-
-### Question 9
-
-Give an example of poor decomposition and improve it.
-
-### Question 10
-
-Explain how decomposition can lead to functions in a program.
+</details>
 
 ---
 
-## 33. Exam-style Questions
+## 29. Exam-style Questions
 
 ### Question 1 [4 marks]
 
@@ -1559,106 +1411,7 @@ Decomposition means breaking a problem into smaller sub-problems, while abstract
 
 ---
 
-## 34. Practice task
-### Activity 1: System Breakdown
-
-Choose one system:
-
-```text
-library system
-online shop
-quiz app
-school attendance system
-game score tracker
-ATM menu
-```
-
-Produce:
-
-```text
-main problem
-at least six sub-problems
-one reason why decomposition helps
-```
-
----
-
-### Activity 2: Decomposition vs Abstraction Sort
-
-Sort each example into decomposition or abstraction.
-
-Examples:
-
-```text
-break game into scoring and movement
-ignore colour of login button
-split shop into cart and payment
-ignore background image
-split quiz into question loading and scoring
-ignore font style in algorithm logic
-```
-
----
-
-### Activity 3: Test Each Part
-
-Choose a system with sub-problems.
-Write one test idea for each part.
-
-Example:
-
-```text
-shopping cart: add item, remove item, update quantity, calculate total
-```
-
----
-
-## 35. Independent practice
-### Independent practice part A: Concept Explanation
-
-In 6-8 sentences, explain what decomposition is and why it is useful.
-
----
-
-### Independent practice part B: Scenario Decomposition
-
-Choose one system and decompose it into at least six sub-problems:
-
-```text
-online shop
-school attendance system
-library loan system
-password checker
-simple game
-restaurant ordering system
-```
-
-For each sub-problem, write one sentence explaining what it does.
-
----
-
-### Independent practice part C: Testing Link
-
-Choose three sub-problems from your system.  
-For each one, describe how it could be tested separately.
-
----
-
-### Independent practice part D: Misconception Correction
-
-Correct these statements:
-
-```text
-Decomposition means deleting unnecessary details.
-Decomposition and abstraction are exactly the same.
-A sub-problem can be vague as long as it sounds related.
-Decomposition is only useful after coding.
-Testing can only happen when the full system is complete.
-```
-
----
-
-## 36. One-page Revision Summary
+## 30. One-page Revision Summary
 
 | Point | Summary |
 |---|---|
@@ -1680,17 +1433,21 @@ Testing can only happen when the full system is complete.
 
 ---
 
-## 37. Quick Self-test
+## 31. Quick Self-test
 
-Before moving on, students should be able to answer these:
+Answer from memory, then check your reasoning.
 
 1. What is decomposition?
-2. What is a sub-problem?
-3. Why does decomposition reduce complexity?
-4. How does decomposition help testing?
-5. How does decomposition help teamwork?
-6. How is decomposition different from abstraction?
-7. Give three sub-problems in a login system.
-8. Give three sub-problems in an online shop.
-9. What makes a sub-problem useful?
-10. How can decomposition lead to functions in code?
+2. How does decomposition help testing?
+3. Give three sub-problems in an online shop.
+4. What makes a sub-problem useful?
+
+<details>
+<summary>Check your answers</summary>
+
+1. Break the problem into smaller tasks with clear inputs and outputs.
+2. Test one task with known inputs, then verify how the next task uses its result.
+3. Check stock, calculate the basket total and record payment.
+4. It has a clear purpose and a result you can test separately.
+
+</details>

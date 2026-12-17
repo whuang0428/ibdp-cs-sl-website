@@ -4,46 +4,9 @@ outline: [2, 2]
 
 # Client-Server and Peer-to-Peer
 
-## 1. Lesson Goals
-
-By the end of this lesson, students should be able to:
-
-- define client-server network model
-- define peer-to-peer network model
-- distinguish clients and servers
-- explain how requests and responses work
-- describe examples of client-server systems
-- describe examples of peer-to-peer systems
-- compare client-server and peer-to-peer networks
-- explain advantages and disadvantages of client-server networks
-- explain advantages and disadvantages of peer-to-peer networks
-- choose a suitable network model for different scenarios
-- explain centralized and decentralized control at a basic level
-- avoid common misconceptions about clients, servers, and peers
-- answer exam-style questions about client-server and peer-to-peer models
-
----
-
-## 2. Syllabus Mapping
-
-| Item | Detail |
-|---|---|
-| Unit | A2 Networks |
-| Label | SL Core |
-| Main skill | Understanding how devices share resources and services in different network models |
-| Connected topics | Network fundamentals, LAN/WAN, network devices, TCP/IP, DNS, web access, cloud computing, network security |
-| Practical focus | Explaining network models using websites, school file servers, online games, and file sharing |
-| Exam relevance | Definitions, comparisons, advantages/disadvantages, scenario choice |
-
-::: tip Learning Focus
-Client-server and peer-to-peer describe how roles are organized in a network. In client-server, clients request services from servers. In peer-to-peer, devices can share directly with each other.
-:::
-
----
+**SL · A2.2.3** · [Checklist](#core-checklist) · [Details](#detailed-explanations-and-worked-examples) · [Try it](#independent-practice) · [Recap](#one-page-revision-summary)
 
 ## Start here: choose the network model by scenario
-
-[Detailed explanations](#detailed-explanations-and-worked-examples) · [Find the syllabus skill](../course-overview/syllabus-checklist)
 
 Network model questions often ask students to compare how devices share resources and responsibilities.
 
@@ -122,9 +85,26 @@ When answering a client-server / peer-to-peer question, use this order:
 
 ---
 
+## Syllabus mapping
+
+| Item | Detail |
+|---|---|
+| Unit | A2 Networks |
+| Label | SL Core |
+| Main skill | Understanding how devices share resources and services in different network models |
+| Connected topics | Network fundamentals, LAN/WAN, network devices, TCP/IP, DNS, web access, cloud computing, network security |
+| Practical focus | Explaining network models using websites, school file servers, online games, and file sharing |
+| Exam relevance | Definitions, comparisons, advantages/disadvantages, scenario choice |
+
+::: tip Learning Focus
+Client-server and peer-to-peer describe how roles are organized in a network. In client-server, clients request services from servers. In peer-to-peer, devices can share directly with each other.
+:::
+
+---
+
 ## Detailed explanations and worked examples
 
-Use these sections when you need another explanation or a different example. For a first pass, complete the core route above and then attempt the practice below.
+Use the examples below for extra help, or [try the independent practice](#independent-practice) now.
 
 ### 3. Key Terms
 
@@ -1086,47 +1066,17 @@ If the server fails, many clients may lose access to the service or data. This m
 
 ---
 
-## 28. Independent Practice
+## Independent practice
 
-### Question 1
+### A2.2.3 — Sharing a rehearsal recording {#practice-a2-2-3}
 
-Define client-server model.
+A band wants to share draft recordings when members are online and maintain an official version even when all their laptops are off. Compare peer-to-peer and client-server arrangements. Which would you use for the official copy?
 
-### Question 2
+<details><summary>Check your answer</summary>
 
-Define peer-to-peer model.
+Both models transfer files between connected devices. In peer-to-peer sharing, members' devices can supply and request files without a dedicated central store. Setup can be cheap, but a particular copy may disappear when its owner disconnects. An always-on server supports a consistent official version, permissions and backups. The band must pay for and maintain that service, and its failure could interrupt access.
 
-### Question 3
-
-Explain the difference between a client and a server.
-
-### Question 4
-
-Give three examples of client-server systems.
-
-### Question 5
-
-Give two examples of peer-to-peer systems.
-
-### Question 6
-
-Compare and contrast client-server and peer-to-peer in terms of management, cost, security, and availability.
-
-### Question 7
-
-Explain why a school file system is usually better as client-server.
-
-### Question 8
-
-Explain one advantage and one risk of peer-to-peer file sharing.
-
-### Question 9
-
-Explain how an online game can use the client-server model.
-
-### Question 10
-
-A small group of students wants to share files without setting up a server. Explain why P2P may be suitable and what risks they should consider.
+</details>
 
 ---
 
@@ -1199,51 +1149,7 @@ Peer-to-peer could be suitable because the network is small and files can be sha
 
 ---
 
-## 30. Independent practice
-### Independent practice part A: Concept Explanation
-
-In 5-6 sentences, explain the difference between client-server and peer-to-peer networks.
-
----
-
-### Independent practice part B: Comparison Table
-
-Create a table comparing client-server and peer-to-peer using:
-
-```text
-structure
-cost
-management
-security
-backup
-availability
-scalability
-examples
-```
-
----
-
-### Independent practice part C: Scenario Analysis
-
-For each scenario, choose client-server or peer-to-peer and justify:
-
-```text
-1. school login and file system
-2. two friends sharing photos directly
-3. public website
-4. small home network sharing a folder
-5. online banking system
-```
-
----
-
-### Independent practice part D: Written Answer
-
-Explain why peer-to-peer can be cheaper for a small network but harder to manage as the network grows.
-
----
-
-## 31. One-page Revision Summary
+## One-page Revision Summary
 
 | Point | Summary |
 |---|---|
@@ -1264,9 +1170,9 @@ Explain why peer-to-peer can be cheaper for a small network but harder to manage
 
 ---
 
-## 32. Quick Self-test
+## Quick Self-test
 
-Before moving on, students should be able to answer these:
+Cover the [revision summary](#one-page-revision-summary). Answer from memory, then use the summary to check your terms.
 
 1. What is a client?
 2. What is a server?

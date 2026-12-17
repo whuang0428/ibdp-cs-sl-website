@@ -31,8 +31,8 @@
           <input v-model.number="target" type="number" @input="reset" />
         </label>
 
-        <div v-if="!isSorted" class="warning-box">
-          This array is not sorted. Binary search only works correctly on sorted data.
+        <div v-if="inputError" role="alert" class="warning-box">
+          {{ inputError }}
         </div>
 
         <div class="preset-row">
@@ -48,7 +48,7 @@
         </div>
       </article>
 
-      <article class="panel">
+      <article v-if="!inputError" class="panel">
         <p class="panel-title">Current action</p>
         <h4>{{ currentStepData.title }}</h4>
         <p>{{ currentStepData.explanation }}</p>
@@ -86,7 +86,7 @@
       </article>
     </div>
 
-    <div class="array-panel">
+    <div v-if="!inputError" class="array-panel">
       <p class="panel-title">Array visualization</p>
 
       <div class="array-row">
@@ -112,7 +112,7 @@
       </div>
     </div>
 
-    <div class="pseudocode-panel">
+    <div v-if="!inputError" class="pseudocode-panel">
       <p class="panel-title">Pseudocode</p>
 
       <ol class="code-list">
@@ -151,7 +151,7 @@
       </ol>
     </div>
 
-    <div class="trace-panel">
+    <div v-if="!inputError" class="trace-panel">
       <div class="table-header">
         <div>
           <p class="panel-title">Trace table</p>
@@ -220,15 +220,6 @@
         </p>
       </article>
     </div>
-
-    <details class="exam-box">
-      <summary>Exam-style explanation</summary>
-      <p>
-        Binary search is used on sorted data. It compares the target value with the middle element of the current search range.
-        If the middle value equals the target, the item is found. If the middle value is less than the target, the lower half is discarded.
-        If the middle value is greater than the target, the upper half is discarded. This repeats until the target is found or the search range is empty.
-      </p>
-    </details>
   </section>
 </template>
 
@@ -243,17 +234,21 @@ const showFullTrace = ref(false)
 const arrayValues = computed(() => {
   return arrayText.value
     .split(',')
-    .filter((item) => item.trim() !== '')
-    .map((item) => Number(item.trim()))
-    .filter((item) => Number.isFinite(item))
+    .map((item) => item.trim() ? Number(item) : NaN)
 })
 
-const isSorted = computed(() => {
+const inputError = computed(() => {
   const values = arrayValues.value
-  return values.every((value, index) => index === 0 || value >= values[index - 1])
+  if (!values.every(Number.isFinite)) return 'Enter a number in each position, separated by commas.'
+  if (!Number.isFinite(target.value)) return 'Enter a target number.'
+  if (values.some((value, index) => index > 0 && value < values[index - 1])) {
+    return 'Sort the array in ascending order first. Otherwise the discarded half could contain the target.'
+  }
+  return ''
 })
 
 const steps = computed(() => {
+  if (inputError.value) return []
   const values = arrayValues.value
   const output = [
     {
@@ -446,6 +441,7 @@ const visibleTraceRows = computed(() => {
 })
 
 const resultText = computed(() => {
+  if (inputError.value) return 'Check input'
   if (!currentStepData.value.complete) {
     return 'Searching'
   }
@@ -454,6 +450,7 @@ const resultText = computed(() => {
 })
 
 const resultClass = computed(() => {
+  if (inputError.value) return 'searching'
   if (!currentStepData.value.complete) {
     return 'searching'
   }
@@ -607,8 +604,7 @@ function displayValue(value) {
 .array-panel,
 .pseudocode-panel,
 .trace-panel,
-.analysis-card,
-.exam-box {
+.analysis-card {
   border: 1px solid var(--vp-c-divider);
   border-radius: 16px;
   padding: 14px 16px;
@@ -807,15 +803,6 @@ th {
 tr.active {
   background: var(--vp-c-brand-soft);
   font-weight: 900;
-}
-
-.exam-box summary {
-  cursor: pointer;
-  font-weight: 900;
-}
-
-.exam-box p {
-  margin-bottom: 0;
 }
 
 @media (max-width: 850px) {

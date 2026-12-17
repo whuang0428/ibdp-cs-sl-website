@@ -8,6 +8,8 @@ import LinearSearchVisualizer from '../.vitepress/components/demos/LinearSearchV
 
 # Linear Search Visualizer
 
+[Lesson · Searching](../b2-programming/searching) · [Run the demo](#interactive-demo) · [Test yourself](#quick-practice)
+
 ## Learning Goals
 
 By the end of this demo, students should be able to:
@@ -86,3 +88,4 @@ The worst case is when the target is at the last index or not in the list, so ev
 
 </details>
 
+[Apply this in the lesson practice](../b2-programming/searching#independent-practice) · [All demos](./)

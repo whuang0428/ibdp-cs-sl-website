@@ -8,6 +8,8 @@ import DNSWebRequestDemo from '../.vitepress/components/demos/DNSWebRequestDemo.
 
 # DNS Lookup and Web Request Interactive Demo
 
+[Lesson · DNS and Web Access](../a2-networks/dns-web-access) · [Run the demo](#interactive-demo) · [Test yourself](#quick-practice)
+
 ## Learning Goals
 
 By the end of this demo, students should be able to:
@@ -84,3 +86,4 @@ DNS translates a domain name into an IP address. HTTP or HTTPS is used by the br
 
 </details>
 
+[Apply this in the lesson practice](../a2-networks/dns-web-access#independent-practice) · [All demos](./)

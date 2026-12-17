@@ -4,39 +4,9 @@ outline: [2, 2]
 
 # Primary and Foreign Keys
 
-## Page map
-
-- [Lesson goals](#_1-lesson-goals)
-- [Syllabus mapping](#_2-syllabus-mapping)
-- [Core checklist](#core-checklist)
-- [Key terms and detailed lesson](#_3-key-terms)
-
----
-
-## 1. Lesson Goals
-
-By the end of this lesson, students should be able to:
-
-- define primary key
-- define foreign key
-- explain why primary keys are needed
-- explain why foreign keys are needed
-- identify primary keys and foreign keys in database tables
-- distinguish candidate key, primary key, and foreign key at a basic level
-- explain how keys link related tables
-- explain referential integrity at a basic level
-- choose suitable primary keys for tables
-- identify common mistakes when choosing keys
-- explain why names are often poor primary keys
-- explain how keys reduce confusion and support relationships
-- apply keys to school, library, shop, hospital, and game database examples
-- answer exam-style questions about primary and foreign keys
-
----
+**SL · A3.2.4** · [Checklist](#core-checklist) · [Details](#detailed-explanations-and-worked-examples) · [Try it](#independent-practice) · [Recap](#one-page-revision-summary)
 
 ## Start here: identify key roles
-
-[Detailed explanations](#detailed-explanations-and-worked-examples) · [Find the syllabus skill](../course-overview/syllabus-checklist)
 
 A primary key uniquely identifies each record in a table.
 
@@ -105,7 +75,7 @@ Use this order when answering key or relationship questions:
 
 ---
 
-## 2. Syllabus Mapping
+## Syllabus mapping
 
 | Item | Detail |
 |---|---|
@@ -124,7 +94,7 @@ A primary key uniquely identifies each record in its own table. A foreign key st
 
 ## Detailed explanations and worked examples
 
-Use these sections when you need another explanation or a different example. For a first pass, complete the core route above and then attempt the practice below.
+Use the examples below for extra help, or [try the independent practice](#independent-practice) now.
 
 ### 3. Key Terms
 
@@ -512,13 +482,13 @@ AppointmentID
 
 #### Exam Level
 
-You usually only need primary key and foreign key, but knowing this helps explain why IDs are often used.
+For A3.2.4, practise primary, foreign and composite keys. The natural and surrogate distinction helps explain why a designer might choose a separate ID.
 
 ---
 
 ### 11. Composite Key
 
-A composite key uses more than one field to uniquely identify a record.
+A **composite key** uses more than one field to uniquely identify a record. You may also see **concatenated key** for a key made of several fields. In a link table, declare the pair as the key. Simply joining text such as `1` and `23` could produce the same string as `12` and `3`.
 
 #### Composite key example
 
@@ -1384,51 +1354,26 @@ Email may change, may be entered incorrectly, and may be considered personal dat
 
 ---
 
-## 34. Independent Practice
+## Independent practice
 
-### Question 1 (Review)
+### A3.2.4 — Assign makers to projects {#practice-a3-2-4}
 
-[Review: Define primary key](../exam-practice/a3-a4-practice#review-4965107fd2). Attempt the linked question again from memory before checking the explanation. This returns to the original exercise rather than introducing a new question.
+A maker can work on several projects and each project can have many makers. Store a single role per maker–project pair. Construct the tables and label primary and foreign keys. Explain which duplicate must be rejected.
 
----
+<details><summary>Check your answer</summary>
 
-### Question 2 (Review)
+```text
+Maker(MakerID PK, MakerName)
+Project(ProjectID PK, ProjectTitle)
+Assignment(MakerID FK, ProjectID FK, RoleName)
+    PK (MakerID, ProjectID)
+```
 
-[Review: Define foreign key](../exam-practice/a3-a4-practice#review-aae789470d). Attempt the linked question again from memory before checking the explanation. This returns to the original exercise rather than introducing a new question.
+The foreign keys reference Maker and Project. The two columns together form a composite key, also called a concatenated key in this context. Maker 7 can join projects 3 and 4. A second assignment for maker 7 on project 3 repeats the pair and must be rejected. Do not join digits into an ambiguous string.
 
----
+</details>
 
-### Question 3
-
-Explain the difference between primary key and foreign key.
-
-### Question 4
-
-Explain why names are usually poor primary keys.
-
-### Question 5
-
-Give two examples of good primary keys and explain why they are suitable.
-
-### Question 6
-
-In a library database with `Book`, `Member`, and `Loan` tables, identify possible primary and foreign keys.
-
-### Question 7
-
-Explain referential integrity using a school database example.
-
-### Question 8
-
-Explain why foreign keys can repeat.
-
-### Question 9
-
-Explain how keys help reduce data redundancy.
-
-### Question 10
-
-Design primary and foreign keys for a simple online shop database with Customer, Order, Product, and OrderItem tables.
+**Review from memory** · [Review: Define primary key](../exam-practice/a3-a4-practice#review-4965107fd2) · [Review: Define foreign key](../exam-practice/a3-a4-practice#review-aae789470d)
 
 ---
 
@@ -1513,62 +1458,7 @@ Identify two foreign keys and explain their purpose.
 
 ---
 
-## 36. Independent practice
-### Independent practice part A: Concept Explanation
-
-In 6-8 sentences, explain the difference between primary keys and foreign keys using a school database example.
-
----
-
-### Independent practice part B: Key Identification
-
-For this schema, identify primary and foreign keys:
-
-```text
-Patient(PatientID, PatientName)
-Doctor(DoctorID, DoctorName)
-Appointment(AppointmentID, PatientID, DoctorID, AppointmentDate)
-```
-
-Explain each key.
-
----
-
-### Independent practice part C: Scenario Design
-
-Design a simple library database with:
-
-```text
-Book
-Member
-Loan
-```
-
-Include:
-
-```text
-primary key for each table
-foreign keys
-one explanation of how the tables are linked
-```
-
----
-
-### Independent practice part D: Misconception Correction
-
-Correct these statements:
-
-```text
-A foreign key must always be unique.
-A primary key can be blank.
-Student name is always the best primary key.
-Referential integrity means data is encrypted.
-Foreign keys are not needed if tables have similar names.
-```
-
----
-
-## 37. One-page Revision Summary
+## One-page Revision Summary
 
 | Point | Summary |
 |---|---|
@@ -1590,9 +1480,9 @@ Foreign keys are not needed if tables have similar names.
 
 ---
 
-## 38. Quick Self-test
+## Quick Self-test
 
-Before moving on, students should be able to answer these:
+Cover the [revision summary](#one-page-revision-summary). Answer from memory, then use the summary to check your terms.
 
 1. What is a primary key?
 2. What is a foreign key?

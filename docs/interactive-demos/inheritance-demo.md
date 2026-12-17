@@ -8,6 +8,8 @@ import InheritanceDemo from '../.vitepress/components/demos/InheritanceDemo.vue'
 
 # Inheritance Demo
 
+[Lesson · Classes and Objects](../b3-oop/classes-objects) · [Run the demo](#interactive-demo) · [Test yourself](#quick-practice)
+
 ::: info Study scope
 SL: explain inheritance and polymorphism conceptually. Writing a multi-class inheritance implementation is HL depth.
 :::
@@ -97,3 +99,4 @@ Method overriding means a subclass provides its own version of a method that it 
 
 </details>
 
+[Apply this in the lesson practice](../b3-oop/classes-objects#independent-practice) · [All demos](./)

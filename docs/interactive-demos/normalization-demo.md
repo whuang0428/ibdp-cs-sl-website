@@ -8,6 +8,8 @@ import NormalizationDemo from '../.vitepress/components/demos/NormalizationDemo.
 
 # Normalization Demo
 
+[Lesson · Normalization](../a3-databases/normalization) · [Run the demo](#interactive-demo) · [Test yourself](#quick-practice)
+
 ## Learning Goals
 
 By the end of this demo, students should be able to:
@@ -96,3 +98,4 @@ Normalization moves repeated data into separate related tables. Each fact is sto
 
 </details>
 
+[Apply this in the lesson practice](../a3-databases/normalization#independent-practice) · [All demos](./)

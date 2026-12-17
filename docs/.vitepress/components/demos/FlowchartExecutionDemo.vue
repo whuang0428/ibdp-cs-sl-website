@@ -202,15 +202,6 @@
         </article>
       </div>
     </div>
-
-    <details class="exam-box">
-      <summary>Exam-style explanation</summary>
-      <p>
-        A flowchart represents an algorithm using standard symbols and arrows to show the order of execution.
-        Decision symbols create branches based on conditions, while process symbols show calculations or assignments.
-        When tracing a flowchart, follow the arrows step by step, update variables in order, and take the correct branch for each decision.
-      </p>
-    </details>
   </section>
 </template>
 
@@ -628,8 +619,7 @@ function nodeLabel(nodeId) {
 .flowchart-panel,
 .state-panel,
 .trace-panel,
-.symbol-panel,
-.exam-box {
+.symbol-panel {
   border: 1px solid var(--vp-c-divider);
   border-radius: 16px;
   padding: 14px 16px;
@@ -868,15 +858,6 @@ tr.active {
 .symbol-card span {
   margin-top: 4px;
   color: var(--vp-c-text-2);
-}
-
-.exam-box summary {
-  cursor: pointer;
-  font-weight: 900;
-}
-
-.exam-box p {
-  margin-bottom: 0;
 }
 
 @media (max-width: 900px) {

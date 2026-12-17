@@ -4,44 +4,15 @@ outline: [2, 2]
 
 # Model Evaluation
 
+**HL extension** · [Checklist](#study-checklist) · [Details](#detailed-explanations-and-worked-examples) · [Try it](#independent-practice) · [Recap](#one-page-revision-summary)
+
 ::: info Study scope
 Detailed accuracy, precision, recall, F1 and tuning are A4.3.3 (HL). SL students should first complete [learning types](./ml-fundamentals), [hardware](./ml-hardware-deployment) and [ethical decisions](./bias-ethics-privacy).
 :::
 
-## Page map
-
-- [Lesson goals](#_1-lesson-goals)
-- [Syllabus mapping](#_2-syllabus-mapping)
-- [Core checklist](#study-checklist)
-- [Key terms and detailed lesson](#_3-key-terms)
-
----
-
-## 1. Lesson Goals
-
-By the end of this lesson, students should be able to:
-
-- explain why machine learning models need evaluation
-- define model evaluation
-- distinguish evaluation for classification and regression tasks
-- explain accuracy at a basic level
-- explain why accuracy can sometimes be misleading
-- explain confusion matrix, true positive, false positive, true negative, and false negative
-- explain precision and recall at a student-friendly level
-- explain regression error at a basic level
-- explain mean absolute error as an intuitive regression metric
-- interpret simple model performance results
-- explain why evaluation should use unseen testing data
-- explain how evaluation connects to overfitting, underfitting, bias, fairness, and safety
-- identify common model evaluation mistakes
-- apply evaluation ideas to spam, fraud, medical, student, house price, and delivery examples
-- answer exam-style questions about model evaluation
-
----
-
 ## Start here: accuracy is not always enough
 
-[Detailed explanations](#detailed-explanations-and-worked-examples) · [Find the syllabus skill](../course-overview/syllabus-checklist)
+**Interactive** · [Compare classification errors (HL)](../interactive-demos/confusion-matrix-visualizer#interactive-demo)
 
 Model evaluation checks how well a machine learning model performs.
 
@@ -108,7 +79,7 @@ The more serious error depends on the scenario. In medical screening, a false ne
 
 ---
 
-## 2. Syllabus Mapping
+## Syllabus mapping
 
 | Item | Detail |
 |---|---|
@@ -127,7 +98,7 @@ Evaluation checks how well a trained model performs. Classification models are o
 
 ## Detailed explanations and worked examples
 
-Use these sections when you need another explanation or a different example. For a first pass, complete the core route above and then attempt the practice below.
+Use the examples below for extra help, or [try the independent practice](#independent-practice) now.
 
 ### 3. Key Terms
 
@@ -1391,47 +1362,17 @@ Actual delivery time is 50 minutes. Predicted time is 44 minutes. What is the ab
 
 ---
 
-## 38. Independent Practice
+## Independent practice
 
-### Question 1
+### A parcel sorter
 
-Define model evaluation.
+Among 100 parcels, 10 are damaged. A detector flags 8 damaged parcels and 4 undamaged parcels. Find TP, FN, FP, TN, accuracy, precision, recall and F1. Why could accuracy alone mislead?
 
-### Question 2
+<details><summary>Check your answer</summary>
 
-Explain why testing data should be unseen.
+TP = 8, FN = 2, FP = 4 and TN = 86. Accuracy is `94/100 = 94%`, precision is `8/12 ≈ 66.7%`, recall is `8/10 = 80%` and F1 is `16/(16+4+2) ≈ 72.7%`. Predicting every parcel undamaged already scores 90% accuracy while missing all damage.
 
-### Question 3
-
-Define accuracy and give a simple example.
-
-### Question 4
-
-Explain why accuracy may be misleading for imbalanced data.
-
-### Question 5
-
-Define true positive, false positive, true negative, and false negative using a spam filter example.
-
-### Question 6
-
-Explain the difference between precision and recall.
-
-### Question 7
-
-Explain how regression models can be evaluated.
-
-### Question 8
-
-Explain mean absolute error using an example.
-
-### Question 9
-
-Explain how evaluation can reveal overfitting.
-
-### Question 10
-
-Explain why fairness and human oversight may be important even if model accuracy is high.
+</details>
 
 ---
 
@@ -1502,55 +1443,7 @@ A regression model predicts numerical values, so its performance is evaluated by
 
 ---
 
-## 40. Independent practice
-### Independent practice part A: Concept Explanation
-
-In 6-8 sentences, explain why model evaluation is needed and why unseen testing data matters.
-
----
-
-### Independent practice part B: Confusion Matrix Practice
-
-For each scenario, identify whether it is false positive or false negative:
-
-```text
-1. normal email marked as spam
-2. spam email allowed into inbox
-3. healthy patient flagged as possible disease
-4. disease case marked as no disease
-5. normal transaction flagged as fraud
-6. fraud transaction not detected
-```
-
----
-
-### Independent practice part C: Accuracy Limitation
-
-Explain why high accuracy may not be enough for:
-
-```text
-fraud detection
-medical screening
-student risk prediction
-```
-
----
-
-### Independent practice part D: Regression Evaluation
-
-Create three examples with:
-
-```text
-actual value
-predicted value
-absolute error
-```
-
-Then calculate the mean absolute error.
-
----
-
-## 41. One-page Revision Summary
+## One-page Revision Summary
 
 | Point | Summary |
 |---|---|
@@ -1576,9 +1469,9 @@ Then calculate the mean absolute error.
 
 ---
 
-## 42. Quick Self-test
+## Quick Self-test
 
-Before moving on, students should be able to answer these:
+Cover the [revision summary](#one-page-revision-summary). Answer from memory, then use the summary to check your terms.
 
 1. What is model evaluation?
 2. Why should testing data be unseen?

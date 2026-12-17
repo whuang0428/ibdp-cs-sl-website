@@ -1,40 +1,8 @@
 ﻿# UML Class Diagrams
 
-## 1. Lesson Goals
-
-By the end of this lesson, students should be able to:
-
-- explain what a UML class diagram is
-- identify the three main compartments of a class diagram
-- interpret class name, attributes, and methods in UML
-- understand visibility symbols such as `+` and `-`
-- convert a simple Java class into a UML class diagram
-- convert a UML class diagram into Java code
-- identify constructors, accessors, and mutators in UML
-- explain how UML supports planning before programming
-- avoid common UML notation mistakes
-- answer exam-style questions about UML class diagrams
-
----
-
-## 2. Syllabus Mapping
-
-| Item | Detail |
-|---|---|
-| Unit | B3 Object-Oriented Programming |
-| Label | SL Core, with Java support |
-| Main skill | Representing class design visually |
-| Connected topics | Classes, objects, attributes, methods, constructors, encapsulation, accessors/mutators |
-| Programming language focus | Java + UML notation |
-| Exam relevance | UML interpretation, class design, Java-to-UML conversion, UML-to-Java conversion |
-
-::: tip Learning Focus
-UML class diagrams help students see the structure of a class before writing code. They connect OOP design with Java implementation.
-:::
-
----
-
 ## Start here: read the three compartments
+
+[Try the independent practice](#independent-practice)
 
 A basic UML class diagram shows the **class name**, **attributes**, and **methods**. Read each member's visibility, name, type, parameters, and return type before translating it into code.
 
@@ -55,6 +23,41 @@ After studying this page, you should be able to:
 - explain how UML supports planning before implementation
 
 ---
+
+<details>
+<summary>Lesson goals and syllabus mapping</summary>
+
+### 1. Lesson Goals
+
+By the end of this lesson, students should be able to:
+
+- explain what a UML class diagram is
+- identify the three main compartments of a class diagram
+- interpret class name, attributes, and methods in UML
+- understand visibility symbols such as `+` and `-`
+- convert a simple Java class into a UML class diagram
+- convert a UML class diagram into Java code
+- identify constructors, accessors, and mutators in UML
+- explain how UML supports planning before programming
+- avoid common UML notation mistakes
+- answer exam-style questions about UML class diagrams
+
+### 2. Syllabus Mapping
+
+| Item | Detail |
+|---|---|
+| Unit | B3 Object-Oriented Programming |
+| Label | SL Core, with Java support |
+| Main skill | Representing class design visually |
+| Connected topics | Classes, objects, attributes, methods, constructors, encapsulation, accessors/mutators |
+| Programming language focus | Java + UML notation |
+| Exam relevance | UML interpretation, class design, Java-to-UML conversion, UML-to-Java conversion |
+
+::: tip Learning Focus
+UML class diagrams help students see the structure of a class before writing code. They connect OOP design with Java implementation.
+:::
+
+</details>
 
 ## 3. Key Terms
 
@@ -252,6 +255,8 @@ Example:
 
 ### Java Equivalent
 
+*Class member · outside main*
+
 ```java
 private String name;
 private int mark;
@@ -292,6 +297,8 @@ Example:
 
 ### Java Equivalent
 
+*Class member · outside main*
+
 ```java
 public int getMark() {
     return mark;
@@ -329,6 +336,8 @@ A constructor in UML usually has the same name as the class.
 
 ### Java
 
+*Class member · outside main*
+
 ```java
 public Student(String name, int mark) {
     this.name = name;
@@ -342,7 +351,7 @@ Constructors normally do not show a return type because constructors do not retu
 
 | UML Constructor | Meaning |
 |---|---|
-| `+ Student()` | public default constructor |
+| `+ Student()` | public no-argument constructor |
 | `+ Student(name : String, mark : int)` | public parameterized constructor |
 
 ---
@@ -404,6 +413,8 @@ Student
 
 ### Java Code
 
+*Companion file · Student.java*
+
 ```java
 public class Student {
     private String studentId;
@@ -463,6 +474,8 @@ But UML does not always show the validation code inside the method.
 ## 12. Convert Java to UML
 
 ### Java Code
+
+*Companion file · Book.java*
 
 ```java
 public class Book {
@@ -608,6 +621,8 @@ Student
 
 ### Objects Created from the Class
 
+*Inside main · fragment*
+
 ```java
 Student s1 = new Student("Alice", 85);
 Student s2 = new Student("Ben", 42);
@@ -680,6 +695,8 @@ It means a private attribute called `balance` with data type `double`.
 
 Java equivalent:
 
+*Class member · outside main*
+
 ```java
 private double balance;
 ```
@@ -702,6 +719,8 @@ What does this mean?
 It means a public method called `setMark` that takes one integer parameter called `mark` and returns no value.
 
 Java method header:
+
+*Declaration · read only*
 
 ```java
 public void setMark(int mark)
@@ -737,6 +756,8 @@ setHealth(health : int) is the setter / mutator.
 
 Convert this to UML:
 
+*Class member · outside main*
+
 ```java
 private String username;
 ```
@@ -763,6 +784,8 @@ Convert this to a Java constructor header:
 <details>
 <summary>Suggested Answer</summary>
 
+*Declaration · read only*
+
 ```java
 public Player(String name, int score)
 ```
@@ -771,103 +794,34 @@ public Player(String name, int score)
 
 ---
 
-## 19. Independent Practice
+## 19. Independent practice {#independent-practice}
 
-### Question 1
+### B3.1.2 · Design a charging bay {#practice-b3-1-2}
 
-Draw a UML class diagram in text form for a `Book` class with:
+A charging bay has a fixed number and starts free. A driver can request the bay, release it and ask whether it is occupied. A request returns false if another driver already occupies the bay. Draw a UML class diagram with visibility, types, a constructor and method signatures. Describe one state change and one rejected change.
 
-```text
-private title : String
-private author : String
-private pages : int
-constructor
-getTitle()
-getPages()
-setPages()
-isLongBook()
-```
-
-### Question 2
-
-Convert this UML attribute to Java:
+<details>
+<summary>Check the three compartments and trace two requests</summary>
 
 ```text
-- price : double
++--------------------------------+
+| ChargingBay                    |
++--------------------------------+
+| - number : int                 |
+| - occupied : boolean           |
++--------------------------------+
+| + ChargingBay(number : int)    |
+| + request() : boolean          |
+| + release() : void             |
+| + isOccupied() : boolean       |
++--------------------------------+
 ```
 
-### Question 3
+The constructor stores the bay number and sets `occupied` to false. The first `request()` sets it to true and returns true. A second request returns false and leaves the bay occupied. After `release()`, `isOccupied()` returns false. There is no public operation for changing the number.
 
-Convert this UML method to Java method header:
+If you wrote `occupied` as public, a caller could bypass the request check. If you gave the constructor a return type, check its notation against an ordinary method.
 
-```text
-+ setPrice(price : double) : void
-```
-
-### Question 4
-
-Convert this Java class to UML:
-
-```java
-public class Player {
-    private String name;
-    private int score;
-
-    public Player(String name, int score) {
-        this.name = name;
-        this.score = score;
-    }
-
-    public int getScore() {
-        return score;
-    }
-
-    public void increaseScore(int amount) {
-        score = score + amount;
-    }
-}
-```
-
-### Question 5
-
-Explain how UML shows encapsulation.
-
-### Question 6
-
-Explain why constructors normally do not show a return type in UML.
-
-### Question 7
-
-Identify the mistake:
-
-```text
-Student
-------------------------
-- int mark
-------------------------
-+ void setMark(int mark)
-```
-
-### Question 8
-
-Write UML for a read-only attribute `studentId`.
-
-### Question 9
-
-Create a UML class diagram for a `BankAccount` class with:
-
-```text
-accountNumber
-balance
-constructor
-getBalance()
-deposit()
-withdraw()
-```
-
-### Question 10
-
-Explain the difference between a UML class diagram and an object state table.
+</details>
 
 ---
 
@@ -921,6 +875,8 @@ Book
 <details>
 <summary>Mark Scheme Style Answer</summary>
 
+*Companion file · Book.java*
+
 ```java
 public class Book {
     private String title;
@@ -956,6 +912,8 @@ Marks may be awarded for:
 ### Question 4 [6 marks]
 
 Convert this Java class structure into UML.
+
+*Companion file · BankAccount.java*
 
 ```java
 public class BankAccount {
@@ -1004,77 +962,7 @@ A UML class diagram can show encapsulation using visibility symbols. Private att
 
 ---
 
-## 21. Independent practice
-### Independent practice part A: UML Design
-
-Create a UML class diagram for a `Laptop` class.
-
-Include:
-
-```text
-brand
-price
-ram
-constructor
-getBrand()
-getPrice()
-setPrice()
-upgradeRam()
-```
-
----
-
-### Independent practice part B: Java to UML
-
-Convert this Java class to UML:
-
-```java
-public class Course {
-    private String courseCode;
-    private String title;
-    private int credits;
-
-    public Course(String courseCode, String title, int credits) { }
-
-    public String getCourseCode() { }
-
-    public String getTitle() { }
-
-    public int getCredits() { }
-
-    public void setTitle(String title) { }
-}
-```
-
----
-
-### Independent practice part C: UML to Java
-
-Convert this UML to a Java class skeleton:
-
-```text
-GameCharacter
-------------------------
-- name : String
-- health : int
-- score : int
-------------------------
-+ GameCharacter(name : String, health : int)
-+ getName() : String
-+ getHealth() : int
-+ setHealth(health : int) : void
-+ increaseScore(amount : int) : void
-```
-
----
-
-### Independent practice part D: Explanation
-
-In 4-5 sentences, explain how UML helps programmers plan before writing code.
-
----
-
-## 22. One-page Revision Summary
+## 21. One-page Revision Summary
 
 | Point | Summary |
 |---|---|
@@ -1097,17 +985,21 @@ In 4-5 sentences, explain how UML helps programmers plan before writing code.
 
 ---
 
-## 23. Quick Self-test
+## 22. Quick Self-test
 
-Before moving on, students should be able to answer these:
+Answer from memory, then check your reasoning.
 
-1. What is a UML class diagram?
-2. What are the three compartments?
-3. What does `+` mean?
-4. What does `-` mean?
-5. How do you write a private integer attribute called `score` in UML?
-6. How do you write a public setter for `score` in UML?
-7. How do you convert `- name : String` into Java?
-8. How do you convert `+ getName() : String` into Java?
-9. Why do constructors usually not show a return type?
-10. How does UML show encapsulation?
+1. What are the three compartments?
+2. How do you write a private integer attribute called `score` in UML?
+3. How do you write a public setter for `score` in UML?
+4. How does UML show encapsulation?
+
+<details>
+<summary>Check your answers</summary>
+
+1. Class name, attributes and operations.
+2. `- score : int`
+3. `+ setScore(score : int) : void`
+4. Private fields use `-` and public operations use `+`. The operations define how callers interact with hidden fields.
+
+</details>

@@ -4,43 +4,11 @@ outline: [2, 2]
 
 # Searching
 
-## 1. Lesson Goals
-
-By the end of this lesson, students should be able to:
-
-- explain what searching means in programming
-- distinguish between finding a value and finding a position
-- write and trace **linear search** and **binary search**, using sorted input for binary search
-- use a Boolean `found` flag correctly
-- use an index variable to record the position of a target
-- explain what happens when the target is not found
-- compare full traversal and early stopping
-- write searching algorithms in learning pseudocode and Java
-- identify common searching errors
-- answer exam-style tracing, debugging, and algorithm-writing questions
-
----
-
-## 2. Syllabus Mapping
-
-| Item | Detail |
-|---|---|
-| Unit | B2 Programming |
-| Label | SL Core |
-| Main skill | Searching data stored in arrays |
-| Connected topics | Selection, loops, arrays, testing, sorting |
-| Programming language focus | learning pseudocode + Java |
-| Exam relevance | Linear/binary search, tracing, preconditions, time/space complexity and algorithm writing |
-
-::: tip Learning Focus
-Searching combines three core skills: **array traversal**, **loops**, and **selection**. Students must understand all three before searching becomes easy.
-:::
-
----
-
 ## Start here: choose linear or binary search
 
-[Detailed explanations](#detailed-explanations-and-worked-examples) · [Find the syllabus skill](../course-overview/syllabus-checklist)
+[Run the example](#run-example) · [Try it](#independent-practice) · [Detailed explanations](#detailed-explanations-and-worked-examples) · [Find the syllabus skill](../course-overview/syllabus-checklist)
+
+**Interactive** · [Trace linear search](../interactive-demos/linear-search-visualizer#interactive-demo) · [Trace binary search](../interactive-demos/binary-search-visualizer#interactive-demo)
 
 Searching is used to find whether a value exists in a list or array.
 
@@ -152,7 +120,7 @@ When tracing or writing a searching algorithm, use this order:
 
 Binary search requires data sorted in the order assumed by its comparisons. Track `low`, `high` and `mid`; after rejecting a middle item, exclude it from the next interval. The Java method belongs inside a class.
 
-::: code-group
+*Class member · outside main*
 
 ```java
 static int binarySearch(int[] values, int target) {
@@ -167,23 +135,6 @@ static int binarySearch(int[] values, int target) {
     return -1;
 }
 ```
-
-```python
-def binary_search(values, target):
-    low = 0
-    high = len(values) - 1
-    while low <= high:
-        mid = low + (high - low) // 2
-        if values[mid] == target:
-            return mid
-        if values[mid] < target:
-            low = mid + 1
-        else:
-            high = mid - 1
-    return -1
-```
-
-:::
 
 For `[2, 5, 9, 12, 18]` and target `12`:
 
@@ -208,9 +159,44 @@ Trace the binary search above for target `7` in `[2, 5, 9, 12, 18]`. State the f
 
 ---
 
+<details>
+<summary>Lesson goals and syllabus mapping</summary>
+
+### 1. Lesson Goals
+
+By the end of this lesson, students should be able to:
+
+- explain what searching means in programming
+- distinguish between finding a value and finding a position
+- write and trace **linear search** and **binary search**, using sorted input for binary search
+- use a Boolean `found` flag correctly
+- use an index variable to record the position of a target
+- explain what happens when the target is not found
+- compare full traversal and early stopping
+- write searching algorithms in learning pseudocode and Java
+- identify common searching errors
+- answer exam-style tracing, debugging, and algorithm-writing questions
+
+### 2. Syllabus Mapping
+
+| Item | Detail |
+|---|---|
+| Unit | B2 Programming |
+| Label | SL Core |
+| Main skill | Searching data stored in arrays |
+| Connected topics | Selection, loops, arrays, testing, sorting |
+| Programming language focus | learning pseudocode + Java |
+| Exam relevance | Linear/binary search, tracing, preconditions, time/space complexity and algorithm writing |
+
+::: tip Learning Focus
+Searching combines three core skills: **array traversal**, **loops**, and **selection**. Students must understand all three before searching becomes easy.
+:::
+
+</details>
+
 ## Detailed explanations and worked examples
 
-Use these sections when you need another explanation or a different example. For a first pass, complete the core route above and then attempt the practice below.
+Ready to try it? [Go to independent practice](#independent-practice). If you need another explanation or a worked example, keep reading.
 
 ### 3. Key Terms
 
@@ -239,6 +225,8 @@ Use these sections when you need another explanation or a different example. For
 **Searching（搜索 / 查找）** 是在一组数据中寻找某个目标值。
 
 例如，一个数组中存了学生姓名：
+
+*Inside main · fragment*
 
 ```java
 String[] names = {"Alice", "Ben", "Clara", "David"};
@@ -273,6 +261,8 @@ Linear search 的优点是简单，而且不要求数据已经排序。
 **Searching** means looking through a set of data to find a target value.
 
 For example, an array stores student names:
+
+*Inside main · fragment*
 
 ```java
 String[] names = {"Alice", "Ben", "Clara", "David"};
@@ -380,6 +370,8 @@ OUTPUT found
 
 #### 7.2 Java Code
 
+<p id="run-example"><em>Complete program · LinearSearchFound.java</em></p>
+
 ```java
 public class LinearSearchFound {
     public static void main(String[] args) {
@@ -435,6 +427,8 @@ Once `found` becomes true, it should not be changed back to false later in the s
 ### 8. Not found example: target not found case
 
 #### 8.1 Java Code
+
+*Complete program · LinearSearchNotFound.java*
 
 ```java
 public class LinearSearchNotFound {
@@ -506,6 +500,8 @@ not found
 
 #### 9.3 Java Code
 
+*Complete program · LinearSearchPosition.java*
+
 ```java
 public class LinearSearchPosition {
     public static void main(String[] args) {
@@ -552,6 +548,8 @@ This can make the search more efficient.
 
 #### 10.2 Java Code with Early Stopping
 
+*Complete program · LinearSearchEarlyStop.java*
+
 ```java
 public class LinearSearchEarlyStop {
     public static void main(String[] args) {
@@ -576,6 +574,8 @@ public class LinearSearchEarlyStop {
 ```
 
 #### 10.3 Explanation of Condition
+
+*Syntax fragment · read only*
 
 ```java
 while (i < values.length && !found)
@@ -619,6 +619,8 @@ When searching for text in Java, use `.equals()`.
 
 #### 12.1 Wrong Version
 
+*Debugging exercise · fragment*
+
 ```java
 if (names[i] == target) {
     found = true;
@@ -629,6 +631,8 @@ This may not compare the text correctly.
 
 #### 12.2 Correct Version
 
+*Inside main · fragment*
+
 ```java
 if (names[i].equals(target)) {
     found = true;
@@ -636,6 +640,8 @@ if (names[i].equals(target)) {
 ```
 
 #### 12.3 Full Java Example
+
+*Complete program · SearchNames.java*
 
 ```java
 public class SearchNames {
@@ -663,6 +669,8 @@ public class SearchNames {
 
 A program stores student names and marks in parallel arrays.
 
+*Inside main · fragment*
+
 ```java
 String[] names = {"Alice", "Ben", "Clara"};
 int[] marks = {85, 72, 90};
@@ -671,6 +679,8 @@ int[] marks = {85, 72, 90};
 If the target name is `"Ben"`, output Ben's mark.
 
 #### 13.2 Java Code
+
+*Complete program · SearchParallelArrays.java*
 
 ```java
 public class SearchParallelArrays {
@@ -723,6 +733,8 @@ Sometimes there may be more than one matching value.
 #### Example
 
 Count how many marks are equal to 100.
+
+*Complete program · CountPerfectScores.java*
 
 ```java
 public class CountPerfectScores {
@@ -787,6 +799,8 @@ If the task is “how many matches are there?”, use a counter.
 
 What is the output?
 
+*Inside main · fragment*
+
 ```java
 int[] values = {3, 6, 9, 12};
 int target = 9;
@@ -820,6 +834,8 @@ The target `9` is found at index 2.
 
 What is the output?
 
+*Inside main · fragment*
+
 ```java
 int[] values = {3, 6, 9, 12};
 int target = 7;
@@ -852,6 +868,8 @@ The target `7` is not equal to any element in the array.
 ### Practice 3: Position Search
 
 Trace the value of `position`.
+
+*Inside main · fragment*
 
 ```java
 int[] values = {8, 4, 10, 6};
@@ -892,6 +910,8 @@ Output:
 
 Find and correct the error.
 
+*Debugging exercise · fragment*
+
 ```java
 String[] names = {"Amy", "Bob"};
 String target = "Amy";
@@ -906,6 +926,8 @@ if (names[0] == target) {
 
 Use `.equals()` for String comparison:
 
+*Inside main · fragment*
+
 ```java
 if (names[0].equals(target)) {
     System.out.println("Found");
@@ -919,6 +941,8 @@ if (names[0].equals(target)) {
 ### Practice 5: Wrong Not Found Output
 
 What is wrong with this code?
+
+*Debugging exercise · fragment*
 
 ```java
 int[] values = {5, 8, 12};
@@ -940,6 +964,8 @@ The code prints `"Not found"` for every non-matching element, even though the ta
 
 Better version:
 
+*Inside main · fragment*
+
 ```java
 boolean found = false;
 
@@ -960,82 +986,62 @@ if (found) {
 
 ---
 
-## 17. Independent Practice
+## 17. Independent practice {#independent-practice}
 
-### Question 1
+### B2.4.2 · Locate a locker {#practice-b2-4-2}
 
-Write Java code to search for the value `20` in this array:
+An office keeps sorted locker IDs `[4, 8, 12, 19, 27, 38]`. Implement a linear search and an iterative binary search for a target. Each must return an index or `-1`. Trace both searches for 27 and for 15. Which would you choose if the IDs arrived in random order and you only needed one search?
 
-```java
-int[] values = {5, 10, 15, 20, 25};
-```
+<details>
+<summary>Run LockerSearch.java and trace the changing interval</summary>
 
-Output `true` if found.
-
-### Question 2
-
-Write learning pseudocode to search for a name in an array of names.
-
-### Question 3
-
-Write Java code to output the index of `target` in an integer array. Use `-1` if it is not found.
-
-### Question 4
-
-Trace the output:
+*Complete program · LockerSearch.java*
 
 ```java
-int[] values = {2, 4, 6, 8};
-int target = 5;
-boolean found = false;
-
-for (int i = 0; i < values.length; i++) {
-    if (values[i] == target) {
-        found = true;
+public class LockerSearch {
+    static int linear(int[] ids, int target) {
+        for (int i = 0; i < ids.length; i++) {
+            if (ids[i] == target) {
+                return i;
+            }
+        }
+        return -1;
     }
-}
 
-System.out.println(found);
-```
+    static int binary(int[] ids, int target) {
+        int low = 0;
+        int high = ids.length - 1;
+        while (low <= high) {
+            int mid = low + (high - low) / 2;
+            if (ids[mid] == target) {
+                return mid;
+            }
+            if (ids[mid] < target) {
+                low = mid + 1;
+            } else {
+                high = mid - 1;
+            }
+        }
+        return -1;
+    }
 
-### Question 5
-
-Correct this code:
-
-```java
-String[] names = {"Alice", "Ben"};
-String target = "Ben";
-
-for (int i = 0; i <= names.length; i++) {
-    if (names[i] == target) {
-        System.out.println("Found");
+    public static void main(String[] args) {
+        int[] ids = {4, 8, 12, 19, 27, 38};
+        for (int target : new int[]{27, 15}) {
+            System.out.println(linear(ids, target) + " " + binary(ids, target));
+        }
     }
 }
 ```
 
-### Question 6
+| Target | Linear indexes visited | Binary states `(low, high, mid)` | Output |
+|---:|---|---|---|
+| 27 | 0, 1, 2, 3, 4 | (0, 5, 2), (3, 5, 4) | `4 4` |
+| 15 | 0, 1, 2, 3, 4, 5 | (0, 5, 2), (3, 5, 4), (3, 3, 3) | `-1 -1` |
 
-Write an early-stopping search using a `while` loop.
+For 15 the last comparison makes `high = 2` while `low = 3`. The interval is empty. For an unsorted one-off search, use linear search. It needs no preparation. On sorted input, the worst-case times are O(n) and O(log n) respectively. Both methods use O(1) extra space.
 
-### Question 7
-
-Write Java code to count how many times the value `0` appears in this array:
-
-```java
-int[] values = {0, 5, 0, 2, 0, 9};
-```
-
-### Question 8
-
-A program uses parallel arrays for names and phone numbers. Write code to search for a name and output the matching phone number.
-
-### Question 9
-
-Explain why `position = -1` is often used in searching algorithms.
-
-### Question 10
-
-Explain one advantage and one disadvantage of linear search.
+</details>
 
 ---
 
@@ -1044,6 +1050,8 @@ Explain one advantage and one disadvantage of linear search.
 ### Question 1 [4 marks]
 
 Trace the following code and state the output.
+
+*Inside main · fragment*
 
 ```java
 int[] values = {7, 3, 9, 2};
@@ -1100,6 +1108,8 @@ Write Java code to search for a String `target` in an array called `names`. Outp
 <details>
 <summary>Mark Scheme Style Answer</summary>
 
+*Inside main · fragment*
+
 ```java
 boolean found = false;
 
@@ -1155,64 +1165,7 @@ A full traversal linear search checks every element in the array even if the tar
 
 ---
 
-## 19. Independent practice
-### Independent practice part A: Trace
-
-Trace this code:
-
-```java
-int[] values = {10, 15, 20, 25};
-int target = 15;
-int position = -1;
-
-for (int i = 0; i < values.length; i++) {
-    if (values[i] == target) {
-        position = i;
-    }
-}
-
-System.out.println(position);
-```
-
-Create a trace table with:
-
-```text
-i, values[i], condition, position
-```
-
----
-
-### Independent practice part B: Write Code
-
-Write a Java program that:
-
-1. stores 5 names in a String array
-2. asks the user to input a target name
-3. searches for the name
-4. outputs `"Found"` or `"Not found"`
-
----
-
-### Independent practice part C: Parallel Arrays
-
-Create two arrays:
-
-```text
-names
-emails
-```
-
-Search for a name and output the matching email address.
-
----
-
-### Independent practice part D: Explain
-
-In 4-5 sentences, explain why printing `"Not found"` inside the loop is usually wrong.
-
----
-
-## 20. One-page Revision Summary
+## 19. One-page Revision Summary
 
 | Point | Summary |
 |---|---|
@@ -1231,18 +1184,21 @@ In 4-5 sentences, explain why printing `"Not found"` inside the loop is usually 
 
 ---
 
-## 21. Quick Self-test
+## 20. Quick Self-test
 
-Before moving to sorting, students should be able to answer these:
+Answer from memory, then check your reasoning.
 
-1. What is linear search?
-2. Why does linear search not require sorted data?
-3. What is a target value?
-4. Why is `found` usually initialized to false?
-5. Why should `found` not be reset to false inside the loop?
-6. Why is `-1` useful for position?
-7. How do you search for a String in Java?
-8. What is early stopping?
-9. Why is printing `"Not found"` inside the loop usually wrong?
-10. How can parallel arrays be used in a search?
+1. Why does linear search not require sorted data?
+2. Why is `-1` useful for position?
+3. Why can binary search discard half an interval?
+4. When should an unsuccessful binary search stop?
 
+<details>
+<summary>Check your answers</summary>
+
+1. Linear search can inspect every item without assuming how values are arranged.
+2. All valid indexes are non-negative, so `-1` can represent a missing item.
+3. Sorted order tells you which side cannot hold the target after the midpoint comparison.
+4. When the low index exceeds the high index, there are no remaining candidates.
+
+</details>

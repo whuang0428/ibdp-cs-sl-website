@@ -4,46 +4,11 @@ outline: [2, 2]
 
 # SQL SELECT
 
-## 1. Lesson Goals
-
-By the end of this lesson, students should be able to:
-
-- explain what SQL is
-- explain what a SELECT query does
-- identify the basic structure of a SELECT statement
-- retrieve all fields from a table using `SELECT *`
-- retrieve selected fields from a table
-- use `FROM` to specify the table
-- use column aliases at a simple level
-- explain the difference between fields, records, and query results
-- interpret simple SQL SELECT queries
-- write simple SQL SELECT queries from a scenario
-- understand how SELECT connects to tables, fields, records, keys, and relationships
-- avoid common syntax and logic mistakes in SQL SELECT
-- answer exam-style questions about SQL SELECT
-
----
-
-## 2. Syllabus Mapping
-
-| Item | Detail |
-|---|---|
-| Unit | A3 Databases |
-| Label | SL Core |
-| Main skill | Retrieving data from database tables using SQL |
-| Connected topics | Database fundamentals, tables/records/fields, primary/foreign keys, relationships, normalization, SQL conditions and sorting |
-| Practical focus | Writing and interpreting simple SELECT queries |
-| Exam relevance | SQL syntax, query interpretation, choosing fields, reading result tables |
-
-::: tip Learning Focus
-This page focuses on basic `SELECT` and `FROM`. Conditions such as `WHERE`, sorting with `ORDER BY`, and more complex filtering are covered in the next SQL page.
-:::
-
----
+**SL query practice · A3.3.2** · [Checklist](#core-checklist) · [Details](#detailed-explanations-and-worked-examples) · [Try it](#independent-practice) · [Recap](#one-page-revision-summary)
 
 ## Start here: the basic SELECT pattern
 
-[Detailed explanations](#detailed-explanations-and-worked-examples) · [Find the syllabus skill](../course-overview/syllabus-checklist)
+**Interactive** · [Build a query](../interactive-demos/sql-select-visualizer#interactive-demo)
 
 Most SQL exam questions start with the same basic structure.
 
@@ -144,9 +109,26 @@ SELECT is the starting point. Continue with [joins, DDL/DML, GROUP BY, HAVING an
 
 ---
 
+## Syllabus mapping
+
+| Item | Detail |
+|---|---|
+| Unit | A3 Databases |
+| Label | SL Core |
+| Main skill | Retrieving data from database tables using SQL |
+| Connected topics | Database fundamentals, tables/records/fields, primary/foreign keys, relationships, normalization, SQL conditions and sorting |
+| Practical focus | Writing and interpreting simple SELECT queries |
+| Exam relevance | SQL syntax, query interpretation, choosing fields, reading result tables |
+
+::: tip Learning Focus
+This page focuses on basic `SELECT` and `FROM`. Conditions such as `WHERE`, sorting with `ORDER BY`, and more complex filtering are covered in the next SQL page.
+:::
+
+---
+
 ## Detailed explanations and worked examples
 
-Use these sections when you need another explanation or a different example. For a first pass, complete the core route above and then attempt the practice below.
+Use the examples below for extra help, or [try the independent practice](#independent-practice) now.
 
 ### 3. Key Terms
 
@@ -1483,57 +1465,21 @@ FROM Product;
 
 ---
 
-## 40. Independent Practice
+## Independent practice
 
-### Question 1
+### List the venues
 
-What does SQL stand for?
+`Event(EventID, Venue, Title)` contains three events with venues Hall, Garden and Hall. Write a query returning each venue once. How many rows should it return?
 
-### Question 2
-
-What does a SELECT query do?
-
-### Question 3
-
-Explain the purpose of the `FROM` clause.
-
-### Question 4
-
-Write a query to show all fields from the Course table.
-
-### Question 5
-
-Write a query to show `CourseID` and `CourseName` from the Course table.
-
-### Question 6
-
-Write a query to show `ProductName` and `Category` from Product.
-
-### Question 7
-
-Explain the difference between `SELECT *` and `SELECT ProductName, Price`.
-
-### Question 8
-
-Correct this query:
+<details><summary>Check your answer</summary>
 
 ```sql
-SELECT StudentID FirstName LastName
-FROM Student;
+SELECT DISTINCT Venue FROM Event;
 ```
 
-### Question 9
+The two rows contain Hall and Garden in unspecified order. Selecting EventID as well would make each event distinct.
 
-Explain what this query returns:
-
-```sql
-SELECT FirstName AS GivenName, LastName AS FamilyName
-FROM Student;
-```
-
-### Question 10
-
-Why might `SELECT *` be a poor choice in a real system?
+</details>
 
 ---
 
@@ -1636,69 +1582,7 @@ FROM Student;
 
 ---
 
-## 42. Independent practice
-### Independent practice part A: Concept Explanation
-
-In 5-6 sentences, explain what SQL SELECT is and how `SELECT` and `FROM` work together.
-
----
-
-### Independent practice part B: Write Queries
-
-Using this table:
-
-```text
-Book(BookID, Title, Author, PublicationYear, Available)
-```
-
-Write SQL queries to:
-
-```text
-1. show all fields
-2. show only Title and Author
-3. show BookID and Title
-4. show Available
-5. show Title using alias BookTitle
-```
-
----
-
-### Independent practice part C: Interpret Queries
-
-Explain what each query returns:
-
-```sql
-SELECT *
-FROM Book;
-```
-
-```sql
-SELECT Title, Author
-FROM Book;
-```
-
-```sql
-SELECT Title AS BookTitle
-FROM Book;
-```
-
----
-
-### Independent practice part D: Misconception Correction
-
-Correct these statements:
-
-```text
-SELECT always changes the data in a table.
-SELECT * means select one field only.
-FROM tells the database which fields to display.
-A comma is not needed between selected fields.
-Aliases permanently rename database fields.
-```
-
----
-
-## 43. One-page Revision Summary
+## One-page Revision Summary
 
 | Point | Summary |
 |---|---|
@@ -1721,9 +1605,9 @@ Aliases permanently rename database fields.
 
 ---
 
-## 44. Quick Self-test
+## Quick Self-test
 
-Before moving on, students should be able to answer these:
+Cover the [revision summary](#one-page-revision-summary). Answer from memory, then use the summary to check your terms.
 
 1. What does SQL stand for?
 2. What does SELECT do?

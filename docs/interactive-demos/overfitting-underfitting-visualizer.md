@@ -8,6 +8,8 @@ import OverfittingUnderfittingVisualizer from '../.vitepress/components/demos/Ov
 
 # Overfitting vs Underfitting Visualizer
 
+[Lesson · Overfitting and Underfitting](../a4-machine-learning/overfitting-underfitting) · [Run the demo](#interactive-demo) · [Test yourself](#quick-practice)
+
 ::: info Study scope
 HL model-fitting detail (A4.3.3). This demo is optional for SL.
 :::
@@ -90,3 +92,4 @@ Test data is important because it checks how well the model performs on unseen d
 
 </details>
 
+[Apply this in the lesson practice](../a4-machine-learning/overfitting-underfitting#independent-practice) · [All demos](./)

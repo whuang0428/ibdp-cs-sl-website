@@ -4,60 +4,9 @@ outline: [2, 2]
 
 # Algorithms
 
-::: info Programming practice
-Pseudocode tasks on this page are algorithm-planning drills. Paper 2 programming questions use your chosen Java or Python option. After planning an answer, implement it in that language; use the [integrated practice set](../exam-practice/paper-2-integrated-practice) for paired Java/Python questions.
-:::
-
-## Page map
-
-- [Lesson goals](#_1-lesson-goals)
-- [Syllabus mapping](#_2-syllabus-mapping)
-- [Core checklist](#core-checklist)
-- [Key terms and detailed lesson](#_3-key-terms)
-
----
-
-## 1. Lesson Goals
-
-By the end of this lesson, students should be able to:
-
-- define algorithm
-- explain why algorithms are important in computational thinking
-- describe the properties of a good algorithm
-- identify inputs, processes, and outputs in an algorithm
-- distinguish sequence, selection, and iteration
-- write simple algorithms in plain English or pseudocode
-- explain how variables are used in algorithms
-- use conditions in selection statements
-- use loops for repeated actions
-- trace simple algorithms manually
-- identify and correct simple logic errors
-- explain how algorithms connect to flowcharts and programs
-- apply algorithm design to school, shop, game, login, search, and calculation examples
-- answer exam-style questions about algorithms
-
----
-
-## 2. Syllabus Mapping
-
-| Item | Detail |
-|---|---|
-| Unit | B1 Computational Thinking |
-| Label | SL Core |
-| Main skill | Designing clear step-by-step solutions to problems |
-| Connected topics | Decomposition, abstraction, flowcharts, trace tables, programming, pseudocode |
-| Practical focus | Algorithm design, structure recognition, and dry-running |
-| Exam relevance | Definitions, sequence/selection/iteration, pseudocode interpretation, algorithm writing, tracing, debugging |
-
-::: tip Learning Focus
-An algorithm is a finite sequence of clear, ordered instructions used to solve a problem. Most beginner algorithms are built from sequence, selection, and iteration.
-:::
-
----
-
 ## Start here: algorithm problem-solving flow
 
-[Detailed explanations](#detailed-explanations-and-worked-examples) · [Find the syllabus skill](../course-overview/syllabus-checklist)
+[Try the independent practice](#independent-practice) · [Detailed explanations](#detailed-explanations-and-worked-examples) · [Find the syllabus skill](../course-overview/syllabus-checklist)
 
 When you write an algorithm, do not start by guessing code. Use this flow:
 
@@ -127,9 +76,48 @@ When you meet an algorithm or pseudocode question, use this order:
 
 ---
 
+<details>
+<summary>Lesson goals and syllabus mapping</summary>
+
+### 1. Lesson Goals
+
+By the end of this lesson, students should be able to:
+
+- define algorithm
+- explain why algorithms are important in computational thinking
+- describe the properties of a good algorithm
+- identify inputs, processes, and outputs in an algorithm
+- distinguish sequence, selection, and iteration
+- write simple algorithms in plain English or pseudocode
+- explain how variables are used in algorithms
+- use conditions in selection statements
+- use loops for repeated actions
+- trace simple algorithms manually
+- identify and correct simple logic errors
+- explain how algorithms connect to flowcharts and programs
+- apply algorithm design to school, shop, game, login, search, and calculation examples
+- answer exam-style questions about algorithms
+
+### 2. Syllabus Mapping
+
+| Item | Detail |
+|---|---|
+| Unit | B1 Computational Thinking |
+| Label | SL Core |
+| Main skill | Designing clear step-by-step solutions to problems |
+| Connected topics | Decomposition, abstraction, flowcharts, trace tables, programming, pseudocode |
+| Practical focus | Algorithm design, structure recognition, and dry-running |
+| Exam relevance | Definitions, sequence/selection/iteration, pseudocode interpretation, algorithm writing, tracing, debugging |
+
+::: tip Learning Focus
+An algorithm is a finite sequence of clear, ordered instructions used to solve a problem. Most beginner algorithms are built from sequence, selection, and iteration.
+:::
+
+</details>
+
 ## Detailed explanations and worked examples
 
-Use these sections when you need another explanation or a different example. For a first pass, complete the core route above and then attempt the practice below.
+Ready to try it? [Go to independent practice](#independent-practice). If you need another explanation or a worked example, keep reading.
 
 ### 3. Key Terms
 
@@ -1494,53 +1482,24 @@ The algorithm divides by 4 instead of 5, so the average will be wrong.
 
 ---
 
-## 39. Independent Practice
+## 39. Independent practice {#independent-practice}
 
-### Question 1 (Review)
+### B1.1.3 · Keep the first valid lap {#practice-b1-1-3}
 
-[Review: Define algorithm](../exam-practice/b1-practice#review-45554e829d). Attempt the linked question again from memory before checking the explanation. This returns to the original exercise rather than introducing a new question.
+A race official records lap times in seconds. Zero means the timing mat failed. The fastest valid lap wins. On a tie the earlier lap wins. Without writing code, design a procedure that reports the winning lap number and time, or “No valid lap”. Explain why your procedure handles ties.
 
----
+<details>
+<summary>Check the algorithm on a tie and on missing data</summary>
 
-### Question 2
+1. Start with no winner. Read the laps in order, counting from 1.
+2. Skip a zero. For a positive time, record both the lap number and time if there is no winner yet or the time is **strictly smaller** than the best so far.
+3. After the last lap, report the stored pair or “No valid lap” if none was stored.
 
-List four properties of a good algorithm.
+For `[0, 48, 45, 45, 51]` the leader changes from none to lap 2 and then lap 3. The result is lap **3**, **45 s**. A less-than-or-equal test would incorrectly replace it with lap 4. For `[0, 0]` report “No valid lap”.
 
-### Question 3
+The recurring task is to filter invalid results and retain the best remaining candidate. Remembering just the best pair lets you process new laps without keeping every previous time.
 
-Explain sequence, selection, and iteration.
-
-### Question 4 (Review)
-
-[Review: Write an algorithm to input two numbers and output their sum](../exam-practice/b1-practice#review-4e317a73e1). Attempt the linked question again from memory before checking the explanation. This returns to the original exercise rather than introducing a new question.
-
----
-
-### Question 5
-
-Write an algorithm to input a score and output `Pass` or `Fail`.
-
-### Question 6
-
-Write an algorithm to input 5 numbers and output their total.
-
-### Question 7
-
-Write an algorithm to input 5 numbers and output the largest.
-
-### Question 8 (Review)
-
-[Review: Explain the difference between a counter and an accumulator](../b2-programming/variables#review-cf781484ae). Attempt the linked question again from memory before checking the explanation. This returns to the original exercise rather than introducing a new question.
-
----
-
-### Question 9
-
-Explain why dry running is useful.
-
-### Question 10
-
-Give two examples of logic errors in algorithms.
+</details>
 
 ---
 
@@ -1628,58 +1587,7 @@ The algorithm has a logic error because it divides the total by 9 even though th
 
 ---
 
-## 41. Independent practice
-### Independent practice part A: Concept Explanation
-
-In 6-8 sentences, explain what an algorithm is and why sequence, selection, and iteration are important.
-
----
-
-### Independent practice part B: Algorithm Writing
-
-Write algorithms for:
-
-```text
-1. input two numbers and output the larger one
-2. input 10 scores and output the average
-3. input a password until it matches the stored password
-4. input item prices until 0 is entered, then output the total
-```
-
----
-
-### Independent practice part C: Dry Run
-
-Dry-run this algorithm with inputs `4`, `7`, `2`:
-
-```text
-total ← 0
-
-FOR count ← 1 TO 3
-    INPUT number
-    total ← total + number
-ENDFOR
-
-OUTPUT total
-```
-
----
-
-### Independent practice part D: Misconception Correction
-
-Correct these statements:
-
-```text
-An algorithm must be written in Java or Python.
-Selection means repeating steps.
-Iteration means choosing between two paths.
-A good algorithm can be infinite.
-A logic error is the same as a syntax error.
-```
-
----
-
-## 42. One-page Revision Summary
+## 41. One-page Revision Summary
 
 | Point | Summary |
 |---|---|
@@ -1706,17 +1614,21 @@ A logic error is the same as a syntax error.
 
 ---
 
-## 43. Quick Self-test
+## 42. Quick Self-test
 
-Before moving on, students should be able to answer these:
+Answer from memory, then check your reasoning.
 
 1. What is an algorithm?
 2. Why must an algorithm be finite?
-3. What is sequence?
-4. What is selection?
-5. What is iteration?
-6. What is a variable?
-7. What does assignment mean?
-8. What is the difference between a counter and an accumulator?
-9. Why is dry running useful?
-10. What is a logic error?
+3. What is the difference between a counter and an accumulator?
+4. Why is dry running useful?
+
+<details>
+<summary>Check your answers</summary>
+
+1. A finite sequence of clear steps for solving a problem.
+2. It must reach a result or a defined stopping point for valid input.
+3. A counter records how many events occurred. An accumulator combines values such as prices.
+4. A dry run reveals the first step at which actual and expected states differ.
+
+</details>

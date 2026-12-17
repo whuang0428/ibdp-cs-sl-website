@@ -4,54 +4,11 @@ outline: [2, 2]
 
 # SQL Conditions and Sorting
 
-## Page map
-
-- [Lesson goals](#_1-lesson-goals)
-- [Syllabus mapping](#_2-syllabus-mapping)
-- [Core checklist](#core-checklist)
-- [Key terms and detailed lesson](#_3-key-terms)
-
----
-
-## 1. Lesson Goals
-
-By the end of this lesson, students should be able to:
-
-- explain the purpose of the `WHERE` clause
-- write SQL queries that filter records using conditions
-- use comparison operators such as `=`, `<>`, `<`, `>`, `<=`, and `>=`
-- use text and numeric conditions correctly
-- combine conditions using `AND`, `OR`, and `NOT`
-- use `ORDER BY` to sort query results
-- sort results in ascending and descending order
-- distinguish selecting fields, filtering records, and sorting results
-- interpret SQL queries with `WHERE` and `ORDER BY`
-- identify common SQL syntax and logic mistakes
-- apply SQL filtering and sorting to school, library, shop, hospital, and game examples
-- answer exam-style questions about SQL conditions and sorting
-
----
-
-## 2. Syllabus Mapping
-
-| Item | Detail |
-|---|---|
-| Unit | A3 Databases |
-| Label | SL Core |
-| Main skill | Retrieving specific records from database tables using SQL conditions and sorting |
-| Connected topics | SQL SELECT, tables/records/fields, keys, relationships, normalization, database security |
-| Practical focus | Writing queries that filter and order data clearly |
-| Exam relevance | `WHERE`, comparison operators, `AND`/`OR`, `ORDER BY`, query interpretation |
-
-::: tip Learning Focus
-`SELECT` chooses fields. `FROM` chooses the table. `WHERE` filters records. `ORDER BY` sorts the result.
-:::
-
----
+**SL query practice · A3.3.2** · [Checklist](#core-checklist) · [Details](#detailed-explanations-and-worked-examples) · [Try it](#independent-practice) · [Recap](#one-page-revision-summary)
 
 ## Start here: SQL pattern first
 
-[Detailed explanations](#detailed-explanations-and-worked-examples) · [Find the syllabus skill](../course-overview/syllabus-checklist)
+**Interactive** · [Build a query](../interactive-demos/sql-select-visualizer#interactive-demo)
 
 SQL questions often reward correct structure more than long explanations.
 
@@ -154,9 +111,26 @@ Practise inclusive BETWEEN conditions, two-table JOIN queries, GROUP BY and HAVI
 
 ---
 
+## Syllabus mapping
+
+| Item | Detail |
+|---|---|
+| Unit | A3 Databases |
+| Label | SL Core |
+| Main skill | Retrieving specific records from database tables using SQL conditions and sorting |
+| Connected topics | SQL SELECT, tables/records/fields, keys, relationships, normalization, database security |
+| Practical focus | Writing queries that filter and order data clearly |
+| Exam relevance | `WHERE`, comparison operators, `AND`/`OR`, `ORDER BY`, query interpretation |
+
+::: tip Learning Focus
+`SELECT` chooses fields. `FROM` chooses the table. `WHERE` filters records. `ORDER BY` sorts the result.
+:::
+
+---
+
 ## Detailed explanations and worked examples
 
-Use these sections when you need another explanation or a different example. For a first pass, complete the core route above and then attempt the practice below.
+Use the examples below for extra help, or [try the independent practice](#independent-practice) now.
 
 ### 3. Key Terms
 
@@ -1518,56 +1492,26 @@ WHERE GradeLevel = 10 AND Score >= 90;
 
 ---
 
-## 44. Independent Practice
+## Independent practice
 
-### Question 1
+### Prioritize equipment repairs
 
-Explain what the `WHERE` clause does.
+Given `Repair(JobID, Device, DaysOpen)`, list the JobID and Device for radios open for at least five days. Show the oldest first, then the lower ID for ties.
 
-### Question 2
-
-Explain what the `ORDER BY` clause does.
-
-### Question 3
-
-Write a query to show all products cheaper than 50.
-
-### Question 4
-
-Write a query to show products in the `Accessory` category.
-
-### Question 5
-
-Write a query to show students with Score greater than or equal to 90.
-
-### Question 6
-
-Write a query to show students not in GradeLevel 10.
-
-### Question 7
-
-Write a query to show products sorted by price from low to high.
-
-### Question 8
-
-Write a query to show available books sorted by title alphabetically.
-
-### Question 9 (Review)
-
-[Review: Explain the difference between AND and OR](../exam-practice/a1-a2-practice#review-c9b4150a65). Attempt the linked question again from memory before checking the explanation. This returns to the original exercise rather than introducing a new question.
-
----
-
-### Question 10
-
-Correct this query:
+<details><summary>Check your answer</summary>
 
 ```sql
-SELECT ProductName, Price
-FROM Product
-ORDER BY Price ASC
-WHERE Category = 'Accessory';
+SELECT JobID, Device
+FROM Repair
+WHERE Device = 'Radio' AND DaysOpen >= 5
+ORDER BY DaysOpen DESC, JobID ASC;
 ```
+
+A radio open exactly five days qualifies. A printer open eight days fails the device condition.
+
+</details>
+
+**Review from memory** · [Review: Explain the difference between AND and OR](../exam-practice/a1-a2-practice#review-c9b4150a65)
 
 ---
 
@@ -1675,73 +1619,7 @@ ORDER BY Price DESC;
 
 ---
 
-## 46. Independent practice
-### Independent practice part A: Concept Explanation
-
-In 6-8 sentences, explain how `SELECT`, `FROM`, `WHERE`, and `ORDER BY` work together.
-
----
-
-### Independent practice part B: Write Queries
-
-Using this table:
-
-```text
-Book(BookID, Title, Author, PublicationYear, Available)
-```
-
-Write queries to:
-
-```text
-1. show all available books
-2. show titles published after 1960
-3. show titles and authors sorted by title
-4. show unavailable books
-5. show all books sorted by publication year from newest to oldest
-```
-
----
-
-### Independent practice part C: Interpret Queries
-
-Explain what each query returns:
-
-```sql
-SELECT Title, Author
-FROM Book
-WHERE Available = true;
-```
-
-```sql
-SELECT ProductName, Price
-FROM Product
-WHERE Price >= 100
-ORDER BY Price DESC;
-```
-
-```sql
-SELECT FirstName, LastName, Score
-FROM Student
-WHERE GradeLevel = 10 AND Score >= 90;
-```
-
----
-
-### Independent practice part D: Misconception Correction
-
-Correct these statements:
-
-```text
-WHERE chooses which columns are displayed.
-ORDER BY removes records that do not match a condition.
-Text values never need quotes in SQL.
-AND means at least one condition is true.
-DESC sorts from low to high.
-```
-
----
-
-## 47. One-page Revision Summary
+## One-page Revision Summary
 
 | Point | Summary |
 |---|---|
@@ -1766,9 +1644,9 @@ DESC sorts from low to high.
 
 ---
 
-## 48. Quick Self-test
+## Quick Self-test
 
-Before moving on, students should be able to answer these:
+Cover the [revision summary](#one-page-revision-summary). Answer from memory, then use the summary to check your terms.
 
 1. What does `WHERE` do?
 2. What does `ORDER BY` do?

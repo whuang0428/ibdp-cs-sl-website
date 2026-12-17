@@ -8,6 +8,8 @@ import FirewallRuleSimulator from '../.vitepress/components/demos/FirewallRuleSi
 
 # Firewall Rule Simulator
 
+[Lesson · Network Security](../a2-networks/network-security) · [Run the demo](#interactive-demo) · [Test yourself](#quick-practice)
+
 ## Learning Goals
 
 By the end of this demo, students should be able to:
@@ -99,3 +101,4 @@ A default block policy blocks traffic that does not match an allowed rule. This 
 
 </details>
 
+[Apply this in the lesson practice](../a2-networks/network-security#independent-practice) · [All demos](./)

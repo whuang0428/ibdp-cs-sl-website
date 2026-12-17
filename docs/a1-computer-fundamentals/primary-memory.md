@@ -4,45 +4,9 @@ outline: [2, 2]
 
 # Primary Memory
 
-## 1. Lesson Goals
-
-By the end of this lesson, students should be able to:
-
-- explain what primary memory is
-- distinguish primary memory and secondary storage
-- explain the role of RAM
-- explain the role of ROM
-- explain the role of cache memory
-- distinguish volatile and non-volatile memory
-- explain why programs need to be loaded into RAM
-- explain how the CPU uses primary memory during processing
-- compare RAM, ROM, cache, registers, and secondary storage
-- explain how memory affects system performance
-- avoid common misconceptions about memory and storage
-- answer exam-style questions about primary memory
-
----
-
-## 2. Syllabus Mapping
-
-| Item | Detail |
-|---|---|
-| Unit | A1 Computer Fundamentals |
-| Label | SL Core |
-| Main skill | Understanding memory directly used by the CPU |
-| Connected topics | Computer hardware, CPU components, fetch-decode-execute cycle, secondary storage, operating systems |
-| Practical focus | Explaining how RAM, ROM, and cache support program execution |
-| Exam relevance | Definitions, comparisons, volatility, memory hierarchy, performance explanation |
-
-::: tip Learning Focus
-Students often confuse memory and storage. Primary memory is used directly by the CPU while a program is running. Secondary storage keeps files and programs long term.
-:::
-
----
+**SL · A1.1.4** · [Checklist](#core-checklist) · [Details](#detailed-explanations-and-worked-examples) · [Try it](#independent-practice) · [Recap](#one-page-revision-summary)
 
 ## Start here: memory is temporary working space
-
-[Detailed explanations](#detailed-explanations-and-worked-examples) · [Find the syllabus skill](../course-overview/syllabus-checklist)
 
 Primary memory is directly accessible by the CPU.
 
@@ -122,9 +86,26 @@ Exact sizes and sharing arrangements vary by processor. Cache contains copies; i
 
 ---
 
+## Syllabus mapping
+
+| Item | Detail |
+|---|---|
+| Unit | A1 Computer Fundamentals |
+| Label | SL Core |
+| Main skill | Understanding memory directly used by the CPU |
+| Connected topics | Computer hardware, CPU components, fetch-decode-execute cycle, secondary storage, operating systems |
+| Practical focus | Explaining how RAM, ROM, and cache support program execution |
+| Exam relevance | Definitions, comparisons, volatility, memory hierarchy, performance explanation |
+
+::: tip Learning Focus
+Students often confuse memory and storage. Primary memory is used directly by the CPU while a program is running. Secondary storage keeps files and programs long term.
+:::
+
+---
+
 ## Detailed explanations and worked examples
 
-Use these sections when you need another explanation or a different example. For a first pass, complete the core route above and then attempt the practice below.
+Use the examples below for extra help, or [try the independent practice](#independent-practice) now.
 
 ### 3. Key Terms
 
@@ -703,6 +684,8 @@ saved files remain on SSD
 
 A student runs a Java program.
 
+*Inside main · fragment*
+
 ```java
 System.out.println("Hello");
 ```
@@ -870,31 +853,19 @@ More RAM allows more active programs and data to be stored in main memory. This 
 
 ---
 
-## 25. Independent Practice
+## Independent practice
 
-### Question 1
+### A1.1.4 — A digital piano {#practice-a1-1-4}
 
-Define primary memory.
+At startup a piano runs firmware, loads samples into working memory and repeatedly mixes the same short sound. Place ROM, RAM, registers and cache in the story. For an L1 miss followed by an L2 hit, what further access can usually be avoided?
 
-### Question 2
+<details><summary>Check your answer</summary>
 
-Explain the role of RAM.
+Non-volatile ROM or flash retains the firmware. RAM holds the active samples while powered. Registers hold operands and immediate results. Cache keeps recently used blocks near the processor. A miss means the requested block is absent from L1. An L2 hit supplies it without continuing to L3 or RAM. In a typical hierarchy L1 is closest and smallest, with larger, slower L2 and then L3.
 
-### Question 3
-
-Explain the role of ROM.
-
-### Question 4
-
-Explain the role of cache memory.
-
-### Question 5
-
-Distinguish between volatile and non-volatile memory.
+</details>
 
 <a id="review-a7b50cc4f9"></a>
-
-### Question 6
 
 Compare and contrast RAM and secondary storage.
 
@@ -904,31 +875,6 @@ Compare and contrast RAM and secondary storage.
 Both store data and instructions. RAM holds the active working data for processing and is volatile; secondary storage keeps files without power. RAM normally provides faster access and a smaller capacity than secondary storage in the same computer.
 
 </details>
-
----
-
-### Question 7
-
-Explain why a program stored on SSD must be loaded into RAM to run.
-
-### Question 8
-
-Explain why cache can improve CPU performance.
-
-### Question 9
-
-Complete the table:
-
-| Component | Main use | Volatile? |
-|---|---|---|
-| RAM | | |
-| ROM | | |
-| Cache | | |
-| SSD | | |
-
-### Question 10
-
-Explain why virtual memory can allow more programs to run but may reduce performance.
 
 ---
 
@@ -1001,66 +947,7 @@ More RAM can improve performance when the system does not have enough memory for
 
 ---
 
-## 27. Independent practice
-### Independent practice part A: Concept Explanation
-
-In 5-6 sentences, explain the difference between RAM, ROM, and cache.
-
----
-
-### Independent practice part B: Comparison Table
-
-Create a comparison table for:
-
-```text
-registers
-cache
-RAM
-ROM
-SSD
-```
-
-Include:
-
-```text
-main role
-speed
-capacity
-volatile or non-volatile
-```
-
----
-
-### Independent practice part C: Scenario Explanation
-
-A student's computer slows down when many browser tabs, an IDE, and a video call are open.
-
-Explain:
-
-```text
-why RAM may be involved
-how virtual memory may be used
-why adding RAM may help
-why adding RAM may not solve every performance problem
-```
-
----
-
-### Independent practice part D: Misconception Correction
-
-Correct these statements:
-
-```text
-RAM keeps all files after shutdown.
-ROM is used to store open browser tabs.
-Cache is the same as SSD.
-Virtual memory is faster than RAM.
-Storage and memory mean exactly the same thing.
-```
-
----
-
-## 28. One-page Revision Summary
+## One-page Revision Summary
 
 | Point | Summary |
 |---|---|
@@ -1079,9 +966,9 @@ Storage and memory mean exactly the same thing.
 
 ---
 
-## 29. Quick Self-test
+## Quick Self-test
 
-Before moving on, students should be able to answer these:
+Cover the [revision summary](#one-page-revision-summary). Answer from memory, then use the summary to check your terms.
 
 1. What is primary memory?
 2. What does RAM store?

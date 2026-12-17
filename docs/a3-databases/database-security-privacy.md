@@ -4,55 +4,9 @@ outline: [2, 2]
 
 # Database Security and Privacy
 
-## Page map
-
-- [Lesson goals](#_1-lesson-goals)
-- [Syllabus mapping](#_2-syllabus-mapping)
-- [Core checklist](#core-checklist)
-- [Key terms and detailed lesson](#_3-key-terms)
-
----
-
-## 1. Lesson Goals
-
-By the end of this lesson, students should be able to:
-
-- explain why databases need security and privacy protection
-- distinguish database security and database privacy
-- identify common threats to databases
-- explain unauthorized access, data breach, SQL injection, insider misuse, malware, accidental deletion, and data loss
-- explain common database security controls
-- distinguish authentication, authorization, and access control
-- explain the importance of user roles and permissions
-- explain how encryption can protect database data
-- explain the role of backups and recovery
-- explain privacy principles such as data minimization, consent, purpose limitation, and retention
-- apply database security and privacy ideas to school, hospital, shop, cloud, and website examples
-- avoid common misconceptions about database security and privacy
-- answer exam-style questions about database security and privacy
-
----
-
-## 2. Syllabus Mapping
-
-| Item | Detail |
-|---|---|
-| Unit | A3 Databases |
-| Label | SL Core |
-| Main skill | Protecting stored data and controlling how it is accessed, used, shared, and retained |
-| Connected topics | Database fundamentals, keys, relationships, SQL, network security, encryption, transactions and recovery |
-| Practical focus | Choosing suitable protection methods for sensitive database scenarios |
-| Exam relevance | Threats, controls, privacy principles, access control, backup/recovery, scenario justification |
-
-::: tip Learning Focus
-Database security protects data from unauthorized access, damage, loss, and misuse. Database privacy focuses on how personal data is collected, used, shared, and kept.
-:::
-
----
+**Supporting lesson** · [Checklist](#core-checklist) · [Details](#detailed-explanations-and-worked-examples) · [Try it](#independent-practice) · [Recap](#one-page-revision-summary)
 
 ## Start here: security vs privacy
-
-[Detailed explanations](#detailed-explanations-and-worked-examples) · [Find the syllabus skill](../course-overview/syllabus-checklist)
 
 Start this page by separating two ideas.
 
@@ -86,9 +40,9 @@ After studying this page, you should be able to:
 
 ---
 
-## Core exam focus
+## Applying the ideas to a project
 
-For most SL exam answers, focus on these core points first:
+For the SL database route, start with [relational database trade-offs](./database-fundamentals#practice-a3-1-1). Use this checklist when your project stores personal information.
 
 - **security risk:** unauthorized users may view, change, delete, or steal records
 - **database control:** authentication, authorization, roles, permissions, least privilege, backups, encryption, audit logs, input validation, or parameterized queries
@@ -135,9 +89,26 @@ The school, hospital, online shop, and cloud examples later in this page are use
 
 ---
 
+## Syllabus mapping
+
+| Item | Detail |
+|---|---|
+| Unit | A3 Databases |
+| Label | Supporting context for A3.1.1 and project work |
+| Main skill | Protecting stored data and controlling how it is accessed, used, shared, and retained |
+| Connected topics | Database fundamentals, keys, relationships, SQL, network security, encryption, transactions and recovery |
+| Practical focus | Choosing suitable protection methods for sensitive database scenarios |
+| Exam relevance | Threats, controls, privacy principles, access control, backup/recovery, scenario justification |
+
+::: tip Learning Focus
+Database security protects data from unauthorized access, damage, loss, and misuse. Database privacy focuses on how personal data is collected, used, shared, and kept.
+:::
+
+---
+
 ## Detailed explanations and worked examples
 
-Use these sections when you need another explanation or a different example. For a first pass, complete the core route above and then attempt the practice below.
+Use the examples below for extra help, or [try the independent practice](#independent-practice) now.
 
 ### 3. Key Terms
 
@@ -1591,47 +1562,17 @@ Data minimization, because the website is collecting more personal data than nec
 
 ---
 
-## 42. Independent Practice
+## Independent practice
 
-### Question 1
+### A school production
 
-Define database security.
+The costume team needs sizes but can see every performer's home address. Identify a privacy problem, one access control and a way to test it.
 
-### Question 2
+<details><summary>Check your answer</summary>
 
-Define database privacy.
+Unnecessary address access exposes unrelated personal information. Give the costume role a restricted view with only the identifier and measurements it needs. Test with a costume account that sizes can be read and addresses cannot be retrieved through another screen or export.
 
-### Question 3
-
-Explain the difference between authentication and authorization.
-
-### Question 4
-
-Explain why role-based access control is useful.
-
-### Question 5
-
-Explain SQL injection and name two ways to reduce the risk.
-
-### Question 6
-
-Explain why backups are important for database security.
-
-### Question 7
-
-Explain how audit logs help protect a database.
-
-### Question 8
-
-Explain data minimization using an example.
-
-### Question 9
-
-A school stores student records in a database. Recommend four security or privacy controls and justify each one.
-
-### Question 10
-
-Explain why a cloud database still needs careful configuration by the organization using it.
+</details>
 
 ---
 
@@ -1702,59 +1643,7 @@ Data minimization should be considered, meaning the shop should only collect dat
 
 ---
 
-## 44. Independent practice
-### Independent practice part A: Concept Explanation
-
-In 6-8 sentences, explain why database security and privacy are important.
-
----
-
-### Independent practice part B: Threat Table
-
-Create a table for:
-
-```text
-unauthorized access
-SQL injection
-insider misuse
-ransomware
-accidental deletion
-cloud misconfiguration
-```
-
-Include:
-
-```text
-meaning
-possible impact
-one protection method
-```
-
----
-
-### Independent practice part C: Scenario Recommendation
-
-A hospital stores patient records in a database.
-
-Recommend five protection measures and explain why each is needed.
-
----
-
-### Independent practice part D: Misconception Correction
-
-Correct these statements:
-
-```text
-Database security and privacy mean exactly the same thing.
-If a database has a password, it is fully secure.
-SQL injection can only happen if the database is offline.
-Backups are not needed if the database uses encryption.
-A company can keep personal data forever if storage is cheap.
-```
-
----
-
-## 45. One-page Revision Summary
+## One-page Revision Summary
 
 | Point | Summary |
 |---|---|
@@ -1780,9 +1669,9 @@ A company can keep personal data forever if storage is cheap.
 
 ---
 
-## 46. Quick Self-test
+## Quick Self-test
 
-Before moving on, students should be able to answer these:
+Cover the [revision summary](#one-page-revision-summary). Answer from memory, then use the summary to check your terms.
 
 1. What is database security?
 2. What is database privacy?

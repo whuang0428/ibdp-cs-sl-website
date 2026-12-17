@@ -4,51 +4,9 @@ outline: [2, 2]
 
 # Stacks and Queues
 
-::: info SL core
-This lesson is part of B2 Programming. Study the core checklist first; any implementation material labelled optional is additional practice.
-:::
-
-## 1. Lesson Goals
-
-By the end of this lesson, students should be able to:
-
-- define stack
-- define queue
-- explain LIFO and FIFO
-- describe stack operations: push, pop, peek, isEmpty
-- describe queue operations: enqueue, dequeue, front/peek, isEmpty
-- trace stack and queue operations step by step
-- compare stacks and queues
-- choose a stack or queue for a given scenario
-- explain common uses of stacks and queues
-- identify underflow and overflow ideas
-- write simple pseudocode using stacks and queues
-- explain how recursion uses a call stack
-- answer exam-style questions about stacks and queues using mark scheme vocabulary
-
----
-
-## 2. Syllabus Mapping
-
-| Item | Detail |
-|---|---|
-| Section | B2 Programming — SL core |
-| Topic | Stacks and Queues |
-| Main skill | Using abstract data types to control the order in which data is processed |
-| Connected topics | Arrays, ArrayList, linked lists, recursion, algorithms, OOP, robust programs |
-| Practical focus | Push/pop, enqueue/dequeue, tracing operations, scenario choice |
-| Exam relevance | Definitions, LIFO/FIFO, operation tracing, applications, comparison questions |
-
-::: tip Learning Focus
-A stack follows **LIFO**: Last In, First Out.  
-A queue follows **FIFO**: First In, First Out.
-:::
-
----
-
 ## Start here: operations and order
 
-[Detailed explanations](#detailed-explanations-and-worked-examples) · [Find the syllabus skill](../course-overview/syllabus-checklist)
+[Try the independent practice](#independent-practice) · [Detailed explanations](#detailed-explanations-and-worked-examples) · [Find the syllabus skill](../course-overview/syllabus-checklist)
 
 **B2.2.3–B2.2.4 — SL core.** Explain and trace the operations below and choose a suitable structure. Writing a complete stack/queue implementation, circular-buffer code or recursion is optional extension here.
 
@@ -82,9 +40,49 @@ Use a stack for undo: pop the newest edit. Use a FIFO queue for the printer: deq
 
 ---
 
+<details>
+<summary>Lesson goals and syllabus mapping</summary>
+
+### 1. Lesson Goals
+
+By the end of this lesson, students should be able to:
+
+- define stack
+- define queue
+- explain LIFO and FIFO
+- describe stack operations: push, pop, peek, isEmpty
+- describe queue operations: enqueue, dequeue, front/peek, isEmpty
+- trace stack and queue operations step by step
+- compare stacks and queues
+- choose a stack or queue for a given scenario
+- explain common uses of stacks and queues
+- identify underflow and overflow ideas
+- write simple pseudocode using stacks and queues
+- optionally explore how recursion uses a call stack
+- answer exam-style questions about stacks and queues using mark scheme vocabulary
+
+### 2. Syllabus Mapping
+
+| Item | Detail |
+|---|---|
+| Section | B2 Programming — SL core |
+| Topic | Stacks and Queues |
+| Main skill | Using abstract data types to control the order in which data is processed |
+| Connected topics | Arrays, ArrayList, linked lists, recursion, algorithms, OOP, robust programs |
+| Practical focus | Push/pop, enqueue/dequeue, tracing operations, scenario choice |
+| Exam relevance | Definitions, LIFO/FIFO, operation tracing, applications, comparison questions |
+
+::: tip Learning Focus
+A stack follows **LIFO**: Last In, First Out.
+
+A queue follows **FIFO**: First In, First Out.
+:::
+
+</details>
+
 ## Detailed explanations and worked examples
 
-Use these sections when you need another explanation or a different example. For a first pass, complete the core route above and then attempt the practice below.
+Ready to try it? [Go to independent practice](#independent-practice). If you need another explanation or a worked example, keep reading.
 
 ### 3. Key Terms
 
@@ -1435,123 +1433,37 @@ dequeue()
 
 ---
 
-## 37. Independent Practice
+## 37. Independent practice {#independent-practice}
 
-### Question 1 (Review)
+### B2.2.3 · Undo edits on a poster {#practice-b2-2-3}
 
-[Review: Define stack](#review-9d415cf0e3). Attempt the linked question again from memory before checking the explanation. This returns to the original exercise rather than introducing a new question.
+An editor records the name of each completed edit on a stack. Trace `push(title)`, `push(logo)`, `peek()`, `pop()`, `push(date)`, `pop()`, `pop()`, `isEmpty()`. Explain why this structure fits undo and how to handle another undo request.
 
----
+<details>
+<summary>Compare the top of the stack and the returned values</summary>
 
-### Question 2 (Review)
+The right end is the top. After the first two operations the stack is `[title, logo]`. Peeking returns `logo` without removing it. The first pop returns `logo`, leaving `[title]`. The next push gives `[title, date]`. The final two pops return `date` and `title`, so `isEmpty()` returns true.
 
-[Review: Define queue](#review-1b91d18afb). Attempt the linked question again from memory before checking the explanation. This returns to the original exercise rather than introducing a new question.
+Undo needs the most recent change first. Checking the top avoids searching through earlier edits. Storing more history takes more memory. When the stack is empty, disable undo or show a message before trying another pop.
 
----
+</details>
 
-### Question 3
+### B2.2.4 · Dispatch print jobs {#practice-b2-2-4}
 
-Explain LIFO using a real-world example.
+A printer should process jobs in arrival order. Starting empty, trace `enqueue(A)`, `enqueue(B)`, `dequeue()`, `enqueue(C)`, `front()` and `isEmpty()`. Which job prints next? Explain the cost of shifting the remaining jobs after every removal.
 
-### Question 4
+<details>
+<summary>Compare the front and the order of the remaining jobs</summary>
 
-Explain FIFO using a real-world example.
+The queue changes from `[]` to `[A]`, `[A, B]`, `[B]` and `[B, C]`. Removing A lets the first arrival print first. Reading the front returns B and leaves both jobs in place. The empty check is false. B prints next.
 
-### Question 5
+A shifting array may move every remaining job on each removal. A queue that advances a front index can avoid these moves. Both need enough memory to store all waiting jobs.
 
-Trace five stack operations of your own.
-
-### Question 6
-
-Trace five queue operations of your own.
-
-### Question 7
-
-Explain why a stack is used in recursion.
-
-### Question 8
-
-Explain why a queue is used in a printer system.
-
-### Question 9
-
-Compare and contrast underflow and overflow.
-
-### Question 10
-
-Choose stack or queue for each scenario:
-
-```text
-browser back button
-customer support line
-undo feature
-network packet buffer
-function call tracking
-```
+</details>
 
 ---
 
-## 38. Independent practice
-### Independent practice part A
-
-Explain stacks and queues in 8-10 sentences using your own examples.
-
-### Independent practice part B
-
-Trace these stack operations:
-
-```text
-push("red")
-push("blue")
-push("green")
-pop()
-push("yellow")
-peek()
-pop()
-```
-
-### Independent practice part C
-
-Trace these queue operations:
-
-```text
-enqueue("red")
-enqueue("blue")
-enqueue("green")
-dequeue()
-enqueue("yellow")
-front()
-dequeue()
-```
-
-### Independent practice part D
-
-Write short answers:
-
-```text
-1. Why is a stack suitable for undo?
-2. Why is a queue suitable for printer jobs?
-3. What is underflow?
-4. What is overflow?
-5. How is recursion connected to stacks?
-```
-
-### Independent practice part E
-
-Correct these misconceptions:
-
-```text
-A stack removes the oldest item first.
-A queue removes the newest item first.
-Peek removes an item.
-Pop adds an item to a stack.
-Dequeue adds an item to a queue.
-Underflow means adding too many items.
-```
-
----
-
-## 39. One-page Revision Summary
+## 38. One-page Revision Summary
 
 | Point | Summary |
 |---|---|

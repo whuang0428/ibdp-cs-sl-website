@@ -6,7 +6,7 @@ outline: [2, 2]
 
 ## Start here
 
-[Detailed explanations](#detailed-explanations-and-worked-examples) · [Find the syllabus skill](../course-overview/syllabus-checklist)
+[Run the example](#run-example) · [Try it](#independent-practice) · [Detailed explanations](#detailed-explanations-and-worked-examples) · [Find the syllabus skill](../course-overview/syllabus-checklist)
 
 A **data type** tells a program what kind of **value** a **variable** can store and what operations are valid for that value. In simple terms, it helps the program decide whether a value should be treated as a number, text, true/false flag, single symbol, or collection.
 
@@ -129,6 +129,8 @@ Booleans are useful for flags and conditions:
 
 Common mistake:
 
+*Debugging exercise · fragment*
+
 ```java
 boolean isValid = "true"; // wrong: this is text
 boolean isValid = true;   // correct: this is Boolean
@@ -140,13 +142,21 @@ boolean isValid = true;   // correct: this is Boolean
 
 Input often arrives as text. If the program needs arithmetic, the text may need to be converted before calculation.
 
-Example idea:
+Predict the two outputs. The first `+` joins text. `Integer.parseInt` converts the text to a whole number before the second addition.
 
-```text
-"16" as input text -> convert to integer 16 -> add or compare
+<p id="run-example"><em>Complete program · TextOrNumber.java</em></p>
+
+```java
+public class TextOrNumber {
+    public static void main(String[] args) {
+        String age = "16";
+        System.out.println(age + 1);
+        System.out.println(Integer.parseInt(age) + 1);
+    }
+}
 ```
 
-If conversion is invalid, the program may produce an error:
+Expect `161` and `17`. Change the text to `"09"` and check for `091` and `10`. If conversion is invalid, the program may produce an error:
 
 ```text
 "sixteen" cannot be converted safely into the integer 16
@@ -172,7 +182,10 @@ flowchart TD
 
 ---
 
-## Exam focus
+<details>
+<summary>Exam phrasing, common mistakes and extra questions</summary>
+
+### Exam focus
 
 Command terms you may see:
 
@@ -205,7 +218,7 @@ Better answers mention whole numbers, decimal places, true/false values, sequenc
 
 ---
 
-## Common exam mistakes
+### Common exam mistakes
 
 | Mistake | Why it loses marks | Better answer habit |
 |---|---|---|
@@ -220,7 +233,7 @@ Better answers mention whole numbers, decimal places, true/false values, sequenc
 
 ---
 
-## Reusable mark-scheme style phrases
+### Reusable mark-scheme style phrases
 
 - **A data type defines the kind of value a variable can store and the operations that can be performed on it.**
 - **An integer stores whole numbers without decimal places.**
@@ -234,7 +247,7 @@ Better answers mention whole numbers, decimal places, true/false values, sequenc
 
 ---
 
-## Quick-check questions
+### Quick-check questions
 
 1. What does a data type define?
 2. Which type is suitable for a whole-number count?
@@ -265,7 +278,7 @@ Better answers mention whole numbers, decimal places, true/false values, sequenc
 
 ---
 
-## Exam-style practice: data type choice
+### Exam-style practice: data type choice
 
 ### Question A [6 marks]
 
@@ -309,6 +322,8 @@ A phone number or student ID is used as an identifier, not as a number for arith
 
 Read the code:
 
+*Debugging exercise · fragment*
+
 ```java
 String markText = "82";
 int bonus = 5;
@@ -324,18 +339,12 @@ Identify the problem and explain how it could be fixed.
 
 </details>
 
----
+</details>
 
-## Page map
+<details>
+<summary>Lesson goals and syllabus mapping</summary>
 
-- [Lesson goals](#_1-lesson-goals)
-- [Syllabus mapping](#_2-syllabus-mapping)
-- [Core checklist](#core-checklist)
-- [Key terms and detailed lesson](#_3-key-terms)
-
----
-
-## 1. Lesson Goals
+### 1. Lesson Goals
 
 By the end of this lesson, students should be able to:
 
@@ -350,9 +359,7 @@ By the end of this lesson, students should be able to:
 - trace simple expressions involving different data types
 - answer exam-style questions about data types and type errors
 
----
-
-## 2. Syllabus Mapping
+### 2. Syllabus Mapping
 
 | Item | Detail |
 |---|---|
@@ -367,11 +374,11 @@ By the end of this lesson, students should be able to:
 A variable is not only a name. It also has a data type. The data type controls what kind of value can be stored and what operations can be performed.
 :::
 
----
+</details>
 
 ## Detailed explanations and worked examples
 
-Use these sections when you need another explanation or a different example. For a first pass, complete the core route above and then attempt the practice below.
+Ready to try it? [Go to independent practice](#independent-practice). If you need another explanation or a worked example, keep reading.
 
 ### 3. Key Terms
 
@@ -401,6 +408,8 @@ Use these sections when you need another explanation or a different example. For
 **Data type（数据类型）** 表示变量可以存储什么类型的数据。
 
 例如：
+
+*Inside main · fragment*
 
 ```java
 int age = 16;
@@ -441,6 +450,8 @@ String name = "Alice";
 A **data type** describes what kind of data a variable can store.
 
 For example:
+
+*Inside main · fragment*
 
 ```java
 int age = 16;
@@ -519,6 +530,8 @@ DECLARE name : STRING
 
 #### Example in Java
 
+*Inside main · fragment*
+
 ```java
 int age = 16;
 double price = 12.5;
@@ -537,6 +550,8 @@ String name = "Alice";
 
 Examples:
 
+*Inside main · fragment*
+
 ```java
 int age = 16;
 int numberOfStudents = 24;
@@ -554,6 +569,8 @@ int score = 90;
 
 ##### Not suitable for
 
+*Debugging exercise · fragment*
+
 ```java
 int price = 12.5; // wrong
 ```
@@ -569,6 +586,8 @@ int price = 12.5; // wrong
 `double` stores numbers that may have decimals.
 
 Examples:
+
+*Inside main · fragment*
 
 ```java
 double price = 12.5;
@@ -586,6 +605,8 @@ double height = 1.82;
 | Measurement | May need precision |
 
 ##### Example
+
+*Inside main · fragment*
 
 ```java
 int total = 155;
@@ -613,6 +634,8 @@ false
 
 Examples:
 
+*Inside main · fragment*
+
 ```java
 boolean found = false;
 boolean passed = true;
@@ -630,6 +653,8 @@ boolean loggedIn = false;
 
 ##### Example with Selection
 
+*Inside main · fragment*
+
 ```java
 boolean found = true;
 
@@ -639,6 +664,8 @@ if (found) {
 ```
 
 You do not need to write:
+
+*Syntax fragment · read only*
 
 ```java
 if (found == true)
@@ -656,6 +683,8 @@ This works, but it is longer than needed.
 
 Examples:
 
+*Inside main · fragment*
+
 ```java
 char grade = 'A';
 char initial = 'J';
@@ -666,11 +695,15 @@ char answer = 'Y';
 
 Use single quotes for `char`:
 
+*Inside main · fragment*
+
 ```java
 char grade = 'A';
 ```
 
 Do not use double quotes for `char`:
+
+*Debugging exercise · fragment*
 
 ```java
 char grade = "A"; // wrong
@@ -688,6 +721,8 @@ Double quotes create a `String`.
 
 Examples:
 
+*Inside main · fragment*
+
 ```java
 String name = "Alice";
 String fullName = "Alice Chen";
@@ -698,11 +733,15 @@ String password = "abc123";
 
 Use double quotes for `String`:
 
+*Inside main · fragment*
+
 ```java
 String name = "Alice";
 ```
 
 ##### String with Spaces
+
+*Inside main · fragment*
 
 ```java
 String fullName = "Alice Chen";
@@ -712,6 +751,8 @@ String fullName = "Alice Chen";
 
 Use `.equals()`:
 
+*Inside main · fragment*
+
 ```java
 if (name.equals("Alice")) {
     System.out.println("Found");
@@ -719,6 +760,8 @@ if (name.equals("Alice")) {
 ```
 
 Do not use `==` for text comparison when learning Java:
+
+*Debugging exercise · fragment*
 
 ```java
 if (name == "Alice") {  // avoid
@@ -739,6 +782,8 @@ if (name == "Alice") {  // avoid
 
 #### Examples
 
+*Inside main · fragment*
+
 ```java
 char grade = 'A';
 String name = "Alice";
@@ -755,6 +800,8 @@ A type mismatch happens when a value does not match the variable's data type.
 
 #### Examples
 
+*Debugging exercise · fragment*
+
 ```java
 int age = "sixteen";      // wrong
 double price = "12.5";    // wrong
@@ -764,6 +811,8 @@ String name = 'A';        // wrong
 ```
 
 Correct versions:
+
+*Inside main · fragment*
 
 ```java
 int age = 16;
@@ -784,6 +833,8 @@ Text values need quotes. Numeric values usually do not.
 #### 14.1 The Problem
 
 In Java:
+
+*Inside main · fragment*
 
 ```java
 int result = 5 / 2;
@@ -806,6 +857,8 @@ Because both `5` and `2` are integers, so Java performs integer division and rem
 
 To get a decimal result, at least one side should be `double`.
 
+*Inside main · fragment*
+
 ```java
 double result = 5 / 2.0;
 System.out.println(result);
@@ -818,6 +871,8 @@ Output:
 ```
 
 Other valid version:
+
+*Inside main · fragment*
 
 ```java
 double result = (double) 5 / 2;
@@ -833,6 +888,8 @@ double result = (double) 5 / 2;
 
 Example:
 
+*Inside main · fragment*
+
 ```java
 int total = 155;
 int count = 2;
@@ -841,6 +898,8 @@ double average = (double) total / count;
 ```
 
 Without `(double)`:
+
+*Debugging exercise · fragment*
 
 ```java
 double average = total / count;
@@ -870,6 +929,8 @@ Calculate the average of two integer marks.
 
 #### Wrong Version
 
+*Debugging exercise · fragment*
+
 ```java
 int mark1 = 80;
 int mark2 = 75;
@@ -891,6 +952,8 @@ Output:
 `155 / 2` uses integer division, giving 77.
 
 #### Correct Version
+
+*Inside main · fragment*
 
 ```java
 int mark1 = 80;
@@ -925,6 +988,8 @@ A program stores product information.
 
 #### Java Code
 
+*Inside main · fragment*
+
 ```java
 String productName = "Keyboard";
 int quantity = 25;
@@ -938,6 +1003,8 @@ char categoryCode = 'A';
 ### 18. Worked Example 3: Boolean from a Condition
 
 A Boolean value can store the result of a condition.
+
+*Inside main · fragment*
 
 ```java
 int mark = 72;
@@ -960,6 +1027,8 @@ true
 
 This is useful because later code can use:
 
+*Inside main · fragment*
+
 ```java
 if (passed) {
     System.out.println("Well done");
@@ -969,6 +1038,8 @@ if (passed) {
 ---
 
 ### 19. Worked Example 4: Input and Data Types
+
+*Complete program · StudentInput.java*
 
 ```java
 import java.util.Scanner;
@@ -1079,6 +1150,8 @@ Choose the best Java data type.
 
 What is the output?
 
+*Inside main · fragment*
+
 ```java
 int result = 7 / 2;
 System.out.println(result);
@@ -1103,6 +1176,8 @@ Because integer division removes the decimal part.
 
 Fix the code so the average is `77.5`.
 
+*Debugging exercise · fragment*
+
 ```java
 int total = 155;
 int count = 2;
@@ -1114,11 +1189,15 @@ System.out.println(average);
 <details>
 <summary>Suggested Answer</summary>
 
+*Inside main · fragment*
+
 ```java
 double average = (double) total / count;
 ```
 
 or:
+
+*Inside main · fragment*
 
 ```java
 double average = total / 2.0;
@@ -1132,6 +1211,8 @@ double average = total / 2.0;
 
 Which one is correct for a single grade letter?
 
+*Debugging exercise · fragment*
+
 ```java
 char grade = 'A';
 char grade = "A";
@@ -1144,11 +1225,15 @@ String grade = "A";
 
 For `char`:
 
+*Inside main · fragment*
+
 ```java
 char grade = 'A';
 ```
 
 For `String`:
+
+*Inside main · fragment*
 
 ```java
 String grade = "A";
@@ -1163,6 +1248,8 @@ String grade = "A";
 ### Practice 5: Boolean Trace
 
 What is the output?
+
+*Inside main · fragment*
 
 ```java
 int mark = 45;
@@ -1186,74 +1273,32 @@ Because `45 >= 50` is false.
 
 ---
 
-## 23. Independent Practice
+## 23. Independent practice {#independent-practice}
 
-### Question 1
+### Check a parcel label
 
-Choose suitable Java data types for:
+A parcel code is `0048`, its zone is one letter, its weight is 5 kg and it contains 2 equal items. It has been checked. Choose Java types for these values and print the code and average weight per item. Explain two ways that using integers everywhere would change the output.
 
-```text
-student name
-student age
-student average mark
-whether an assignment is submitted
-student grade letter
-```
+<details>
+<summary>Check the types, leading zeros and division</summary>
 
-### Question 2
-
-Write Java declarations for the five values in Question 1.
-
-### Question 3
-
-Explain why a phone number is often better stored as a `String` than an `int`.
-
-### Question 4
-
-Trace the output:
+*Inside main · fragment*
 
 ```java
-int a = 9;
-int b = 2;
-double result = a / b;
-
-System.out.println(result);
+String code = "0048";
+char zone = 'B';
+int kilograms = 5;
+int items = 2;
+boolean checked = true;
+double perItem = (double) kilograms / items;
+System.out.println(code + " " + perItem);
 ```
 
-### Question 5
+Expected output is `0048 2.5`. The code is an identifier, so storing its text preserves both leading zeros. Dividing two `int` values first would give `2` even if you stored that result in a `double` afterwards. Cast one operand before division.
 
-Correct Question 4 so the output is `4.5`.
+For 6 kg and 2 items the average is `3.0`. This test alone cannot reveal the integer-division bug. Both examples assume a positive number of items.
 
-### Question 6
-
-Find and correct the errors:
-
-```java
-int price = 12.5;
-boolean valid = True;
-char grade = "A";
-String initial = 'J';
-```
-
-### Question 7
-
-Write learning pseudocode declarations for:
-
-```text
-age, name, average, passed
-```
-
-### Question 8
-
-Write Java code that inputs two integer marks and calculates a decimal average.
-
-### Question 9
-
-Explain the difference between `char` and `String`.
-
-### Question 10
-
-Explain what a type mismatch is and give one Java example.
+</details>
 
 ---
 
@@ -1301,6 +1346,8 @@ Choosing the correct data type ensures that a variable can store suitable values
 
 The following code should calculate an average of `77.5`, but outputs `77.0`.
 
+*Debugging exercise · fragment*
+
 ```java
 int total = 155;
 int count = 2;
@@ -1344,53 +1391,7 @@ A student ID is an identifier rather than a number used for calculation. If it i
 
 ---
 
-## 25. Independent practice
-### Independent practice part A: Choose Types
-
-For each data item, choose a Java type and explain why:
-
-```text
-product code
-product price
-number of products
-customer name
-whether payment is successful
-grade letter
-```
-
----
-
-### Independent practice part B: Debug
-
-Fix this Java code:
-
-```java
-int average = 85.5;
-String age = 16;
-boolean submitted = "false";
-char grade = "B";
-```
-
----
-
-### Independent practice part C: Average
-
-Write Java code that:
-
-1. stores three integer marks
-2. calculates the total
-3. calculates a decimal average
-4. outputs the average
-
----
-
-### Independent practice part D: Explanation
-
-In 4-5 sentences, explain why `5 / 2` and `5 / 2.0` produce different results in Java.
-
----
-
-## 26. One-page Revision Summary
+## 25. One-page Revision Summary
 
 | Point | Summary |
 |---|---|
@@ -1411,17 +1412,21 @@ In 4-5 sentences, explain why `5 / 2` and `5 / 2.0` produce different results in
 
 ---
 
-## 27. Quick Self-test
+## 26. Quick Self-test
 
-Before moving on, students should be able to answer these:
+Answer from memory, then check your reasoning.
 
-1. What is a data type?
-2. What data type stores whole numbers?
-3. What data type stores decimal numbers?
-4. What data type stores true/false?
-5. What is the difference between `char` and `String`?
-6. Why should Strings use double quotes?
-7. Why does `5 / 2` output `2` in Java?
-8. How can you force decimal division?
-9. Why might a phone number be stored as a String?
-10. What is a type mismatch?
+1. What is the difference between `char` and `String`?
+2. Why does `5 / 2` output `2` in Java?
+3. How can you force decimal division?
+4. Why might a phone number be stored as a String?
+
+<details>
+<summary>Check your answers</summary>
+
+1. A `char` holds a single UTF-16 code unit such as `'A'`. A `String` holds text such as `"AB"`.
+2. Both operands are integers, so Java drops the fractional part of their quotient.
+3. Make one operand a floating-point value before division, as in `5 / 2.0`.
+4. The digits form an identifier. Keeping them as text preserves leading zeros.
+
+</details>

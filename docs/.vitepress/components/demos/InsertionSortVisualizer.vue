@@ -232,15 +232,6 @@
         </p>
       </article>
     </div>
-
-    <details class="exam-box">
-      <summary>Exam-style explanation</summary>
-      <p>
-        Insertion sort builds a sorted part of the list one item at a time. It takes the next unsorted value as the key,
-        compares it with values in the sorted part, shifts larger values one position to the right, and inserts the key
-        into the correct position. This repeats until all values are in sorted order.
-      </p>
-    </details>
   </section>
 </template>
 
@@ -607,8 +598,7 @@ function displayValue(value) {
 .legend-panel,
 .pseudocode-panel,
 .trace-panel,
-.analysis-card,
-.exam-box {
+.analysis-card {
   border: 1px solid var(--vp-c-divider);
   border-radius: 16px;
   padding: 14px 16px;
@@ -851,15 +841,6 @@ th {
 tr.active {
   background: var(--vp-c-brand-soft);
   font-weight: 900;
-}
-
-.exam-box summary {
-  cursor: pointer;
-  font-weight: 900;
-}
-
-.exam-box p {
-  margin-bottom: 0;
 }
 
 @media (max-width: 850px) {

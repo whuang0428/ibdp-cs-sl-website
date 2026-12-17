@@ -36,7 +36,7 @@ These demos are designed for understanding, not just memorising. Students should
 | [Inheritance Demo (HL implementation)](./inheritance-demo) | Object-Oriented Programming | reusing superclass features in subclasses |
 | [Object Reference Demo](./object-reference-demo) | Object-Oriented Programming | understanding references, aliasing, and object identity |
 
-The trace-table demo uses learning pseudocode. For Java/Python exam practice, use the [Paper 2 integrated set](../exam-practice/paper-2-integrated-practice).
+The trace-table demo uses learning pseudocode. For Java exam practice, use the [Paper 2 integrated set](../exam-practice/paper-2-integrated-practice).
 
 ## Suggested Use
 

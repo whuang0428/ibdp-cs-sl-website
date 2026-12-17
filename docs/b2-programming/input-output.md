@@ -6,7 +6,7 @@ outline: [2, 2]
 
 ## Start here
 
-[Detailed explanations](#detailed-explanations-and-worked-examples) · [Find the syllabus skill](../course-overview/syllabus-checklist)
+[Run the example](#run-example) · [Try it](#independent-practice) · [Detailed explanations](#detailed-explanations-and-worked-examples) · [Find the syllabus skill](../course-overview/syllabus-checklist)
 
 **Input** brings data into a program. **Output** sends information, messages, or results out of a program. A useful program often follows this pattern: ask the user for data, store the **user input** in a **variable**, process it, then **display** or **print** the result.
 
@@ -124,6 +124,8 @@ OUTPUT bonusScore
 
 In Java, input may need the correct Scanner method or conversion before arithmetic:
 
+*Inside main · fragment*
+
 ```java
 System.out.print("Enter score: ");
 int score = input.nextInt();
@@ -220,7 +222,10 @@ flowchart TD
 
 ---
 
-## Exam focus
+<details>
+<summary>Exam phrasing, common mistakes and extra questions</summary>
+
+### Exam focus
 
 Command terms you may see:
 
@@ -254,7 +259,7 @@ Better answers explain data flow and program behaviour: input enters the program
 
 ---
 
-## Common exam mistakes
+### Common exam mistakes
 
 | Mistake | Why it is a problem | Better answer habit |
 |---|---|---|
@@ -269,7 +274,7 @@ Better answers explain data flow and program behaviour: input enters the program
 
 ---
 
-## Reusable mark-scheme style phrases
+### Reusable mark-scheme style phrases
 
 - **Input allows data to be entered into a program.**
 - **Output displays information or results to the user.**
@@ -282,7 +287,7 @@ Better answers explain data flow and program behaviour: input enters the program
 
 ---
 
-## Quick-check questions
+### Quick-check questions
 
 1. What is input?
 2. What is output?
@@ -313,7 +318,7 @@ Better answers explain data flow and program behaviour: input enters the program
 
 ---
 
-## Exam-style practice: input and output
+### Exam-style practice: input and output
 
 ### Question A [5 marks]
 
@@ -384,18 +389,12 @@ A clear prompt tells the student what to enter, such as a mark from `0` to `100`
 
 </details>
 
----
+</details>
 
-## Page map
+<details>
+<summary>Lesson goals and syllabus mapping</summary>
 
-- [Lesson goals](#_1-lesson-goals)
-- [Syllabus mapping](#_2-syllabus-mapping)
-- [Core checklist](#core-checklist)
-- [Key terms and detailed lesson](#_3-key-terms)
-
----
-
-## 1. Lesson Goals
+### 1. Lesson Goals
 
 By the end of this lesson, students should be able to:
 
@@ -409,9 +408,7 @@ By the end of this lesson, students should be able to:
 - use prompts to make programs user-friendly
 - answer exam-style code tracing and debugging questions
 
----
-
-## 2. Syllabus Mapping
+### 2. Syllabus Mapping
 
 | Item | Detail |
 |---|---|
@@ -426,11 +423,11 @@ By the end of this lesson, students should be able to:
 Input and output are the bridge between the user and the program. A program becomes useful when it can receive data, process it, and display a result.
 :::
 
----
+</details>
 
 ## Detailed explanations and worked examples
 
-Use these sections when you need another explanation or a different example. For a first pass, complete the core route above and then attempt the practice below.
+Ready to try it? [Go to independent practice](#independent-practice). If you need another explanation or a worked example, keep reading.
 
 ### 3. Key Terms
 
@@ -481,11 +478,15 @@ OUTPUT name
 
 在 Java 中，输出常用：
 
+*Inside main · fragment*
+
 ```java
 System.out.println("Hello");
 ```
 
 输入常用 `Scanner`：
+
+*Inside main · import java.util.Scanner above the class*
 
 ```java
 Scanner input = new Scanner(System.in);
@@ -530,11 +531,15 @@ OUTPUT name
 
 In Java, output often uses:
 
+*Inside main · fragment*
+
 ```java
 System.out.println("Hello");
 ```
 
 Input often uses `Scanner`:
+
+*Inside main · import java.util.Scanner above the class*
 
 ```java
 Scanner input = new Scanner(System.in);
@@ -619,6 +624,8 @@ Alice
 
 #### 7.1 Output Text
 
+*Inside main · fragment*
+
 ```java
 System.out.println("Hello");
 ```
@@ -630,6 +637,8 @@ Hello
 ```
 
 #### 7.2 Output a Variable
+
+*Inside main · fragment*
 
 ```java
 int score = 90;
@@ -643,6 +652,8 @@ Output:
 ```
 
 #### 7.3 Output Text and Variable Together
+
+*Inside main · fragment*
 
 ```java
 int score = 90;
@@ -668,6 +679,8 @@ The `+` joins the text and the variable. This is called **concatenation**.
 
 #### Example
 
+*Inside main · fragment*
+
 ```java
 System.out.print("Hello ");
 System.out.print("World");
@@ -680,6 +693,8 @@ Hello World
 ```
 
 #### Example
+
+*Inside main · fragment*
 
 ```java
 System.out.println("Hello");
@@ -703,17 +718,23 @@ Use `print` when you want the user's input to appear on the same line as the pro
 
 To use `Scanner`, first import it:
 
+*Import · place above the class*
+
 ```java
 import java.util.Scanner;
 ```
 
 Then create a Scanner object:
 
+*Inside main · import java.util.Scanner above the class*
+
 ```java
 Scanner input = new Scanner(System.in);
 ```
 
 Full basic structure:
+
+<p id="run-example"><em>Complete program · InputExample.java</em></p>
 
 ```java
 import java.util.Scanner;
@@ -748,6 +769,8 @@ public class InputExample {
 ### 11. Input an Integer
 
 #### Java Example
+
+*Complete program · InputInteger.java*
 
 ```java
 import java.util.Scanner;
@@ -789,6 +812,8 @@ You are 16 years old.
 
 #### Java Example
 
+*Complete program · InputDouble.java*
+
 ```java
 import java.util.Scanner;
 
@@ -820,6 +845,8 @@ Use `double` when the value may contain decimals.
 ### 13. Input a Single Word
 
 #### Java Example
+
+*Complete program · InputWord.java*
 
 ```java
 import java.util.Scanner;
@@ -857,6 +884,8 @@ It stops at the space.
 ### 14. Input a Full Line
 
 #### Java Example
+
+*Complete program · InputLine.java*
 
 ```java
 import java.util.Scanner;
@@ -910,6 +939,8 @@ OUTPUT average
 ```
 
 #### Java Code
+
+*Complete program · AverageMarks.java*
 
 ```java
 import java.util.Scanner;
@@ -977,6 +1008,8 @@ END IF
 
 #### Java Code
 
+*Complete program · PassFailInput.java*
+
 ```java
 import java.util.Scanner;
 
@@ -1015,6 +1048,8 @@ public class PassFailInput {
 Input a mark and check whether it is valid. A valid mark is from 0 to 100 inclusive.
 
 #### Java Code
+
+*Complete program · MarkInputValidation.java*
 
 ```java
 import java.util.Scanner;
@@ -1059,6 +1094,8 @@ This is one of the most common Java input problems.
 
 #### 18.1 Problem Code
 
+*Debugging exercise · ScannerProblem.java*
+
 ```java
 import java.util.Scanner;
 
@@ -1102,6 +1139,8 @@ Then `nextLine()` reads that leftover newline immediately.
 
 #### Corrected Code
 
+*Complete program · ScannerFixed.java*
+
 ```java
 import java.util.Scanner;
 
@@ -1126,6 +1165,8 @@ public class ScannerFixed {
 
 #### Key Line
 
+*Inside main · fragment*
+
 ```java
 input.nextLine();
 ```
@@ -1143,6 +1184,8 @@ If your `nextLine()` seems to be skipped after `nextInt()` or `nextDouble()`, ad
 #### Problem
 
 If Java expects an integer but the user enters text, a runtime error may occur.
+
+*Debugging exercise · fragment*
 
 ```java
 int age = input.nextInt();
@@ -1175,6 +1218,8 @@ Use validation after input where possible.
 
 Example prompt:
 
+*Inside main · fragment*
+
 ```java
 System.out.print("Enter age as a whole number: ");
 ```
@@ -1187,17 +1232,23 @@ System.out.print("Enter age as a whole number: ");
 
 Weak output:
 
+*Inside main · fragment*
+
 ```java
 System.out.println(77.5);
 ```
 
 Better output:
 
+*Inside main · fragment*
+
 ```java
 System.out.println("Average mark: " + average);
 ```
 
 #### 21.2 Multiple Variables
+
+*Inside main · fragment*
 
 ```java
 String name = "Alice";
@@ -1216,6 +1267,8 @@ Alice scored 85 marks.
 
 For simple courses, outputting full decimals is acceptable.  
 If needed, Java can use `printf`:
+
+*Inside main · fragment*
 
 ```java
 System.out.printf("Average: %.2f%n", average);
@@ -1262,6 +1315,8 @@ Good prompts reduce input mistakes.
 ### Practice 1: Output
 
 What is the output?
+
+*Inside main · fragment*
 
 ```java
 String name = "Ben";
@@ -1312,6 +1367,8 @@ Which Scanner method should be used?
 
 Complete the missing line.
 
+*Debugging exercise · fragment*
+
 ```java
 System.out.print("Enter price: ");
 double price = input.nextDouble();
@@ -1330,6 +1387,8 @@ Tax: 2.5
 <details>
 <summary>Suggested Answer</summary>
 
+*Inside main · fragment*
+
 ```java
 System.out.println("Tax: " + tax);
 ```
@@ -1342,6 +1401,8 @@ System.out.println("Tax: " + tax);
 
 What is the problem?
 
+*Debugging exercise · fragment*
+
 ```java
 int age = input.nextInt();
 String name = input.nextLine();
@@ -1353,6 +1414,8 @@ String name = input.nextLine();
 After `nextInt()`, the newline is left in the input buffer. `nextLine()` may read that leftover newline and appear to be skipped.
 
 Fix:
+
+*Inside main · fragment*
 
 ```java
 int age = input.nextInt();
@@ -1368,6 +1431,8 @@ String name = input.nextLine();
 
 What is wrong with this code if a decimal average is needed?
 
+*Debugging exercise · fragment*
+
 ```java
 int mark1 = 80;
 int mark2 = 75;
@@ -1382,6 +1447,8 @@ double average = (mark1 + mark2) / 2;
 
 Better:
 
+*Inside main · fragment*
+
 ```java
 double average = (mark1 + mark2) / 2.0;
 ```
@@ -1390,66 +1457,36 @@ double average = (mark1 + mark2) / 2.0;
 
 ---
 
-## 25. Independent Practice
+## 25. Independent practice {#independent-practice}
 
-### Question 1
+### Read a quantity and a full name
 
-Write Java code to input a user's name and output:
+At a collection desk, a user enters an integer quantity on the first line and their full name on the second. Print the name followed by a space and the quantity. Use `nextInt()` and `nextLine()`. Try input `3` on the first line and `Ari Bell` on the second.
 
-```text
-Hello, name
-```
+<details>
+<summary>Run Collection.java and check both parts of the name</summary>
 
-### Question 2
-
-Write Java code to input two integers and output their sum.
-
-### Question 3
-
-Write Java code to input a price and output a 10% discount amount.
-
-### Question 4
-
-Write Java code to input a full name and age, then output both clearly.
-
-### Question 5
-
-Write learning pseudocode for a program that inputs length and width, then outputs area.
-
-### Question 6
-
-Explain the difference between `next()` and `nextLine()`.
-
-### Question 7
-
-Explain why `nextLine()` may be skipped after `nextInt()`.
-
-### Question 8
-
-Write Java code to input a mark and output `"Valid"` if it is from 0 to 100 inclusive.
-
-### Question 9
-
-Find and correct the error:
+*Complete program · Collection.java*
 
 ```java
-Scanner input = new Scanner(System.in);
+import java.util.Scanner;
 
-System.out.print("Enter full name: ");
-String name = input.next();
+public class Collection {
+    public static void main(String[] args) {
+        Scanner input = new Scanner(System.in);
+        int quantity = input.nextInt();
+        input.nextLine();
+        String name = input.nextLine();
+        System.out.println(name + " " + quantity);
+    }
+}
 ```
 
-The program should accept names with spaces.
+The expected line is `Ari Bell 3`. The first `nextLine()` consumes the rest of the quantity line, including its line ending. Without it, an empty name may be read. Using `next()` for the name would stop at the first space.
 
-### Question 10
+Try `0` followed by `Sam Lee`. Expect `Sam Lee 0`. This input exercise assumes the first line contains a valid integer.
 
-Create a program using the input-process-output structure:
-
-```text
-Input: radius
-Process: area = 3.14 * radius * radius
-Output: area
-```
+</details>
 
 ---
 
@@ -1474,6 +1511,8 @@ Write Java code to input a user's age and output whether they are old enough to 
 
 <details>
 <summary>Mark Scheme Style Answer</summary>
+
+*Complete program · VoteCheck.java*
 
 ```java
 import java.util.Scanner;
@@ -1512,6 +1551,8 @@ Possible marks:
 ### Question 3 [4 marks]
 
 Explain why the following code may skip the full name input.
+
+*Debugging exercise · fragment*
 
 ```java
 int age = input.nextInt();
@@ -1572,62 +1613,7 @@ Possible marks:
 
 ---
 
-## 27. Independent practice
-### Independent practice part A: Write Code
-
-Write a Java program that:
-
-1. inputs a full name
-2. inputs two marks
-3. calculates the average
-4. outputs the name and average clearly
-
-Be careful if mixing `nextLine()` and `nextInt()`.
-
----
-
-### Independent practice part B: Pseudocode
-
-Write learning pseudocode for a program that:
-
-1. inputs the number of items bought
-2. inputs the price per item
-3. calculates the total cost
-4. outputs the total cost
-
----
-
-### Independent practice part C: Debug
-
-Fix this code:
-
-```java
-import java.util.Scanner;
-
-public class Test {
-    public static void main(String[] args) {
-        Scanner input = new Scanner(System.in);
-
-        System.out.print("Enter age: ");
-        int age = input.nextInt();
-
-        System.out.print("Enter full name: ");
-        String name = input.nextLine();
-
-        System.out.println(name + " is " + age + " years old.");
-    }
-}
-```
-
----
-
-### Independent practice part D: Explain
-
-In 4-5 sentences, explain why clear prompts are important in programs that use user input.
-
----
-
-## 28. One-page Revision Summary
+## 27. One-page Revision Summary
 
 | Point | Summary |
 |---|---|
@@ -1648,17 +1634,21 @@ In 4-5 sentences, explain why clear prompts are important in programs that use u
 
 ---
 
-## 29. Quick Self-test
+## 28. Quick Self-test
 
-Before moving on, students should be able to answer these:
+Answer from memory, then check your reasoning.
 
-1. What is input?
-2. What is output?
-3. What is a prompt?
-4. What does `System.out.println()` do?
-5. What is the difference between `print` and `println`?
-6. What import is needed for Scanner?
-7. Which Scanner method reads an integer?
-8. Which Scanner method reads a full line?
-9. Why can `nextLine()` be skipped after `nextInt()`?
-10. How do you fix the `nextInt()` then `nextLine()` problem?
+1. What is the difference between `print` and `println`?
+2. What import is needed for Scanner?
+3. Why can `nextLine()` be skipped after `nextInt()`?
+4. How do you fix the `nextInt()` then `nextLine()` problem?
+
+<details>
+<summary>Check your answers</summary>
+
+1. `println` moves to a new line after printing. `print` leaves the cursor on the same line.
+2. `import java.util.Scanner;`
+3. `nextInt()` reads the integer token and leaves the rest of its line. The next line read may therefore be empty.
+4. If the name starts on the following line, use one `nextLine()` to finish the integer line and another to read the name.
+
+</details>

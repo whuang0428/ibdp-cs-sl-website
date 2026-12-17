@@ -8,6 +8,8 @@ import OOPObjectInteractionDemo from '../.vitepress/components/demos/OOPObjectIn
 
 # OOP Object Interaction Demo
 
+[Lesson · Classes and Objects](../b3-oop/classes-objects) · [Run the demo](#interactive-demo) · [Test yourself](#quick-practice)
+
 ## Learning Goals
 
 By the end of this demo, students should be able to:
@@ -87,3 +89,4 @@ Each object has its own attribute values. The deposit method updates the balance
 
 </details>
 
+[Apply this in the lesson practice](../b3-oop/classes-objects#independent-practice) · [All demos](./)

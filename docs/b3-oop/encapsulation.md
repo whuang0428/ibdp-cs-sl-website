@@ -4,52 +4,11 @@ outline: [2, 2]
 
 # Encapsulation
 
-## Page map
-
-- [Lesson goals](#_1-lesson-goals)
-- [Syllabus mapping](#_2-syllabus-mapping)
-- [Core checklist](#core-checklist)
-- [Key terms and detailed lesson](#_3-key-terms)
-
----
-
-## 1. Lesson Goals
-
-By the end of this lesson, students should be able to:
-
-- explain what **encapsulation** means in object-oriented programming
-- explain why attributes are often declared `private`
-- distinguish `private` and `public`
-- explain why direct access to attributes can be risky
-- use methods to control access to object data
-- explain how encapsulation protects object state
-- understand how validation can be used before changing an attribute
-- connect encapsulation to accessors and mutators
-- identify poor and improved class design
-- answer exam-style questions about encapsulation and data protection
-
----
-
-## 2. Syllabus Mapping
-
-| Item | Detail |
-|---|---|
-| Unit | B3 Object-Oriented Programming |
-| Label | SL Core, with Java support |
-| Main skill | Protecting object data and controlling access |
-| Connected topics | Classes, objects, attributes, methods, constructors, accessors/mutators, UML |
-| Programming language focus | Java |
-| Exam relevance | OOP principles, public/private visibility, data protection, class design explanation |
-
-::: tip Learning Focus
-Encapsulation is not only about writing `private`. The key idea is **controlled access**: object data should not be changed freely from outside the class.
-:::
-
----
-
 ## Start here: encapsulation controls access to object data
 
-[Detailed explanations](#detailed-explanations-and-worked-examples) · [Find the syllabus skill](../course-overview/syllabus-checklist)
+[Run two files](#run-example) · [Try it](#independent-practice) · [Detailed explanations](#detailed-explanations-and-worked-examples) · [Find the syllabus skill](../course-overview/syllabus-checklist)
+
+**Interactive** · [Test a private field](../interactive-demos/encapsulation-demo#interactive-demo)
 
 **Encapsulation** means keeping an object's data and the methods that use that data together inside a **class**. In simple terms, the class should protect its own **attributes** and provide **methods** for safe access.
 
@@ -93,6 +52,8 @@ By the end of this page, you should be able to:
 
 This example uses a `Student` class. The `mark` attribute is private, so outside code must use methods to read or change it.
 
+*Companion file · Student.java*
+
 ```java
 public class Student {
     private String name;
@@ -120,6 +81,8 @@ public class Student {
 ```
 
 Example object creation and method calls:
+
+*Inside main · fragment*
 
 ```java
 Student s1 = new Student("Alice", 80);
@@ -189,7 +152,10 @@ Outside code uses public methods as controlled access points. The private attrib
 
 ---
 
-## Exam focus
+<details>
+<summary>Exam phrasing, common mistakes and extra questions</summary>
+
+### Exam focus
 
 | Command term | What to write |
 |---|---|
@@ -219,7 +185,7 @@ Better answers explain that private attributes are hidden from direct outside ac
 
 ---
 
-## Reusable mark-scheme style phrases
+### Reusable mark-scheme style phrases
 
 - "Encapsulation combines data and methods that operate on that data within a class."
 - "Private attributes cannot be accessed directly from outside the class."
@@ -232,7 +198,7 @@ Better answers explain that private attributes are hidden from direct outside ac
 
 ---
 
-## Common mistakes table
+### Common mistakes table
 
 | Mistake | Why it is wrong | Better understanding |
 |---|---|---|
@@ -247,7 +213,7 @@ Better answers explain that private attributes are hidden from direct outside ac
 
 ---
 
-## Quick-check questions with short answers
+### Quick-check questions with short answers
 
 1. What is encapsulation?  
    **Answer:** Combining data and related methods in a class while controlling direct access to the data.
@@ -281,7 +247,7 @@ Better answers explain that private attributes are hidden from direct outside ac
 
 ---
 
-## Exam-style practice: encapsulation
+### Exam-style practice: encapsulation
 
 ### Question A [4 marks]
 
@@ -299,6 +265,8 @@ Encapsulation combines data and the methods that operate on that data within a c
 ### Question B [6 marks]
 
 Study the code below.
+
+*Companion file · BankAccount.java*
 
 ```java
 public class BankAccount {
@@ -342,11 +310,46 @@ Private attributes prevent outside code from directly assigning invalid marks, s
 
 </details>
 
----
+</details>
+
+<details>
+<summary>Lesson goals and syllabus mapping</summary>
+
+### 1. Lesson Goals
+
+By the end of this lesson, students should be able to:
+
+- explain what **encapsulation** means in object-oriented programming
+- explain why attributes are often declared `private`
+- distinguish `private` and `public`
+- explain why direct access to attributes can be risky
+- use methods to control access to object data
+- explain how encapsulation protects object state
+- understand how validation can be used before changing an attribute
+- connect encapsulation to accessors and mutators
+- identify poor and improved class design
+- answer exam-style questions about encapsulation and data protection
+
+### 2. Syllabus Mapping
+
+| Item | Detail |
+|---|---|
+| Unit | B3 Object-Oriented Programming |
+| Label | SL Core, with Java support |
+| Main skill | Protecting object data and controlling access |
+| Connected topics | Classes, objects, attributes, methods, constructors, accessors/mutators, UML |
+| Programming language focus | Java |
+| Exam relevance | OOP principles, public/private visibility, data protection, class design explanation |
+
+::: tip Learning Focus
+Encapsulation is not only about writing `private`. The key idea is **controlled access**: object data should not be changed freely from outside the class.
+:::
+
+</details>
 
 ## Detailed explanations and worked examples
 
-Use these sections when you need another explanation or a different example. For a first pass, complete the core route above and then attempt the practice below.
+Ready to try it? [Go to independent practice](#independent-practice). If you need another explanation or a worked example, keep reading.
 
 ### 3. Key Terms
 
@@ -395,6 +398,8 @@ methods 可以设为 public
 
 如果 attributes 是 public，外部代码可以随便修改对象状态：
 
+*Debugging exercise · fragment*
+
 ```java
 s1.mark = 150;
 ```
@@ -404,17 +409,23 @@ s1.mark = 150;
 
 使用 encapsulation 后，`mark` 可以设为 private：
 
+*Class member · outside main*
+
 ```java
 private int mark;
 ```
 
 外部不能直接改 `mark`。如果要修改，就必须通过方法：
 
+*Fragment · inside an instance method*
+
 ```java
 setMark(85);
 ```
 
 在 `setMark()` 里面可以加入 validation：
+
+*Fragment · inside an instance method*
 
 ```java
 if (mark >= 0 && mark <= 100) {
@@ -451,6 +462,8 @@ Why is this useful?
 
 If attributes are public, outside code can freely change object state:
 
+*Debugging exercise · fragment*
+
 ```java
 s1.mark = 150;
 ```
@@ -460,17 +473,23 @@ If outside code can directly set the mark to 150, the object state becomes inval
 
 With encapsulation, `mark` can be private:
 
+*Class member · outside main*
+
 ```java
 private int mark;
 ```
 
 Outside code cannot directly change `mark`. To update it, code must use a method:
 
+*Fragment · inside an instance method*
+
 ```java
 setMark(85);
 ```
 
 Inside `setMark()`, validation can be added:
+
+*Fragment · inside an instance method*
 
 ```java
 if (mark >= 0 && mark <= 100) {
@@ -528,6 +547,8 @@ Encapsulation protects the internal state of an object, just like a bank protect
 
 #### Poor Student Class
 
+*Companion file · Student.java*
+
 ```java
 public class Student {
     public String name;
@@ -536,6 +557,8 @@ public class Student {
 ```
 
 #### Main Program
+
+*Run TestStudent.java with Student.java*
 
 ```java
 public class TestStudent {
@@ -575,6 +598,8 @@ This is a problem because a mark of 150 is invalid if the valid range is 0 to 10
 
 #### Improved Student Class
 
+<p id="run-example"><em>Companion file · Student.java</em></p>
+
 ```java
 public class Student {
     private String name;
@@ -597,6 +622,8 @@ public class Student {
 ```
 
 #### Main Program
+
+*Run TestStudent.java with Student.java*
 
 ```java
 public class TestStudent {
@@ -627,6 +654,8 @@ Now the attributes are protected because they are `private`.
 
 #### Example
 
+*Companion file · Student.java*
+
 ```java
 public class Student {
     private String name;
@@ -654,6 +683,8 @@ Attributes are often declared private so that outside code cannot directly chang
 
 #### Student.java
 
+*Companion file · Student.java*
+
 ```java
 public class Student {
     private String name;
@@ -662,6 +693,8 @@ public class Student {
 ```
 
 #### TestStudent.java
+
+*Debugging exercise · TestStudent.java with Student.java · expect a compiler error*
 
 ```java
 public class TestStudent {
@@ -695,6 +728,8 @@ If attributes are private, outside code needs public methods to interact with th
 
 #### Student.java
 
+*Companion file · Student.java*
+
 ```java
 public class Student {
     private String name;
@@ -722,6 +757,8 @@ public class Student {
 ```
 
 #### TestStudent.java
+
+*Run TestStudent.java with Student.java*
 
 ```java
 public class TestStudent {
@@ -751,6 +788,8 @@ The invalid value 150 is rejected, so the mark remains 90.
 ### 11. Object State Trace with Encapsulation
 
 #### Code
+
+*Inside main · fragment*
 
 ```java
 Student s1 = new Student("Alice", 85);
@@ -794,6 +833,8 @@ accessors + mutators
 
 #### Getter Example
 
+*Class member · outside main*
+
 ```java
 public int getMark() {
     return mark;
@@ -801,6 +842,8 @@ public int getMark() {
 ```
 
 #### Setter Example
+
+*Class member · outside main*
 
 ```java
 public void setMark(int mark) {
@@ -820,6 +863,8 @@ Validation is one of the strongest reasons for encapsulation.
 
 #### Without Encapsulation
 
+*Debugging exercise · fragment*
+
 ```java
 s1.mark = -20;
 ```
@@ -828,11 +873,15 @@ The object now has invalid state.
 
 #### With Encapsulation
 
+*Inside main · fragment*
+
 ```java
 s1.setMark(-20);
 ```
 
 Inside the method:
+
+*Class member · outside main*
 
 ```java
 public void setMark(int mark) {
@@ -859,6 +908,8 @@ The invalid value is rejected.
 
 Imagine many parts of a program directly change `mark`:
 
+*Inside main · fragment*
+
 ```java
 s1.mark = 75;
 s1.mark = -10;
@@ -868,6 +919,8 @@ s1.mark = 120;
 If the rule changes, every place must be checked.
 
 With encapsulation, all changes go through one method:
+
+*Inside main · fragment*
 
 ```java
 s1.setMark(value);
@@ -887,6 +940,8 @@ Outside code does not need to know exactly how the object stores data internally
 
 Example:
 
+*Inside main · fragment*
+
 ```java
 s1.setMark(85);
 System.out.println(s1.getMark());
@@ -904,6 +959,8 @@ The outside code uses public methods. It does not need to know the internal deta
 ### 16. Complete Example: BankAccount
 
 #### BankAccount.java
+
+*Companion file · BankAccount.java*
 
 ```java
 public class BankAccount {
@@ -943,6 +1000,8 @@ public class BankAccount {
 ```
 
 #### TestBankAccount.java
+
+*Run TestBankAccount.java with BankAccount.java*
 
 ```java
 public class TestBankAccount {
@@ -1042,6 +1101,8 @@ Attributes are usually private. Methods that safely interact with the object are
 
 What is risky about this code?
 
+*Companion file · Student.java*
+
 ```java
 public class Student {
     public int mark;
@@ -1060,6 +1121,8 @@ The attribute `mark` is public, so outside code can directly set it to invalid v
 ### Practice 3: Trace State
 
 Given a setter that only accepts marks from 0 to 100:
+
+*Inside main · fragment*
 
 ```java
 Student s1 = new Student("Alice", 80);
@@ -1101,6 +1164,8 @@ Give one reason why `balance` in a bank account should be private.
 
 Improve this class design:
 
+*Debugging exercise · Player.java*
+
 ```java
 public class Player {
     public String name;
@@ -1112,6 +1177,8 @@ public class Player {
 <summary>Suggested Answer</summary>
 
 Example improvement:
+
+*Companion file · Player.java*
 
 ```java
 public class Player {
@@ -1139,68 +1206,46 @@ public class Player {
 
 ---
 
-## 20. Independent Practice
+## 20. Independent practice {#independent-practice}
 
-### Question 1
+### B3.1.5 · Protect a locker balance {#practice-b3-1-5}
 
-Define encapsulation in your own words.
+A rental locker starts with 5 credits. A customer can spend a positive amount up to the remaining balance but cannot set the balance directly. Implement the rule in Java and make each attempt return whether it succeeded. Explain how the interface protects the state.
 
-### Question 2 (Review)
+<details>
+<summary>Run Locker.java and trace rejected requests</summary>
 
-[Review: Explain why attributes are often declared private](#review-5c216a7bc8). Attempt the linked question again from memory before checking the explanation. This returns to the original exercise rather than introducing a new question.
-
----
-
-### Question 3
-
-Explain the difference between `private` and `public`.
-
-### Question 4
-
-For a `BankAccount` class, explain why `balance` should not be public.
-
-### Question 5
-
-Write a `Student` class with private attributes:
-
-```text
-name
-mark
-```
-
-Add a constructor and a `displayInfo()` method.
-
-### Question 6
-
-Add a `setMark(int mark)` method that only accepts marks from 0 to 100.
-
-### Question 7
-
-Trace the object state:
+*Complete program · Locker.java*
 
 ```java
-Student s1 = new Student("Ben", 40);
-s1.setMark(55);
-s1.setMark(-5);
-```
+public class Locker {
+    private int credits = 5;
 
-### Question 8
+    public boolean spend(int amount) {
+        if (amount <= 0 || amount > credits) {
+            return false;
+        }
+        credits -= amount;
+        return true;
+    }
 
-Explain how encapsulation improves maintainability.
+    public int getCredits() {
+        return credits;
+    }
 
-### Question 9
-
-Explain how encapsulation supports validation.
-
-### Question 10
-
-Identify what is wrong with this design:
-
-```java
-public class BankAccount {
-    public double balance;
+    public static void main(String[] args) {
+        Locker locker = new Locker();
+        for (int amount : new int[]{0, 2, 4, 3}) {
+            boolean accepted = locker.spend(amount);
+            System.out.println(accepted + " " + locker.getCredits());
+        }
+    }
 }
 ```
+
+Expect `false 5`, `true 3`, `false 3` and `true 0` on separate lines. A rejected attempt leaves the balance unchanged. The private field prevents direct assignment from an unrelated class. A public getter lets other code read the balance. The only public operation for changing it checks both limits.
+
+</details>
 
 ---
 
@@ -1240,6 +1285,8 @@ Attributes are often declared private to prevent outside code from directly acce
 
 A `Student` class has a public `mark` attribute.
 
+*Class member · outside main*
+
 ```java
 public int mark;
 ```
@@ -1274,6 +1321,8 @@ Trace the final state.
 
 Assume `setMark()` only accepts values from 0 to 100 inclusive.
 
+*Inside main · fragment*
+
 ```java
 Student s1 = new Student("Alice", 80);
 s1.setMark(90);
@@ -1302,68 +1351,7 @@ mark = 75
 
 ---
 
-## 22. Independent practice
-### Independent practice part A: Concept Explanation
-
-In 5-6 sentences, explain encapsulation using a bank account or student mark example.
-
----
-
-### Independent practice part B: Java Code
-
-Create a `BankAccount` class with:
-
-```text
-private accountNumber
-private balance
-constructor
-deposit()
-withdraw()
-getBalance()
-displayInfo()
-```
-
-Make sure invalid withdrawals are rejected.
-
----
-
-### Independent practice part C: Design Task
-
-Choose one class:
-
-```text
-GameCharacter
-Laptop
-Course
-Book
-```
-
-List:
-
-```text
-private attributes
-public methods
-which methods should validate input
-```
-
----
-
-### Independent practice part D: Trace
-
-Trace this account state:
-
-```java
-BankAccount account = new BankAccount("A001", 100);
-account.deposit(50);
-account.withdraw(30);
-account.withdraw(200);
-```
-
-Assume invalid withdrawals are rejected.
-
----
-
-## 23. One-page Revision Summary
+## 22. One-page Revision Summary
 
 | Point | Summary |
 |---|---|
@@ -1384,17 +1372,21 @@ Assume invalid withdrawals are rejected.
 
 ---
 
-## 24. Quick Self-test
+## 23. Quick Self-test
 
-Before moving on, students should be able to answer these:
+Answer from memory, then check your reasoning.
 
 1. What is encapsulation?
-2. What does `private` mean?
-3. What does `public` mean?
-4. Why are attributes usually private?
-5. Why are methods often public?
-6. What is data hiding?
-7. How can a setter protect object state?
-8. Why is validation useful?
-9. How does encapsulation improve maintainability?
-10. What is wrong with public attributes?
+2. Why are attributes usually private?
+3. How can a setter protect object state?
+4. How does encapsulation improve maintainability?
+
+<details>
+<summary>Check your answers</summary>
+
+1. Group state and behaviour in a class and control how callers can read or change the state.
+2. Outside callers have to use the operations exposed by the class, which can enforce its rules.
+3. Check the proposed value before storing it. Keep the old value if the check fails.
+4. A rule can change inside one method while callers keep the same interface.
+
+</details>

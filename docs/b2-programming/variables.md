@@ -4,57 +4,9 @@ outline: [2, 2]
 
 # Variables
 
-::: info Programming practice
-Pseudocode tasks on this page are algorithm-planning drills. Paper 2 programming questions use your chosen Java or Python option. After planning an answer, implement it in that language; use the [integrated practice set](../exam-practice/paper-2-integrated-practice) for paired Java/Python questions.
-:::
-
-## Page map
-
-- [Lesson goals](#_1-lesson-goals)
-- [Syllabus mapping](#_2-syllabus-mapping)
-- [Core checklist](#core-checklist)
-- [Key terms and detailed lesson](#_3-key-terms)
-
----
-
-## 1. Lesson Goals
-
-By the end of this lesson, students should be able to:
-
-- explain what a variable is and why variables are used
-- identify variable name, value, and data type
-- write variable assignment in learning pseudocode and Java
-- distinguish assignment from comparison
-- trace variable values as a program runs
-- update variable values correctly
-- use variables as counters and accumulators
-- swap two variable values using a temporary variable
-- choose meaningful variable names
-- identify common variable-related errors in Java
-- answer exam-style tracing and explanation questions
-
----
-
-## 2. Syllabus Mapping
-
-| Item | Detail |
-|---|---|
-| Unit | B2 Programming |
-| Label | SL Core |
-| Main skill | Storing, updating, and tracing values |
-| Connected topics | Input/output, data types, selection, loops, arrays, searching, sorting |
-| Programming language focus | learning pseudocode + Java |
-| Exam relevance | Trace tables, assignment, output prediction, algorithm writing, debugging |
-
-::: tip Learning Focus
-Variables are the memory of a program. Most programming mistakes happen because students do not track how variable values change step by step.
-:::
-
----
-
 ## Start here: variables store changing values
 
-[Detailed explanations](#detailed-explanations-and-worked-examples) · [Find the syllabus skill](../course-overview/syllabus-checklist)
+[Run the example](#run-example) · [Try it](#independent-practice) · [Detailed explanations](#detailed-explanations-and-worked-examples) · [Find the syllabus skill](../course-overview/syllabus-checklist)
 
 A **variable** is a named place in memory that stores a value while a program runs. Variables let a program remember input, store calculated results, update totals, count events, and produce output.
 
@@ -103,11 +55,18 @@ Assignment does not work like a maths equation. In programming, the computer:
 2. stores the result in the variable on the **left side**
 3. replaces the old value with the new value
 
-Example:
+Predict the output, then try starting with 12.
+
+<p id="run-example"><em>Complete program · UpdateScore.java</em></p>
 
 ```java
-int x = 5;
-x = x + 1;
+public class UpdateScore {
+    public static void main(String[] args) {
+        int x = 5;
+        x = x + 1;
+        System.out.println(x);
+    }
+}
 ```
 
 Read the update as:
@@ -139,6 +98,8 @@ After the assignment, the old value `5` is replaced. The variable `x` now stores
 
 Constants make code easier to maintain because a fixed value can be changed in one place.
 
+*Inside main · fragment*
+
 ```java
 final int PASS_MARK = 50;
 
@@ -163,6 +124,8 @@ Use names that describe the value's purpose:
 | `p` | `productPrice` | gives scenario meaning |
 
 Java variable names usually use **camelCase**:
+
+*Illustration · read only*
 
 ```java
 studentName
@@ -203,6 +166,8 @@ When tracing variables:
 6. Do not use old values after they have been replaced.
 
 Example:
+
+*Inside main · fragment*
 
 ```java
 int x = 3;
@@ -250,7 +215,10 @@ Use this process when reading code: identify the starting value, apply each assi
 
 ---
 
-## Exam focus
+<details>
+<summary>Exam phrasing, common mistakes and extra questions</summary>
+
+### Exam focus
 
 | Command term | What to write |
 |---|---|
@@ -271,7 +239,7 @@ For mark levels:
 
 ---
 
-## Reusable mark-scheme style phrases
+### Reusable mark-scheme style phrases
 
 - "A variable is a named storage location for a value."
 - "A value is the data currently stored in a variable."
@@ -285,7 +253,7 @@ For mark levels:
 
 ---
 
-## Common mistakes table
+### Common mistakes table
 
 | Mistake | Why it is wrong | Better approach |
 |---|---|---|
@@ -302,7 +270,7 @@ For mark levels:
 
 ---
 
-## Quick-check questions with short answers
+### Quick-check questions with short answers
 
 1. What is a variable?  
    **Answer:** A named storage location for a value.
@@ -336,7 +304,7 @@ For mark levels:
 
 ---
 
-## Exam-style practice: variables
+### Exam-style practice: variables
 
 ### Question A [6 marks]
 
@@ -354,6 +322,8 @@ A variable is a named storage location whose value may change while the program 
 ### Question B [6 marks]
 
 Trace the code and state the output.
+
+*Inside main · fragment*
 
 ```java
 int x = 4;
@@ -398,7 +368,7 @@ Meaningful variable names such as `studentMark`, `passMark`, and `passCount` mak
 
 </details>
 
----
+</details>
 
 ## Scope across subprograms
 
@@ -406,9 +376,45 @@ Study [local variables, class/module state and return values](./strings-function
 
 ---
 
+<details>
+<summary>Lesson goals and syllabus mapping</summary>
+
+### 1. Lesson Goals
+
+By the end of this lesson, students should be able to:
+
+- explain what a variable is and why variables are used
+- identify variable name, value, and data type
+- write variable assignment in learning pseudocode and Java
+- distinguish assignment from comparison
+- trace variable values as a program runs
+- update variable values correctly
+- use variables as counters and accumulators
+- swap two variable values using a temporary variable
+- choose meaningful variable names
+- identify common variable-related errors in Java
+- answer exam-style tracing and explanation questions
+
+### 2. Syllabus Mapping
+
+| Item | Detail |
+|---|---|
+| Unit | B2 Programming |
+| Label | SL Core |
+| Main skill | Storing, updating, and tracing values |
+| Connected topics | Input/output, data types, selection, loops, arrays, searching, sorting |
+| Programming language focus | learning pseudocode + Java |
+| Exam relevance | Trace tables, assignment, output prediction, algorithm writing, debugging |
+
+::: tip Learning Focus
+Variables are the memory of a program. Most programming mistakes happen because students do not track how variable values change step by step.
+:::
+
+</details>
+
 ## Detailed explanations and worked examples
 
-Use these sections when you need another explanation or a different example. For a first pass, complete the core route above and then attempt the practice below.
+Ready to try it? [Go to independent practice](#independent-practice). If you need another explanation or a worked example, keep reading.
 
 ### 3. Key Terms
 
@@ -446,6 +452,8 @@ Use these sections when you need another explanation or a different example. For
 
 在 Java 中可以写成：
 
+*Inside main · fragment*
+
 ```java
 int score = 85;
 ```
@@ -459,6 +467,8 @@ int score = 85;
 | `85` | 存进去的值 |
 
 变量的值可以改变。例如：
+
+*Inside main · fragment*
 
 ```java
 score = 90;
@@ -491,6 +501,8 @@ value inside the box: 85
 
 In Java, this can be written as:
 
+*Inside main · fragment*
+
 ```java
 int score = 85;
 ```
@@ -504,6 +516,8 @@ Here:
 | `85` | value stored in the variable |
 
 The value of a variable can change. For example:
+
+*Inside main · fragment*
 
 ```java
 score = 90;
@@ -530,17 +544,23 @@ The key ideas for variables are:
 
 A game stores the player's score.
 
+*Inside main · fragment*
+
 ```java
 int score = 0;
 ```
 
 When the player collects a coin:
 
+*Inside main · fragment*
+
 ```java
 score = score + 10;
 ```
 
 When the player collects another coin:
+
+*Inside main · fragment*
 
 ```java
 score = score + 10;
@@ -596,6 +616,8 @@ score = 15
 
 #### 7.1 Declaring and Initializing
 
+*Inside main · fragment*
+
 ```java
 int score = 85;
 ```
@@ -609,6 +631,8 @@ This line does two things:
 
 #### 7.2 Declaration First, Assignment Later
 
+*Inside main · fragment*
+
 ```java
 int score;
 score = 85;
@@ -617,6 +641,8 @@ score = 85;
 This is also allowed, but the variable should be assigned a value before being used.
 
 #### 7.3 Multiple Examples
+
+*Inside main · fragment*
 
 ```java
 int age = 16;
@@ -639,6 +665,8 @@ This is a very important difference.
 
 #### Assignment
 
+*Inside main · fragment*
+
 ```java
 score = 80;
 ```
@@ -646,6 +674,8 @@ score = 80;
 This stores 80 in `score`.
 
 #### Comparison
+
+*Inside main · fragment*
 
 ```java
 if (score == 80) {
@@ -664,6 +694,8 @@ Do not write `if (score = 80)` in Java. Use `==` for comparison.
 ### 9. Tracing Variable Reassignment
 
 #### Java Code
+
+*Inside main · fragment*
 
 ```java
 int x = 5;
@@ -698,6 +730,8 @@ The value of `x` changes over time. The program does not remember old values unl
 
 Students often find this confusing.
 
+*Inside main · fragment*
+
 ```java
 x = x + 1;
 ```
@@ -722,11 +756,15 @@ Example:
 
 Shortcut:
 
+*Inside main · fragment*
+
 ```java
 x++;
 ```
 
 means:
+
+*Inside main · fragment*
 
 ```java
 x = x + 1;
@@ -739,6 +777,8 @@ x = x + 1;
 A **counter** counts how many times something happens.
 
 #### Java Example
+
+*Inside main · fragment*
 
 ```java
 int count = 0;
@@ -757,6 +797,8 @@ Output:
 ```
 
 #### In a Loop
+
+*Inside main · fragment*
 
 ```java
 int passCount = 0;
@@ -781,6 +823,8 @@ An **accumulator** builds up a total.
 
 #### Java Example
 
+*Inside main · fragment*
+
 ```java
 int total = 0;
 
@@ -798,6 +842,8 @@ Output:
 ```
 
 #### In a Loop
+
+*Inside main · fragment*
 
 ```java
 int total = 0;
@@ -832,6 +878,8 @@ Output:
 
 Suppose:
 
+*Inside main · fragment*
+
 ```java
 int a = 5;
 int b = 9;
@@ -845,6 +893,8 @@ b = 5
 ```
 
 #### 13.2 Wrong Swap
+
+*Debugging exercise · fragment*
 
 ```java
 a = b;
@@ -862,6 +912,8 @@ Trace:
 The original value of `a` is lost.
 
 #### 13.3 Correct Swap
+
+*Inside main · fragment*
 
 ```java
 int temp = a;
@@ -897,6 +949,8 @@ A **constant** is a value that should not change.
 
 In Java, constants are often written using `final`.
 
+*Inside main · fragment*
+
 ```java
 final double PI = 3.14159;
 final int MAX_MARK = 100;
@@ -905,6 +959,8 @@ final int MAX_MARK = 100;
 If a value should remain fixed, a constant makes the code clearer and safer.
 
 #### Example
+
+*Inside main · fragment*
 
 ```java
 final int PASS_MARK = 50;
@@ -950,6 +1006,8 @@ Use meaningful names.
 
 Java usually uses **camelCase** for variable names:
 
+*Illustration · read only*
+
 ```java
 studentName
 totalMarks
@@ -965,6 +1023,8 @@ passCount
 Input a mark, add 5 bonus marks, output final mark.
 
 #### Java Code
+
+*Complete program · BonusMark.java*
 
 ```java
 import java.util.Scanner;
@@ -1009,6 +1069,8 @@ OUTPUT area
 ```
 
 #### Java Code
+
+*Complete program · RectangleArea.java*
 
 ```java
 import java.util.Scanner;
@@ -1063,6 +1125,8 @@ public class RectangleArea {
 
 ### Practice 1: Trace Reassignment
 
+*Inside main · fragment*
+
 ```java
 int x = 4;
 x = x + 3;
@@ -1093,6 +1157,8 @@ Output:
 ### Practice 2: Counter
 
 What is the output?
+
+*Inside main · fragment*
 
 ```java
 int count = 0;
@@ -1128,6 +1194,8 @@ Output:
 
 ### Practice 3: Accumulator
 
+*Inside main · fragment*
+
 ```java
 int total = 0;
 
@@ -1154,6 +1222,8 @@ Output:
 ### Practice 4: Swap
 
 Trace the variables.
+
+*Inside main · fragment*
 
 ```java
 int a = 2;
@@ -1207,66 +1277,38 @@ numberOfStudents
 
 ---
 
-## 20. Independent Practice
+## 20. Independent practice {#independent-practice}
 
-### Question 1
+### Swap two players' scores
 
-Write Java code to declare an integer variable called `score` with value `0`.
+A scoreboard recorded 7 points for Red and 11 for Blue. Swap the stored scores using a temporary variable, then add 2 to Red. Record the value of each variable after each update. Explain what would happen if you assigned Red to Blue immediately after overwriting Red.
 
-### Question 2
+<details>
+<summary>Compare the trace before running your code</summary>
 
-Trace this code:
-
-```java
-int number = 10;
-number = number - 3;
-number = number * 2;
-System.out.println(number);
-```
-
-### Question 3
-
-Write learning pseudocode that inputs `price`, calculates `tax = price * 0.1`, and outputs `tax`.
-
-### Question 4
-
-Explain the difference between assignment and comparison in Java.
-
-### Question 5
-
-Write Java code to swap two variables `x` and `y`.
-
-### Question 6
-
-Choose suitable data types and variable names for:
-
-```text
-student full name
-number of lessons
-average mark
-whether an assignment is submitted
-```
-
-### Question 7
-
-Find and correct the error:
+*Inside main · fragment*
 
 ```java
-int score;
-System.out.println(score);
+int red = 7;
+int blue = 11;
+int saved = red;
+red = blue;
+blue = saved;
+red = red + 2;
+System.out.println(red);
+System.out.println(blue);
 ```
 
-### Question 8
+| After | red | blue | saved |
+|---|---:|---:|---:|
+| Save Red | 7 | 11 | 7 |
+| Copy Blue to Red | 11 | 11 | 7 |
+| Restore the saved score to Blue | 11 | 7 | 7 |
+| Award the bonus | 13 | 7 | 7 |
 
-Use a counter variable to count three events manually.
+The output is `13` followed by `7`. Using `blue = red` after `red = blue` would lose the original 7. Test unequal starting values so this mistake is visible.
 
-### Question 9
-
-Use an accumulator variable to add 5, 10, and 20.
-
-### Question 10
-
-Explain why meaningful variable names improve code readability.
+</details>
 
 ---
 
@@ -1275,6 +1317,8 @@ Explain why meaningful variable names improve code readability.
 ### Question 1 [4 marks]
 
 Trace the following code and state the output.
+
+*Inside main · fragment*
 
 ```java
 int a = 5;
@@ -1341,6 +1385,8 @@ A counter is a variable used to count how many times an event occurs, such as co
 
 The following code is intended to swap two variables, but it does not work correctly.
 
+*Debugging exercise · fragment*
+
 ```java
 a = b;
 b = a;
@@ -1355,6 +1401,8 @@ The code is wrong because after `a = b`, the original value of `a` is lost. Both
 
 Correct code:
 
+*Inside main · fragment*
+
 ```java
 int temp = a;
 a = b;
@@ -1368,6 +1416,8 @@ b = temp;
 ### Question 5 [6 marks]
 
 A student writes this code:
+
+*Inside main · fragment*
 
 ```java
 int total = 0;
@@ -1387,55 +1437,7 @@ The variable `total` is acting as an accumulator. It starts at 0 and is updated 
 
 ---
 
-## 22. Independent practice
-### Independent practice part A: Trace
-
-Trace this code:
-
-```java
-int x = 3;
-int y = 4;
-
-x = x + y;
-y = x * 2;
-x = y - x;
-
-System.out.println(x);
-System.out.println(y);
-```
-
-Create a trace table with:
-
-```text
-line, x, y
-```
-
----
-
-### Independent practice part B: Write Code
-
-Write a Java program that:
-
-1. stores a product price
-2. stores a quantity
-3. calculates total cost
-4. outputs total cost clearly
-
----
-
-### Independent practice part C: Swap
-
-Write pseudocode and Java code to swap two variables.
-
----
-
-### Independent practice part D: Explain
-
-In 4-5 sentences, explain why variables are important in programming.
-
----
-
-## 23. One-page Revision Summary
+## 22. One-page Revision Summary
 
 | Point | Summary |
 |---|---|
@@ -1456,17 +1458,21 @@ In 4-5 sentences, explain why variables are important in programming.
 
 ---
 
-## 24. Quick Self-test
+## 23. Quick Self-test
 
-Before moving on, students should be able to answer these:
+Answer from memory, then check your reasoning.
 
-1. What is a variable?
-2. What is assignment?
-3. What is reassignment?
-4. What is the difference between `=` and `==`?
-5. What does `x = x + 1` mean?
-6. What is a counter?
-7. What is an accumulator?
-8. Why is a temporary variable needed when swapping?
-9. What makes a variable name good?
-10. Why are trace tables useful for variables?
+1. What is the difference between `=` and `==`?
+2. What does `x = x + 1` mean?
+3. Why is a temporary variable needed when swapping?
+4. What makes a variable name good?
+
+<details>
+<summary>Check your answers</summary>
+
+1. In Java `=` assigns a value and `==` tests equality. For the content of strings, use `.equals()`.
+2. Read the current value, add one, then store the result back in `x`.
+3. Save one original value before an assignment overwrites it.
+4. A useful name tells you the role of the value, for example `minutesLeft`.
+
+</details>

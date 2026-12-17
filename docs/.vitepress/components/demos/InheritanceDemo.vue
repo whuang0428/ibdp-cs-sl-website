@@ -274,15 +274,6 @@ END CLASS</code></pre>
         </table>
       </div>
     </div>
-
-    <details class="exam-box">
-      <summary>Exam-style explanation</summary>
-      <p>
-        Inheritance allows a subclass to reuse attributes and methods from a superclass. This reduces duplicated code because shared features
-        can be written once in the superclass. A subclass can also define extra attributes and methods, or override inherited methods to provide
-        specialised behaviour.
-      </p>
-    </details>
   </section>
 </template>
 
@@ -545,8 +536,7 @@ function resetDemo() {
 .object-panel,
 .method-panel,
 .code-panel,
-.trace-panel,
-.exam-box {
+.trace-panel {
   border: 1px solid var(--vp-c-divider);
   border-radius: 16px;
   padding: 14px 16px;
@@ -787,15 +777,6 @@ th {
 .empty-cell {
   text-align: center;
   color: var(--vp-c-text-2);
-}
-
-.exam-box summary {
-  cursor: pointer;
-  font-weight: 900;
-}
-
-.exam-box p {
-  margin-bottom: 0;
 }
 
 @media (max-width: 900px) {

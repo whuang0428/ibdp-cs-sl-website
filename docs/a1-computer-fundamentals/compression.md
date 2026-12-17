@@ -1,5 +1,7 @@
 # Compression
 
+[Checklist](#core-checklist) · [Try it](#independent-practice)
+
 ## Start here
 
 Compression reduces the bits needed to represent data. First decide whether the original must be recovered exactly. Then explain how the method reduces size and what trade-off it introduces.
@@ -9,7 +11,7 @@ Compression reduces the bits needed to represent data. First decide whether the 
 | Area | Focus |
 |---|---|
 | A1.1.8 — SL core | Lossless and lossy compression; run-length encoding and transform coding |
-| Prerequisite | [Data representation](./data-representation) |
+| Useful background | Eight bits make one byte. Review [data representation](./data-representation) if needed. |
 
 ## Core checklist
 
@@ -52,6 +54,18 @@ The transform alone need not lose information; the lossy quantization stage does
 For a medical record, choose lossless compression because every recorded value must survive unchanged. For a preview photograph, lossy compression may be suitable because a small download matters and a modest loss of detail may be acceptable. Keep an original when later editing needs full quality.
 
 ## Independent practice
+
+### A1.1.8 — A satellite image and its preview {#practice-a1-1-8}
+
+A satellite sends an exact row of land-cover codes `AAAABBBBBBCC` and a small photographic preview. Encode the row using one byte each for count and symbol. Calculate the saving. Would you use the same method for a detailed preview?
+
+<details><summary>Check your answer</summary>
+
+`(4,A), (6,B), (2,C)` needs 6 bytes instead of 12, saving 6 bytes or 50% before headers. Decoding restores every land-cover code. A photograph may have few repeated adjacent pixels, so RLE could increase its size. Transform coding with quantization can make a smaller preview if some loss of fine detail is acceptable. Quantization discards information, so keep the original data separately.
+
+</details>
+
+### More practice
 
 1. Encode `XXXXXYYZZZZ` using count-symbol pairs. With the byte assumptions above, calculate the saving.
 2. Explain why a compressed program must recover its original contents exactly.

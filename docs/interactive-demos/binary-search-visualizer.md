@@ -8,6 +8,8 @@ import BinarySearchVisualizer from '../.vitepress/components/demos/BinarySearchV
 
 # Binary Search Visualizer
 
+[Lesson · Searching](../b2-programming/searching) · [Run the demo](#interactive-demo) · [Test yourself](#quick-practice)
+
 ## Learning Goals
 
 By the end of this demo, students should be able to:
@@ -86,3 +88,4 @@ Binary search is more efficient for long sorted lists because it eliminates abou
 
 </details>
 
+[Apply this in the lesson practice](../b2-programming/searching#independent-practice) · [All demos](./)

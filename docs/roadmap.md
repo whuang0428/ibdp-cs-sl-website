@@ -1,50 +1,70 @@
-# Course Roadmap
+# Course roadmap
 
-Use the [SL syllabus checklist](./course-overview/syllabus-checklist) to track required knowledge and find the lesson for each syllabus statement. The sidebar follows the official Theme A → Theme B order.
+New to programming? Start with [your first Java program](./b2-programming/java-start). Follow the page links in order, or return here and pick up at the first task you cannot yet do alone. This is a suggested learning order. The [course overview](./course-overview/) shows the IB topic groups and recommended hours.
 
-## Official order and learning order
+## Learn to program
 
-The official syllabus groups content as A1, A2, A3, A4, B1, B2 and B3. It does not prescribe the order in which every lesson must be learned. A beginner can build programming confidence first, using the route below, while revisiting Theme A alongside practical work.
+For each coding checkpoint, close the example and start with a blank file. Predict a result, run the program and compare. If the result differs, find the first wrong value and retest after your fix. Use the [checkpoint tests](#checkpoint-tests) below to check your own work.
 
-| Suggested stage | Study | Finish when you can… |
+| Stage | Study in order | Check your progress |
 |---|---|---|
-| 1 | [B1 Computational thinking](./b1-computational-thinking/) | Specify a problem, decompose it, recognise patterns, abstract details and draw a flowchart |
-| 2 | [B2 Programming](./b2-programming/) | Trace and write code using strings, functions, selection, loops, arrays, lists, files and exception handling; explain stack/queue operations and algorithm efficiency |
-| 3 | [B3 OOP](./b3-oop/) | Design and implement a single class, explain instance/static members and encapsulation, and explain inheritance and polymorphism principles |
-| 4 | [A3 Databases](./a3-databases/) | Design a relational schema, normalize to 3NF, judge denormalization and use SQL to query and change data |
-| 5 | [A1 Computer fundamentals](./a1-computer-fundamentals/) | Explain CPU/memory/storage, compression, number representation, Boolean logic, OS scheduling and cloud computing |
-| 6 | [A2 Networks](./a2-networks/) | Explain network types, topology, addressing, devices, protocols, transmission, packet switching, firewalls and encryption |
-| 7 | [A4 Machine learning](./a4-machine-learning/) | Distinguish five learning approaches, choose suitable hardware, and evaluate ethical issues and emerging uses |
+| 0 | [Java setup](./b2-programming/java-start) | Compile, run, edit and repair a program. |
+| 1 | [B1](./b1-computational-thinking/) · [Specify](./b1-computational-thinking/problem-specification), decompose, abstract, recognise patterns and [trace](./b1-computational-thinking/trace-tables) | Specify when a loan becomes overdue. Trace the case where it is due today. |
+| 2 | [B2 basics](./b2-programming/programming-basics) → [variables](./b2-programming/variables) → [types](./b2-programming/data-types) | Calculate the total cost of three items priced at 250 cents each. Expect 750 cents. |
+| 3 | [Input and output](./b2-programming/input-output) | Read two marks. For 60 and 71 the average must be 65.5. |
+| 4 | [Selection](./b2-programming/selection) | Classify 49 as a fail and 50 as a pass. Reject marks outside 0–100. |
+| 5 | [Loops](./b2-programming/loops) | Count marks in the range 0–100. Stop at −1 and skip other invalid numbers. |
+| 6 | [Strings and methods](./b2-programming/strings-functions) | Check for an uppercase S followed by exactly three digits. |
+| 7 | [Arrays](./b2-programming/arrays) → [2D arrays](./b2-programming/two-dimensional-arrays) → [dynamic lists](./b2-programming/dynamic-lists) | Store the average of each row in a list and find the highest average. |
+| 8 | [Stacks and queues](./b2-programming/stacks-queues) → [efficiency](./b2-programming/algorithm-efficiency) → [search](./b2-programming/searching) → [sort](./b2-programming/sorting) | Keep a waiting list in arrival order. Sort a copy of the IDs and use binary search to find a missing ID. |
+| 9 | [Debugging](./b2-programming/testing-debugging) → [exceptions](./b2-programming/exception-handling) → [files](./b2-programming/file-processing) | Read one mark per line. Skip invalid lines, save the average or “No marks” and reopen the output file. |
+| 10 | [B3 OOP](./b3-oop/) → [UML](./b3-oop/uml-class-diagrams) | Draw and implement a class with a private mark. Reject updates outside 0–100. |
+| 11 | [Equipment loan project](./b3-oop/equipment-project) | Reject a second loan, process a return and preserve the correct state after restart. |
+| 12 | [Paper 2 skills](./exam-practice/paper-2-theme-b-skills) → [set 1](./exam-practice/paper-2-integrated-practice) → [set 2](./exam-practice/paper-2-timed-practice) | Write and trace Java on paper. Complete each 50-mark set in 75 minutes. |
 
-Within each module, use its learning order and syllabus table. Pages marked **HL** or **optional** provide further study. Control systems, full TCP/IP layer-model analysis, database transactions and detailed ML model evaluation are outside this SL core route.
+Use pseudocode to plan an algorithm if it helps. For the Java route, practise writing the actual Java requested by programming questions.
 
-## A study session
+## Checkpoint tests
 
-1. Choose one skill from the syllabus checklist.
-2. Read the lesson's **Start here** and checklist before the detailed examples.
-3. Work through one example yourself. Use a demo when the topic involves a changing state or process.
-4. Attempt a fresh scenario question before opening its answer.
-5. Record the error you made and revisit that skill later. A **Review** link returns to an existing question for deliberate retrieval practice.
+<details><summary>Stages 0–4 · First runs and decisions</summary>
 
-## Programming route
+- **0** Change both the quantity and price in [the ticket task](./b2-programming/java-start#independent-practice). Four tickets at 6 dollars should cost 24 dollars.
+- **1** An unreturned item is overdue when today is later than its due date. An item due today passes this check without a penalty. Repeat with yesterday's date.
+- **2–3** Double the quantity to six and expect 1,500 cents. For the two marks, a result of 65 suggests integer division. Try dividing the sum by `2.0`.
+- **4** Check −1, 0, 49, 50, 100 and 101. Expect invalid, fail, fail, pass, pass and invalid. Test the range before deciding pass or fail.
 
-**Java is the main coding route on this website.** Selected lessons and the integrated Paper 2 set include equivalent Python examples. These comparisons support learning; they do not constitute a complete separate Python course.
+</details>
 
-Paper 2 offers **Option A: Java** and **Option B: Python**. Use the option studied by your class throughout the paper. Pseudocode on lesson pages is a planning/tracing aid, not the language requested in Paper 2 programming answers. Use the [Paper 2 skills route](./exam-practice/paper-2-theme-b-skills) and [50-mark integrated practice](./exam-practice/paper-2-integrated-practice) for language-based preparation.
+<details><summary>Stages 5–8 · Repetition, text and collections</summary>
 
-## Assessment and practical work throughout the course
+- **5** Enter `0 101 100 -1 75`. Count two marks. Entering only `-1` gives zero. If 75 is counted, trace the stop condition.
+- **6** Accept `S219` and `S007`. Reject `S21`, `S2A9` and `s219`. If a short input crashes your program, [check the length first](./b2-programming/strings-functions#check-a-code-before-reading-its-characters).
+- **7** Use rows `[60, 71]` and `[80, 90, 85]`. Expect averages 65.5 and 85.0. The maximum average is 85.0. Reset the total for each row and use that row's length.
+- **8** Add IDs 31, 12 and 20 in order. The queue serves 31 first. A stack would remove 20 first. Binary search for 18 in the sorted copy `[12, 20, 31]` checks 20, then 12, then stops with no match. The queue must still start with 31.
 
-| Need | Route |
+</details>
+
+<details><summary>Stages 9–11 · Files, objects and a complete program</summary>
+
+- **9** Put `60`, `oops`, `101` and `71` on separate lines in a practice file. Reopen the output and expect 65.5. Try an empty input file and expect “No marks”. Keep the input and output filenames separate.
+- **10** Construct two objects with marks 50 and 80. Set the first to 100, then attempt 101. Its mark should stay at 100. The other mark should still be 80.
+- **11** Follow [the three project runs](./b3-oop/equipment-project#try-these-runs-before-opening-the-solution). Check the saved file after each run and explain why a second loan fails.
+
+</details>
+
+## Connect the concepts
+
+Work through these topics alongside programming. For example, compare a file of loan records with a relational database once you can save a file.
+
+| Topic | Finish when you can… |
 |---|---|
-| Understand timings and weighting | [Assessment overview](./assessment/) |
-| Apply Theme A knowledge and case-study reasoning | [Paper 1 practice](./exam-practice/paper-1-overview) and [original mock bank](./exam-practice/mini-mock-exam-bank) |
-| Apply Theme B and write code | [Paper 2 skills](./exam-practice/paper-2-theme-b-skills) |
-| Develop an individual computational solution | [IA support](./ia-support/), organised by Criteria A–E |
-| Check exam wording | [Command terms](./glossary/command-terms) |
-| Visualise a process | [Interactive demos](./interactive-demos/) |
+| [A3 Databases](./a3-databases/) | Model loans, normalize tables to 3NF and write a two-table SQL query. |
+| [A1 Computer fundamentals](./a1-computer-fundamentals/) | Trace an instruction, convert data, draw a circuit and explain scheduling and cloud services. |
+| [A2 Networks](./a2-networks/) | Choose devices, trace a packet and evaluate firewall and encryption decisions. |
+| [A4 Machine learning](./a4-machine-learning/) | Choose a learning approach and hardware, and assess an ethical risk for a user. |
 
-Begin the IA according to your school's timetable; do not wait to finish every lesson. The practical programme allocates **35 hours** to the computational solution and **10 hours** to the collaborative sciences project. The latter is collaborative science work, separate from your individual IA.
+## Throughout the course
 
-For enrichment after the SL core, use [HL programming](./extension-hl-programming/) or [practical software engineering](./extension-software-engineering/).
-
-Course structure reference: [IB Computer Science subject brief, first assessment 2027](https://ibo.org/globalassets/new-structure/university-admission/pdfs/dp_comp_sci_subjectbrief_en.pdf).
+- Revisit one weak skill using the [checklist](./course-overview/syllabus-checklist). Try the linked question before opening its answer. Record the mistake and try a different input tomorrow.
+- Begin [case study research](./exam-practice/case-study-answering-skills) when you receive your session's material. Use the [mock bank](./exam-practice/mini-mock-exam-bank) to practise Paper 1.
+- Start your [individual IA](./ia-support/) on your school's schedule. Collect evidence as you build. Take part in the separate collaborative sciences project with your group.

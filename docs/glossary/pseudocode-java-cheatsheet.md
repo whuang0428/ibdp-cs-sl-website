@@ -38,8 +38,8 @@ Pseudocode and Java may look different, but the logic is usually the same: seque
 Use this page in two ways:
 
 ```text
-1. Reading pseudocode in exam questions
-2. Writing or explaining Java-style code in class / IA work
+1. Planning and tracing an algorithm before writing code
+2. Writing Java for Paper 2 and testing your own programs
 ```
 
 Do not only memorize syntax. For each structure, understand:
@@ -190,6 +190,8 @@ passed ← TRUE
 
 ### Java
 
+*Inside main · fragment*
+
 ```java
 int score = 0;
 String name = "Anna";
@@ -208,6 +210,8 @@ boolean passed = true;
 ### Common Mistake
 
 Confusing comparison and assignment.
+
+*Syntax comparison · read only*
 
 ```java
 score = 50;      // assignment
@@ -240,6 +244,8 @@ STRING name
 
 Java uses capital `String`:
 
+*Debugging exercise · fragment*
+
 ```java
 String name = "Anna";   // correct
 string name = "Anna";   // wrong in Java
@@ -258,12 +264,16 @@ OUTPUT name
 
 ### Java Output
 
+*Inside main · fragment*
+
 ```java
 System.out.println("Enter your name");
 System.out.println(name);
 ```
 
 ### Java Input with Scanner
+
+*Fragment · imports above the class, remaining lines inside main*
 
 ```java
 import java.util.Scanner;
@@ -291,6 +301,8 @@ int age = scanner.nextInt();
 
 After `nextInt()`, the newline may still remain.
 
+*Inside main · fragment*
+
 ```java
 int age = scanner.nextInt();
 scanner.nextLine(); // consume leftover newline
@@ -310,6 +322,8 @@ String name = scanner.nextLine();
 | remainder | `a MOD b` | `a % b` | `5 % 2 = 1` |
 
 ### Integer Division Warning
+
+*Inside main · fragment*
 
 ```java
 System.out.println(5 / 2);     // 2
@@ -335,6 +349,8 @@ Expecting `int / int` to produce a decimal in Java.
 
 ### Example
 
+*Inside main · fragment*
+
 ```java
 if (score >= 50) {
     System.out.println("Pass");
@@ -345,6 +361,8 @@ if (score >= 50) {
 
 In Java, compare string contents using `.equals()`.
 
+*Inside main · fragment*
+
 ```java
 String answer = "yes";
 
@@ -354,6 +372,8 @@ if (answer.equals("yes")) {
 ```
 
 Avoid:
+
+*Debugging exercise · fragment*
 
 ```java
 if (answer == "yes") {  // not recommended for string content comparison
@@ -367,7 +387,7 @@ if (answer == "yes") {  // not recommended for string content comparison
 | Meaning | Pseudocode | Java |
 |---|---|---|
 | AND | `AND` | `&&` |
-| OR | `OR` | `||` |
+| OR | `OR` | `\|\|` |
 | NOT | `NOT` | `!` |
 
 ### Example
@@ -382,6 +402,8 @@ ENDIF
 
 Java:
 
+*Inside main · fragment*
+
 ```java
 if (score >= 0 && score <= 100) {
     System.out.println("Valid");
@@ -392,11 +414,15 @@ if (score >= 0 && score <= 100) {
 
 Writing math-style comparison in Java:
 
+*Debugging exercise · fragment*
+
 ```java
 if (0 <= score <= 100) { }  // wrong in Java
 ```
 
 Correct:
+
+*Inside main · fragment*
 
 ```java
 if (score >= 0 && score <= 100) { }
@@ -418,6 +444,8 @@ OUTPUT total
 ```
 
 ### Java
+
+*Inside main · fragment*
 
 ```java
 int price = 10;
@@ -451,6 +479,8 @@ ENDIF
 
 ### Java
 
+*Inside main · fragment*
+
 ```java
 if (score >= 50) {
     System.out.println("Pass");
@@ -470,6 +500,8 @@ ENDIF
 ```
 
 Java:
+
+*Inside main · fragment*
 
 ```java
 if (score >= 50) {
@@ -500,6 +532,8 @@ ENDIF
 ```
 
 ### Java
+
+*Inside main · fragment*
 
 ```java
 if (mark >= 80) {
@@ -538,6 +572,8 @@ ENDSWITCH
 
 ### Java
 
+*Inside main · fragment*
+
 ```java
 switch (choice) {
     case 1:
@@ -571,6 +607,8 @@ ENDFOR
 
 ### Java
 
+*Inside main · fragment*
+
 ```java
 for (int i = 1; i <= 5; i++) {
     System.out.println(i);
@@ -590,6 +628,8 @@ for (int i = 1; i <= 5; i++) {
 ### Common Mistake
 
 Off-by-one errors.
+
+*Inside main · fragment*
 
 ```java
 for (int i = 0; i < 5; i++) { }  // runs 5 times: 0,1,2,3,4
@@ -612,6 +652,8 @@ ENDWHILE
 ```
 
 ### Java
+
+*Inside main · fragment*
 
 ```java
 while (total < 100) {
@@ -640,6 +682,8 @@ WHILE password ≠ "secret"
 
 ### Java
 
+*Inside main · fragment*
+
 ```java
 do {
     password = scanner.nextLine();
@@ -660,6 +704,8 @@ do {
 ### Break
 
 `break` exits the loop.
+
+*Inside main · fragment*
 
 ```java
 for (int i = 0; i < 10; i++) {
@@ -683,6 +729,8 @@ Output:
 ### Continue
 
 `continue` skips to the next iteration.
+
+*Inside main · fragment*
 
 ```java
 for (int i = 0; i < 5; i++) {
@@ -716,6 +764,8 @@ OUTPUT marks[0]
 ```
 
 ### Java
+
+*Inside main · fragment*
 
 ```java
 int[] marks = {80, 65, 90};
@@ -754,6 +804,8 @@ ENDFOR
 
 ### Java
 
+*Inside main · fragment*
+
 ```java
 for (int i = 0; i < marks.length; i++) {
     System.out.println(marks[i]);
@@ -761,6 +813,8 @@ for (int i = 0; i < marks.length; i++) {
 ```
 
 ### Enhanced For Loop
+
+*Inside main · fragment*
 
 ```java
 for (int mark : marks) {
@@ -793,6 +847,8 @@ OUTPUT average
 ```
 
 ### Java
+
+*Inside main · fragment*
 
 ```java
 int total = 0;
@@ -828,6 +884,8 @@ OUTPUT max
 ```
 
 ### Java
+
+*Inside main · fragment*
 
 ```java
 int max = marks[0];
@@ -872,6 +930,8 @@ ENDIF
 
 ### Java
 
+*Inside main · fragment*
+
 ```java
 boolean found = false;
 String target = "Anna";
@@ -890,6 +950,8 @@ if (found) {
 ```
 
 ### Improved Version with Break
+
+*Inside main · fragment*
 
 ```java
 boolean found = false;
@@ -922,6 +984,8 @@ OUTPUT count
 
 ### Java
 
+*Inside main · fragment*
+
 ```java
 int count = 0;
 
@@ -953,6 +1017,8 @@ A 2D array stores data in rows and columns.
 
 ### Java Example
 
+*Inside main · fragment*
+
 ```java
 int[][] grid = {
     {1, 2, 3},
@@ -964,6 +1030,8 @@ System.out.println(grid[1][2]); // 6
 ```
 
 ### Traversing a 2D Array
+
+*Inside main · fragment*
 
 ```java
 for (int row = 0; row < grid.length; row++) {
@@ -996,6 +1064,8 @@ ENDFUNCTION
 
 ### Java Method Returning Value
 
+*Class member · outside main*
+
 ```java
 public static int add(int a, int b) {
     return a + b;
@@ -1011,6 +1081,8 @@ ENDPROCEDURE
 ```
 
 ### Java Void Method
+
+*Class member · outside main*
 
 ```java
 public static void displayMessage(String message) {
@@ -1034,6 +1106,8 @@ An argument is the actual value passed when calling the method.
 
 ### Java
 
+*Class member · outside main*
+
 ```java
 public static int square(int number) {
     return number * number;
@@ -1055,6 +1129,8 @@ A return value is the result sent back by a function/method.
 
 ### Java
 
+*Class member · outside main*
+
 ```java
 public static boolean isPass(int score) {
     return score >= 50;
@@ -1075,11 +1151,15 @@ output/return = true or false
 
 Forgetting to use the return value.
 
+*Inside main · fragment*
+
 ```java
 isPass(72);  // result is returned but ignored
 ```
 
 Better:
+
+*Inside main · fragment*
 
 ```java
 boolean passed = isPass(72);
@@ -1104,6 +1184,8 @@ Strings store text.
 
 ### Example: Case-insensitive Search
 
+*Inside main · fragment*
+
 ```java
 if (name.toLowerCase().equals(target.toLowerCase())) {
     System.out.println("Match");
@@ -1118,11 +1200,15 @@ Java arrays have fixed size. `ArrayList` can grow and shrink.
 
 ### Import
 
+*Import · place above the class*
+
 ```java
 import java.util.ArrayList;
 ```
 
 ### Create and Use
+
+*Inside main · import java.util.ArrayList above the class*
 
 ```java
 ArrayList<String> names = new ArrayList<>();
@@ -1156,6 +1242,8 @@ A class can group related data.
 
 ### Example
 
+*Companion file · Student.java*
+
 ```java
 public class Student {
     String name;
@@ -1169,6 +1257,8 @@ public class Student {
 ```
 
 ### Use
+
+*Inside main · fragment*
 
 ```java
 Student s1 = new Student("Anna", 85);
@@ -1195,6 +1285,8 @@ attendance tracker
 File handling stores data after the program closes.
 
 ### Java Example
+
+*Fragment · imports above the class, remaining lines inside main*
 
 ```java
 import java.io.FileWriter;
@@ -1224,6 +1316,8 @@ try/catch handles file errors.
 ## 33. Basic File Reading
 
 ### Java Example
+
+*Fragment · imports above the class, remaining lines inside main*
 
 ```java
 import java.io.File;
@@ -1263,6 +1357,8 @@ Exception handling prevents a program from crashing when an error occurs.
 
 ### Example
 
+*Inside main · fragment*
+
 ```java
 try {
     int number = scanner.nextInt();
@@ -1288,6 +1384,8 @@ Exception handling improves robustness because the program can respond to invali
 
 ### Blank String Check
 
+*Inside main · fragment*
+
 ```java
 if (name.isBlank()) {
     System.out.println("Name cannot be blank.");
@@ -1295,6 +1393,8 @@ if (name.isBlank()) {
 ```
 
 ### Range Check
+
+*Inside main · fragment*
 
 ```java
 if (score < 0 || score > 100) {
@@ -1304,6 +1404,8 @@ if (score < 0 || score > 100) {
 
 ### Positive Number Check
 
+*Inside main · fragment*
+
 ```java
 if (quantity <= 0) {
     System.out.println("Quantity must be positive.");
@@ -1311,6 +1413,8 @@ if (quantity <= 0) {
 ```
 
 ### Option Check
+
+*Inside main · fragment*
 
 ```java
 if (!status.equals("Completed") && !status.equals("Missing")) {
@@ -1519,6 +1623,8 @@ ENDIF
 
 ### Java
 
+*Inside main · import java.util.Scanner above the class*
+
 ```java
 Scanner scanner = new Scanner(System.in);
 
@@ -1567,6 +1673,8 @@ OUTPUT missingCount
 ```
 
 ### Java
+
+*Inside main · fragment*
 
 ```java
 String[] statuses = {"Completed", "Missing", "Missing", "Completed"};
@@ -1643,6 +1751,8 @@ OUTPUT score
 <details>
 <summary>Suggested Answer</summary>
 
+*Inside main · fragment*
+
 ```java
 int score = 75;
 System.out.println(score);
@@ -1666,6 +1776,8 @@ ENDIF
 
 <details>
 <summary>Suggested Answer</summary>
+
+*Inside main · fragment*
 
 ```java
 if (age >= 18) {
@@ -1708,6 +1820,8 @@ Output is 10.
 
 What is wrong with this Java code?
 
+*Debugging exercise · fragment*
+
 ```java
 if (name == "Anna") {
     System.out.println("Found");
@@ -1718,6 +1832,8 @@ if (name == "Anna") {
 <summary>Suggested Answer</summary>
 
 String contents should be compared using `.equals()`:
+
+*Inside main · fragment*
 
 ```java
 if (name.equals("Anna")) {
@@ -1752,69 +1868,13 @@ OUTPUT count
 
 ---
 
-## 47. Independent Practice
+## 47. Independent practice
 
-### Question 1
+1. Write a Java loop to total the numbers 1 through 10. Trace the first two iterations and the final result.
+2. Write a method that accepts marks from 0 through 100 and rejects everything else. Test both boundaries and a value just outside each.
+3. Correct the quotation marks, string comparison and missing punctuation in this fragment.
 
-Convert this pseudocode to Java:
-
-```text
-total ← 0
-FOR i ← 1 TO 10
-    total ← total + i
-ENDFOR
-OUTPUT total
-```
-
-### Question 2
-
-Write pseudocode for checking whether a score is between 0 and 100.
-
-### Question 3
-
-Write Java code to print all elements in an integer array.
-
-### Question 4
-
-Write pseudocode for finding the largest value in an array.
-
-### Question 5
-
-Write a Java method:
-
-```text
-isPass(score)
-```
-
-that returns true if score is at least 50.
-
-### Question 6
-
-Create a trace table for:
-
-```text
-a ← 3
-b ← 2
-a ← a * b
-b ← a + b
-OUTPUT b
-```
-
-### Question 7
-
-Write Java validation code for a quantity that must be greater than 0.
-
-### Question 8
-
-Write pseudocode for a linear search.
-
-### Question 9
-
-Explain the difference between a function and a procedure.
-
-### Question 10
-
-Find three errors in this Java code:
+*Debugging exercise · fragment*
 
 ```java
 String name = 'Anna';
@@ -1823,96 +1883,38 @@ if (name == "Anna") {
 }
 ```
 
----
+<details><summary>Check your Java and expected results</summary>
 
-## 48. Practice task
-### Activity 1: Pseudocode to Java Relay
+*Complete program · QuickCheck.java*
 
-Students convert small pseudocode fragments into Java:
+```java
+public class QuickCheck {
+    static boolean valid(int mark) {
+        return mark >= 0 && mark <= 100;
+    }
 
-```text
-assignment
-if/else
-for loop
-while loop
-array traversal
-function
+    public static void main(String[] args) {
+        int total = 0;
+        for (int i = 1; i <= 10; i++) {
+            total += i;
+        }
+        System.out.println(total);
+        for (int mark : new int[]{-1, 0, 100, 101}) {
+            System.out.println(valid(mark));
+        }
+        String name = "Anna";
+        if (name.equals("Anna")) {
+            System.out.println("Hi");
+        }
+    }
+}
 ```
 
----
+After iterations 1 and 2 the total is 1 and then 3. Expect six lines in order — `55`, `false`, `true`, `true`, `false`, `Hi`. Double quotes delimit a string, `.equals()` checks its contents and the print statement needs a semicolon.
 
-### Activity 2: Trace Table Race
+</details>
 
-Students trace variable changes step by step.
-
-Focus:
-
-```text
-assignment updates
-loop iterations
-condition results
-output order
-```
-
----
-
-### Activity 3: Debug the Code
-
-Students fix common Java mistakes:
-
-```text
-missing semicolon
-wrong quotes
-wrong string comparison
-off-by-one loop
-wrong logical operator
-```
-
----
-
-## 49. Independent practice
-### Independent practice part A
-
-Create a two-column table:
-
-```text
-pseudocode
-Java
-```
-
-Include at least 12 structures.
-
-### Independent practice part B
-
-Write Java code for:
-
-```text
-1. add all numbers in an array
-2. count values above 50
-3. find the maximum value
-4. search for a name
-5. validate a mark from 0 to 100
-```
-
-### Independent practice part C
-
-Create trace tables for three short algorithms.
-
-### Independent practice part D
-
-Answer:
-
-```text
-1. Why is pseudocode useful?
-2. Why is Java syntax stricter than pseudocode?
-3. Why should strings be compared using .equals()?
-4. Why do loops often cause off-by-one errors?
-5. Why is validation important in IA projects?
-```
-
----
-
-## 51. One-page Pseudocode and Java Sheet
+## One-page Pseudocode and Java Sheet
 
 | Concept | Pseudocode | Java |
 |---|---|---|
@@ -1926,7 +1928,7 @@ Answer:
 | array | `marks[0]` | `marks[0]` |
 | length | `LENGTH(marks)` | `marks.length` |
 | AND | `AND` | `&&` |
-| OR | `OR` | `||` |
+| OR | `OR` | `\|\|` |
 | NOT | `NOT` | `!` |
 | function | `RETURNS INTEGER` | `int methodName(...)` |
 | procedure | `PROCEDURE` | `void methodName(...)` |

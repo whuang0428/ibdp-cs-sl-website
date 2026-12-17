@@ -1,7 +1,7 @@
 # A4 Machine Learning
 
 ::: info Theme A
-Study the SL route below, then apply it to original problems. [Find each syllabus code](../course-overview/syllabus-checklist).
+Start with [the lessons in order](#lessons-and-worked-examples). Revising? Choose a **Try it** question in the [study map](#sl-study-map).
 :::
 
 ## What you will learn
@@ -21,21 +21,23 @@ Learning approaches → hardware and deployment → ethical decisions → applic
 
 ## SL study map
 
-| Code | Skill | Lesson |
-|---|---|---|
-| A4.1.1 | Choose and explain a learning approach | [Open](./ml-fundamentals) |
-| A4.1.2 | Match ML hardware to a deployment | [Open](./ml-hardware-deployment) |
-| A4.4.1 | Discuss an ML decision and its effects on people | [Open](./bias-ethics-privacy) |
-| A4.4.2 | Reassess responsibilities as technology changes | [Open](./bias-ethics-privacy) |
+| Code | Skill | Lesson | Practice |
+|---|---|---|---|
+| A4.1.1 | Choose and explain a learning approach | [Open](./ml-fundamentals) | [Try it](./ml-fundamentals#practice-a4-1-1) |
+| A4.1.2 | Match ML hardware to a deployment | [Open](./ml-hardware-deployment) | [Try it](./ml-hardware-deployment#practice-a4-1-2) |
+| A4.4.1 | Discuss an ML decision and its effects on people | [Open](./bias-ethics-privacy) | [Try it](./bias-ethics-privacy#practice-a4-4-1) |
+| A4.4.2 | Reassess responsibilities as technology changes | [Open](./bias-ethics-privacy) | [Try it](./bias-ethics-privacy#practice-a4-4-2) |
 
 ## Lessons and worked examples
 
-- [Machine Learning Fundamentals](./ml-fundamentals)
-- [Machine Learning Hardware and Deployment](./ml-hardware-deployment)
-- [Bias, Ethics and Privacy](./bias-ethics-privacy)
-- [ML Applications and Limitations](./ml-applications-limitations)
+1. [Machine Learning Fundamentals](./ml-fundamentals)
+2. [Machine Learning Hardware and Deployment](./ml-hardware-deployment)
+3. [Bias, Ethics and Privacy](./bias-ethics-privacy)
+4. [ML Applications and Limitations](./ml-applications-limitations)
 
 ## Supporting and optional material
+
+<details><summary>Extra examples and HL topics</summary>
 
 - [Data, Features and Labels — supporting vocabulary](./data-features-labels)
 - [Supervised Learning — concepts with optional model detail](./supervised-learning)
@@ -44,6 +46,8 @@ Learning approaches → hardware and deployment → ethical decisions → applic
 - [Classification and Regression — concepts with optional model detail](./classification-regression)
 - [Model Evaluation — HL extension](./model-evaluation)
 - [Overfitting and Underfitting — HL extension](./overfitting-underfitting)
+
+</details>
 
 ## Practice and review
 

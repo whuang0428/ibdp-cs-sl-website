@@ -4,37 +4,9 @@ outline: [2, 2]
 
 # Wired and Wireless Transmission
 
-## Page map
-
-- [Lesson goals](#_1-lesson-goals)
-- [Syllabus mapping](#_2-syllabus-mapping)
-- [Core checklist](#core-checklist)
-- [Key terms and detailed lesson](#_3-key-terms)
-
----
-
-## 1. Lesson Goals
-
-By the end of this lesson, students should be able to:
-
-- explain what network transmission means
-- distinguish wired and wireless transmission
-- identify common wired transmission media
-- identify common wireless transmission methods
-- explain the role of copper cable, fibre optic cable, Wi-Fi, Bluetooth, and mobile networks
-- compare wired and wireless transmission in terms of speed, reliability, mobility, cost, range, interference, and security
-- explain bandwidth, latency, interference, and attenuation at a basic level
-- choose suitable transmission methods for different scenarios
-- explain why networks may use both wired and wireless transmission
-- connect transmission methods to LAN, WAN, packet switching, and network security
-- avoid common misconceptions about wired and wireless networks
-- answer exam-style questions about wired and wireless transmission
-
----
+**SL · A2.3.2** · [Checklist](#core-checklist) · [Details](#detailed-explanations-and-worked-examples) · [Try it](#independent-practice) · [Recap](#one-page-revision-summary)
 
 ## Start here: choose by scenario
-
-[Detailed explanations](#detailed-explanations-and-worked-examples) · [Find the syllabus skill](../course-overview/syllabus-checklist)
 
 Transmission method questions often ask students to choose the most suitable option for a situation.
 
@@ -86,7 +58,7 @@ For a school computer lab with fixed desktop PCs, wired Ethernet is suitable bec
 
 ---
 
-## 2. Syllabus Mapping
+## Syllabus mapping
 
 | Item | Detail |
 |---|---|
@@ -105,7 +77,7 @@ Wired and wireless transmission describe how data physically travels between dev
 
 ## Detailed explanations and worked examples
 
-Use these sections when you need another explanation or a different example. For a first pass, complete the core route above and then attempt the practice below.
+Use the examples below for extra help, or [try the independent practice](#independent-practice) now.
 
 ### 3. Key Terms
 
@@ -1253,47 +1225,17 @@ Possible reasons include distance from access point, walls, interference from ot
 
 ---
 
-## 33. Independent Practice
+## Independent practice
 
-### Question 1
+### A2.3.2 — Connecting two workshops {#practice-a2-3-2}
 
-Define wired transmission.
+A workshop has fixed desks, moving scanners and a second building 300 metres away beside electrical machinery. Select a medium for each part of the network. Justify each choice and mention a cost or risk.
 
-### Question 2
+<details><summary>Check your answer</summary>
 
-Define wireless transmission.
+Short runs of twisted-pair Ethernet are inexpensive and reliable for desks, but signal attenuation limits long runs. Fibre gives high bandwidth over the inter-building distance and resists electrical interference, at the cost of specialist installation and equipment. Wireless supports moving scanners without trailing cables, but walls and interference can reduce coverage. Secure access and encryption are needed, and wired equipment still needs physical protection.
 
-### Question 3
-
-Compare and contrast copper cable and fibre optic cable.
-
-### Question 4
-
-Compare and contrast Wi-Fi and Bluetooth.
-
-### Question 5
-
-Explain two advantages and two disadvantages of wired transmission.
-
-### Question 6
-
-Explain two advantages and two disadvantages of wireless transmission.
-
-### Question 7
-
-Explain why a school may use both wired and wireless connections.
-
-### Question 8
-
-Explain why fibre optic cable is often used for long-distance links.
-
-### Question 9
-
-Explain how interference can affect wireless networks.
-
-### Question 10
-
-Recommend a transmission method for an online gaming PC and justify your answer.
+</details>
 
 ---
 
@@ -1364,69 +1306,7 @@ This is incorrect because Wi-Fi is a wireless technology used to connect a devic
 
 ---
 
-## 35. Independent practice
-### Independent practice part A: Concept Explanation
-
-In 5-6 sentences, explain the difference between wired and wireless transmission.
-
----
-
-### Independent practice part B: Comparison Table
-
-Create a table comparing:
-
-```text
-Ethernet copper cable
-fibre optic cable
-Wi-Fi
-Bluetooth
-mobile network
-```
-
-Include:
-
-```text
-medium
-range
-speed
-mobility
-best use
-main limitation
-```
-
----
-
-### Independent practice part C: Scenario Recommendation
-
-Recommend a transmission method for each:
-
-```text
-1. school server to core switch
-2. student phone in classroom
-3. wireless mouse
-4. long-distance connection between campuses
-5. gaming desktop PC
-```
-
-Explain each choice.
-
----
-
-### Independent practice part D: Misconception Correction
-
-Correct these statements:
-
-```text
-Wi-Fi and the internet are the same.
-Fibre optic cable uses electrical signals.
-Bluetooth is best for connecting a whole school LAN.
-High bandwidth always means no lag.
-Wireless networks do not need security if they have a password.
-```
-
----
-
-## 36. One-page Revision Summary
+## One-page Revision Summary
 
 | Point | Summary |
 |---|---|
@@ -1450,9 +1330,9 @@ Wireless networks do not need security if they have a password.
 
 ---
 
-## 37. Quick Self-test
+## Quick Self-test
 
-Before moving on, students should be able to answer these:
+Cover the [revision summary](#one-page-revision-summary). Answer from memory, then use the summary to check your terms.
 
 1. What is wired transmission?
 2. What is wireless transmission?

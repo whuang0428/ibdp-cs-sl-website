@@ -8,6 +8,8 @@ import CountSumAverageVisualizer from '../.vitepress/components/demos/CountSumAv
 
 # Count / Sum / Average Visualizer
 
+[Lesson · Arrays](../b2-programming/arrays) · [Run the demo](#interactive-demo) · [Test yourself](#quick-practice)
+
 ## Learning Goals
 
 By the end of this demo, students should be able to:
@@ -88,3 +90,4 @@ If count is 0, calculating `sum / count` would divide by zero, which is an error
 
 </details>
 
+[Apply this in the lesson practice](../b2-programming/arrays#independent-practice) · [All demos](./)

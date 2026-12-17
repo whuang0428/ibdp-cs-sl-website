@@ -15,12 +15,21 @@ Use Exam Practice to train:
 
 The goal is not only to do more questions. The goal is to learn how to read the question, choose the right knowledge, and write answers that match what mark schemes reward.
 
+## Timed papers
+
+Each original practice paper has **50 marks** and a **75-minute** time limit. Prepare the Paper 1 case study before starting the clock. Keep the suggested answers closed until you finish. Use the second paper after reviewing the skills you missed.
+
+| Paper | First attempt | Second attempt |
+|---|---|---|
+| Paper 1 · Theme A | [Harbour Wildlife Centre](./mini-mock-exam-bank#paper-1-timed-1) | [RiverSound](./paper-1-timed-practice) |
+| Paper 2 · Theme B, Java | [Northbridge loans](./paper-2-integrated-practice) | [Seat reservations](./paper-2-timed-practice) |
+
 ## Start here
 
 1. Read [Paper 1 Overview](./paper-1-overview) to understand the main exam structure and answer strategy.
 2. Use [Paper 1 Case Study Answering Skills](./case-study-answering-skills) to practise annotation, evidence grids, scenario links, and balanced evaluation.
 3. Read [Paper 2 Theme B Skills](./paper-2-theme-b-skills) to understand applied computational thinking and programming preparation.
-4. Complete [Paper 2 Integrated Practice](./paper-2-integrated-practice) to combine tracing, algorithms, Java/Python logic, OOP, and testing in one scenario.
+4. Complete [Paper 2 Integrated Practice](./paper-2-integrated-practice) to combine tracing, algorithms, Java programming, OOP, and testing in one scenario.
 5. Review [Command Terms](./command-terms) so you know what each question is asking you to do.
 6. Practise [Mark Scheme Skills](./mark-scheme-skills) to write clearer points, expansions, and scenario links.
 7. Return to topic pages when a concept is weak, then come back to exam practice.
@@ -36,7 +45,7 @@ For each practice answer, check the command term, mark value, technical vocabula
 | Paper 1 Overview | Paper 1 structure, timing, question types, and strategy | [Open](./paper-1-overview) |
 | Paper 1 Case Study Skills | case-study annotation, evidence selection, scenario answers, and evaluation | [Open](./case-study-answering-skills) |
 | Paper 2 Theme B Skills | applied computational thinking, tracing, programming, OOP, and scenario problem-solving | [Open](./paper-2-theme-b-skills) |
-| Paper 2 Integrated Practice | one connected scenario covering trace, algorithm design, Java/Python equivalence, OOP, and testing | [Open](./paper-2-integrated-practice) |
+| Paper 2 Integrated Practice | one connected scenario covering trace, algorithm design, Java methods, OOP, and testing | [Open](./paper-2-integrated-practice) |
 | Command Terms | answer depth for state, outline, describe, explain, discuss, evaluate, and other terms | [Open](./command-terms) |
 | Mark Scheme Skills | point + expansion, scenario links, self-marking, and answer improvement | [Open](./mark-scheme-skills) |
 | B1 Practice | Paper 2-style computational thinking, algorithms, flowcharts, and trace tables | [Open](./b1-practice) |
@@ -65,7 +74,7 @@ What technical vocabulary should I use?
 
 ## Select the right kind of practice
 
-The topic collections include both fresh questions and clearly labelled links back to earlier exercises. Their pseudocode tasks are learning drills. Paper 2 programming uses **Option A: Java** or **Option B: Python** throughout the paper; use the integrated set for paired code examples and a 50-mark independent attempt.
+The topic collections include both fresh questions and clearly labelled links back to earlier exercises. Their pseudocode tasks are learning drills. For Paper 2 programming, stay with the language option studied in class. The practice papers here use Java.
 
 For SL, use the scope notes on A1/A2 and A3/A4 collections. Full TCP/IP model analysis, transactions and detailed ML evaluation are further study. The [syllabus checklist](../course-overview/syllabus-checklist) identifies all required statements.
 

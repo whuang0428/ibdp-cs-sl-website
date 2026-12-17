@@ -204,15 +204,6 @@
         </table>
       </div>
     </div>
-
-    <details class="exam-box">
-      <summary>Exam-style explanation</summary>
-      <p>
-        A class defines the attributes and methods that its objects will have. An object is an instance of a class.
-        Each object has its own attribute values, so changing the balance of one BankAccount object does not change the balance
-        of another BankAccount object. Methods are called on objects and can access or update that object's attributes.
-      </p>
-    </details>
   </section>
 </template>
 
@@ -444,8 +435,7 @@ function resetDemo() {
 .object-panel,
 .method-panel,
 .state-panel,
-.trace-panel,
-.exam-box {
+.trace-panel {
   border: 1px solid var(--vp-c-divider);
   border-radius: 16px;
   padding: 14px 16px;
@@ -610,15 +600,6 @@ th {
 .empty-cell {
   text-align: center;
   color: var(--vp-c-text-2);
-}
-
-.exam-box summary {
-  cursor: pointer;
-  font-weight: 900;
-}
-
-.exam-box p {
-  margin-bottom: 0;
 }
 
 @media (max-width: 900px) {

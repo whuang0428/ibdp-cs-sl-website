@@ -8,6 +8,8 @@ import KNNClassifierDemo from '../.vitepress/components/demos/KNNClassifierDemo.
 
 # k-Nearest Neighbour Classifier Demo
 
+[Lesson · Supervised Learning](../a4-machine-learning/supervised-learning) · [Run the demo](#interactive-demo) · [Test yourself](#quick-practice)
+
 ::: info Study scope
 HL named-model detail (A4.3.2). This demo is optional for SL.
 :::
@@ -91,3 +93,4 @@ kNN is supervised learning because it uses labelled training examples. The known
 
 </details>
 
+[Apply this in the lesson practice](../a4-machine-learning/supervised-learning#independent-practice) · [All demos](./)

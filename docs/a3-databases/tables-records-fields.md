@@ -4,43 +4,9 @@ outline: [2, 2]
 
 # Tables, Records, and Fields
 
-## 1. Lesson Goals
-
-By the end of this lesson, students should be able to:
-
-- explain what a database table is
-- distinguish records, fields, and values
-- identify rows and columns in a table
-- explain how entities and attributes relate to tables and fields
-- identify suitable fields for a table
-- choose suitable data types for fields
-- read information from a database table
-- explain why each table should store one type of entity
-- identify common table design mistakes
-- answer exam-style questions about tables, records, fields, and values
-
----
-
-## 2. Syllabus Mapping
-
-| Item | Detail |
-|---|---|
-| Unit | A3 Databases |
-| Label | SL Core |
-| Main skill | Understanding how data is organized in database tables |
-| Connected topics | Database fundamentals, primary keys, foreign keys, relationships, SQL SELECT |
-| Practical focus | Reading and designing simple relational tables |
-| Exam relevance | Definitions, table interpretation, field selection, scenario-based table design |
-
-::: tip Learning Focus
-Most database mistakes start with weak understanding of table structure. Students must clearly know: **table = whole structure, record = row, field = column, value = one cell**.
-:::
-
----
+**SL · A3.2.3** · [Checklist](#core-checklist) · [Details](#detailed-explanations-and-worked-examples) · [Try it](#independent-practice) · [Recap](#one-page-revision-summary)
 
 ## Start here: table, record, field, value
-
-[Detailed explanations](#detailed-explanations-and-worked-examples) · [Find the syllabus skill](../course-overview/syllabus-checklist)
 
 Use one fixed pattern:
 
@@ -65,9 +31,26 @@ After studying this page, you should be able to:
 
 ---
 
+## Syllabus mapping
+
+| Item | Detail |
+|---|---|
+| Unit | A3 Databases |
+| Label | SL Core |
+| Main skill | Understanding how data is organized in database tables |
+| Connected topics | Database fundamentals, primary keys, foreign keys, relationships, SQL SELECT |
+| Practical focus | Reading and designing simple relational tables |
+| Exam relevance | Definitions, table interpretation, field selection, scenario-based table design |
+
+::: tip Learning Focus
+Most database mistakes start with weak understanding of table structure. Students must clearly know: **table = whole structure, record = row, field = column, value = one cell**.
+:::
+
+---
+
 ## Detailed explanations and worked examples
 
-Use these sections when you need another explanation or a different example. For a first pass, complete the core route above and then attempt the practice below.
+Use the examples below for extra help, or [try the independent practice](#independent-practice) now.
 
 ### 3. Key Terms
 
@@ -890,69 +873,17 @@ Answer:
 
 ---
 
-## 22. Independent Practice
+## Independent practice
 
-### Question 1
+### A3.2.3 — Types for a parcel tracker {#practice-a3-2-3}
 
-Define table, record, field, and value.
+A parcel code is `00127`, mass is 2.35 kg, arrival is a calendar date and the delivery flag is either true or false. Suggest types. Explain two errors caused by poor choices and how the code should appear in a related table.
 
-### Question 2
+<details><summary>Check your answer</summary>
 
-Using this table, answer the questions.
+Use text such as `CHAR(5)` for the code, `DECIMAL(7,2)` for mass in kg, `DATE` for arrival and a Boolean for delivery. Integer codes would lose leading zeroes. An integer mass in kilograms would lose the fraction. A related parcel code should use the same type and format so foreign-key checks and joins compare the same values.
 
-| customerId | customerName | city |
-|---|---|---|
-| C001 | Amy | Tokyo |
-| C002 | Brian | Sydney |
-| C003 | Chloe | London |
-
-1. How many records are there?
-2. How many fields are there?
-3. Name all fields.
-4. Give two values.
-5. Which field could identify each customer?
-
-### Question 3
-
-Design a `Book` table with at least five suitable fields.
-
-### Question 4
-
-Choose suitable data types for your `Book` table fields.
-
-### Question 5
-
-Explain why a table should normally store one type of entity.
-
-### Question 6
-
-Explain why phone numbers are often stored as text rather than integer.
-
-### Question 7
-
-Given this schema, explain what it stores:
-
-```text
-Order(orderId : Text, customerId : Text, orderDate : Date, totalPrice : Decimal)
-```
-
-### Question 8
-
-Identify two problems with this table design:
-
-| studentName | courseName | teacherName | teacherEmail |
-|---|---|---|---|
-| Alice | Computer Science | Mr Smith | smith@school.edu |
-| Alice | Mathematics | Ms Green | green@school.edu |
-| Ben | Computer Science | Mr Smith | smith@school.edu |
-
-### Question 9
-
-Rewrite the poor table in Question 8 as separate table names and possible fields.
-
-### Question 10
-
-Explain the difference between schema and actual table data.
+</details>
 
 ---
 
@@ -1041,60 +972,7 @@ Book(
 
 ---
 
-## 24. Independent practice
-### Independent practice part A: Concept Explanation
-
-In 5-6 sentences, explain table, record, field, and value using your own example.
-
----
-
-### Independent practice part B: Table Reading
-
-Using this table:
-
-| movieId | title | releaseYear | rating |
-|---|---|---:|---|
-| M001 | Dune | 2021 | PG-13 |
-| M002 | Interstellar | 2014 | PG-13 |
-| M003 | Spirited Away | 2001 | PG |
-
-Answer:
-
-1. Number of records
-2. Number of fields
-3. All field names
-4. Three example values
-5. A suitable primary key preview
-
----
-
-### Independent practice part C: Design Task
-
-Design a `GamePlayer` table.
-
-Include:
-
-```text
-at least 6 fields
-suitable data types
-one field that could identify each player
-```
-
----
-
-### Independent practice part D: Bad Design Explanation
-
-Explain why this table design may cause problems:
-
-| orderId | customerName | customerEmail | productName | productPrice |
-|---|---|---|---|---|
-| O001 | Amy | amy@email.com | Keyboard | 49.99 |
-| O002 | Amy | amy@email.com | Mouse | 19.99 |
-| O003 | Ben | ben@email.com | Keyboard | 49.99 |
-
----
-
-## 25. One-page Revision Summary
+## One-page Revision Summary
 
 | Point | Summary |
 |---|---|
@@ -1115,9 +993,9 @@ Explain why this table design may cause problems:
 
 ---
 
-## 26. Quick Self-test
+## Quick Self-test
 
-Before moving on, students should be able to answer these:
+Cover the [revision summary](#one-page-revision-summary). Answer from memory, then use the summary to check your terms.
 
 1. What is a table?
 2. What is a record?

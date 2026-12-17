@@ -8,6 +8,8 @@ import BubbleSortVisualizer from '../.vitepress/components/demos/BubbleSortVisua
 
 # Bubble Sort Visualizer
 
+[Lesson · Sorting](../b2-programming/sorting) · [Run the demo](#interactive-demo) · [Test yourself](#quick-practice)
+
 ## Learning Goals
 
 By the end of this demo, students should be able to:
@@ -84,3 +86,4 @@ Bubble sort can be inefficient because it may need many passes, comparisons, and
 
 </details>
 
+[Apply this in the lesson practice](../b2-programming/sorting#independent-practice) · [All demos](./)

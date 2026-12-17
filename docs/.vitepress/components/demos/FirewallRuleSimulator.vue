@@ -137,15 +137,6 @@
         </tbody>
       </table>
     </div>
-
-    <details class="exam-box">
-      <summary>Exam-style explanation</summary>
-      <p>
-        A firewall monitors incoming and outgoing network traffic and compares each packet with a set of security rules.
-        A rule may allow or block traffic based on information such as source, destination, protocol, or port number.
-        This reduces unauthorized access because traffic that does not match the security policy can be blocked before it reaches the internal network.
-      </p>
-    </details>
   </section>
 </template>
 
@@ -329,8 +320,7 @@ function tryScenario() {
 }
 
 .panel,
-.decision-panel,
-.exam-box {
+.decision-panel {
   border: 1px solid var(--vp-c-divider);
   border-radius: 16px;
   padding: 14px 16px;
@@ -484,19 +474,6 @@ td {
 tr.matched {
   background: var(--vp-c-brand-soft);
   font-weight: 800;
-}
-
-.exam-box {
-  margin-top: 16px;
-}
-
-.exam-box summary {
-  cursor: pointer;
-  font-weight: 900;
-}
-
-.exam-box p {
-  margin-bottom: 0;
 }
 
 @media (max-width: 820px) {

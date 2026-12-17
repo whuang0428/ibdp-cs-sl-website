@@ -225,15 +225,6 @@
         </p>
       </article>
     </div>
-
-    <details class="exam-box">
-      <summary>Exam-style explanation</summary>
-      <p>
-        Selection sort divides the list into a sorted part and an unsorted part. It finds the smallest value in the unsorted part
-        and swaps it with the value at the current position. This fixes one new position after each pass. The process repeats until
-        the list is sorted.
-      </p>
-    </details>
   </section>
 </template>
 
@@ -562,8 +553,7 @@ function displayValue(value) {
 .legend-panel,
 .pseudocode-panel,
 .trace-panel,
-.analysis-card,
-.exam-box {
+.analysis-card {
   border: 1px solid var(--vp-c-divider);
   border-radius: 16px;
   padding: 14px 16px;
@@ -780,15 +770,6 @@ th {
 tr.active {
   background: var(--vp-c-brand-soft);
   font-weight: 900;
-}
-
-.exam-box summary {
-  cursor: pointer;
-  font-weight: 900;
-}
-
-.exam-box p {
-  margin-bottom: 0;
 }
 
 @media (max-width: 850px) {

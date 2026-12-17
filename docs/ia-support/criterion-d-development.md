@@ -191,13 +191,11 @@ The video may show:
 | Restart and reload | Persistent storage works |
 | Summary/report shown | Processing and output work |
 
-The video should not be only a tour of the interface. It should demonstrate functionality and examples of testing.
+Keep the video within five minutes and show the running product and its tests. The examiner checks functionality from the video. Keep code walkthroughs, technique choices and future improvements in the written report.
 
 ## 12. Full Source Code Appendix
 
-The full source code should be included in the appendix, while Criterion D should use selected excerpts in the main documentation.
-
-Submit full source code in the separate appendix PDF. The appendix is not assessed, so keep the selected excerpts and explanations needed to assess development in the main report. Follow your school’s final upload instructions.
+Include the complete source code in the separate appendix PDF. Link each excerpt in the report to the corresponding appendix page or section. A missing full source listing prevents full credit for Criterion D. Keep the explanations needed for assessment in the report. See the [submission checklist](./submission-checklist).
 
 - Full source code belongs in the appendix.
 - Code excerpts in the main report should be selected and explained.

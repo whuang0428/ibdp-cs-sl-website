@@ -18,7 +18,7 @@ By the end of this page, you should be able to:
 
 Version control records project history so changes can be tracked and recovered.
 
-Instead of saving many copies like `project-final.py`, `project-final2.py`, and `project-real-final.py`, version control lets you keep a clean project folder with a history of changes.
+Instead of saving many copies like `MainFinal.java`, `MainFinal2.java` and `MainReallyFinal.java`, version control lets you keep a clean project folder with a history of changes.
 
 ## Why Students Need Version Control
 

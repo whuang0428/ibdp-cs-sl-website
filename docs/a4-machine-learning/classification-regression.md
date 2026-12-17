@@ -4,50 +4,13 @@ outline: [2, 2]
 
 # Classification and Regression
 
+**SL supporting concepts; optional HL model detail** · [Checklist](#study-checklist) · [Details](#detailed-explanations-and-worked-examples) · [Try it](#independent-practice) · [Recap](#one-page-revision-summary)
+
 ::: info Study scope
 Recognizing categories versus numeric predictions supports SL learning approaches. Constructing or analysing particular regression/classification models is HL depth.
 :::
 
-## 1. Lesson Goals
-
-By the end of this lesson, students should be able to:
-
-- define classification
-- define regression
-- distinguish classification and regression
-- identify whether a supervised learning task is classification or regression
-- explain binary classification and multi-class classification
-- explain numerical prediction in regression
-- identify features and labels in classification and regression scenarios
-- explain common classification applications
-- explain common regression applications
-- explain why model outputs may be incorrect
-- explain why different evaluation methods are needed for classification and regression
-- connect classification and regression to training, testing, validation, overfitting, bias, and privacy
-- answer exam-style questions about classification and regression
-
----
-
-## 2. Syllabus Mapping
-
-| Item | Detail |
-|---|---|
-| Unit | A4 Machine Learning |
-| Label | SL supporting concepts; optional HL model detail |
-| Main skill | Distinguishing two major supervised learning task types |
-| Connected topics | ML fundamentals, data/features/labels, supervised learning, training/testing/validation, model evaluation, overfitting/underfitting |
-| Practical focus | Identifying output type and choosing classification or regression from a scenario |
-| Exam relevance | Definitions, scenario classification, features/labels, applications, limitations, evaluation |
-
-::: tip Learning Focus
-Classification predicts a category. Regression predicts a numerical value. Both are supervised learning tasks when trained using labelled examples.
-:::
-
----
-
 ## Start here: category or number
-
-[Detailed explanations](#detailed-explanations-and-worked-examples) · [Find the syllabus skill](../course-overview/syllabus-checklist)
 
 Look at the required output:
 
@@ -81,9 +44,26 @@ After studying this page, you should be able to:
 
 ---
 
+## Syllabus mapping
+
+| Item | Detail |
+|---|---|
+| Unit | A4 Machine Learning |
+| Label | SL supporting concepts; optional HL model detail |
+| Main skill | Distinguishing two major supervised learning task types |
+| Connected topics | ML fundamentals, data/features/labels, supervised learning, training/testing/validation, model evaluation, overfitting/underfitting |
+| Practical focus | Identifying output type and choosing classification or regression from a scenario |
+| Exam relevance | Definitions, scenario classification, features/labels, applications, limitations, evaluation |
+
+::: tip Learning Focus
+Classification predicts a category. Regression predicts a numerical value. Both are supervised learning tasks when trained using labelled examples.
+:::
+
+---
+
 ## Detailed explanations and worked examples
 
-Use these sections when you need another explanation or a different example. For a first pass, complete the core route above and then attempt the practice below.
+Use the examples below for extra help, or [try the independent practice](#independent-practice) now.
 
 ### 3. Key Terms
 
@@ -1377,27 +1357,23 @@ Regression, because the output is a number.
 
 ---
 
-## 39. Independent Practice
+## Independent practice
 
-### Question 1 (Review)
+### Two questions about ferries
 
-[Review: Define classification](../exam-practice/a3-a4-practice#review-8fcb9e8dbc). Attempt the linked question again from memory before checking the explanation. This returns to the original exercise rather than introducing a new question.
+One model predicts whether a ferry will be late. Another predicts minutes of delay. Identify each target and its task type. Give one feature they could share.
 
----
+<details><summary>Check your answer</summary>
 
-### Question 2 (Review)
+Late or on time is a category, so the first is classification. Minutes of delay is a numerical quantity, so the second is regression. Either could use wind speed measured before departure.
 
-[Review: Define regression](../exam-practice/a3-a4-practice#review-cf2ddd686a). Attempt the linked question again from memory before checking the explanation. This returns to the original exercise rather than introducing a new question.
+</details>
 
----
+**Review from memory** · [Review: Define classification](../exam-practice/a3-a4-practice#review-8fcb9e8dbc) · [Review: Define regression](../exam-practice/a3-a4-practice#review-cf2ddd686a)
 
 <a id="review-59ed919533"></a>
 
-### Question 3
-
 Explain the difference between classification and regression.
-
-<a id="review-49db85b787"></a>
 
 <details>
 <summary>Check your answer</summary>
@@ -1406,13 +1382,9 @@ Classification predicts a category, such as damaged or undamaged. Regression pre
 
 </details>
 
----
-
-### Question 4
+<a id="review-49db85b787"></a>
 
 Give three examples of classification tasks.
-
-<a id="review-b15204c0cc"></a>
 
 <details>
 <summary>Check your answer</summary>
@@ -1421,9 +1393,7 @@ Classifying a parcel as damaged or undamaged; assigning an email to spam or legi
 
 </details>
 
----
-
-### Question 5
+<a id="review-b15204c0cc"></a>
 
 Give three examples of regression tasks.
 
@@ -1433,28 +1403,6 @@ Give three examples of regression tasks.
 Predicting a house’s sale price; estimating tomorrow’s temperature; estimating a journey’s duration. Each task predicts a numerical quantity.
 
 </details>
-
----
-
-### Question 6
-
-For spam detection, identify features, label, and task type.
-
-### Question 7
-
-For delivery time prediction, identify features, label, and task type.
-
-### Question 8
-
-Explain why predicting pass/fail is classification but predicting exam score is regression.
-
-### Question 9
-
-Explain why accuracy may be misleading in an unbalanced classification problem.
-
-### Question 10
-
-Explain one ethical risk of using classification or regression in high-stakes decisions.
 
 ---
 
@@ -1578,59 +1526,7 @@ Then discuss why the metrics differ.
 
 ---
 
-## 42. Independent practice
-### Independent practice part A: Concept Explanation
-
-In 6-8 sentences, explain the difference between classification and regression using two examples.
-
----
-
-### Independent practice part B: Scenario Table
-
-Complete a table with:
-
-```text
-scenario
-features
-label
-classification or regression
-reason
-possible evaluation method
-```
-
-Use at least five scenarios.
-
----
-
-### Independent practice part C: Same Scenario Comparison
-
-For each scenario, create one classification task and one regression task:
-
-```text
-student performance
-delivery service
-medical system
-game matchmaking
-online shop
-```
-
----
-
-### Independent practice part D: Misconception Correction
-
-Correct these statements:
-
-```text
-Classification always predicts a number.
-Regression means the model is getting worse.
-Predicting pass/fail is regression.
-A probability score always means the task is regression.
-Classification and regression use exactly the same evaluation methods.
-```
-
----
-
-## 43. One-page Revision Summary
+## One-page Revision Summary
 
 | Point | Summary |
 |---|---|
@@ -1654,9 +1550,9 @@ Classification and regression use exactly the same evaluation methods.
 
 ---
 
-## 44. Quick Self-test
+## Quick Self-test
 
-Before moving on, students should be able to answer these:
+Cover the [revision summary](#one-page-revision-summary). Answer from memory, then use the summary to check your terms.
 
 1. What is classification?
 2. What is regression?

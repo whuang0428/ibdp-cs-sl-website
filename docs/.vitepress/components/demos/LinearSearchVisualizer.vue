@@ -207,16 +207,6 @@
         </p>
       </article>
     </div>
-
-    <details class="exam-box">
-      <summary>Exam-style explanation</summary>
-      <p>
-        Linear search checks each element in a list one at a time, starting from the first element.
-        Each element is compared with the target value. If a match is found, the search can stop.
-        If the end of the list is reached without a match, the target is not in the list.
-        Linear search can be used on unsorted data, but it may be inefficient for long lists because every item may need to be checked.
-      </p>
-    </details>
   </section>
 </template>
 
@@ -515,8 +505,7 @@ function displayValue(value) {
 .array-panel,
 .pseudocode-panel,
 .trace-panel,
-.analysis-card,
-.exam-box {
+.analysis-card {
   border: 1px solid var(--vp-c-divider);
   border-radius: 16px;
   padding: 14px 16px;
@@ -697,15 +686,6 @@ th {
 tr.active {
   background: var(--vp-c-brand-soft);
   font-weight: 900;
-}
-
-.exam-box summary {
-  cursor: pointer;
-  font-weight: 900;
-}
-
-.exam-box p {
-  margin-bottom: 0;
 }
 
 @media (max-width: 850px) {

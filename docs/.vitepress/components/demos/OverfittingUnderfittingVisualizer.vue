@@ -125,15 +125,6 @@
         <p class="exam-phrase">{{ currentMode.examPhrase }}</p>
       </article>
     </div>
-
-    <details class="exam-box">
-      <summary>Exam-style explanation</summary>
-      <p>
-        Underfitting occurs when a model is too simple to capture the pattern in the data, so it performs poorly on both training and test data.
-        Overfitting occurs when a model learns the training data too closely, including noise, so it has very low training error but higher test error.
-        A better model should generalize well, meaning it performs well on unseen test data as well as training data.
-      </p>
-    </details>
   </section>
 </template>
 
@@ -293,8 +284,7 @@ const currentMode = computed(() => modes.find((mode) => mode.id === selectedMode
 .controls-panel,
 .chart-panel,
 .interpretation-panel,
-.comparison-card,
-.exam-box {
+.comparison-card {
   border: 1px solid var(--vp-c-divider);
   border-radius: 16px;
   padding: 14px 16px;
@@ -434,15 +424,6 @@ const currentMode = computed(() => modes.find((mode) => mode.id === selectedMode
   background: var(--vp-c-bg-soft);
   border-radius: 12px;
   padding: 12px;
-}
-
-.exam-box summary {
-  cursor: pointer;
-  font-weight: 900;
-}
-
-.exam-box p {
-  margin-bottom: 0;
 }
 
 @media (max-width: 820px) {

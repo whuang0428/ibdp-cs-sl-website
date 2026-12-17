@@ -1,6 +1,10 @@
 # SQL: Related Tables and Data Changes
 
+[Checklist](#core-checklist) · [Try it](#independent-practice)
+
 ## Start here
+
+**Interactive** · [Match rows with a JOIN](../interactive-demos/sql-join-visualizer#interactive-demo)
 
 Learn [SELECT](./sql-select) and [conditions and sorting](./sql-conditions-sorting) first. Then connect related tables with a join, distinguish row filters from group filters, and explain how data changes affect integrity and indexes.
 
@@ -24,7 +28,7 @@ Learn [SELECT](./sql-select) and [conditions and sorting](./sql-conditions-sorti
 
 **Data definition language (DDL)** defines structures, for example `CREATE TABLE` and `ALTER TABLE`. **Data manipulation language (DML)** works with records, for example `INSERT`, `UPDATE` and `DELETE`. Some classifications group SELECT under DML; others call retrieval DQL. The essential distinction is structure versus data.
 
-The following examples use a small practice database. Run changes only in your own disposable practice database.
+Open a blank practice database in a SQLite editor. Run the setup block below once, then run each query separately and compare the returned rows with the tables shown. The examples also work in many other SQL systems. Use a new empty database to restart.
 
 ```sql
 CREATE TABLE Club (
@@ -118,6 +122,72 @@ INSERT adds a record, UPDATE changes matching records, and DELETE removes matchi
 An **index** is an additional structure that helps locate records efficiently. An index on ClubID can help find a club's members. Inserting or deleting a record, or changing an indexed value, can require index updates as well as table updates. Indexes therefore use storage and add write overhead. Large changes may make reorganization or rebuilding useful; the DBMS and workload determine what maintenance is needed.
 
 ## Independent practice
+
+Use the setup above. For a single session, try [the query](#practice-a3-3-2), [the temporary record](#practice-a3-3-3) and finally [the schema change](#practice-a3-3-1).
+
+### A3.3.1 — A club adds a meeting room {#practice-a3-3-1}
+
+Using the [practice database](#ddl-dml-and-a-small-dataset), decide which SQL language type adds a room column and which assigns room R2 to Coding. Write both statements. Run this task last or in a fresh copy because the first statement changes the table structure.
+
+<details><summary>Check your answer</summary>
+
+```sql
+ALTER TABLE Club ADD COLUMN Room VARCHAR(12);
+UPDATE Club SET Room = 'R2' WHERE ClubID = 1;
+SELECT ClubName, Room FROM Club ORDER BY ClubID;
+```
+
+`ALTER TABLE` is DDL and changes the structure. `UPDATE` is DML and changes a record. The two rows are Coding with R2 and Drama with `NULL` because no room was assigned to Drama.
+
+</details>
+
+### A3.3.2 — Find year groups for an assembly {#practice-a3-3-2}
+
+Use the [Club and Member rows](#ddl-dml-and-a-small-dataset). List each combination of club and year group once for clubs whose names start with C or D. Include years 10 through 12, exclude names starting with B, keep only groups for Year 11 or above and sort by year descending, then club ascending. Predict the result before running your query.
+
+<details><summary>Check your answer</summary>
+
+```sql
+SELECT c.ClubName, m.YearGroup
+FROM Club c
+JOIN Member m ON c.ClubID = m.ClubID
+WHERE (c.ClubName LIKE 'C%' OR c.ClubName LIKE 'D%')
+  AND m.YearGroup BETWEEN 10 AND 12
+  AND m.MemberName NOT LIKE 'B%'
+GROUP BY c.ClubName, m.YearGroup
+HAVING m.YearGroup >= 11
+ORDER BY m.YearGroup DESC, c.ClubName ASC;
+```
+
+| ClubName | YearGroup |
+|---|---|
+| Drama | 12 |
+| Coding | 11 |
+
+`WHERE` removes Bea before grouping. `HAVING` drops Drama's Year 10 group. Here the year condition could also be applied before grouping. To check the grouping, temporarily add another Year 11 Coding member named Kai. The grouped result should stay the same.
+
+</details>
+
+### A3.3.3 — A temporary member changes clubs {#practice-a3-3-3}
+
+Start with the [original rows](#ddl-dml-and-a-small-dataset). Add member 21, Noor, in Year 11 to Drama. Move only Noor to Coding, check the result and remove the temporary record. Explain the effect on an index on `Member.ClubID`.
+
+<details><summary>Check your answer</summary>
+
+```sql
+INSERT INTO Member (MemberID, MemberName, YearGroup, ClubID)
+VALUES (21, 'Noor', 11, 2);
+UPDATE Member SET ClubID = 1 WHERE MemberID = 21;
+SELECT MemberName, ClubID FROM Member WHERE MemberID = 21;
+DELETE FROM Member WHERE MemberID = 21;
+SELECT MemberID FROM Member WHERE MemberID = 21;
+```
+
+The first query returns `Noor | 1`. The last returns no rows. The primary-key condition limits each change to Noor. The index needs an entry when Noor joins, a changed entry when the club changes and removal when Noor leaves. That extra write cost can be worthwhile for frequent club searches. Large batches of changes may justify index maintenance after measuring performance.
+
+</details>
+
+### More practice
 
 1. Write a query giving the names of Year 12 members of Drama, using both tables.
 2. Explain the difference between `DELETE FROM Member` and changing the table definition.

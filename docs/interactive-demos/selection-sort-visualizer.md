@@ -8,6 +8,8 @@ import SelectionSortVisualizer from '../.vitepress/components/demos/SelectionSor
 
 # Selection Sort Visualizer
 
+[Lesson · Sorting](../b2-programming/sorting) · [Run the demo](#interactive-demo) · [Test yourself](#quick-practice)
+
 ## Learning Goals
 
 By the end of this demo, students should be able to:
@@ -85,3 +87,4 @@ Selection sort finds the smallest value in the unsorted part and swaps it into p
 
 </details>
 
+[Apply this in the lesson practice](../b2-programming/sorting#independent-practice) · [All demos](./)

@@ -4,23 +4,28 @@ outline: [2, 2]
 
 # Computer Hardware
 
-## 1. Lesson Goals
+**SL · A1.1.2** · [Checklist](#core-checklist) · [Details](#detailed-explanations-and-worked-examples) · [Try it](#independent-practice) · [Recap](#one-page-revision-summary)
 
-By the end of this lesson, students should be able to:
+## Start here: match each component to its job
 
-- define computer hardware
-- classify hardware into input, output, processing, memory, storage, and communication devices
-- explain the role of common hardware components
-- distinguish internal and external hardware
-- explain how hardware works with software
-- identify suitable hardware for different scenarios
-- explain why hardware choice affects performance and usability
-- avoid common misconceptions about hardware
-- answer exam-style questions about computer hardware
+Computer hardware is the physical equipment in a computer system. Learn it by following the data: an **input device** captures data, the **CPU** processes instructions, **primary memory** holds current data and instructions, **secondary storage** keeps data long term, and an **output device** presents the result.
+
+In scenario questions, name the component, state its role, and explain why that role suits the user or system.
+
+## Core checklist
+
+After studying this page, you should be able to:
+
+- classify hardware as input, output, processing, memory, storage, or communication equipment
+- distinguish internal hardware, external hardware, and peripherals
+- explain how the CPU, RAM, storage, and input/output devices work together
+- choose suitable hardware for a stated scenario and justify the choice
+- distinguish hardware from software
+- explain why a GPU can process many pixels in parallel and give one use case
 
 ---
 
-## 2. Syllabus Mapping
+## Syllabus mapping
 
 | Item | Detail |
 |---|---|
@@ -37,29 +42,9 @@ Hardware means the physical parts of a computer system. Students should not only
 
 ---
 
-## Start here: match each component to its job
-
-[Detailed explanations](#detailed-explanations-and-worked-examples) · [Find the syllabus skill](../course-overview/syllabus-checklist)
-
-Computer hardware is the physical equipment in a computer system. Learn it by following the data: an **input device** captures data, the **CPU** processes instructions, **primary memory** holds current data and instructions, **secondary storage** keeps data long term, and an **output device** presents the result.
-
-In scenario questions, name the component, state its role, and explain why that role suits the user or system.
-
-## Core checklist
-
-After studying this page, you should be able to:
-
-- classify hardware as input, output, processing, memory, storage, or communication equipment
-- distinguish internal hardware, external hardware, and peripherals
-- explain how the CPU, RAM, storage, and input/output devices work together
-- choose suitable hardware for a stated scenario and justify the choice
-- distinguish hardware from software
-
----
-
 ## Detailed explanations and worked examples
 
-Use these sections when you need another explanation or a different example. For a first pass, complete the core route above and then attempt the practice below.
+Use the examples below for extra help, or [try the independent practice](#independent-practice) now.
 
 ### 3. Key Terms
 
@@ -886,58 +871,17 @@ The heater/actuator is output hardware because it creates a physical action.
 
 ---
 
-## 24. Independent Practice
+## Independent practice
 
-### Question 1
+### A1.1.2 — Animating snow {#practice-a1-1-2}
 
-Define computer hardware.
+A weather display updates the positions of 200,000 snowflakes. Each update uses only the previous position of that flake and the same wind formula. Explain why a GPU suits this task and give a change that would reduce the advantage.
 
-### Question 2
+<details><summary>Check your answer</summary>
 
-Explain the difference between internal and external hardware.
+A GPU has many processing units that can perform similar arithmetic on many data items in parallel. The independent flakes can be updated together, helping the display refresh on time. If each new position depends on the just-calculated position of the previous flake, the updates must wait for one another and much less work can run in parallel.
 
-### Question 3
-
-Give three examples of input hardware and explain what data each enters.
-
-### Question 4
-
-Give three examples of output hardware and explain what each produces.
-
-### Question 5
-
-Explain the difference between memory hardware and storage hardware.
-
-### Question 6
-
-Classify these as input, output, processing, memory, storage, or communication:
-
-```text
-CPU
-GPU
-RAM
-SSD
-router
-scanner
-speaker
-camera
-```
-
-### Question 7
-
-Explain why a printer driver is not hardware.
-
-### Question 8
-
-A school wants computers for programming lessons. Suggest suitable hardware features and explain why.
-
-### Question 9
-
-A smart door system uses a camera, processor, lock motor, and network connection. Classify each hardware component.
-
-### Question 10
-
-Explain how hardware choice can affect computer performance.
+</details>
 
 ---
 
@@ -1008,53 +952,7 @@ A temperature sensor is input hardware because it detects the room temperature. 
 
 ---
 
-## 26. Independent practice
-### Independent practice part A: Concept Explanation
-
-In 5-6 sentences, explain what hardware is and why a computer system needs different hardware categories.
-
----
-
-### Independent practice part B: Classification Table
-
-Create a table of 15 hardware components and classify each as:
-
-```text
-input
-output
-processing
-memory
-storage
-communication
-```
-
-Some devices can belong to more than one category.
-
----
-
-### Independent practice part C: Scenario Choice
-
-Choose one scenario:
-
-```text
-gaming PC
-student laptop
-smart thermostat
-school printer system
-ATM
-```
-
-List at least six hardware components and explain each role.
-
----
-
-### Independent practice part D: Written Answer
-
-Explain why hardware alone is not enough for a useful computer system.
-
----
-
-## 27. One-page Revision Summary
+## One-page Revision Summary
 
 | Point | Summary |
 |---|---|
@@ -1077,9 +975,9 @@ Explain why hardware alone is not enough for a useful computer system.
 
 ---
 
-## 28. Quick Self-test
+## Quick Self-test
 
-Before moving on, students should be able to answer these:
+Cover the [revision summary](#one-page-revision-summary). Answer from memory, then use the summary to check your terms.
 
 1. What is hardware?
 2. What is internal hardware?

@@ -36,7 +36,8 @@
       <article class="panel">
         <p class="panel-title">JOIN condition</p>
         <p class="hint">
-          This demo joins Orders to Customers using the shared CustomerID field.
+          This demo joins Orders to Customers using CustomerID. The sample import has no enforced foreign key.
+          Order O104 deliberately references a missing customer, C99. An enforced foreign key would reject that order.
         </p>
 
         <div class="join-condition">
@@ -164,7 +165,7 @@
             <strong>{{ matchingCustomer(order).customerName }}</strong>
           </p>
           <p v-else>
-            No matching customer record. This order is not included in an INNER JOIN result.
+            Invalid reference. The INNER JOIN omits this order. Customer C04 also has no match because they have no orders.
           </p>
         </article>
       </div>
@@ -203,15 +204,6 @@
         </table>
       </div>
     </div>
-
-    <details class="exam-box">
-      <summary>Exam-style explanation</summary>
-      <p>
-        A JOIN combines records from related tables using a matching field. In this example,
-        Customers.CustomerID is the primary key in the Customers table, and Orders.CustomerID is a foreign key in the Orders table.
-        The INNER JOIN returns only records where the CustomerID appears in both tables.
-      </p>
-    </details>
   </section>
 </template>
 
@@ -237,7 +229,7 @@ const steps = [
   },
   {
     title: 'Match records using CustomerID',
-    description: 'Each order is matched with the customer record that has the same CustomerID.',
+    description: 'Look for a customer with the same ID as each order. O104 has no match.',
   },
   {
     title: 'Create the joined result',
@@ -415,8 +407,7 @@ function reset() {
 .panel,
 .query-panel,
 .table-section,
-.match-panel,
-.exam-box {
+.match-panel {
   border: 1px solid var(--vp-c-divider);
   border-radius: 16px;
   padding: 14px 16px;
@@ -608,15 +599,6 @@ tr.orphan {
 
 .result {
   outline: 2px solid var(--vp-c-brand-soft);
-}
-
-.exam-box summary {
-  cursor: pointer;
-  font-weight: 900;
-}
-
-.exam-box p {
-  margin-bottom: 0;
 }
 
 @media (max-width: 850px) {

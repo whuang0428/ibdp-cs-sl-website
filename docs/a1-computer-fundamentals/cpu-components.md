@@ -4,45 +4,9 @@ outline: [2, 2]
 
 # CPU Components
 
-## 1. Lesson Goals
-
-By the end of this lesson, students should be able to:
-
-- explain the role of the CPU in a computer system
-- identify the main components of the CPU
-- explain the role of the Control Unit
-- explain the role of the Arithmetic Logic Unit
-- explain the role of registers
-- explain the purpose of the Program Counter, Memory Address Register, Memory Data Register, and Current Instruction Register
-- explain the role of cache at a basic level
-- describe how the CPU works with memory
-- distinguish CPU, RAM, cache, and secondary storage
-- explain how CPU features can affect performance
-- avoid common CPU misconceptions
-- answer exam-style questions about CPU components
-
----
-
-## 2. Syllabus Mapping
-
-| Item | Detail |
-|---|---|
-| Unit | A1 Computer Fundamentals |
-| Label | SL Core |
-| Main skill | Understanding how the CPU processes instructions |
-| Connected topics | Computer hardware, fetch-decode-execute cycle, primary memory, secondary storage, operating systems |
-| Practical focus | Explaining CPU component roles using clear examples |
-| Exam relevance | Definitions, component roles, register explanations, performance factors |
-
-::: tip Learning Focus
-Students should understand the CPU as a processor that repeatedly fetches, decodes, and executes instructions. The CPU is not the whole computer, and it does not permanently store all user files.
-:::
-
----
+**SL · A1.1.1** · [Checklist](#core-checklist) · [Details](#detailed-explanations-and-worked-examples) · [Try it](#independent-practice) · [Recap](#one-page-revision-summary)
 
 ## Start here: what the CPU does
-
-[Detailed explanations](#detailed-explanations-and-worked-examples) · [Find the syllabus skill](../course-overview/syllabus-checklist)
 
 The CPU executes instructions.
 
@@ -115,6 +79,18 @@ When answering a CPU component question, use this order:
 
 To read memory, the CPU places an address in MAR and sends it on the **address bus**. A read signal travels on the **control bus**. The returned instruction or data travels on the **data bus** to MDR. PC identifies the next instruction address; IR (also called CIR) holds the current instruction; AC/ACC can hold arithmetic results. Keep the address separate from the value at that address.
 
+### Trace the connections
+
+```text
+PC → MAR ── address bus ──→ Memory
+      CU ── control bus ──→ Memory (read)
+     MDR ←── data bus ───── Memory
+      ↓
+      IR → CU → ALU ↔ ACC
+```
+
+This sketch follows a read. The control unit interprets the instruction and directs the ALU. The ALU works on operands, while the instruction stays in IR.
+
 **Practice:** A laptop runs a browser while encoding a video. Explain why multiple cores may help, and why doubling the core count does not guarantee half the time.
 
 <details><summary>Answer</summary>
@@ -125,9 +101,26 @@ Different tasks, or parallel parts of encoding, can use separate cores. Serial w
 
 ---
 
+## Syllabus mapping
+
+| Item | Detail |
+|---|---|
+| Unit | A1 Computer Fundamentals |
+| Label | SL Core |
+| Main skill | Understanding how the CPU processes instructions |
+| Connected topics | Computer hardware, fetch-decode-execute cycle, primary memory, secondary storage, operating systems |
+| Practical focus | Explaining CPU component roles using clear examples |
+| Exam relevance | Definitions, component roles, register explanations, performance factors |
+
+::: tip Learning Focus
+Students should understand the CPU as a processor that repeatedly fetches, decodes, and executes instructions. The CPU is not the whole computer, and it does not permanently store all user files.
+:::
+
+---
+
 ## Detailed explanations and worked examples
 
-Use these sections when you need another explanation or a different example. For a first pass, complete the core route above and then attempt the practice below.
+Use the examples below for extra help, or [try the independent practice](#independent-practice) now.
 
 ### 3. Key Terms
 
@@ -438,6 +431,8 @@ perform AND / OR / NOT operations
 #### ALU example
 
 For this condition:
+
+*Syntax fragment · read only*
 
 ```java
 if (score >= 50)
@@ -1020,56 +1015,21 @@ Cache stores frequently or recently used data and instructions close to the CPU,
 
 ---
 
-## 28. Independent Practice
+## Independent practice
 
-### Question 1 (Review)
+### A1.1.1 — A museum audio guide {#practice-a1-1-1}
 
-[Review: Define CPU](../exam-practice/a1-a2-practice#review-22f022a133). Attempt the linked question again from memory before checking the explanation. This returns to the original exercise rather than introducing a new question.
+A single-core guide must fetch an instruction that adds two sound samples. Sketch the path from PC to memory and back to the ALU, labelling the three buses. Explain how a second core or an audio co-processor might help.
 
----
+<details><summary>Check your answer</summary>
 
-### Question 2
+1. Copy the instruction address from PC to MAR. Send that address to memory on the address bus and the read signal on the control bus.
+2. The instruction returns on the data bus through MDR to IR (CIR). The control unit decodes it and directs the ALU to add the samples. In an accumulator machine the sum can go into ACC.
+3. On a single core, the guide shares processor time between playback and other tasks. A second core can run the map while the first handles playback. A co-processor can take over specialized sound calculations. The two approaches can be combined.
 
-Explain the role of the Control Unit.
+</details>
 
-### Question 3
-
-Explain the role of the ALU.
-
-### Question 4
-
-What are registers and why are they needed?
-
-### Question 5
-
-Complete the table:
-
-| Register | Role |
-|---|---|
-| PC | |
-| MAR | |
-| MDR | |
-| CIR | |
-
-### Question 6
-
-Explain the difference between cache and RAM.
-
-### Question 7
-
-Explain why the CPU needs RAM when running a program.
-
-### Question 8
-
-A student says, “The CPU stores all my files.” Explain why this is wrong.
-
-### Question 9
-
-Explain how clock speed and number of cores can affect performance.
-
-### Question 10
-
-Describe what happens when a simple instruction is processed by the CPU.
+**Review from memory** · [Review: Define CPU](../exam-practice/a1-a2-practice#review-22f022a133)
 
 ---
 
@@ -1140,55 +1100,7 @@ Clock speed affects how many cycles a CPU can perform per second, but performanc
 
 ---
 
-## 30. Independent practice
-### Independent practice part A: Concept Explanation
-
-In 5-6 sentences, explain the role of the CPU and name its main components.
-
----
-
-### Independent practice part B: Register Table
-
-Create a table explaining:
-
-```text
-PC
-MAR
-MDR
-CIR
-```
-
-For each, include:
-
-```text
-full name
-what it stores
-when it is used
-```
-
----
-
-### Independent practice part C: Misconception Correction
-
-Correct these statements:
-
-```text
-The CPU is the whole computer.
-The Control Unit performs calculations.
-The MAR stores data.
-The PC stores the current instruction.
-Cache is the same as secondary storage.
-```
-
----
-
-### Independent practice part D: Performance Answer
-
-Explain why CPU performance depends on more than clock speed.
-
----
-
-## 31. One-page Revision Summary
+## One-page Revision Summary
 
 | Point | Summary |
 |---|---|
@@ -1209,9 +1121,9 @@ Explain why CPU performance depends on more than clock speed.
 
 ---
 
-## 32. Quick Self-test
+## Quick Self-test
 
-Before moving on, students should be able to answer these:
+Cover the [revision summary](#one-page-revision-summary). Answer from memory, then use the summary to check your terms.
 
 1. What does CPU stand for?
 2. What is the main role of the CPU?

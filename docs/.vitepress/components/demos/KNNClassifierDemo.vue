@@ -176,15 +176,6 @@
         </table>
       </div>
     </div>
-
-    <details class="exam-box">
-      <summary>Exam-style explanation</summary>
-      <p>
-        k-nearest neighbour is a supervised learning algorithm used for classification. The unknown item is compared with labelled training data.
-        The algorithm calculates the distance to training examples, selects the k nearest neighbours, and assigns the class that appears most often
-        among those neighbours. Changing k can change the prediction because a different number of neighbours are included in the vote.
-      </p>
-    </details>
   </section>
 </template>
 
@@ -367,8 +358,7 @@ function reset() {
 .panel,
 .chart-panel,
 .result-card,
-.table-section,
-.exam-box {
+.table-section {
   border: 1px solid var(--vp-c-divider);
   border-radius: 16px;
   padding: 14px 16px;
@@ -525,15 +515,6 @@ th {
 tr.used {
   background: var(--vp-c-brand-soft);
   font-weight: 800;
-}
-
-.exam-box summary {
-  cursor: pointer;
-  font-weight: 900;
-}
-
-.exam-box p {
-  margin-bottom: 0;
 }
 
 @media (max-width: 850px) {

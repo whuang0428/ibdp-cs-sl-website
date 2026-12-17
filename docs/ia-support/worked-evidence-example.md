@@ -203,12 +203,11 @@ FUNCTION planAllocation(batches, itemId, requestedQuantity, today)
              with quantityAvailable > 0
              and expiryDate >= today
 
-    SORT usable BY expiryDate ASCENDING
-
     IF SUM of quantityAvailable in usable < requestedQuantity THEN
         RETURN FAILURE with no changes
     ENDIF
 
+    SORT usable BY expiryDate ASCENDING
     remaining = requestedQuantity
     allocationPlan = empty list
 
@@ -252,41 +251,89 @@ It does not show the technique, decision, problem, test, or result.
 
 ### Selected code excerpt
 
-This Python-style excerpt is original and demonstrates the core algorithm. A student should use code from their own product and explain it in the context of their own design.
+For SC2–SC4, this Java example builds a plan before any stock is deducted. The form checks for a positive whole number first. Each batch has a unique ID. The method returns an empty list when stock is insufficient.
 
-```python
-def plan_allocation(batches, item_id, requested_quantity, today):
-    usable = [
-        batch for batch in batches
-        if batch.item_id == item_id
-        and batch.quantity_available > 0
-        and batch.expiry_date >= today
-    ]
-    usable.sort(key=lambda batch: batch.expiry_date)
+Save this optional example as `PantryPlan.java` using JDK 17. The two small records group fields into one value each. You can read `batch.quantityAvailable()` as the quantity stored for that batch. Record syntax is an implementation choice for this example.
 
-    if sum(batch.quantity_available for batch in usable) < requested_quantity:
-        return None
+*Complete program · PantryPlan.java*
 
-    remaining = requested_quantity
-    plan = []
+```java
+import java.time.LocalDate;
+import java.util.ArrayList;
+import java.util.Comparator;
+import java.util.List;
 
-    for batch in usable:
-        take = min(batch.quantity_available, remaining)
-        plan.append((batch.batch_id, take))
-        remaining -= take
-        if remaining == 0:
-            break
+public class PantryPlan {
+    record Batch(String batchId, String itemId, int quantityAvailable, LocalDate expiryDate) {}
+    record Allocation(String batchId, int quantity) {}
 
-    return plan
+    static List<Allocation> planAllocation(List<Batch> batches, String itemId,
+                                           int requestedQuantity, LocalDate today) {
+        if (requestedQuantity <= 0) {
+            throw new IllegalArgumentException("Quantity must be a positive whole number");
+        }
+        List<Batch> usable = new ArrayList<>();
+        long total = 0;
+        for (Batch batch : batches) {
+            if (batch.itemId().equals(itemId) && batch.quantityAvailable() > 0
+                    && !batch.expiryDate().isBefore(today)) {
+                usable.add(batch);
+                total += batch.quantityAvailable();
+            }
+        }
+        List<Allocation> plan = new ArrayList<>();
+        if (total < requestedQuantity) return plan;
+
+        usable.sort(Comparator.comparing(Batch::expiryDate));
+        int remaining = requestedQuantity;
+        for (Batch batch : usable) {
+            int take = Math.min(batch.quantityAvailable(), remaining);
+            plan.add(new Allocation(batch.batchId(), take));
+            remaining -= take;
+            if (remaining == 0) break;
+        }
+        return plan;
+    }
+
+    public static void main(String[] args) {
+        LocalDate today = LocalDate.of(2026, 4, 2);
+        List<Batch> stock = List.of(
+            new Batch("B202", "Rice", 8, today.plusDays(5)),
+            new Batch("B201", "Rice", 5, today),
+            new Batch("B200", "Rice", 9, today.minusDays(1)));
+        System.out.println(planAllocation(stock, "Rice", 7, today));
+        List<Batch> scarce = List.of(
+            new Batch("B301", "Rice", 4, today),
+            new Batch("B302", "Rice", 5, today.plusDays(1)));
+        System.out.println(planAllocation(scarce, "Rice", 12, today));
+        System.out.println(scarce.get(0).quantityAvailable() + ", "
+                + scarce.get(1).quantityAvailable());
+    }
+}
 ```
+
+Run `java PantryPlan.java`. Predict the allocation for T8 and the outcome for T10b before checking the console.
+
+<details>
+<summary>Expected output and checks</summary>
+
+```text
+[Allocation[batchId=B201, quantity=5], Allocation[batchId=B202, quantity=2]]
+[]
+4, 5
+```
+
+T8 uses the earliest eligible batch first. B200 expired yesterday. For T10b the method returns an empty plan, leaving both quantities unchanged. Try asking for exactly nine units on the second call. Both batches should appear in the plan.
+
+</details>
 
 ### Explanation of the excerpt
 
-- The list comprehension performs selection: it keeps only matching, unexpired batches with stock.
-- Sorting by `expiry_date` applies the earliest-expiry-first requirement from SC2.
-- The `sum` pre-check prevents a failed request from producing a partial allocation, supporting SC4.
-- `min` allows one request to use all of a small batch and only the required amount from the next batch.
-- The function returns a plan rather than directly changing stored records. The transaction layer can validate and commit the plan with the request record as one operation.
+- The loop selects matching batches with stock, including those expiring today.
+- The total check rejects an impossible request before sorting or saving anything (SC4).
+- Sorting the selected list by expiry date implements the SC2 ordering rule.
+- `Math.min` takes only the number still needed, so a large batch can supply part of its stock (SC3).
+- The method creates a new plan. The full application still needs to check stock again and save all changes together. This small program tests allocation only. Database writes, restart checks and report exports below are illustrative evidence for the wider project.
 
 ### Development problem and justified fix
 
@@ -294,14 +341,14 @@ Initial logic reduced each batch while searching. During T10, a request for 12 u
 
 The algorithm was changed to:
 
-1. filter and sort usable batches
-2. check total usable stock
+1. filter usable batches and calculate total stock
+2. reject insufficient stock, then sort eligible batches by expiry
 3. build an allocation plan without changing stored data
 4. apply the plan inside the same database transaction as the request
 
 This fix addresses the cause rather than manually restoring quantities after an error.
 
-### Actual testing evidence
+### Example test record for the complete product
 
 | ID | Type | Input / precondition | Expected | Actual result | Status | Evidence |
 |---|---|---|---|---|---|---|
@@ -373,7 +420,7 @@ This storyboard follows the current 5-minute maximum guidance recorded by the si
 | 2:45-3:30 | Attempt an insufficient request and show that quantities remain unchanged | SC4, T10b, V3 |
 | 3:30-4:05 | Reopen the application and display the stored collection | SC5, T14 |
 | 4:05-4:40 | Generate and export the low-stock report | SC6, T17, V4 |
-| 4:40-5:00 | State the report-export limitation and identify the evidence location | honest link to Criterion E |
+| 4:40-5:00 | Show the exported heading alongside the selected filters | makes the missing filter values visible for SC6 |
 
 ### Video evidence rules
 

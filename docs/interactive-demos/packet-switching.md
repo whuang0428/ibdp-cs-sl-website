@@ -8,6 +8,8 @@ import PacketSwitchingDemo from '../.vitepress/components/demos/PacketSwitchingD
 
 # Packet Switching Interactive Demo
 
+[Lesson · Packet Switching](../a2-networks/packet-switching) · [Run the demo](#interactive-demo) · [Test yourself](#quick-practice)
+
 ## Learning Goals
 
 By the end of this demo, students should be able to:
@@ -97,3 +99,4 @@ Packet switching allows packets to travel through different routes, so network t
 
 </details>
 
+[Apply this in the lesson practice](../a2-networks/packet-switching#independent-practice) · [All demos](./)

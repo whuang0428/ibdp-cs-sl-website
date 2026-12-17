@@ -4,59 +4,13 @@ outline: [2, 2]
 
 # Unsupervised Learning
 
+**SL learning concept; optional HL model detail** · [Checklist](#study-checklist) · [Details](#detailed-explanations-and-worked-examples) · [Try it](#independent-practice) · [Recap](#one-page-revision-summary)
+
 ::: info Study scope
 The unsupervised-learning principle and applications support A4.1.1 (SL). Detailed clustering and association-rule methods are HL depth.
 :::
 
-## Page map
-
-- [Lesson goals](#_1-lesson-goals)
-- [Syllabus mapping](#_2-syllabus-mapping)
-- [Core checklist](#study-checklist)
-- [Key terms and detailed lesson](#_3-key-terms)
-
----
-
-## 1. Lesson Goals
-
-By the end of this lesson, students should be able to:
-
-- define unsupervised learning
-- explain how unsupervised learning differs from supervised learning
-- explain what unlabelled data is
-- describe how unsupervised learning finds patterns, groups, or structures in data
-- explain clustering at a basic level
-- explain anomaly detection at a basic level
-- identify when unsupervised learning may be suitable
-- distinguish clustering and classification
-- identify common applications of unsupervised learning
-- explain common limitations and risks of unsupervised learning
-- explain why interpreting unsupervised learning results needs care
-- connect unsupervised learning to bias, privacy, data quality, and human judgement
-- answer exam-style questions about unsupervised learning
-
----
-
-## 2. Syllabus Mapping
-
-| Item | Detail |
-|---|---|
-| Unit | A4 Machine Learning |
-| Label | SL learning concept; optional HL model detail |
-| Main skill | Understanding how ML can discover patterns in data without given labels |
-| Connected topics | ML fundamentals, data/features/labels, supervised learning, model evaluation, bias/ethics/privacy, applications and limitations |
-| Practical focus | Explaining clustering, grouping, and anomaly detection using real scenarios |
-| Exam relevance | Definitions, supervised vs unsupervised distinction, clustering examples, limitations, scenario explanation |
-
-::: tip Learning Focus
-Unsupervised learning uses unlabelled data. The model is not given the correct answer. Instead, it tries to find patterns, groups, structures, or unusual examples in the data.
-:::
-
----
-
 ## Start here: find patterns without given labels
-
-[Detailed explanations](#detailed-explanations-and-worked-examples) · [Find the syllabus skill](../course-overview/syllabus-checklist)
 
 Unsupervised learning uses **unlabelled data**. It may group similar records, find unusual cases, or reveal structure, but it is not given a correct output for each training example.
 
@@ -86,9 +40,26 @@ After studying this page, you should be able to:
 
 ---
 
+## Syllabus mapping
+
+| Item | Detail |
+|---|---|
+| Unit | A4 Machine Learning |
+| Label | SL learning concept; optional HL model detail |
+| Main skill | Understanding how ML can discover patterns in data without given labels |
+| Connected topics | ML fundamentals, data/features/labels, supervised learning, model evaluation, bias/ethics/privacy, applications and limitations |
+| Practical focus | Explaining clustering, grouping, and anomaly detection using real scenarios |
+| Exam relevance | Definitions, supervised vs unsupervised distinction, clustering examples, limitations, scenario explanation |
+
+::: tip Learning Focus
+Unsupervised learning uses unlabelled data. The model is not given the correct answer. Instead, it tries to find patterns, groups, structures, or unusual examples in the data.
+:::
+
+---
+
 ## Detailed explanations and worked examples
 
-Use these sections when you need another explanation or a different example. For a first pass, complete the core route above and then attempt the practice below.
+Use the examples below for extra help, or [try the independent practice](#independent-practice) now.
 
 ### 3. Key Terms
 
@@ -1240,51 +1211,19 @@ Because it may still contain personal or sensitive information, such as location
 
 ---
 
-## 37. Independent Practice
+## Independent practice
 
-### Question 1 (Review)
+### Planning library shelves
 
-[Review: Define unsupervised learning](../exam-practice/a3-a4-practice#review-306ee0acaf). Attempt the linked question again from memory before checking the explanation. This returns to the original exercise rather than introducing a new question.
+A library has borrowing patterns but no labels describing reader groups. Suggest a clustering task, how to inspect the result and one conclusion the staff should avoid.
 
----
+<details><summary>Check your answer</summary>
 
-### Question 2
+Group books by similarities in borrowing patterns. Inspect examples and check whether the groups remain useful in another month. A cluster can suggest books to display together, but it cannot prove that borrowing one title causes someone to borrow another.
 
-Explain the difference between supervised and unsupervised learning.
+</details>
 
-### Question 3
-
-Define unlabelled data.
-
-### Question 4
-
-Explain clustering using an example.
-
-### Question 5
-
-Explain anomaly detection using an example.
-
-### Question 6
-
-Give three applications of unsupervised learning.
-
-### Question 7
-
-Explain why clustering is not the same as classification.
-
-### Question 8
-
-Explain why feature selection matters in unsupervised learning.
-
-### Question 9 (Review)
-
-[Review: Explain two limitations of unsupervised learning](#review-d42ff71083). Attempt the linked question again from memory before checking the explanation. This returns to the original exercise rather than introducing a new question.
-
----
-
-### Question 10
-
-Explain one privacy or ethical concern in unsupervised learning.
+**Review from memory** · [Review: Define unsupervised learning](../exam-practice/a3-a4-practice#review-306ee0acaf) · [Review: Explain two limitations of unsupervised learning](#review-d42ff71083)
 
 ---
 
@@ -1357,55 +1296,7 @@ Unsupervised anomaly detection identifies transactions that are unusual compared
 
 ---
 
-## 39. Independent practice
-### Independent practice part A: Concept Explanation
-
-In 6-8 sentences, explain what unsupervised learning is and how it differs from supervised learning.
-
----
-
-### Independent practice part B: Scenario Table
-
-Complete a table for four unsupervised learning scenarios:
-
-```text
-scenario
-data/features
-possible unsupervised task
-possible use
-one limitation or risk
-```
-
----
-
-### Independent practice part C: Clustering vs Classification
-
-Explain why each example is clustering or classification:
-
-```text
-1. grouping customers by shopping behaviour without labels
-2. predicting whether an email is spam using labelled emails
-3. grouping news articles by topic without topic labels
-4. classifying images as cat/dog using labelled images
-```
-
----
-
-### Independent practice part D: Misconception Correction
-
-Correct these statements:
-
-```text
-Unsupervised learning does not need data.
-Clustering and classification are the same thing.
-An anomaly always means fraud or attack.
-Unlabelled data has no privacy risk.
-Clusters are always meaningful and correct.
-```
-
----
-
-## 40. One-page Revision Summary
+## One-page Revision Summary
 
 | Point | Summary |
 |---|---|
@@ -1428,9 +1319,9 @@ Clusters are always meaningful and correct.
 
 ---
 
-## 41. Quick Self-test
+## Quick Self-test
 
-Before moving on, students should be able to answer these:
+Cover the [revision summary](#one-page-revision-summary). Answer from memory, then use the summary to check your terms.
 
 1. What is unsupervised learning?
 2. What is unlabelled data?

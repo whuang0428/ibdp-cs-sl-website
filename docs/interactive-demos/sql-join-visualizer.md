@@ -8,6 +8,8 @@ import SQLJoinVisualizer from '../.vitepress/components/demos/SQLJoinVisualizer.
 
 # SQL JOIN Visualizer
 
+[Lesson · SQL: Related Tables and Data Changes](../a3-databases/sql-relational-operations) · [Run the demo](#interactive-demo) · [Test yourself](#quick-practice)
+
 ## Learning Goals
 
 By the end of this demo, students should be able to:
@@ -93,3 +95,4 @@ Storing Customers and Orders separately reduces repeated customer data. Orders c
 
 </details>
 
+[Apply this in the lesson practice](../a3-databases/sql-relational-operations#independent-practice) · [All demos](./)

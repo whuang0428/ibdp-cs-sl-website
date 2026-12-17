@@ -4,53 +4,9 @@ outline: [2, 2]
 
 # ML Applications and Limitations
 
-## Page map
-
-- [Lesson goals](#_1-lesson-goals)
-- [Syllabus mapping](#_2-syllabus-mapping)
-- [Core checklist](#core-checklist)
-- [Key terms and detailed lesson](#_3-key-terms)
-
----
-
-## 1. Lesson Goals
-
-By the end of this lesson, students should be able to:
-
-- identify common applications of machine learning
-- explain how ML is used in recommendation, classification, prediction, detection, and automation systems
-- distinguish suitable and unsuitable uses of machine learning
-- explain the benefits of ML in real-world systems
-- explain limitations of machine learning systems
-- explain why ML predictions may be inaccurate or unfair
-- explain why ML depends on data quality and representative training data
-- explain why ML systems need evaluation, monitoring, and human oversight
-- discuss ethical, privacy, security, and social concerns in ML applications
-- apply ML application and limitation ideas to school, healthcare, finance, shopping, transport, security, games, and media examples
-- answer exam-style questions about ML applications and limitations
-
----
-
-## 2. Syllabus Mapping
-
-| Item | Detail |
-|---|---|
-| Unit | A4 Machine Learning |
-| Label | SL Core |
-| Main skill | Understanding where ML can be used and what its practical limits are |
-| Connected topics | ML fundamentals, supervised learning, unsupervised learning, training/testing/validation, model evaluation, overfitting/underfitting, bias/ethics/privacy |
-| Practical focus | Evaluating whether ML is suitable for a scenario |
-| Exam relevance | Applications, benefits, limitations, risks, suitable safeguards, scenario-based evaluation |
-
-::: tip Learning Focus
-Machine learning can be useful when patterns are hard to write as rules and enough suitable data is available. However, ML is not magic: it can be wrong, biased, hard to explain, privacy-invasive, expensive, or unsuitable for the problem.
-:::
-
----
+**SL application practice · A4.1.1 and A4.4.1** · [Checklist](#core-checklist) · [Details](#detailed-explanations-and-worked-examples) · [Try it](#independent-practice) · [Recap](#one-page-revision-summary)
 
 ## Start here: how to answer ML scenario questions
-
-[Detailed explanations](#detailed-explanations-and-worked-examples) · [Find the syllabus skill](../course-overview/syllabus-checklist)
 
 Machine learning questions often give a real-world scenario. Students should not only name an application.
 
@@ -137,11 +93,11 @@ Useful extra examples later in this page include transport, security, media, gam
 
 ## Special ML methods preview
 
-These methods may appear in application scenarios. Learn their purpose at a basic level rather than their internal mathematics.
+For SL, recognize reinforcement learning and the broader idea of deep learning. CNN architecture is HL A4.3.9.
 
-| Method | SL-level idea | Suitable example | Important limitation |
+| Method | Main idea | Suitable example | Important limitation |
 |---|---|---|---|
-| Convolutional neural network (CNN) | A neural-network approach often used to detect visual features and patterns | Classifying objects in photographs or supporting analysis of medical images | Needs suitable training images and can inherit bias or fail on unfamiliar cases |
+| Convolutional neural network (CNN) — HL detail | A neural-network approach often used to detect visual features and patterns | Classifying objects in photographs or supporting analysis of medical images | Needs suitable training images and can inherit bias or fail on unfamiliar cases |
 | Reinforcement learning | An agent learns actions through rewards or penalties from interaction with an environment | Learning a game strategy or controlling a simulated robot | A poorly designed reward may produce unsafe or unintended behaviour |
 
 CNN output in a high-impact setting should still be evaluated on representative data and reviewed by a qualified human. Reinforcement learning should be tested in a safe environment before real-world use.
@@ -160,9 +116,26 @@ CNN output in a high-impact setting should still be evaluated on representative 
 
 ---
 
+## Syllabus mapping
+
+| Item | Detail |
+|---|---|
+| Unit | A4 Machine Learning |
+| Label | SL Core |
+| Main skill | Understanding where ML can be used and what its practical limits are |
+| Connected topics | ML fundamentals, supervised learning, unsupervised learning, training/testing/validation, model evaluation, overfitting/underfitting, bias/ethics/privacy |
+| Practical focus | Evaluating whether ML is suitable for a scenario |
+| Exam relevance | Applications, benefits, limitations, risks, suitable safeguards, scenario-based evaluation |
+
+::: tip Learning Focus
+Machine learning can be useful when patterns are hard to write as rules and enough suitable data is available. However, ML is not magic: it can be wrong, biased, hard to explain, privacy-invasive, expensive, or unsuitable for the problem.
+:::
+
+---
+
 ## Detailed explanations and worked examples
 
-Use these sections when you need another explanation or a different example. For a first pass, complete the core route above and then attempt the practice below.
+Use the examples below for extra help, or [try the independent practice](#independent-practice) now.
 
 ### 3. Key Terms
 
@@ -1591,47 +1564,17 @@ Because wrong predictions can harm patients, and medical experts are needed to i
 
 ---
 
-## 40. Independent Practice
+## Independent practice
 
-### Question 1
+### A noisy station
 
-Give three real-world applications of machine learning.
+A speech-to-text service tested in a quiet office is installed on a busy platform. Explain one benefit, a limitation and how to decide whether it is suitable.
 
-### Question 2
+<details><summary>Check your answer</summary>
 
-Explain one benefit and one limitation of recommendation systems.
+Captions can help passengers who miss an announcement. Noise may mask key words such as platform numbers. Test real station recordings across noise levels, check critical errors separately and keep a verified display for safety information.
 
-### Question 3
-
-Explain why ML is useful for spam detection.
-
-### Question 4
-
-Explain why fraud detection accuracy alone may be misleading.
-
-### Question 5
-
-Explain two risks of using ML in education.
-
-### Question 6
-
-Explain why healthcare ML needs strong evaluation and human oversight.
-
-### Question 7
-
-Explain model drift using an example.
-
-### Question 8
-
-Explain why ML may be unsuitable for simple rule-based tasks.
-
-### Question 9
-
-Give three privacy safeguards for an ML system.
-
-### Question 10
-
-Evaluate whether ML should be used in a high-stakes decision system.
+</details>
 
 ---
 
@@ -1770,59 +1713,7 @@ They must justify their decision.
 
 ---
 
-## 43. Independent practice
-### Independent practice part A: Concept Explanation
-
-In 6-8 sentences, explain when machine learning is useful and when it may not be suitable.
-
----
-
-### Independent practice part B: Application Table
-
-Complete a table for five ML applications:
-
-```text
-application
-data/features used
-model output
-benefit
-limitation/risk
-safeguard
-```
-
----
-
-### Independent practice part C: Limitation Explanation
-
-Explain these limitations with examples:
-
-```text
-data quality
-bias
-privacy risk
-explainability
-model drift
-cost
-over-reliance
-```
-
----
-
-### Independent practice part D: Misconception Correction
-
-Correct these statements:
-
-```text
-ML is always better than rule-based programming.
-High accuracy means the model is always safe.
-A model trained once will work forever.
-More data is always better, even if it is biased.
-Human oversight is unnecessary if the model is advanced.
-```
-
----
-
-## 44. One-page Revision Summary
+## One-page Revision Summary
 
 | Point | Summary |
 |---|---|
@@ -1846,9 +1737,9 @@ Human oversight is unnecessary if the model is advanced.
 
 ---
 
-## 45. Quick Self-test
+## Quick Self-test
 
-Before moving on, students should be able to answer these:
+Cover the [revision summary](#one-page-revision-summary). Answer from memory, then use the summary to check your terms.
 
 1. Name three applications of ML.
 2. Why is ML useful for complex pattern recognition?

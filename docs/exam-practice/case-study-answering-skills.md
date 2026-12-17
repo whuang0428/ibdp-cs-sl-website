@@ -4,6 +4,7 @@
 
 - [Start here](#start-here-turn-case-study-details-into-evidence)
 - [Four-pass reading workflow](#four-pass-reading-workflow)
+- [Independent research](#independent-research)
 - [Evidence grid](#case-study-evidence-grid)
 - [Worked original scenario](#worked-original-scenario-greenloop-bike-share)
 - [Practice questions](#original-practice-set)
@@ -17,7 +18,7 @@ By the end of this page, you should be able to:
 - connect case-study evidence to A1, A2, A3, and A4 knowledge
 - use precise case-study details instead of writing generic textbook answers
 - match answer depth to the command term and mark value
-- plan a balanced extended response using benefits, limitations, evidence, and judgement
+- answer three short case-study questions using research and specific details
 - review an answer using a repeatable self-marking checklist
 
 ::: info Official boundary
@@ -65,16 +66,27 @@ After the four passes, write a one-sentence summary:
 The organisation uses [systems/data] to achieve [purpose], but must manage [main technical or stakeholder problem].
 ```
 
+## Independent research
+
+For SL Paper 1, Section B consists of **three short questions worth 12 marks in total**. Start researching your session’s released case study before the exam.
+
+1. Pick an unfamiliar term or a decision the organisation faces. Turn it into a question you can investigate.
+2. Read a primary source such as the technology provider’s documentation and compare it with an independent technical source. Record the author, date, link and any disagreement.
+3. Separate what the case states from what your research suggests. Use a conditional phrase for an assumption.
+4. Close your notes and explain a mechanism, its effect and a limitation in the organisation’s context. Follow your school’s exam-material rules.
+
+For GreenLoop below, investigate what happens when two devices send a previously stored event more than once. Try a small example with two copies of the same journey ID. Ask how duplicate processing could affect a rider’s bill.
+
 ## Case-study evidence grid
 
-Build a compact evidence bank before answering longer questions.
+Build a compact evidence bank as you research.
 
 | Category | Evidence to collect | Possible syllabus connection |
 |---|---|---|
 | Organisation | service, scale, locations, priorities | feasibility, cost, reliability |
 | Hardware | sensors, processors, storage, input/output devices | A1 computer fundamentals |
 | Network | connection type, devices, protocols, availability, threats | A2 networks |
-| Database | entities, fields, keys, relationships, transactions, privacy | A3 databases |
+| Database | entities, fields, keys, relationships, data integrity, privacy | A3 databases |
 | Machine learning | data, features, labels, output, evaluation, bias | A4 machine learning |
 | Stakeholders | users, staff, managers, third parties, public | access, usability, privacy, employment, fairness |
 | Constraints | budget, time, old equipment, regulation, connectivity | justified trade-offs |
@@ -120,46 +132,35 @@ The following scenario is original and is not taken from an IB case study, exami
 ### First-pass summary
 
 ```text
-GreenLoop uses connected docking hardware, a cloud database, and planned demand prediction to provide bicycle sharing, but it must manage unreliable connections, transaction integrity, privacy, and inaccurate predictions.
+GreenLoop uses connected docking hardware, a cloud database, and planned demand prediction to provide bicycle sharing, but it must manage unreliable connections, record consistency, privacy, and inaccurate predictions.
 ```
 
 ### Evidence grid for GreenLoop
 
 | Area | Scenario evidence | Relevant technical idea |
 |---|---|---|
-| A1 | presence sensor, controller, lock actuator | input-process-output; control system |
+| A1 | station hardware and local event storage | secondary storage and cloud services |
 | A2 | mobile network; connection loss; later synchronisation | availability, failover/offline operation, security |
-| A3 | riders, bicycles, stations, journeys, maintenance reports | keys, relationships, transaction consistency, privacy |
+| A3 | riders, bicycles, stations, journeys, maintenance reports | keys, relationships, referential integrity, privacy |
 | A4 | time, weather, events, past journeys -> demand | features, training data, regression, evaluation |
 | Stakeholders | riders, maintenance staff, managers | privacy, safety, usability, cost |
 | Constraint | 18 stations with occasional disconnection | reliable operation and synchronisation |
 
 ## Worked short response
 
-**Question:** Explain how the sensor, controller, and actuator are used when a rider returns a bicycle. **[4 marks — instructional allocation]**
+**Explain why a station should save pending unlock events in local non-volatile storage during a network outage. [4 marks]**
 
-Weak response:
+A weak answer says that storage keeps the station running. It misses the risk to individual records.
 
-```text
-The sensor checks the bike and the actuator locks it.
-```
-
-Improved response:
-
-```text
-The presence sensor detects that a bicycle has entered the dock and sends input data to the local controller. The controller checks the return state and sends an output signal to the lock actuator. The actuator physically locks the bicycle, after which the system can record the bicycle as available at that station.
-```
-
-Why it is stronger:
-
-- the sequence is correct
-- each component has a distinct role
-- the response uses GreenLoop evidence
-- the final effect connects the hardware to the service
+A stronger answer identifies the event and its consequences. A disconnected station cannot send an unlock record to the server [1]. It can write the event and its ID locally [1]. Non-volatile storage preserves the record even if power is lost [1]. The station can send it after reconnecting so the rider’s journey appears in the central record [1].
 
 ## Worked extended-response plan
 
-**Question:** Evaluate whether GreenLoop should use automatic demand predictions to decide where staff move bicycles. **[12 marks — instructional allocation]**
+::: info Optional Section A exercise
+Practise extended reasoning here after attempting the [three short responses](#original-practice-set). The 12 marks in Section B belong to the three questions together.
+:::
+
+Evaluate whether GreenLoop should use automatic demand predictions to decide where staff move bicycles.
 
 ### 1. Define decision criteria
 
@@ -208,7 +209,7 @@ The judgement is conditional and uses the scenario's main trade-off.
 
 ## Original practice set
 
-The allocations below are for self-practice. They are not reproduced official marks or markscheme wording.
+Attempt Questions 1–3 in about 17 minutes for a total of 12 marks. Keep the answers closed. The fourth question is an optional discussion.
 
 ### Question 1: network availability
 
@@ -216,6 +217,8 @@ Explain one benefit and one risk of allowing a docking station to store unlock e
 
 <details>
 <summary>Suggested answer points</summary>
+
+For each side award one mark for a relevant point and one for a consequence.
 
 - Benefit: riders may still unlock or return a bicycle during a temporary connection failure, improving service availability.
 - Risk: the cloud database may temporarily contain outdated availability or account data.
@@ -232,6 +235,8 @@ GreenLoop stores `Rider`, `Bicycle`, and `Journey` tables. Explain why the `Jour
 <details>
 <summary>Suggested answer points</summary>
 
+Give one mark for each distinct point below.
+
 - Each journey can be linked to the rider who made it and the bicycle that was used.
 - The foreign keys reference existing primary-key values in the parent tables.
 - Rider or bicycle details do not need to be repeated in every journey record.
@@ -239,22 +244,18 @@ GreenLoop stores `Rider`, `Bicycle`, and `Journey` tables. Explain why the `Jour
 
 </details>
 
-### Question 3: model evaluation
+### Question 3: fairness
 
-GreenLoop predicts the number of bicycles required at each station. Identify whether this is classification or regression, and explain two ways the prediction could be evaluated responsibly. **[5 marks]**
+Explain how a station with frequent network outages might receive too few bicycles. Suggest one safeguard and explain how it helps. **[4 marks]**
 
 <details>
 <summary>Suggested answer points</summary>
 
-- It is regression because the target output is a numerical demand value.
-- Compare predictions with actual unseen journey demand using a suitable numerical error measure.
-- Evaluate different stations, weekdays, seasons, and event conditions rather than one average result.
-- Check whether offline or missing data makes some stations less reliable.
-- Use staff review and monitor real-world effects such as empty stations and unnecessary redistribution trips.
+If offline journeys never reach the training records, that station appears less busy than it is [1]. Staff may move bicycles elsewhere, leaving its riders without transport [1]. Check the station’s saved events against the central database [1] so missing journeys can be included before the next prediction [1].
 
 </details>
 
-### Question 4: security and privacy
+### Question 4: security and privacy (optional extended practice)
 
 Discuss whether GreenLoop should keep each rider's full journey history indefinitely. **[6 marks]**
 
@@ -300,6 +301,7 @@ Before accepting an answer, check:
 
 ```text
 read and annotate
+-> research unfamiliar terms and check sources
 -> build evidence grid
 -> answer without notes
 -> self-mark

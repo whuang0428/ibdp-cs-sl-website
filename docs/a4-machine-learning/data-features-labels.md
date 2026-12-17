@@ -4,59 +4,13 @@ outline: [2, 2]
 
 # Data, Features and Labels
 
+**Supporting vocabulary; optional HL preprocessing** · [Checklist](#study-checklist) · [Details](#detailed-explanations-and-worked-examples) · [Try it](#independent-practice) · [Recap](#one-page-revision-summary)
+
 ::: info Study scope
 Features, labels and datasets help explain SL learning approaches. Detailed cleaning, scaling and feature-selection methods are optional HL preprocessing material; they are not extra SL checklist items.
 :::
 
-## Page map
-
-- [Lesson goals](#_1-lesson-goals)
-- [Syllabus mapping](#_2-syllabus-mapping)
-- [Core checklist](#study-checklist)
-- [Key terms and detailed lesson](#_3-key-terms)
-
----
-
-## 1. Lesson Goals
-
-By the end of this lesson, students should be able to:
-
-- explain why data is central to machine learning
-- define dataset, example, feature, label, and target
-- distinguish features and labels in supervised learning scenarios
-- identify possible features and labels from real-world problems
-- explain the difference between structured and unstructured data at a basic level
-- explain why data quality affects machine learning performance
-- identify common data quality problems such as missing data, incorrect labels, duplicates, outliers, bias, and unbalanced data
-- explain why training data should be representative
-- explain how data can be prepared before training a model
-- distinguish training data, testing data, and validation data at a preview level
-- explain privacy and ethical concerns when collecting ML data
-- apply features and labels to school, shop, healthcare, spam detection, recommendation, and game examples
-- answer exam-style questions about data, features, and labels
-
----
-
-## 2. Syllabus Mapping
-
-| Item | Detail |
-|---|---|
-| Unit | A4 Machine Learning |
-| Label | Supporting vocabulary; optional HL preprocessing |
-| Main skill | Understanding what data is used by ML systems and how features/labels are chosen |
-| Connected topics | ML fundamentals, supervised learning, training/testing/validation, model evaluation, bias/ethics/privacy |
-| Practical focus | Identifying features and labels in realistic ML scenarios |
-| Exam relevance | Definitions, scenario analysis, data quality, bias, privacy, supervised learning setup |
-
-::: tip Learning Focus
-Features are the input variables used by the model. Labels are the correct outputs used during supervised learning. If the data is poor, biased, or unrepresentative, the model may learn poor or unfair patterns.
-:::
-
----
-
 ## Start here: feature = input, label = answer
-
-[Detailed explanations](#detailed-explanations-and-worked-examples) · [Find the syllabus skill](../course-overview/syllabus-checklist)
 
 A **feature** is an input used by the machine learning model.
 
@@ -132,9 +86,26 @@ Avoid these feature and label mistakes:
 
 ---
 
+## Syllabus mapping
+
+| Item | Detail |
+|---|---|
+| Unit | A4 Machine Learning |
+| Label | Supporting vocabulary; optional HL preprocessing |
+| Main skill | Understanding what data is used by ML systems and how features/labels are chosen |
+| Connected topics | ML fundamentals, supervised learning, training/testing/validation, model evaluation, bias/ethics/privacy |
+| Practical focus | Identifying features and labels in realistic ML scenarios |
+| Exam relevance | Definitions, scenario analysis, data quality, bias, privacy, supervised learning setup |
+
+::: tip Learning Focus
+Features are the input variables used by the model. Labels are the correct outputs used during supervised learning. If the data is poor, biased, or unrepresentative, the model may learn poor or unfair patterns.
+:::
+
+---
+
 ## Detailed explanations and worked examples
 
-Use these sections when you need another explanation or a different example. For a first pass, complete the core route above and then attempt the practice below.
+Use the examples below for extra help, or [try the independent practice](#independent-practice) now.
 
 ### 3. Key Terms
 
@@ -1449,31 +1420,19 @@ Data minimization, because the system is collecting data that is not needed for 
 
 ---
 
-## 38. Independent Practice
+## Independent practice
 
-### Question 1
+### Predicting energy demand
 
-Define dataset.
+A team wants to predict tomorrow's electricity use. It has today's meter reading, tomorrow's forecast and the actual total recorded at the end of tomorrow. Choose features and a label.
 
-### Question 2
+<details><summary>Check your answer</summary>
 
-Define feature and label.
+Today's reading and the forecast available today can be features. Tomorrow's actual total is the label for completed historical examples. Using that total as an input would leak the answer and would be impossible when issuing a real forecast.
 
-### Question 3
-
-Explain the difference between feature and label using a spam detection example.
-
-### Question 4
-
-For house price prediction, identify four possible features and the label.
-
-### Question 5
-
-For student pass/fail prediction, identify three possible features and one label.
+</details>
 
 <a id="review-73a60c4385"></a>
-
-### Question 6
 
 Explain why data quality affects model performance.
 
@@ -1483,24 +1442,6 @@ Explain why data quality affects model performance.
 A model learns relationships present in its training data. Incorrect labels can teach incorrect relationships, and an unrepresentative sample may omit cases encountered in use. Both can reduce prediction quality on new real-world cases.
 
 </details>
-
----
-
-### Question 7
-
-Give three examples of poor data quality.
-
-### Question 8
-
-Explain why representative data is important.
-
-### Question 9
-
-Explain one privacy risk when collecting data for machine learning.
-
-### Question 10
-
-Explain why data leakage can make a model seem better than it really is.
 
 ---
 
@@ -1571,58 +1512,7 @@ One concern is collecting more personal data than necessary, which violates data
 
 ---
 
-## 40. Independent practice
-### Independent practice part A: Concept Explanation
-
-In 6-8 sentences, explain what features and labels are and why they matter in supervised learning.
-
----
-
-### Independent practice part B: Scenario Table
-
-Choose three ML scenarios and complete:
-
-```text
-scenario
-possible features
-possible label
-classification or regression
-one data quality issue
-one privacy/ethical issue
-```
-
----
-
-### Independent practice part C: Data Quality
-
-Explain these data quality problems with examples:
-
-```text
-missing values
-incorrect labels
-duplicate data
-outliers
-unbalanced data
-biased data
-```
-
----
-
-### Independent practice part D: Misconception Correction
-
-Correct these statements:
-
-```text
-Features are the answers the model predicts.
-Labels are always available in unsupervised learning.
-More data is always better even if it is biased.
-Outliers should always be deleted without checking.
-A model can safely collect any data if it improves accuracy.
-```
-
----
-
-## 41. One-page Revision Summary
+## One-page Revision Summary
 
 | Point | Summary |
 |---|---|
@@ -1650,9 +1540,9 @@ A model can safely collect any data if it improves accuracy.
 
 ---
 
-## 42. Quick Self-test
+## Quick Self-test
 
-Before moving on, students should be able to answer these:
+Cover the [revision summary](#one-page-revision-summary). Answer from memory, then use the summary to check your terms.
 
 1. What is a dataset?
 2. What is one example/instance?

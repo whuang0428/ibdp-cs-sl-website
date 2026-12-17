@@ -4,29 +4,11 @@ outline: [2, 2]
 
 # DNS and Web Access
 
-## 1. Lesson Goals
-
-By the end of this lesson, students should be able to:
-
-- explain what DNS is
-- explain why DNS is needed when accessing websites
-- distinguish domain name and IP address
-- describe the basic steps when a user enters a URL in a browser
-- explain the role of a browser as a client
-- explain the role of a web server
-- explain how DNS, TCP/IP, HTTP/HTTPS, and packet switching work together
-- distinguish URL, domain name, IP address, and webpage
-- explain the role of HTTP and HTTPS
-- explain why HTTPS is more secure than HTTP
-- describe how webpage resources are requested and returned
-- identify common mistakes in DNS and web access explanations
-- answer exam-style questions about DNS and web access
-
----
+**Supporting example · server detail is HL** · [Checklist](#core-checklist) · [Details](#detailed-explanations-and-worked-examples) · [Try it](#independent-practice) · [Recap](#one-page-revision-summary)
 
 ## Start here: from URL to web page
 
-[Detailed explanations](#detailed-explanations-and-worked-examples) · [Find the syllabus skill](../course-overview/syllabus-checklist)
+**Interactive** · [Follow a web request](../interactive-demos/dns-web-request#interactive-demo)
 
 When a user enters a URL, the browser must find the server and request the web page.
 
@@ -101,12 +83,12 @@ Use this order when answering web access process questions:
 
 ---
 
-## 2. Syllabus Mapping
+## Syllabus mapping
 
 | Item | Detail |
 |---|---|
 | Unit | A2 Networks |
-| Label | SL Core |
+| Label | Supporting web example. Detailed server roles are HL A2.2.2. |
 | Main skill | Understanding how a browser accesses a webpage using DNS and network protocols |
 | Connected topics | TCP/IP model, packet switching, client-server, network devices, network security, encryption |
 | Practical focus | Step-by-step explanation of opening a website |
@@ -120,7 +102,7 @@ Students should not simply say “the browser opens the website”. A strong ans
 
 ## Detailed explanations and worked examples
 
-Use these sections when you need another explanation or a different example. For a first pass, complete the core route above and then attempt the practice below.
+Use the examples below for extra help, or [try the independent practice](#independent-practice) now.
 
 ### 3. Key Terms
 
@@ -1196,49 +1178,19 @@ No. A 404 error usually means the server was reached but the requested resource 
 
 ---
 
-## 32. Independent Practice
+## Independent practice
 
-### Question 1
+### Two tabs fail differently
 
-Define DNS.
+One tab cannot resolve a domain. A second reaches a server but returns HTTP 404. Which stage should you investigate first for each tab?
 
-### Question 2
+<details><summary>Check your answer</summary>
 
-Explain why DNS is needed.
+The first failure occurs during name resolution. Check the domain spelling and DNS configuration. The second request reached an HTTP service, so check the path and whether the resource exists. A 404 alone does not indicate a broken internet connection.
 
-### Question 3
+</details>
 
-Distinguish between domain name, IP address, and URL.
-
-### Question 4
-
-Describe the steps that occur when a user enters a URL into a browser.
-
-### Question 5
-
-Explain the role of the browser in web access.
-
-### Question 6 (Review)
-
-[Review: Explain the role of a web server](../exam-practice/a1-a2-practice#review-7819e34b3e). Attempt the linked question again from memory before checking the explanation. This returns to the original exercise rather than introducing a new question.
-
----
-
-### Question 7
-
-Compare and contrast HTTP and HTTPS.
-
-### Question 8
-
-Explain how TCP/IP and packet switching are involved in loading a webpage.
-
-### Question 9
-
-Explain why a webpage may require multiple requests.
-
-### Question 10
-
-Explain two reasons why a webpage may fail to load.
+**Review from memory** · [Review: Explain the role of a web server](../exam-practice/a1-a2-practice#review-7819e34b3e)
 
 ---
 
@@ -1309,58 +1261,7 @@ A 404 error means that the server was reached but the requested resource or path
 
 ---
 
-## 34. Independent practice
-### Independent practice part A: Process Explanation
-
-In 8-10 sentences, explain what happens when a browser opens an HTTPS website.
-
----
-
-### Independent practice part B: Vocabulary Table
-
-Create a table for:
-
-```text
-DNS
-domain name
-IP address
-URL
-browser
-web server
-HTTP
-HTTPS
-packet
-cache
-```
-
-Include:
-
-```text
-meaning
-example
-```
-
----
-
-### Independent practice part C: Scenario
-
-A student says:
-
-```text
-DNS sends the webpage to my browser.
-```
-
-Explain why this is wrong and correct the statement.
-
----
-
-### Independent practice part D: Security Answer
-
-Explain why HTTPS is important when logging into an online learning platform.
-
----
-
-## 35. One-page Revision Summary
+## One-page Revision Summary
 
 | Point | Summary |
 |---|---|
@@ -1382,9 +1283,9 @@ Explain why HTTPS is important when logging into an online learning platform.
 
 ---
 
-## 36. Quick Self-test
+## Quick Self-test
 
-Before moving on, students should be able to answer these:
+Cover the [revision summary](#one-page-revision-summary). Answer from memory, then use the summary to check your terms.
 
 1. What does DNS stand for?
 2. What does DNS do?

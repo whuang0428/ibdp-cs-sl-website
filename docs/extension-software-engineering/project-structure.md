@@ -30,14 +30,7 @@ Good structure helps you:
 
 ## Bad Structure Example
 
-A weak project structure often looks like this:
-
-```text
-project/
-└── main.py
-```
-
-or this:
+For the [equipment project](../b3-oop/equipment-project), one file can be enough. A library with hundreds of titles, loans and borrowers needs a clearer division of work. Imagine putting every responsibility in this file.
 
 ```text
 project/
@@ -62,27 +55,6 @@ This becomes difficult because:
 - similar code may be copied in many places
 - changing one feature may accidentally break another feature
 
-## Better Python-Style Structure
-
-A small Python project can be split into files like this:
-
-```text
-project/
-├── main.py
-├── models.py
-├── storage.py
-├── validation.py
-└── README.md
-```
-
-Possible responsibilities:
-
-- `main.py` starts the program and controls the main menu
-- `models.py` stores classes or data structures
-- `storage.py` saves and loads data
-- `validation.py` checks user input
-- `README.md` explains what the project does and how to run it
-
 ## Better Java-Style Structure
 
 A small Java project can be split into files like this:
@@ -91,7 +63,7 @@ A small Java project can be split into files like this:
 src/
 ├── Main.java
 ├── Student.java
-├── Record.java
+├── Result.java
 ├── RecordManager.java
 └── FileHandler.java
 ```
@@ -100,7 +72,7 @@ Possible responsibilities:
 
 - `Main.java` starts the program
 - `Student.java` stores details about one student
-- `Record.java` stores one record or result
+- `Result.java` stores one record or result
 - `RecordManager.java` manages a collection of records
 - `FileHandler.java` saves and loads data
 
@@ -134,11 +106,11 @@ A simple Library Borrowing System might use this structure:
 
 ```text
 library-project/
-├── main.py
-├── book.py
-├── library.py
-├── storage.py
-├── validation.py
+├── Main.java
+├── Book.java
+├── Library.java
+├── FileHandler.java
+├── InputValidator.java
 └── README.md
 ```
 
@@ -146,19 +118,17 @@ Possible responsibilities:
 
 | File | Responsibility |
 |---|---|
-| `main.py` | Shows the menu and starts the program |
-| `book.py` | Defines what information a book should store |
-| `library.py` | Handles borrowing, returning, searching, and listing books |
-| `storage.py` | Saves and loads book data |
-| `validation.py` | Checks book IDs, empty titles, and menu choices |
+| `Main.java` | Shows the menu and starts the program |
+| `Book.java` | Defines what information a book should store |
+| `Library.java` | Handles borrowing, returning, searching, and listing books |
+| `FileHandler.java` | Saves and loads book data |
+| `InputValidator.java` | Checks book IDs, empty titles, and menu choices |
 | `README.md` | Explains how to run and use the system |
-
-For a Java version, similar responsibilities could be split across `Main.java`, `Book.java`, `Library.java`, `FileHandler.java`, and `InputValidator.java`.
 
 ## Common Mistakes
 
 - Putting everything in one file
-- Using unclear file names such as `stuff.py` or `things.java`
+- Using unclear file names such as `Stuff.java` or `Things.java`
 - Duplicating the same logic in different files
 - Mixing interface, storage, and program logic too much
 - Creating too many files before the project needs them
@@ -166,7 +136,7 @@ For a Java version, similar responsibilities could be split across `Main.java`, 
 
 ## Quick Practice Questions
 
-### 1. Why can one giant `main.py` or `Main.java` become a problem?
+### 1. Why can one giant `Main.java` become a problem?
 
 <details>
 <summary>Answer</summary>
@@ -184,12 +154,12 @@ A main file usually starts the program and connects the main parts together. It 
 
 </details>
 
-### 3. Why is `storage.py` a clearer file name than `stuff.py`?
+### 3. Why is `FileHandler.java` a clearer file name than `Stuff.java`?
 
 <details>
 <summary>Answer</summary>
 
-`storage.py` tells you that the file is probably used for saving and loading data. `stuff.py` does not explain its purpose.
+`FileHandler.java` tells you that the file is probably used for saving and loading data. `Stuff.java` does not explain its purpose.
 
 </details>
 
@@ -204,7 +174,7 @@ It avoids repeating the same checks in many places and makes it easier to update
 
 ## Small Task
 
-A student is building a messy study task tracker. The current plan is to put the menu, task list, due date checks, file saving, and input validation all inside one large `main.py` file.
+A student is building a messy study task tracker. The current plan is to put the menu, task list, due date checks, file saving, and input validation all inside one large `Main.java` file.
 
 Propose a better file structure.
 
@@ -214,3 +184,9 @@ Include:
 - the purpose of each file
 - which file should start the program
 - which file should save and load study tasks
+
+<details><summary>One possible design</summary>
+
+`Main.java` starts the menu, `Task.java` holds one task, `TaskList.java` manages tasks and checks due dates, and `TaskFile.java` saves and loads records. Test the date checks without opening a file. A storage format change should affect only the file-handling code.
+
+</details>

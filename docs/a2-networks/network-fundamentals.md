@@ -4,45 +4,9 @@ outline: [2, 2]
 
 # Network Fundamentals
 
-## 1. Lesson Goals
-
-By the end of this lesson, students should be able to:
-
-- define computer network
-- explain why computers are connected in networks
-- identify common network components
-- distinguish client, server, host, node, and device
-- explain the difference between data, signal, and transmission at a basic level
-- explain the purpose of protocols
-- describe common benefits and risks of networking
-- explain bandwidth, latency, and throughput at a basic level
-- distinguish wired and wireless communication at an introductory level
-- explain how data can be shared across a network
-- connect network fundamentals to LAN, WAN, packet switching, TCP/IP, DNS, web access, and network security
-- answer exam-style questions about basic networking concepts
-
----
-
-## 2. Syllabus Mapping
-
-| Item | Detail |
-|---|---|
-| Unit | A2 Networks |
-| Label | SL Core |
-| Main skill | Understanding why networks exist and how devices communicate |
-| Connected topics | LAN/WAN, network devices, client-server, peer-to-peer, TCP/IP, packet switching, DNS, network security |
-| Practical focus | Explaining network concepts using school, home, and web access examples |
-| Exam relevance | Definitions, scenario explanation, advantages/disadvantages, basic network terminology |
-
-::: tip Learning Focus
-A network is not just “the internet”. A network is any set of connected devices that can communicate and share data or resources.
-:::
-
----
+**SL · A2.1.1, A2.1.2** · [Checklist](#core-checklist) · [Details](#detailed-explanations-and-worked-examples) · [Try it](#independent-practice) · [Recap](#one-page-revision-summary)
 
 ## Start here: follow data from one device to another
-
-[Detailed explanations](#detailed-explanations-and-worked-examples) · [Find the syllabus skill](../course-overview/syllabus-checklist)
 
 A network connects devices so they can communicate and share resources. For each scenario, identify the **source**, **destination**, connection method, addressing, protocol, and the resource or service being used.
 
@@ -102,9 +66,26 @@ Continue with [network topologies, segmentation and IP addressing](./network-arc
 
 ---
 
+## Syllabus mapping
+
+| Item | Detail |
+|---|---|
+| Unit | A2 Networks |
+| Label | SL Core |
+| Main skill | Understanding why networks exist and how devices communicate |
+| Connected topics | LAN/WAN, network devices, client-server, peer-to-peer, TCP/IP, packet switching, DNS, network security |
+| Practical focus | Explaining network concepts using school, home, and web access examples |
+| Exam relevance | Definitions, scenario explanation, advantages/disadvantages, basic network terminology |
+
+::: tip Learning Focus
+A network is not just “the internet”. A network is any set of connected devices that can communicate and share data or resources.
+:::
+
+---
+
 ## Detailed explanations and worked examples
 
-Use these sections when you need another explanation or a different example. For a first pass, complete the core route above and then attempt the practice below.
+Use the examples below for extra help, or [try the independent practice](#independent-practice) now.
 
 ### 3. Key Terms
 
@@ -1033,47 +1014,27 @@ Risk: unauthorized users may access private data if security is weak.
 
 ---
 
-## 27. Independent Practice
+## Independent practice
 
-### Question 1
+### A2.1.1 — A travelling museum {#practice-a2-1-1}
 
-Define computer network.
+A guide pairs a headset with a phone, connects to museum Wi-Fi, sends a file from one city branch to another and opens a protected tunnel to the museum. Match PAN, LAN, WAN and VPN to these actions. Which can overlap?
 
-### Question 2
+<details><summary>Check your answer</summary>
 
-Give four reasons why networks are used.
+The short personal connection is a PAN. The local Wi-Fi connects to a LAN. The link spanning the branches uses a WAN. An authenticated, encrypted tunnel provides a VPN. A VPN can run across the local network and the wider internet at the same time, so these terms describe different aspects of a connection.
 
-### Question 3
+</details>
 
-Explain the difference between client and server.
+### A2.1.2 — Detecting a flood {#practice-a2-1-2}
 
-### Question 4
+A remote station must sound a siren even during an internet outage. A team also needs to compare measurements across 50 stations. Design a system using edge computing, mobile networks and a cloud service. Explain why it is distributed and identify a limitation.
 
-Explain why protocols are needed in network communication.
+<details><summary>Check your answer</summary>
 
-### Question 5
+Process sensor readings at the edge so each station can trigger its own siren. Use a mobile data network to send readings over the internet to a cloud service that stores and compares them. Processing is distributed across stations and the remote service. A signal failure makes the central view stale. Keep time-stamped readings locally and upload them after reconnection.
 
-Distinguish between bandwidth and latency.
-
-### Question 6
-
-Give two advantages and two disadvantages of wireless networking.
-
-### Question 7
-
-Explain why a school network needs security.
-
-### Question 8
-
-Describe what happens when a user accesses a website at a simple level.
-
-### Question 9
-
-Explain how a home network can share internet access.
-
-### Question 10
-
-Explain why the internet is described as a network of networks.
+</details>
 
 ---
 
@@ -1205,60 +1166,7 @@ response
 
 ---
 
-## 30. Independent practice
-### Independent practice part A: Concept Explanation
-
-In 5-6 sentences, explain what a computer network is and why networks are useful.
-
----
-
-### Independent practice part B: Scenario Analysis
-
-A school wants to connect 30 classroom computers, 3 printers, a file server, and internet access.
-
-Explain:
-
-```text
-1. why a network is useful
-2. what resources can be shared
-3. what risks the school should consider
-4. one security measure the school should use
-```
-
----
-
-### Independent practice part C: Vocabulary Table
-
-Create a table for:
-
-```text
-client
-server
-node
-protocol
-bandwidth
-latency
-packet
-router
-switch
-```
-
-Include:
-
-```text
-meaning
-one example
-```
-
----
-
-### Independent practice part D: Written Answer
-
-Explain why high bandwidth does not always mean a network will feel fast for online gaming.
-
----
-
-## 31. One-page Revision Summary
+## One-page Revision Summary
 
 | Point | Summary |
 |---|---|
@@ -1280,9 +1188,9 @@ Explain why high bandwidth does not always mean a network will feel fast for onl
 
 ---
 
-## 32. Quick Self-test
+## Quick Self-test
 
-Before moving on, students should be able to answer these:
+Cover the [revision summary](#one-page-revision-summary). Answer from memory, then use the summary to check your terms.
 
 1. What is a computer network?
 2. What is a node?

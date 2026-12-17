@@ -7,7 +7,7 @@ Use this section to check a definition, distinguish similar terms, or choose the
 | A technical definition in English and Chinese | [Core vocabulary](./core-vocabulary-cn-en) | Find the relevant theme and explain the term in your own words |
 | The meaning of an exam instruction | [Command terms](./command-terms) | Match the requested action before writing an answer |
 | Practice applying command terms | [Command-term exercises](../exam-practice/command-terms) | Attempt the original questions, then reveal their answers |
-| Help turning a planned algorithm into Java | [Pseudocode and Java reference](./pseudocode-java-cheatsheet) | Compare the logic; practise the programming language studied by your class |
+| Help turning a planned algorithm into Java | [Pseudocode and Java reference](./pseudocode-java-cheatsheet) | Compare the logic; write the Java version yourself |
 | A lesson linked to a syllabus statement | [SL syllabus checklist](../course-overview/syllabus-checklist) | Follow its lesson link for the full explanation |
 
 ## Three instructions to distinguish
@@ -18,4 +18,4 @@ Use this section to check a definition, distinguish similar terms, or choose the
 
 A definition is a starting point. In a scenario question, identify the relevant feature and explain its consequence for the particular system or user. For example, naming a foreign key is incomplete if the question asks how it connects bookings to customers.
 
-Vocabulary on these pages also includes supporting and extension terms. Use the syllabus checklist and a lesson's scope label to decide what is required for SL. Paper 2 programming uses Java or Python; pseudocode here supports learning and planning.
+Vocabulary on these pages also includes supporting and extension terms. Use the syllabus checklist and a lesson's scope label to decide what is required for SL. This course prepares you for the Java option in Paper 2. Use pseudocode to plan your approach.

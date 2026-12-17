@@ -237,15 +237,6 @@ END CLASS</code></pre>
         </table>
       </div>
     </div>
-
-    <details class="exam-box">
-      <summary>Exam-style explanation</summary>
-      <p>
-        Encapsulation means keeping an object's data private and controlling access through public methods.
-        This prevents other parts of the program from directly changing attributes to invalid values.
-        Public methods can validate data before updating private attributes, helping maintain data integrity.
-      </p>
-    </details>
   </section>
 </template>
 
@@ -556,8 +547,7 @@ function resetDemo() {
 .object-panel,
 .result-panel,
 .code-panel,
-.trace-panel,
-.exam-box {
+.trace-panel {
   border: 1px solid var(--vp-c-divider);
   border-radius: 16px;
   padding: 14px 16px;
@@ -750,15 +740,6 @@ th {
 .empty-cell {
   text-align: center;
   color: var(--vp-c-text-2);
-}
-
-.exam-box summary {
-  cursor: pointer;
-  font-weight: 900;
-}
-
-.exam-box p {
-  margin-bottom: 0;
 }
 
 @media (max-width: 900px) {

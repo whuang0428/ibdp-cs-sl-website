@@ -4,6 +4,10 @@
 This collection mixes new exercises with explicit Review links for retrieval practice. It is not a single timed paper. For a self-contained test, use the [original mock bank](./mini-mock-exam-bank) or the [Paper 2 integrated set](./paper-2-integrated-practice).
 :::
 
+::: info Planning and programming
+Use the pseudocode here to practise planning and tracing. When a Paper 2 task asks for a program, write code in your chosen language. Follow the [Java exercises](./b2-b3-practice) to turn your plans into working programs.
+:::
+
 ## 1. Page Purpose
 
 This page provides exam-style practice for **B1 Computational Thinking**.

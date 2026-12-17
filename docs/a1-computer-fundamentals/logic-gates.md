@@ -4,54 +4,9 @@ outline: [2, 2]
 
 # Logic Gates
 
-## Page map
-
-- [Lesson goals](#_1-lesson-goals)
-- [Syllabus mapping](#_2-syllabus-mapping)
-- [Core checklist](#core-checklist)
-- [Key terms and detailed lesson](#_3-key-terms)
-
----
-
-## 1. Lesson Goals
-
-By the end of this lesson, students should be able to:
-
-- explain what a logic gate is
-- explain how logic gates relate to binary and digital circuits
-- identify the symbols and truth tables for NOT, AND, OR, NAND, NOR, XOR, and XNOR
-- construct truth tables for simple logic expressions
-- interpret logic expressions using Boolean operators
-- distinguish Boolean logic from normal arithmetic
-- combine gates to form simple logic circuits
-- derive a Boolean expression from a simple circuit
-- draw or describe a simple circuit from a Boolean expression
-- apply logic gates to real-world control examples
-- avoid common logic gate misconceptions
-- answer exam-style questions about logic gates and truth tables
-
----
-
-## 2. Syllabus Mapping
-
-| Item | Detail |
-|---|---|
-| Unit | A1 Computer Fundamentals |
-| Label | SL Core |
-| Main skill | Understanding basic digital logic used inside computer systems |
-| Connected topics | Binary, CPU, control systems, embedded systems, programming conditions |
-| Practical focus | Truth tables, Boolean expressions, and simple circuit interpretation |
-| Exam relevance | Gate identification, truth table completion, circuit output prediction, Boolean expression writing |
-
-::: tip Learning Focus
-Logic gates are the building blocks of digital circuits. Students should connect them to binary values and Boolean conditions, not treat them as isolated diagrams.
-:::
-
----
+**SL · A1.2.3, A1.2.4, A1.2.5** · [Checklist](#core-checklist) · [Details](#detailed-explanations-and-worked-examples) · [Try it](#independent-practice) · [Recap](#one-page-revision-summary)
 
 ## Start here: gates process binary inputs
-
-[Detailed explanations](#detailed-explanations-and-worked-examples) · [Find the syllabus skill](../course-overview/syllabus-checklist)
 
 Logic gates matter because computer systems process binary values. A **logic gate** takes one or more binary **inputs** such as `0` or `1`, applies a Boolean rule, and produces one binary **output**.
 
@@ -70,7 +25,7 @@ Core keywords: **Boolean logic**, **logic gate**, **input**, **output**, **truth
 By the end of this page, you should be able to:
 
 - identify common logic gate symbols
-- complete truth tables and simplify expressions using a three-variable Karnaugh map or Boolean algebra
+- complete truth tables and simplify expressions using a three-variable Karnaugh map and Boolean algebra
 - evaluate Boolean expressions
 - construct logic circuits from expressions
 - write Boolean expressions from circuits
@@ -79,103 +34,22 @@ By the end of this page, you should be able to:
 
 ---
 
-## Main logic gates exam guide
+## Standard gate symbols {#gate-symbols}
 
-### AND gate
+Read from left to right. A small circle inverts the output. The extra curved line at the input distinguishes XOR from OR. Cover the names and sketch all seven gates from memory.
 
-| Item | Detail |
-|---|---|
-| 中文解释 | 只有所有输入都是 `1`，输出才是 `1` |
-| English definition | Outputs `1` only when all inputs are `1` |
-| Boolean expression | `A AND B` |
-| Common exam phrase | "An AND gate outputs 1 only when all inputs are 1." |
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 224" width="340" role="img" aria-label="Logic gate symbols. AND and NAND, OR and NOR, XOR and XNOR, then NOT. A small output circle inverts a result." style="max-width:100%;height:auto" stroke="currentColor" fill="none" stroke-width="2" stroke-linejoin="round"><g transform="translate(0 0)"><path d="M0 12H20 M0 36H20 M20 2H48A22 22 0 0 1 48 46H20Z" /><path d="M70 24H96" /></g><text x="102" y="29" fill="currentColor" stroke="none" font-size="16">AND</text><g transform="translate(174 0)"><path d="M0 12H20 M0 36H20 M20 2H48A22 22 0 0 1 48 46H20Z" /><circle cx="75" cy="24" r="5" /><path d="M80 24H96" /></g><text x="276" y="29" fill="currentColor" stroke="none" font-size="16">NAND</text><g transform="translate(0 56)"><path d="M0 12H25 M0 36H25 M18 2Q39 24 18 46Q55 46 70 24Q55 2 18 2Z" /><path d="M70 24H96" /></g><text x="102" y="85" fill="currentColor" stroke="none" font-size="16">OR</text><g transform="translate(174 56)"><path d="M0 12H25 M0 36H25 M18 2Q39 24 18 46Q55 46 70 24Q55 2 18 2Z" /><circle cx="75" cy="24" r="5" /><path d="M80 24H96" /></g><text x="276" y="85" fill="currentColor" stroke="none" font-size="16">NOR</text><g transform="translate(0 112)"><path d="M0 12H25 M0 36H25 M18 2Q39 24 18 46Q55 46 70 24Q55 2 18 2Z M11 2Q32 24 11 46" /><path d="M70 24H96" /></g><text x="102" y="141" fill="currentColor" stroke="none" font-size="16">XOR</text><g transform="translate(174 112)"><path d="M0 12H25 M0 36H25 M18 2Q39 24 18 46Q55 46 70 24Q55 2 18 2Z M11 2Q32 24 11 46" /><circle cx="75" cy="24" r="5" /><path d="M80 24H96" /></g><text x="276" y="141" fill="currentColor" stroke="none" font-size="16">XNOR</text><g transform="translate(0 168)"><path d="M0 24H20 M20 2L70 24L20 46Z" /><circle cx="75" cy="24" r="5" /><path d="M80 24H96" /></g><text x="102" y="197" fill="currentColor" stroke="none" font-size="16">NOT</text></svg>
 
-| A | B | A AND B |
-|---:|---:|---:|
-| 0 | 0 | 0 |
-| 0 | 1 | 0 |
-| 1 | 0 | 0 |
-| 1 | 1 | 1 |
+For two-input gates, follow each row across the table. NOT takes only one input.
 
-### OR gate
+| A | B | NOT A | AND | OR | NAND | NOR | XOR | XNOR |
+|---|---|---|---|---|---|---|---|---|
+| 0 | 0 | 1 | 0 | 0 | 1 | 1 | 0 | 1 |
+| 0 | 1 | 1 | 0 | 1 | 1 | 0 | 1 | 0 |
+| 1 | 0 | 0 | 0 | 1 | 1 | 0 | 1 | 0 |
+| 1 | 1 | 0 | 1 | 1 | 0 | 0 | 0 | 1 |
 
-| Item | Detail |
-|---|---|
-| 中文解释 | 只要至少一个输入是 `1`，输出就是 `1` |
-| English definition | Outputs `1` when at least one input is `1` |
-| Boolean expression | `A OR B` |
-| Common exam phrase | "An OR gate outputs 1 when at least one input is 1." |
-
-| A | B | A OR B |
-|---:|---:|---:|
-| 0 | 0 | 0 |
-| 0 | 1 | 1 |
-| 1 | 0 | 1 |
-| 1 | 1 | 1 |
-
-### NOT gate
-
-| Item | Detail |
-|---|---|
-| 中文解释 | 把输入反转：`0` 变 `1`，`1` 变 `0` |
-| English definition | Inverts the input |
-| Boolean expression | `NOT A` |
-| Common exam phrase | "A NOT gate inverts the input." |
-
-| A | NOT A |
-|---:|---:|
-| 0 | 1 |
-| 1 | 0 |
-
-### NAND gate
-
-| Item | Detail |
-|---|---|
-| 中文解释 | AND 的相反结果 |
-| English definition | Outputs the inverse of AND |
-| Boolean expression | `NOT (A AND B)` |
-| Common exam phrase | "A NAND gate outputs the inverse of AND." |
-
-| A | B | A NAND B |
-|---:|---:|---:|
-| 0 | 0 | 1 |
-| 0 | 1 | 1 |
-| 1 | 0 | 1 |
-| 1 | 1 | 0 |
-
-### NOR gate
-
-| Item | Detail |
-|---|---|
-| 中文解释 | OR 的相反结果 |
-| English definition | Outputs the inverse of OR |
-| Boolean expression | `NOT (A OR B)` |
-| Common exam phrase | "A NOR gate outputs the inverse of OR." |
-
-| A | B | A NOR B |
-|---:|---:|---:|
-| 0 | 0 | 1 |
-| 0 | 1 | 0 |
-| 1 | 0 | 0 |
-| 1 | 1 | 0 |
-
-### XOR gate
-
-| Item | Detail |
-|---|---|
-| 中文解释 | 两个输入不同才输出 `1` |
-| English definition | Outputs `1` when the inputs are different |
-| Boolean expression | `A XOR B` |
-| Common exam phrase | "An XOR gate outputs 1 when the inputs are different." |
-
-| A | B | A XOR B |
-|---:|---:|---:|
-| 0 | 0 | 0 |
-| 0 | 1 | 1 |
-| 1 | 0 | 1 |
-| 1 | 1 | 0 |
-
----
+[Read a diagram and draw your own](#practice-a1-2-5).
 
 ## Gate comparison table
 
@@ -187,6 +61,7 @@ By the end of this page, you should be able to:
 | NAND | `NOT (A AND B)` | not all inputs are `1` | treating it like AND | Work out AND first, then invert |
 | NOR | `NOT (A OR B)` | no inputs are `1` | treating it like OR | Work out OR first, then invert |
 | XOR | `A XOR B` | inputs are different | thinking it means normal OR | XOR excludes the case `1, 1` |
+| XNOR | `NOT (A XOR B)` | inputs match | checking only `1, 1` | `0, 0` also gives 1 |
 
 ---
 
@@ -323,7 +198,10 @@ This workflow also works in reverse: from a circuit, label intermediate outputs 
 
 ---
 
-## Exam focus
+<details>
+<summary>Exam phrasing, common mistakes and extra questions</summary>
+
+### Exam focus
 
 | Command term | What to write or draw |
 |---|---|
@@ -353,7 +231,7 @@ Better answers specify the output condition: "AND outputs 1 only when all inputs
 
 ---
 
-## Reusable mark-scheme style phrases
+### Reusable mark-scheme style phrases
 
 - "An AND gate outputs 1 only when all inputs are 1."
 - "An OR gate outputs 1 when at least one input is 1."
@@ -367,7 +245,7 @@ Better answers specify the output condition: "AND outputs 1 only when all inputs
 
 ---
 
-## Common mistakes table
+### Common mistakes table
 
 | Mistake | Why it is wrong | Better approach |
 |---|---|---|
@@ -382,7 +260,7 @@ Better answers specify the output condition: "AND outputs 1 only when all inputs
 
 ---
 
-## Quick-check questions with short answers
+### Quick-check questions with short answers
 
 1. What does a logic gate do?  
    **Answer:** It processes binary inputs and produces a binary output.
@@ -416,7 +294,7 @@ Better answers specify the output condition: "AND outputs 1 only when all inputs
 
 ---
 
-## Exam-style practice: logic gates
+### Exam-style practice: logic gates
 
 ### Question A [6 marks]
 
@@ -491,20 +369,11 @@ A -------------/
 
 </details>
 
----
+</details>
 
-## XNOR and three-variable simplification
+## Three-variable simplification
 
-**SL focus: A1.2.3–A1.2.5.** Include XNOR alongside NOT, AND, OR, NAND, NOR and XOR. For two inputs, XNOR gives `1` when the inputs are equal. Its symbol is an XOR gate with an inversion circle at the output.
-
-| A | B | A XOR B | A XNOR B |
-|---|---|---|---|
-| 0 | 0 | 0 | 1 |
-| 0 | 1 | 1 | 0 |
-| 1 | 0 | 1 | 0 |
-| 1 | 1 | 0 | 1 |
-
-A comparison circuit can use XNOR to check whether two single-bit values match. A three-input truth table has eight rows. Evaluate each intermediate output before calculating the final output.
+For A1.2.4, start with all eight rows of the truth table. For A1.2.5, draw the simplified circuit and verify that it still produces all eight outputs.
 
 ### Worked Karnaugh map
 
@@ -541,9 +410,26 @@ Both rows have `1`s in columns `BC = 00, 01`. Group all four cells. `A` and `C` 
 
 ---
 
+## Syllabus mapping
+
+| Item | Detail |
+|---|---|
+| Unit | A1 Computer Fundamentals |
+| Label | SL Core |
+| Main skill | Understanding basic digital logic used inside computer systems |
+| Connected topics | Binary, CPU, control systems, embedded systems, programming conditions |
+| Practical focus | Truth tables, Boolean expressions, and simple circuit interpretation |
+| Exam relevance | Gate identification, truth table completion, circuit output prediction, Boolean expression writing |
+
+::: tip Learning Focus
+Logic gates are the building blocks of digital circuits. Students should connect them to binary values and Boolean conditions, not treat them as isolated diagrams.
+:::
+
+---
+
 ## Detailed explanations and worked examples
 
-Use these sections when you need another explanation or a different example. For a first pass, complete the core route above and then attempt the practice below.
+Use the examples below for extra help, or [try the independent practice](#independent-practice) now.
 
 ### 3. Key Terms
 
@@ -613,6 +499,8 @@ Logic gates 和 programming 中的条件判断很像。
 
 例如 Java 中：
 
+*Inside main · fragment*
+
 ```java
 if (age >= 18 && hasTicket) {
     enter = true;
@@ -676,6 +564,8 @@ changes 1 to 0 and 0 to 1
 Logic gates are similar to conditions in programming.
 
 For example, in Java:
+
+*Inside main · fragment*
 
 ```java
 if (age >= 18 && hasTicket) {
@@ -1055,39 +945,7 @@ XOR = different
 
 ### 15. Logic Gate Symbols
 
-Different exam boards and textbooks may use different symbol styles.  
-The most important skill is to identify the gate by its label and truth table.
-
-#### Simple Text Symbols
-
-```text
-A ----\
-       AND ---- Output
-B ----/
-```
-
-```text
-A ----\
-       OR ---- Output
-B ----/
-```
-
-```text
-A ---- NOT ---- Output
-```
-
-#### Exam Tip
-
-If a question gives a diagram, carefully identify:
-
-```text
-inputs
-gate type
-intermediate outputs
-final output
-```
-
----
+Look back at the [seven standard gate symbols](#gate-symbols). Trace every input wire, mark any inversion circles and label intermediate outputs before writing the final expression. The text diagrams on this page help explain connections. Use gate symbols when asked to draw a circuit.
 
 ### 16. Boolean Expressions
 
@@ -1320,6 +1178,8 @@ Logic gates are connected to programming conditions.
 
 #### Java Example: AND
 
+*Inside main · fragment*
+
 ```java
 if (hasCard && correctPIN) {
     allowAccess = true;
@@ -1334,6 +1194,8 @@ hasCard AND correctPIN
 
 #### Java Example: OR
 
+*Inside main · fragment*
+
 ```java
 if (isAdmin || isTeacher) {
     allowAccess = true;
@@ -1347,6 +1209,8 @@ isAdmin OR isTeacher
 ```
 
 #### Java Example: NOT
+
+*Inside main · fragment*
 
 ```java
 if (!doorClosed) {
@@ -1580,63 +1444,68 @@ first, then AND the result with C.
 
 ---
 
-## 29. Independent Practice
+## Independent practice
 
-### Question 1
+### A1.2.3 — A two-button controller {#practice-a1-2-3}
 
-Define logic gate.
+A test board sends the same inputs to six two-input gates. For `A = 1`, `B = 0` and then `A = 1`, `B = 1`, predict AND, OR, NAND, NOR, XOR and XNOR. Also find NOT B. Which gate detects matching buttons?
 
-### Question 2
+<details><summary>Check your answer</summary>
 
-Explain why logic gates use binary values.
+| A | B | AND | OR | NAND | NOR | XOR | XNOR | NOT B |
+|---|---|---|---|---|---|---|---|---|
+| 1 | 0 | 0 | 1 | 1 | 0 | 1 | 0 | 1 |
+| 1 | 1 | 1 | 1 | 0 | 0 | 0 | 1 | 0 |
 
-### Question 3
+XNOR detects equality. Try `00` to check that matching includes two released buttons.
 
-Draw or write the truth table for NOT, AND, and OR.
+</details>
 
-### Question 4
+### A1.2.4 — A warning lamp {#practice-a1-2-4}
 
-Explain the difference between OR and XOR.
+A lamp is on for input triples `ABC` equal to `000, 010, 100, 110, 111`. Build the truth table and a Karnaugh map. Simplify the expression and check it with Boolean algebra.
 
-### Question 5
+<details><summary>Check your answer</summary>
 
-Construct a truth table for:
+| A | B | C | Lamp |
+|---|---|---|---|
+| 0 | 0 | 0 | 1 |
+| 0 | 0 | 1 | 0 |
+| 0 | 1 | 0 | 1 |
+| 0 | 1 | 1 | 0 |
+| 1 | 0 | 0 | 1 |
+| 1 | 0 | 1 | 0 |
+| 1 | 1 | 0 | 1 |
+| 1 | 1 | 1 | 1 |
 
-```text
-A OR (NOT B)
-```
+| A / BC | 00 | 01 | 11 | 10 |
+|---|---|---|---|---|
+| 0 | 1 | 0 | 0 | 1 |
+| 1 | 1 | 0 | 1 | 1 |
 
-### Question 6
+The four corners wrap around and give `NOT C`. Pair `111` with `110` to get `A AND B`. The result is `(NOT C) OR (A AND B)`.
 
-Construct a truth table for:
+For an algebra check, the first four triples cover every case with `C = 0`. Adding the last triple gives `NOT C + ABC`. Distribute to get `(NOT C + AB)(NOT C + C)`, which reduces to `NOT C + AB`.
 
-```text
-(A AND B) OR C
-```
+</details>
 
-### Question 7
+### A1.2.5 — Read and draw a safety circuit {#practice-a1-2-5}
 
-Write the Boolean expression for this rule:
+Read the two gates from left to right and write an expression for `Y`. Find `Y` for `A = 1`, `B = 0`, `C = 1`.
 
-```text
-Alarm sounds if smoke is detected OR heat is detected.
-```
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 336 110" width="336" role="img" aria-label="A and B enter a flat-backed, rounded gate with an output circle. Its output and C enter a curved, pointed gate." style="max-width:100%;height:auto" stroke="currentColor" fill="none" stroke-width="2" stroke-linejoin="round"><text x="2" y="23" fill="currentColor" stroke="none" font-size="16">A</text><text x="2" y="47" fill="currentColor" stroke="none" font-size="16">B</text><text x="2" y="100" fill="currentColor" stroke="none" font-size="16">C</text><g transform="translate(24 6)"><path d="M0 12H20 M0 36H20 M20 2H48A22 22 0 0 1 48 46H20Z" /><circle cx="75" cy="24" r="5" /><path d="M80 24H96" /></g><path d="M120 30H151V51H190 M24 95H151V75H190" /><text x="127" y="22" fill="currentColor" stroke="none" font-size="16">X</text><g transform="translate(190 39)"><path d="M0 12H25 M0 36H25 M18 2Q39 24 18 46Q55 46 70 24Q55 2 18 2Z" /><path d="M70 24H96" /></g><text x="292" y="68" fill="currentColor" stroke="none" font-size="16">Y</text></svg>
 
-### Question 8
+Then draw a different circuit for `Z = (A XOR B) AND (NOT C)`. Label each intermediate output.
 
-Write the Boolean expression for this rule:
+<details><summary>Check your answer</summary>
 
-```text
-Door opens if card is valid AND PIN is correct AND the door is NOT locked by admin.
-```
+The first gate has an AND shape with an inversion circle, giving `X = NOT (A AND B)`. The second is OR, so `Y = (NOT (A AND B)) OR C`. The given inputs make `X = 1` and `Y = 1`.
 
-### Question 9
+For the second circuit, `P = A XOR B` and `Q = NOT C`. Feed P and Q into AND. With the same inputs `P = 1`, `Q = 0` and `Z = 0`.
 
-A circuit first applies NOT to B, then ANDs the result with A. Write the expression.
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 336 126" width="336" role="img" aria-label="A and B enter XOR, C enters NOT, then both results enter AND." style="max-width:100%;height:auto" stroke="currentColor" fill="none" stroke-width="2" stroke-linejoin="round"><text x="2" y="23" fill="currentColor" stroke="none" font-size="16">A</text><text x="2" y="47" fill="currentColor" stroke="none" font-size="16">B</text><text x="2" y="100" fill="currentColor" stroke="none" font-size="16">C</text><g transform="translate(24 6)"><path d="M0 12H25 M0 36H25 M18 2Q39 24 18 46Q55 46 70 24Q55 2 18 2Z M11 2Q32 24 11 46" /><path d="M70 24H96" /></g><g transform="translate(24 71)"><path d="M0 24H20 M20 2L70 24L20 46Z" /><circle cx="75" cy="24" r="5" /><path d="M80 24H96" /></g><path d="M120 30H151V51H190 M120 95H151V75H190" /><text x="127" y="22" fill="currentColor" stroke="none" font-size="16">P</text><text x="127" y="115" fill="currentColor" stroke="none" font-size="16">Q</text><g transform="translate(190 39)"><path d="M0 12H20 M0 36H20 M20 2H48A22 22 0 0 1 48 46H20Z" /><path d="M70 24H96" /></g><text x="292" y="68" fill="currentColor" stroke="none" font-size="16">Z</text></svg>
 
-### Question 10
-
-Explain one real-world use of logic gates in a control system.
+</details>
 
 ---
 
@@ -1777,52 +1646,7 @@ Students identify inputs, output, and Boolean expression.
 
 ---
 
-## 32. Independent practice
-### Independent practice part A: Truth Tables
-
-Construct truth tables for:
-
-```text
-A NAND B
-A NOR B
-A OR (NOT B)
-(A AND B) OR C
-```
-
----
-
-### Independent practice part B: Scenario Expressions
-
-Write Boolean expressions for:
-
-1. A light turns on if it is dark AND motion is detected.
-2. A door unlocks if a card is valid AND PIN is correct.
-3. An alarm sounds if smoke is detected OR heat is detected.
-4. Heating turns on if temperature is low AND window is NOT open.
-
----
-
-### Independent practice part C: Written Explanation
-
-In 5-6 sentences, explain how logic gates are related to binary and digital circuits.
-
----
-
-### Independent practice part D: Mistake Correction
-
-Correct these statements:
-
-```text
-OR means exactly one input is true.
-NAND is the same as AND.
-A truth table for 3 inputs has 6 rows.
-NOT has two inputs.
-1 OR 1 equals 2.
-```
-
----
-
-## 33. One-page Revision Summary
+## One-page Revision Summary
 
 | Point | Summary |
 |---|---|
@@ -1842,9 +1666,9 @@ NOT has two inputs.
 
 ---
 
-## 34. Quick Self-test
+## Quick Self-test
 
-Before moving on, students should be able to answer these:
+Cover the [revision summary](#one-page-revision-summary). Answer from memory, then use the summary to check your terms.
 
 1. What is a logic gate?
 2. What is a truth table?

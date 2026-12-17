@@ -15,7 +15,7 @@ outline: [2, 2]
 
 ## 1. Page Purpose
 
-This page provides original topic checks and one full-length SL Paper 1 practice. Topic checks are not replicas of the paper structure. Programming fragments use Java, with Python alternatives for the programming tasks; use the [Paper 2 integrated set](./paper-2-integrated-practice) for a connected 50-mark language practice.
+This page provides original topic checks and one full-length SL Paper 1 practice. Topic checks are not replicas of the paper structure. Use [Mock 10](#paper-1-timed-1) for your first timed attempt and [RiverSound](./paper-1-timed-practice) for your second. For Java, take the [Paper 2 integrated set](./paper-2-integrated-practice) followed by [Paper 2 timed practice 2](./paper-2-timed-practice).
 
 The purpose is to help students practise:
 
@@ -205,6 +205,8 @@ Initial total: 0 [1]. Updated totals: 3, 7, 12 [one mark each]. Final output: 12
 
 This Java fragment should print 1 through 5. Identify and correct the error, and state the currently missing output.
 
+*Debugging exercise · fragment*
+
 ```java
 int count = 1;
 while (count < 5) {
@@ -265,11 +267,11 @@ Validation checks whether input data is sensible, reasonable, or allowed before 
 
 ### Question 4 [5 marks]
 
-Write Java or Python code to read five numeric prices and output their total. Assume all inputs are valid numbers.
+Write Java code to read five numeric prices and output their total. Assume all inputs are valid numbers.
 
 <details><summary>Suggested answer and marking points</summary>
 
-::: code-group
+*Inside main · fragment*
 
 ```java
 java.util.Scanner input = new java.util.Scanner(System.in);
@@ -281,16 +283,6 @@ for (int count = 0; count < 5; count++) {
 System.out.println(total);
 ```
 
-```python
-total = 0
-for count in range(5):
-    price = float(input())
-    total += price
-print(total)
-```
-
-:::
-
 Award one mark each for initializing a numeric total, exactly five iterations, numeric input, accumulation and output after the loop.
 
 </details>
@@ -299,11 +291,11 @@ Award one mark each for initializing a numeric total, exactly five iterations, n
 
 ### Question 5 [6 marks]
 
-Write Java or Python code to count values at least 50 in `scores`, then output the count. Explain why the counter must not increase for every iteration.
+Write Java code to count values at least 50 in `scores`, then output the count. Explain why the counter must not increase for every iteration.
 
 <details><summary>Suggested answer and marking points</summary>
 
-::: code-group
+*Inside main · fragment*
 
 ```java
 int passCount = 0;
@@ -312,16 +304,6 @@ for (int score : scores) {
 }
 System.out.println(passCount);
 ```
-
-```python
-pass_count = 0
-for score in scores:
-    if score >= 50:
-        pass_count += 1
-print(pass_count)
-```
-
-:::
 
 Initialization, traversal, correct comparison, conditional increment and output [5]. Incrementing every time counts all values rather than only qualifying values [1].
 
@@ -692,12 +674,12 @@ WHERE Class = '10A';
 
 ### Question 6 [3 marks]
 
-Explain atomicity in database transactions.
+Explain how a foreign key helps protect the link between a booking and its customer.
 
 <details>
 <summary>Mark Scheme Style Answer</summary>
 
-Atomicity means that all operations in a transaction must complete successfully, or none are applied. If an error occurs, the transaction is rolled back to avoid partial updates.
+Store CustomerID in Booking [1] and reference the primary key of Customer [1]. An enforced foreign key rejects a booking with an unknown customer ID, preventing an orphan booking [1].
 
 </details>
 
@@ -1056,10 +1038,12 @@ Overall, personal devices may be acceptable only if strict security controls are
 
 ---
 
+<a id="paper-1-timed-1"></a>
+
 ## 14. Mini Mock 10: Full SL Paper 1 Style Mini Mock
 
 **Total: 50 marks**  
-Suggested time: 75 minutes. Section A is 38 marks and Section B is 12 marks. This is original practice, not an official IB paper. Use your actual examination-session case study for official preparation.
+Suggested time: 75 minutes. Section A includes extended responses for 38 marks in total. Section B has three short responses worth 12 marks in total. Answer all questions before checking the answers. This is original practice, not an official IB paper. Use your actual examination-session case study for official preparation.
 
 ### Practice case study to read before the timed attempt
 

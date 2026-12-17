@@ -4,405 +4,77 @@ outline: [2, 2]
 
 # Programming Basics
 
-## Page map
+## Start here
 
-- [Lesson goals](#_1-lesson-goals)
-- [Syllabus mapping](#_2-syllabus-mapping)
-- [Core checklist](#core-checklist)
-- [Key terms and detailed lesson](#_3-key-terms)
+[Run your first Java program](./java-start) before this lesson. Then try this small change to a working program. Your goal is to predict what each line will do, check it on the computer and explain any difference.
 
----
+[Run the example](#run-example) · [Try it](#independent-practice) · [Detailed explanations](#detailed-explanations-and-worked-examples) · [Find the syllabus skill](../course-overview/syllabus-checklist)
 
-## 1. Lesson Goals
+## 1. Lesson goals
 
-By the end of this lesson, students should be able to:
+**B2.3.1 • Sequence.** A program can compile and still give the wrong answer if its instructions run in the wrong order. Start inside `main`. Follow one statement at a time and keep a record of what changes.
 
-- explain what programming is
-- explain the basic **input → process → output** model
-- distinguish source code, program, instruction, and statement
-- describe how a Java program runs from top to bottom
-- identify the basic structure of a Java program
-- write and explain a simple Java program
-- use comments to make code easier to understand
-- distinguish syntax errors, runtime errors, and logic errors at a basic level
-- trace a short program step by step
-- answer exam-style questions about basic programming concepts
+### Predict, run and change
 
----
+Save this as `StickerSheet.java`. Before running it, write down the two numbers you expect to see.
 
-## 2. Syllabus Mapping
+<p id="run-example"><em>Complete program · StickerSheet.java</em></p>
 
-| Item | Detail |
-|---|---|
-| Unit | B2 Programming |
-| Label | SL Core |
-| Main skill | Understanding how programs are written, executed, and explained |
-| Connected topics | Variables, data types, input/output, selection, loops, testing |
-| Programming language focus | learning pseudocode + Java |
-| Exam relevance | Basic code understanding, tracing, program structure, error explanation |
+```java
+public class StickerSheet {
+    public static void main(String[] args) {
+        int stickers = 10;
+        System.out.println(stickers);
+        stickers = stickers - 3;
+        System.out.println(stickers);
+    }
+}
+```
 
-::: tip Learning Focus
-This page is the bridge between computational thinking and real code. Students should understand what a program does before memorizing Java syntax.
-:::
+```sh
+javac StickerSheet.java
+java StickerSheet
+```
 
----
+<details>
+<summary>Check the two outputs</summary>
 
-## Start here: programming basics help you read and trace code
+| Instruction | Stored value after this line | Output |
+|---|---:|---|
+| `int stickers = 10;` | 10 | — |
+| First `println` | 10 | 10 |
+| `stickers = stickers - 3;` | 7 | — |
+| Second `println` | 7 | 7 |
 
-[Detailed explanations](#detailed-explanations-and-worked-examples) · [Find the syllabus skill](../course-overview/syllabus-checklist)
+The program starts with a whole number stored in a variable called `stickers`. The assignment calculates `10 - 3` first, then stores 7 in place of 10. Printing displays the current value without changing it.
 
-Programming basics are the foundation for **reading**, **tracing**, and **writing** code. Before writing long programs, you need to understand how statements run in order, how values are stored, how decisions and loops work, and how larger programs can be split into smaller reusable parts.
+</details>
 
-Core keywords for this page: **variable**, **assignment**, **input**, **output**, **sequence**, **selection**, **iteration**, **subprogram**, **procedure**, **function**, **parameter**, **argument**, and **return value**.
+Move the first print statement just below the subtraction, save and run both commands again. Explain what changed.
 
----
+<details>
+<summary>Check the revised order</summary>
+
+Both print statements now read 7. The original 10 is no longer available when the first output happens. If you still see 10, save the file, check the folder and compile again.
+
+</details>
 
 ## Core checklist
 
-By the end of this page, you should be able to:
+- Find the class name, the start of `main` and the statements inside it.
+- Identify the input, the processing and the output.
+- Predict the stored value and any output after each statement.
+- Fix a missing semicolon, then find an error that still lets a program run.
 
-- identify **variables** and **assignments**
-- follow the **sequence** of execution
-- understand **input** and **output**
-- distinguish **selection** and **iteration** at a basic level
-- define **subprogram**, **procedure**, and **function**
-- identify **parameters** and **arguments**
-- explain **return values**
-- explain why **modular programming** improves readability, testing, reuse, and maintenance
+## 2. Syllabus mapping
 
----
+B2.3.1 asks you to arrange instructions so a program meets its goal. Check the order of related actions. A loop must update the value it tests or it may keep running. Two tasks holding different resources and waiting for each other can get stuck in a **deadlock**. Acquiring shared resources in a consistent order helps avoid this.
 
-## Programming fundamentals exam table
-
-| Term | 简单中文解释 | English mark-scheme phrase | Simple example |
-|---|---|---|---|
-| Variable | 存储数据的命名位置 | A named storage location for a value | `score = 80` |
-| Assignment | 给变量赋值或更新值 | Storing a value in a variable | `total = price1 + price2` |
-| Input | 程序接收的数据 | Data received by the program | User enters a mark |
-| Output | 程序显示或发送的结果 | Data produced by the program | `OUTPUT average` |
-| Sequence | 语句按顺序执行 | Instructions executed in order | Line 1, then line 2, then line 3 |
-| Selection | 根据条件选择分支 | Choosing a path based on a condition | `IF mark >= 50 THEN` |
-| Iteration | 重复执行代码 | Repeating code using a loop | `FOR i = 1 TO 10` |
-| Subprogram | 有名字的代码块，完成特定任务 | A named block of code that performs a specific task | `calculateAverage()` |
-| Procedure | 执行动作但通常不返回值 | Performs an action but does not usually return a value | `printReport()` |
-| Function | 执行任务并返回一个值 | Returns a value to the calling code | `getAverage()` returns a number |
-| Parameter | 定义中的占位变量 | Placeholder used in a subprogram definition | `mark` in `isPass(mark)` |
-| Argument | 调用时传入的实际值 | Actual value passed into a subprogram call | `75` in `isPass(75)` |
-| Return value | 函数返回给调用处的数据 | Value sent back by a function | `return average` |
-| Local variable | 只在某个子程序内部存在的变量 | Variable accessible only inside its subprogram | `total` inside `calculateTotal()` |
-| Scope | 变量可被访问的范围 | Part of a program where a variable can be used | Local scope inside a method |
-| Modular programming | 把程序拆成小模块 | Splitting a program into smaller reusable parts | Separate input, calculation, and output subprograms |
-
----
-
-## Procedure vs function
-
-| Point | Procedure | Function |
-|---|---|---|
-| Purpose | Performs an action | Calculates or produces a value |
-| Returns a value? | Does not usually return a value | Returns a value |
-| How it is called | Called as a statement | Often used in assignment, output, or another expression |
-| Suitable example | `printMenu()` displays options | `calculateTotal(price, tax)` returns total |
-| Common exam phrase | "A procedure performs an action but does not usually return a value." | "A function returns a value to the part of the program that called it." |
-| Common mistake | Thinking every subprogram must return data | Calling a function but ignoring the returned value |
-
----
-
-## Parameters vs arguments
-
-A **parameter** is the placeholder name in the subprogram definition. An **argument** is the actual value passed into the subprogram call.
-
-Do not use these words interchangeably in exam answers.
-
-```java
-public static int addTen(int number) {  // number is a parameter
-    return number + 10;
-}
-
-int result = addTen(5);                 // 5 is an argument
-```
-
-When the function is called:
-
-```text
-argument 5 is passed into parameter number
-number becomes 5 inside the function
-function returns 15
-```
-
----
-
-## Return values
-
-Functions usually **return a value**. The returned value can be:
-
-- stored in a variable
-- printed as output
-- used in another expression
-
-Procedures may perform actions without returning a value, such as printing a message or updating a display.
-
-```java
-public static int square(int n) {
-    return n * n;
-}
-
-int answer = square(4);                 // stores returned value 16
-System.out.println(square(5));          // prints returned value 25
-int total = square(3) + square(2);      // uses returned values in expression
-```
-
-If a function returns a value, check where that value goes. If it is not stored, printed, or used, the result may be lost.
-
----
-
-## Local variables and scope
-
-A **local variable** exists only inside the subprogram where it is declared. Its **scope** is limited to that subprogram.
-
-```java
-public static int calculateTotal(int a, int b) {
-    int total = a + b;   // local variable
-    return total;
-}
-```
-
-The variable `total` can be used inside `calculateTotal()`, but not everywhere in the program.
-
-A **global variable** can be accessed more widely, but overusing global variables can make code harder to debug because many parts of the program may change the same value. Local variables reduce unwanted side effects because each subprogram keeps its temporary data separate.
-
----
-
-## Code-reading pattern for subprogram calls
-
-When tracing code with subprograms:
-
-1. Start from the **main program**.
-2. Identify each **subprogram call**.
-3. Match **arguments** in the call to **parameters** in the definition.
-4. Execute the subprogram body using those parameter values.
-5. Record any **returned value**.
-6. Continue after the call in the main program.
-
-### Small trace example
-
-```java
-public static int doubleValue(int x) {
-    return x * 2;
-}
-
-public static void main(String[] args) {
-    int a = 3;
-    int b = doubleValue(a + 1);
-    System.out.println(b);
-}
-```
-
-Trace:
-
-| Step | Action | Value |
-|---:|---|---|
-| 1 | `a = 3` | `a` is 3 |
-| 2 | call `doubleValue(a + 1)` | argument is 4 |
-| 3 | parameter `x` receives 4 | `x` is 4 inside function |
-| 4 | function returns `x * 2` | returns 8 |
-| 5 | `b = 8` | returned value stored in `b` |
-| 6 | print `b` | output is 8 |
-
-Answer:
-
-```text
-8
-```
-
----
-
-## Subprogram call workflow
-
-```mermaid
-flowchart LR
-    Main["Main program"]
-    Call["Call subprogram"]
-    Args["Pass arguments"]
-    Params["Parameters receive values"]
-    Body["Subprogram processes data"]
-    Return["Optional return value"]
-    Continue["Main program continues"]
-
-    Main --> Call
-    Call --> Args
-    Args --> Params
-    Params --> Body
-    Body --> Return
-    Return --> Continue
-```
-
-For a procedure, the return-value step may be absent. The main program still continues after the procedure call finishes.
-
----
-
-## Exam focus
-
-| Command term | What to write |
-|---|---|
-| State | Give a short definition or term. |
-| Identify | Pick out variables, assignments, parameters, arguments, calls, or return values from code. |
-| Outline | Give the main idea plus one relevant detail. |
-| Describe | Explain what a code section or subprogram does step by step. |
-| Explain | Link the concept to readability, testing, reuse, maintenance, or tracing. |
-| Write | Produce a short code or pseudocode fragment. |
-| Trace | Follow execution in order and record changing values. |
-
-For mark levels:
-
-- **1 mark:** name or define one concept, such as parameter or function.
-- **2 marks:** identify two code parts, or define one term with an example.
-- **3 marks:** explain a simple call by matching arguments to parameters.
-- **4 marks:** trace a short function call and record the return value.
-- **6 marks:** explain modular design using readability, reuse, testing, maintenance, parameters, and return values.
-
-Avoid vague answers such as:
-
-```text
-function does something
-procedure is code
-parameter is input
-```
-
-Better answers mention whether a value is returned, which argument is passed, and how the subprogram fits the scenario.
-
----
-
-## Reusable mark-scheme style phrases
-
-- "A subprogram is a named block of code that performs a specific task."
-- "A procedure performs an action but does not usually return a value."
-- "A function returns a value to the part of the program that called it."
-- "A parameter is a placeholder used in the subprogram definition."
-- "An argument is the actual value passed into the subprogram call."
-- "Local variables are only accessible within the subprogram where they are declared."
-- "Modular programming improves readability, reuse, testing, and maintenance."
-- "A returned value may be stored, printed, or used in another expression."
-
----
-
-## Common mistakes table
-
-| Mistake | Why it is wrong | Better approach |
-|---|---|---|
-| Confusing procedure and function | A function returns a value; a procedure usually performs an action | Check whether the call produces a value |
-| Confusing parameter and argument | Parameter is in the definition; argument is in the call | Match call values to definition names |
-| Forgetting to return a value from a function | The calling code expects a result | Use `return` for the calculated value |
-| Using a returned value but not storing it | The result may be lost | Store, print, or use the returned value |
-| Assuming local variables can be used everywhere | Local variables only exist inside their subprogram | Check scope before using a variable |
-| Overusing global variables | Many parts of the program may change the same value | Prefer parameters and local variables where suitable |
-| Tracing the subprogram before knowing the arguments | Parameter values are unknown until the call | Start from main and pass arguments first |
-| Not returning to the main program after a function call | Execution continues after the call | Record return value, then continue in main |
-| Mixing up assignment and comparison | `=` stores a value; `==` compares values in Java | Read assignment and condition statements carefully |
-
----
-
-## Quick-check questions with short answers
-
-1. What is a variable?  
-   **Answer:** A named storage location for a value.
-
-2. What is assignment?  
-   **Answer:** Storing a value in a variable.
-
-3. What is sequence?  
-   **Answer:** Executing statements in order.
-
-4. What is selection?  
-   **Answer:** Choosing a path based on a condition.
-
-5. What is iteration?  
-   **Answer:** Repeating code using a loop.
-
-6. What is a subprogram?  
-   **Answer:** A named block of code that performs a specific task.
-
-7. What is the main difference between a procedure and a function?  
-   **Answer:** A function returns a value; a procedure usually does not.
-
-8. What is a parameter?  
-   **Answer:** A placeholder used in a subprogram definition.
-
-9. What is an argument?  
-   **Answer:** The actual value passed into a subprogram call.
-
-10. Why is modular programming useful?  
-    **Answer:** It improves readability, reuse, testing, and maintenance.
-
----
-
-## Exam-style practice: programming basics and subprograms
-
-### Question A [6 marks]
-
-Compare and contrast procedures and functions.
-
-<details>
-<summary>Mark Scheme Style Answer</summary>
-
-A procedure is a named block of code that performs an action but does not usually return a value. For example, a procedure may display a menu or print a report. A function is a named block of code that returns a value to the part of the program that called it. For example, a function may calculate an average and return it. A function call is often used in an assignment, output statement, or expression, while a procedure call is often used as a statement.
-
-</details>
-
----
-
-### Question B [6 marks]
-
-Trace the code and state the output.
-
-```java
-public static int addBonus(int score, int bonus) {
-    int total = score + bonus;
-    return total;
-}
-
-public static void main(String[] args) {
-    int mark = 70;
-    int result = addBonus(mark, 5);
-    System.out.println(result);
-}
-```
-
-<details>
-<summary>Mark Scheme Style Answer</summary>
-
-The main program starts with `mark = 70`. The function call is `addBonus(mark, 5)`, so the arguments are `70` and `5`. These are passed to the parameters `score` and `bonus`. Inside the function, `total = score + bonus`, so `total = 75`. The function returns `75`, which is stored in `result`. The output is:
-
-```text
-75
-```
-
-</details>
-
----
-
-### Question C [6 marks]
-
-A school attendance program has one long block of code for input, validation, calculation, and printing reports. Explain why using subprograms could improve maintainability and testing.
-
-<details>
-<summary>Mark Scheme Style Answer</summary>
-
-Using subprograms would split the long program into smaller named parts, such as input attendance, validate data, calculate absence totals, and print reports. This improves readability because each subprogram has a clear purpose. It improves testing because each part can be tested separately with known inputs and expected outputs. It improves reuse because the same validation or report procedure can be called in different places. It improves maintenance because changes can be made to one subprogram instead of searching through one large block of code.
-
-</details>
-
----
-
-## Functions and string processing
-
-Continue with [Strings, Functions and Scope](./strings-functions) for parameter/argument tracing, substring extraction, replacement and modularization. The Java route is the primary route in these lessons; Python comparisons show the same core operations.
-
----
+Study [variables](./variables) next. Return to [strings, functions and scope](./strings-functions) after you can use conditions and loops.
 
 ## Detailed explanations and worked examples
 
-Use these sections when you need another explanation or a different example. For a first pass, complete the core route above and then attempt the practice below.
+Ready to try it? [Go to independent practice](#independent-practice). If you need another explanation or a worked example, keep reading.
 
 ### 3. Key Terms
 
@@ -412,7 +84,7 @@ Use these sections when you need another explanation or a different example. For
 | Programming | 编程 | Writing instructions for a computer to solve a problem |
 | Source code | 源代码 | Human-readable instructions written in a programming language |
 | Instruction | 指令 | A command that tells the computer what to do |
-| Statement | 语句 | A single executable line or command in a program |
+| Statement | 语句 | An instruction in a program that may span more than one line |
 | Algorithm | 算法 | A step-by-step solution to a problem |
 | Pseudocode | 伪代码 | A language-independent way to describe an algorithm |
 | Syntax | 语法 | The rules of a programming language |
@@ -449,6 +121,8 @@ Programming 就是把这些步骤变成代码。例如：
 ```
 
 可以写成 Java：
+
+*Inside main · fragment*
 
 ```java
 int a = 5;
@@ -502,6 +176,8 @@ Output the result
 ```
 
 This can be written in Java:
+
+*Inside main · fragment*
 
 ```java
 int a = 5;
@@ -568,6 +244,8 @@ OUTPUT total
 
 #### 5.3 Java Code
 
+*Complete program · TotalPrice.java*
+
 ```java
 public class TotalPrice {
     public static void main(String[] args) {
@@ -615,6 +293,8 @@ Output: average = 75
 
 #### Java Example
 
+*Inside main · fragment*
+
 ```java
 int mark1 = 80;
 int mark2 = 70;
@@ -629,6 +309,8 @@ System.out.println("Average: " + average);
 ### 7. Java Program Structure
 
 A basic Java program often looks like this:
+
+*Complete program · HelloWorld.java*
 
 ```java
 public class HelloWorld {
@@ -649,7 +331,7 @@ public class HelloWorld {
 | `;` | Ends a Java statement |
 
 ::: warning Naming Rule
-The class name should usually match the file name.
+For these examples, the public class name must match the file name exactly, including capital letters.
 
 Example:
 
@@ -658,6 +340,8 @@ HelloWorld.java
 ```
 
 should contain:
+
+*Illustration · read only*
 
 ```java
 public class HelloWorld
@@ -671,6 +355,8 @@ public class HelloWorld
 Java runs statements in order inside the `main` method.
 
 #### Example
+
+*Complete program · OrderExample.java*
 
 ```java
 public class OrderExample {
@@ -698,12 +384,16 @@ If the order changes, the output changes.
 
 A Java statement usually ends with a semicolon.
 
+*Inside main · fragment*
+
 ```java
 int score = 90;
 System.out.println(score);
 ```
 
 If the semicolon is missing:
+
+*Debugging exercise · fragment*
 
 ```java
 int score = 90
@@ -729,6 +419,8 @@ Braces `{}` group statements into a block.
 
 Example:
 
+*Inside main · fragment*
+
 ```java
 if (score >= 50) {
     System.out.println("Pass");
@@ -748,12 +440,16 @@ Comments are notes for humans. Java ignores them when running the program.
 
 #### Single-line Comment
 
+*Inside main · fragment*
+
 ```java
 // This stores the student's score
 int score = 90;
 ```
 
 #### Multi-line Comment
+
+*Illustration · read only*
 
 ```java
 /*
@@ -780,6 +476,8 @@ A useful comment explains why something is done, not just repeats the code.
 ### 12. Worked Example 1: Hello Program
 
 #### Java Code
+
+*Complete program · HelloProgram.java*
 
 ```java
 public class HelloProgram {
@@ -813,6 +511,8 @@ Today we are learning programming basics.
 Calculate and output the area of a rectangle.
 
 #### Java Code
+
+*Complete program · RectangleAreaBasic.java*
 
 ```java
 public class RectangleAreaBasic {
@@ -857,6 +557,8 @@ Area: 40.0
 Ask the user for two marks and output the average.
 
 #### Java Code
+
+*Complete program · AverageProgram.java*
 
 ```java
 import java.util.Scanner;
@@ -906,6 +608,8 @@ Output whether a student passed.
 
 #### Java Code
 
+*Complete program · PassFailBasic.java*
+
 ```java
 public class PassFailBasic {
     public static void main(String[] args) {
@@ -938,6 +642,8 @@ The code breaks Java grammar rules.
 
 Example:
 
+*Debugging exercise · fragment*
+
 ```java
 System.out.println("Hello")
 ```
@@ -950,6 +656,8 @@ missing semicolon
 
 Correct:
 
+*Inside main · fragment*
+
 ```java
 System.out.println("Hello");
 ```
@@ -961,6 +669,8 @@ System.out.println("Hello");
 The program starts but crashes while running.
 
 Example:
+
+*Debugging exercise · fragment*
 
 ```java
 int result = 10 / 0;
@@ -980,6 +690,8 @@ The program runs but gives the wrong result.
 
 Example:
 
+*Debugging exercise · fragment*
+
 ```java
 int mark = 50;
 
@@ -993,6 +705,8 @@ if (mark > 50) {
 If 50 should be a pass, the condition is wrong.
 
 Correct:
+
+*Illustration · read only*
 
 ```java
 if (mark >= 50) {
@@ -1024,6 +738,8 @@ Do not randomly change code. Trace first, then change one thing, then test again
 A trace table records how values change.
 
 #### Example Code
+
+*Inside main · fragment*
 
 ```java
 int x = 3;
@@ -1084,6 +800,8 @@ END IF
 
 ##### Java
 
+*Inside main · fragment*
+
 ```java
 int mark = 75;
 
@@ -1117,6 +835,8 @@ if (mark >= 50) {
 
 ### Practice 1: Identify Input, Process, Output
 
+*Inside main · fragment*
+
 ```java
 int length = 6;
 int width = 4;
@@ -1147,6 +867,8 @@ output
 
 ### Practice 2: Predict Output
 
+*Inside main · fragment*
+
 ```java
 System.out.println("A");
 System.out.println("B");
@@ -1172,6 +894,8 @@ Java runs the statements from top to bottom.
 
 ### Practice 3: Find Syntax Error
 
+*Debugging exercise · Test.java · expect a compiler error*
+
 ```java
 public class Test {
     public static void main(String[] args) {
@@ -1187,6 +911,8 @@ The semicolon is missing after the print statement.
 
 Correct:
 
+*Inside main · fragment*
+
 ```java
 System.out.println("Hello");
 ```
@@ -1196,6 +922,8 @@ System.out.println("Hello");
 ---
 
 ### Practice 4: Trace Variables
+
+*Inside main · fragment*
 
 ```java
 int a = 2;
@@ -1241,6 +969,8 @@ OUTPUT score
 <details>
 <summary>Suggested Answer</summary>
 
+*Inside main · fragment*
+
 ```java
 int score = 80;
 System.out.println(score);
@@ -1250,83 +980,34 @@ System.out.println(score);
 
 ---
 
-## 22. Independent Practice
+## 22. Independent practice {#independent-practice}
 
-### Question 1
+### B2.3.1 · Print a correct ticket count {#practice-b2-3-1}
 
-Explain what programming means in your own words.
+A kiosk starts with 12 tickets, sells 3, then receives 2 returns. Write a Java program that prints the number available after the sale and again after the returns. Predict both outputs before running it. What happens if you move the returns before the first print?
 
-### Question 2
+<details>
+<summary>Run TicketDesk.java and check the sequence</summary>
 
-Write the input-process-output stages for a program that calculates the area of a circle.
-
-### Question 3
-
-Write a Java program that outputs your name and your school.
-
-### Question 4
-
-Write Java code that stores two numbers, calculates their sum, and outputs the sum.
-
-### Question 5
-
-Trace this code:
+*Complete program · TicketDesk.java*
 
 ```java
-int x = 10;
-int y = 3;
-
-x = x - y;
-y = x + y;
-
-System.out.println(x);
-System.out.println(y);
-```
-
-### Question 6
-
-Identify the error type:
-
-```java
-System.out.println("Hello")
-```
-
-### Question 7
-
-Identify the error type:
-
-```java
-int result = 10 / 0;
-```
-
-### Question 8
-
-Identify the logic error:
-
-```java
-int mark = 50;
-
-if (mark > 50) {
-    System.out.println("Pass");
-} else {
-    System.out.println("Fail");
+public class TicketDesk {
+    public static void main(String[] args) {
+        int available = 12;
+        available = available - 3;
+        System.out.println(available);
+        available = available + 2;
+        System.out.println(available);
+    }
 }
 ```
 
-### Question 9
+The values change from 12 to 9 to 11. The two output lines should be `9` and `11`. If you add the returns before either print, both lines show `11`. The final value is still correct, so checking only the last line would miss the mistake.
 
-Convert this pseudocode to Java:
+Change the sale to 12 and the returns to 0. Both lines should show `0`. Recompile after saving your change.
 
-```text
-length = 10
-width = 5
-area = length * width
-OUTPUT area
-```
-
-### Question 10
-
-Explain why comments are useful in programs.
+</details>
 
 ---
 
@@ -1361,6 +1042,8 @@ Comments help humans understand the purpose of code and make the program easier 
 ### Question 3 [5 marks]
 
 Trace the following code and state the output.
+
+*Inside main · fragment*
 
 ```java
 int a = 4;
@@ -1423,61 +1106,7 @@ This is a logic error because the program runs but does not produce the expected
 
 ---
 
-## 24. Independent practice
-### Independent practice part A: Write a Simple Program
-
-Write a Java program that:
-
-1. stores your name in a `String`
-2. stores your age in an `int`
-3. outputs a sentence using both variables
-
-Example output:
-
-```text
-My name is Alice and I am 16 years old.
-```
-
----
-
-### Independent practice part B: Pseudocode to Java
-
-Convert this pseudocode to Java:
-
-```text
-base = 8
-height = 5
-area = base * height / 2
-OUTPUT area
-```
-
----
-
-### Independent practice part C: Trace
-
-Trace this code:
-
-```java
-int x = 1;
-int y = 2;
-
-x = x + 5;
-y = x + y;
-x = y - 3;
-
-System.out.println(x);
-System.out.println(y);
-```
-
----
-
-### Independent practice part D: Explain
-
-In 4-5 sentences, explain why beginners should write and test small pieces of code rather than writing a full program all at once.
-
----
-
-## 25. One-page Revision Summary
+## 24. One-page Revision Summary
 
 | Point | Summary |
 |---|---|
@@ -1502,17 +1131,21 @@ In 4-5 sentences, explain why beginners should write and test small pieces of co
 
 ---
 
-## 26. Quick Self-test
+## 25. Quick Self-test
 
-Before moving on, students should be able to answer these:
+Answer from memory, then check your reasoning.
 
-1. What is programming?
-2. What is a program?
-3. What is the difference between an algorithm and a program?
-4. What are input, process, and output?
-5. Where does a Java program start running?
-6. Why are semicolons important in Java?
-7. What do braces do?
-8. What is a comment?
-9. What is the difference between syntax, runtime, and logic errors?
-10. Why are trace tables useful?
+1. What is the difference between an algorithm and a program?
+2. Where does a Java program start running?
+3. What is the difference between syntax, runtime, and logic errors?
+4. Why are trace tables useful?
+
+<details>
+<summary>Check your answers</summary>
+
+1. An algorithm describes the steps. A program expresses them in a language the computer can run.
+2. Execution in these examples starts inside `main`.
+3. A syntax error breaks a language rule. A runtime error occurs during execution. A logic error can produce a wrong answer even when the program runs.
+4. They help identify the first instruction where the actual value differs from what you predicted.
+
+</details>

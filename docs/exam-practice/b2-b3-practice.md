@@ -9,7 +9,9 @@ This collection mixes new exercises with explicit Review links for retrieval pra
 :::
 
 ::: info Programming practice
-Pseudocode tasks on this page are algorithm-planning drills. Paper 2 programming questions use your chosen Java or Python option. After planning an answer, implement it in that language; use the [integrated practice set](../exam-practice/paper-2-integrated-practice) for paired Java/Python questions.
+Use Java for programming answers on this page. For the input exercises, assume `java.util.Scanner input = new java.util.Scanner(System.in);` is ready and the values are integers unless specified. Treat each answer as a separate fragment inside `main`, except for methods, which go directly inside the class. Arrays are already supplied. Start with [Java setup](../b2-programming/java-start) if you need help running a fragment.
+
+Try [Paper 2 practice 1](./paper-2-integrated-practice) and [practice 2](./paper-2-timed-practice) after the topic drills.
 :::
 
 ## Page map
@@ -46,7 +48,7 @@ attributes and methods
 constructors
 encapsulation
 UML class diagrams
-object interaction
+object interaction (optional extension)
 ```
 
 The goal is to help students answer programming and OOP questions using **clear logic**, **correct vocabulary**, and **mark scheme style explanations**.
@@ -59,7 +61,7 @@ By the end of this practice page, students should be able to:
 
 - define variable, constant, data type, array, parameter, argument, return value, class, object, attribute, method, constructor, and encapsulation
 - identify suitable data types for variables
-- trace simple pseudocode involving sequence, selection, iteration, arrays, and methods
+- trace short Java fragments involving sequence, selection, iteration, arrays, and methods
 - write simple algorithms using variables, loops, arrays, and subprograms
 - explain validation and verification
 - design useful test data
@@ -102,7 +104,7 @@ By the end of this practice page, students should be able to:
 | Object | instance of a class |
 | Attribute | data stored about an object |
 | Method | behaviour/action an object can perform |
-| Constructor | method used to initialize a new object |
+| Constructor | initialises a new object and has no return type |
 | Encapsulation | bundling data and methods together and restricting direct access to data |
 | UML class diagram | diagram showing class name, attributes, and methods |
 
@@ -136,14 +138,14 @@ B2 and B3 Practice
     ├── encapsulation
     ├── getters / setters
     ├── UML class diagrams
-    └── object interaction
+    └── object interaction (optional extension)
 ```
 
 ---
 
 ## 5. Exam Technique for B2 and B3
 
-### For Code / Pseudocode Questions
+### For Java Questions
 
 Always check:
 
@@ -271,10 +273,10 @@ Choose a suitable data type for each variable.
 
 | Variable | Suitable Data Type |
 |---|---|
-| age | integer |
-| price | real / float |
-| isLoggedIn | Boolean |
-| studentName | string |
+| age | `int` |
+| price | `double` |
+| isLoggedIn | `boolean` |
+| studentName | `String` |
 
 </details>
 
@@ -303,11 +305,11 @@ State three possible data types used in programming and give one example value f
 Possible answers:
 
 ```text
-integer: 42
-real/float: 3.14
-Boolean: true
-string: "hello"
-character: 'A'
+int: 42
+double: 3.14
+boolean: true
+String: "hello"
+char: 'A'
 ```
 
 </details>
@@ -323,7 +325,7 @@ Evaluate the following expressions.
 ```text
 A. 7 + 3 * 2
 B. (7 + 3) * 2
-C. 17 MOD 5
+C. 17 % 5
 ```
 
 <details>
@@ -343,26 +345,28 @@ C = 2
 
 If:
 
-```text
-x ← 10
-y ← 4
+*Inside main · fragment*
+
+```java
+int x = 10;
+int y = 4;
 ```
 
 What are the values of:
 
 ```text
-x DIV y
-x MOD y
 x / y
+x % y
+(double) x / y
 ```
 
 <details>
 <summary>Mark Scheme Style Answer</summary>
 
 ```text
-x DIV y = 2
-x MOD y = 2
-x / y = 2.5
+x / y = 2
+x % y = 2
+(double) x / y = 2.5
 ```
 
 </details>
@@ -371,12 +375,12 @@ x / y = 2.5
 
 ### Question 3 [4 marks]
 
-Explain the difference between `=` used for comparison and assignment.
+Explain the difference between `=` and `==` for Java integers.
 
 <details>
 <summary>Mark Scheme Style Answer</summary>
 
-Assignment stores a value in a variable, such as `score ← 50`. Comparison checks whether two values are equal, such as `score = 50` inside a condition. Assignment changes a value, while comparison produces true or false.
+Assignment stores a value in a variable, as in `score = 50;`. The comparison `score == 50` checks whether the integer equals 50. Assignment changes a value, while comparison produces true or false.
 
 </details>
 
@@ -386,20 +390,23 @@ Assignment stores a value in a variable, such as `score ← 50`. Comparison chec
 
 ### Question 1 [4 marks]
 
-Write pseudocode to input a mark and output `Pass` if the mark is at least 50, otherwise output `Fail`.
+Read a mark and print `Pass` for marks of at least 50, otherwise print `Fail`.
 
 <details>
-<summary>Mark Scheme Style Answer</summary>
+<summary>Java answer and check</summary>
 
-```text
-INPUT mark
+*Inside main · fragment*
 
-IF mark >= 50 THEN
-    OUTPUT "Pass"
-ELSE
-    OUTPUT "Fail"
-ENDIF
+```java
+int mark = input.nextInt();
+if (mark >= 50) {
+    System.out.println("Pass");
+} else {
+    System.out.println("Fail");
+}
 ```
+
+Try 49 and 50. The boundary value must pass.
 
 </details>
 
@@ -407,22 +414,25 @@ ENDIF
 
 ### Question 2 [5 marks]
 
-Write pseudocode to input a number and output whether it is positive, negative, or zero.
+Read a number and print whether it is positive, negative or zero.
 
 <details>
-<summary>Mark Scheme Style Answer</summary>
+<summary>Java answer and check</summary>
 
-```text
-INPUT number
+*Inside main · fragment*
 
-IF number > 0 THEN
-    OUTPUT "Positive"
-ELSE IF number < 0 THEN
-    OUTPUT "Negative"
-ELSE
-    OUTPUT "Zero"
-ENDIF
+```java
+int number = input.nextInt();
+if (number > 0) {
+    System.out.println("Positive");
+} else if (number < 0) {
+    System.out.println("Negative");
+} else {
+    System.out.println("Zero");
+}
 ```
+
+Try -1, 0 and 1 separately. Each run should print one result.
 
 </details>
 
@@ -445,16 +455,20 @@ Selection is needed because the program must choose between different actions de
 
 ### Question 1 [5 marks]
 
-Write pseudocode to output the numbers from 1 to 10.
+Print the numbers from 1 to 10.
 
 <details>
-<summary>Mark Scheme Style Answer</summary>
+<summary>Java answer and check</summary>
 
-```text
-FOR count ← 1 TO 10
-    OUTPUT count
-ENDFOR
+*Inside main · fragment*
+
+```java
+for (int count = 1; count <= 10; count++) {
+    System.out.println(count);
+}
 ```
+
+The first line is 1 and the tenth line is 10.
 
 </details>
 
@@ -462,21 +476,22 @@ ENDFOR
 
 ### Question 2 [6 marks]
 
-Write pseudocode to input 5 numbers and output their total.
+Read five numbers and print their total.
 
 <details>
-<summary>Mark Scheme Style Answer</summary>
+<summary>Java answer and check</summary>
 
-```text
-total ← 0
+*Inside main · fragment*
 
-FOR count ← 1 TO 5
-    INPUT number
-    total ← total + number
-ENDFOR
-
-OUTPUT total
+```java
+int total = 0;
+for (int count = 0; count < 5; count++) {
+    total += input.nextInt();
+}
+System.out.println(total);
 ```
+
+Input `2 3 4 5 6` should produce one line containing `20`.
 
 </details>
 
@@ -484,22 +499,24 @@ OUTPUT total
 
 ### Question 3 [6 marks]
 
-Write pseudocode to input numbers until `0` is entered, then output the total.
+Read numbers until the sentinel `0` and print their total.
 
 <details>
-<summary>Mark Scheme Style Answer</summary>
+<summary>Java answer and check</summary>
 
-```text
-total ← 0
-INPUT number
+*Inside main · fragment*
 
-WHILE number <> 0
-    total ← total + number
-    INPUT number
-ENDWHILE
-
-OUTPUT total
+```java
+int total = 0;
+int number = input.nextInt();
+while (number != 0) {
+    total += number;
+    number = input.nextInt();
+}
+System.out.println(total);
 ```
+
+Input `5 -2 0 9` gives `3`. The loop stops before reading the 9.
 
 </details>
 
@@ -531,7 +548,7 @@ A `WHILE` loop is more suitable when the number of repetitions is not known in a
 Given:
 
 ```text
-scores = [12, 18, 15, 20]
+int[] scores = {12, 18, 15, 20};
 ```
 
 State:
@@ -539,7 +556,7 @@ State:
 ```text
 A. scores[0]
 B. scores[2]
-C. length(scores)
+C. scores.length
 D. the highest value
 ```
 
@@ -561,18 +578,20 @@ D = 20
 
 ### Question 3 [6 marks]
 
-Write pseudocode to output every value in an array called `scores`.
+Print every value in the integer array `scores`.
 
 <details>
-<summary>Mark Scheme Style Answer</summary>
+<summary>Java answer and check</summary>
 
-```text
-FOR index ← 0 TO length(scores) - 1
-    OUTPUT scores[index]
-ENDFOR
+*Inside main · fragment*
+
+```java
+for (int index = 0; index < scores.length; index++) {
+    System.out.println(scores[index]);
+}
 ```
 
-Alternative 1-based indexing answers are acceptable if consistent.
+An empty array prints nothing. For four values, the last valid index is 3.
 
 </details>
 
@@ -580,22 +599,22 @@ Alternative 1-based indexing answers are acceptable if consistent.
 
 ### Question 4 [6 marks]
 
-Write pseudocode to count how many values in `scores` are at least 50.
+Count the values in the integer array `scores` that are at least 50. Print the count.
 
 <details>
-<summary>Mark Scheme Style Answer</summary>
+<summary>Java answer and check</summary>
 
-```text
-passCount ← 0
+*Inside main · fragment*
 
-FOR index ← 0 TO length(scores) - 1
-    IF scores[index] >= 50 THEN
-        passCount ← passCount + 1
-    ENDIF
-ENDFOR
-
-OUTPUT passCount
+```java
+int passCount = 0;
+for (int score : scores) {
+    if (score >= 50) passCount++;
+}
+System.out.println(passCount);
 ```
+
+For `{49, 50, 51}`, expect `2`.
 
 </details>
 
@@ -618,31 +637,25 @@ Linear search checks each item in a list one by one until the target is found or
 
 ### Question 2 [6 marks]
 
-Write pseudocode for a linear search that checks whether `target` is in `names`.
+Use linear search to check whether the string `target` occurs in the string array `names`. Print `Found` or `Not found`. All strings are non-null.
 
 <details>
-<summary>Mark Scheme Style Answer</summary>
+<summary>Java answer and check</summary>
 
-```text
-found ← false
-index ← 0
+*Inside main · fragment*
 
-WHILE index < length(names) AND found = false
-    IF names[index] = target THEN
-        found ← true
-    ELSE
-        index ← index + 1
-    ENDIF
-ENDWHILE
-
-IF found = true THEN
-    OUTPUT "Found"
-ELSE
-    OUTPUT "Not found"
-ENDIF
+```java
+boolean found = false;
+for (String name : names) {
+    if (name.equals(target)) {
+        found = true;
+        break;
+    }
+}
+System.out.println(found ? "Found" : "Not found");
 ```
 
-Accept versions where `index` is incremented after the IF, as long as the logic is correct.
+Use `.equals()` to compare string contents. The conditional expression prints the first message when `found` is true and the second otherwise.
 
 </details>
 
@@ -779,17 +792,20 @@ Subprograms break a program into smaller, more manageable parts. They can reduce
 
 ### Question 4 [5 marks]
 
-Write a function `calculateArea(length, width)` that returns the area of a rectangle.
+Write a Java method `calculateArea(length, width)` that returns the area of a rectangle with double dimensions.
 
 <details>
 <summary>Mark Scheme Style Answer</summary>
 
-```text
-FUNCTION calculateArea(length, width)
-    area ← length * width
-    RETURN area
-ENDFUNCTION
+*Class member · outside main*
+
+```java
+static double calculateArea(double length, double width) {
+    return length * width;
+}
 ```
+
+Check that `calculateArea(2.5, 4)` returns `10.0`.
 
 </details>
 
@@ -931,23 +947,26 @@ Closing a file ensures that any buffered data is saved properly and system resou
 
 ### Question 3 [5 marks]
 
-Write pseudocode to read each line from a file and output it.
+Read and print each line of `data.txt`. Close the reader and handle a read error.
 
 <details>
-<summary>Mark Scheme Style Answer</summary>
+<summary>Java answer and check</summary>
 
-```text
-OPENFILE "data.txt" FOR READ
+*Inside main · fragment*
 
-WHILE NOT EOF("data.txt")
-    READFILE "data.txt", line
-    OUTPUT line
-ENDWHILE
-
-CLOSEFILE "data.txt"
+```java
+try (java.io.BufferedReader reader = new java.io.BufferedReader(
+        new java.io.FileReader("data.txt"))) {
+    String line;
+    while ((line = reader.readLine()) != null) {
+        System.out.println(line);
+    }
+} catch (java.io.IOException error) {
+    System.out.println("Could not read data.txt");
+}
 ```
 
-Accept equivalent pseudocode.
+Try a file with a blank line in the middle. Only `null` means end of file. The reader closes when control leaves the try block.
 
 </details>
 
@@ -957,14 +976,16 @@ Accept equivalent pseudocode.
 
 ### Question 1 [5 marks]
 
-Trace the following pseudocode.
+Trace this Java fragment.
 
-```text
-x ← 3
-y ← 2
-x ← x + y
-y ← x * 2
-OUTPUT y
+*Inside main · fragment*
+
+```java
+int x = 3;
+int y = 2;
+x = x + y;
+y = x * 2;
+System.out.println(y);
 ```
 
 <details>
@@ -990,16 +1011,16 @@ Final output:
 
 ### Question 2 [6 marks]
 
-Trace the following pseudocode.
+Trace this Java fragment.
 
-```text
-total ← 0
+*Inside main · fragment*
 
-FOR i ← 1 TO 4
-    total ← total + i
-ENDFOR
-
-OUTPUT total
+```java
+int total = 0;
+for (int i = 1; i <= 4; i++) {
+    total += i;
+}
+System.out.println(total);
 ```
 
 <details>
@@ -1026,21 +1047,19 @@ Final output:
 
 ### Question 3 [6 marks]
 
-Trace this pseudocode.
+Trace this Java fragment.
 
-```text
-found ← false
-index ← 0
-numbers ← [3, 8, 5]
+*Inside main · fragment*
 
-WHILE index < 3 AND found = false
-    IF numbers[index] = 8 THEN
-        found ← true
-    ENDIF
-    index ← index + 1
-ENDWHILE
-
-OUTPUT found
+```java
+boolean found = false;
+int index = 0;
+int[] numbers = {3, 8, 5};
+while (index < numbers.length && !found) {
+    if (numbers[index] == 8) found = true;
+    index++;
+}
+System.out.println(found);
 ```
 
 <details>
@@ -1126,7 +1145,7 @@ Define constructor.
 <details>
 <summary>Mark Scheme Style Answer</summary>
 
-A constructor is a special method used to initialize a new object when it is created.
+A constructor initialises an object when it is created. In Java its name matches the class and it has no return type.
 
 </details>
 
@@ -1388,7 +1407,7 @@ Award marks for suitable class name, relevant attributes, and relevant methods.
 
 ### Question 2 [6 marks]
 
-A library system uses a `Book` class and a `Member` class. Explain how objects could interact when a member borrows a book.
+**Optional multi-class extension.** A library system uses a `Book` class and a `Member` class. Explain how objects could interact when a member borrows a book.
 
 <details>
 <summary>Mark Scheme Style Answer</summary>
@@ -1403,21 +1422,23 @@ A `Member` object could call a method such as `borrowBook(book)`, passing a `Boo
 
 ### Question 1 [4 marks]
 
-Write pseudocode to validate that an input age is between 12 and 18 inclusive.
+Read an age. Repeat the prompt for values outside 12–18 inclusive, then print `Age accepted`.
 
 <details>
-<summary>Mark Scheme Style Answer</summary>
+<summary>Java answer and check</summary>
 
-```text
-INPUT age
+*Inside main · fragment*
 
-WHILE age < 12 OR age > 18
-    OUTPUT "Invalid age"
-    INPUT age
-ENDWHILE
-
-OUTPUT "Age accepted"
+```java
+int age = input.nextInt();
+while (age < 12 || age > 18) {
+    System.out.println("Invalid age. Enter another age.");
+    age = input.nextInt();
+}
+System.out.println("Age accepted");
 ```
+
+Try `11 12` and `19 18`. Each run should reject one value before accepting the next.
 
 </details>
 
@@ -1425,21 +1446,24 @@ OUTPUT "Age accepted"
 
 ### Question 2 [6 marks]
 
-Write pseudocode to find the average of all values in an array `marks`.
+Print the average of the integer array `marks`. For an empty array print `No marks`.
 
 <details>
-<summary>Mark Scheme Style Answer</summary>
+<summary>Java answer and check</summary>
 
-```text
-total ← 0
+*Inside main · fragment*
 
-FOR index ← 0 TO length(marks) - 1
-    total ← total + marks[index]
-ENDFOR
-
-average ← total / length(marks)
-OUTPUT average
+```java
+if (marks.length == 0) {
+    System.out.println("No marks");
+} else {
+    double total = 0;
+    for (int mark : marks) total += mark;
+    System.out.println(total / marks.length);
+}
 ```
+
+For `{4, 5}`, the answer is `4.5`. Using a double total avoids integer division.
 
 </details>
 
@@ -1447,22 +1471,22 @@ OUTPUT average
 
 ### Question 3 [6 marks]
 
-Write pseudocode to count how many values in an array `temperatures` are above 30.
+Count and print how many values in the array `temperatures` are above 30.
 
 <details>
-<summary>Mark Scheme Style Answer</summary>
+<summary>Java answer and check</summary>
 
-```text
-countAbove ← 0
+*Inside main · fragment*
 
-FOR index ← 0 TO length(temperatures) - 1
-    IF temperatures[index] > 30 THEN
-        countAbove ← countAbove + 1
-    ENDIF
-ENDFOR
-
-OUTPUT countAbove
+```java
+int countAbove = 0;
+for (double temperature : temperatures) {
+    if (temperature > 30) countAbove++;
+}
+System.out.println(countAbove);
 ```
+
+For `{29.5, 30.0, 30.5}`, expect `1`.
 
 </details>
 
@@ -1472,16 +1496,15 @@ OUTPUT countAbove
 
 Identify and fix the logic error.
 
-```text
-total ← 0
+*Debugging exercise · fragment*
 
-FOR i ← 1 TO 5
-    INPUT mark
-    total ← total + mark
-ENDFOR
-
-average ← total / 4
-OUTPUT average
+```java
+double total = 0;
+for (int i = 1; i <= 5; i++) {
+    total += input.nextInt();
+}
+double average = total / 4;
+System.out.println(average);
 ```
 
 <details>
@@ -1489,8 +1512,10 @@ OUTPUT average
 
 The algorithm inputs 5 marks but divides the total by 4. This gives an incorrect average. The correction is:
 
-```text
-average ← total / 5
+*Inside main · fragment*
+
+```java
+double average = total / 5;
 ```
 
 </details>
@@ -1555,7 +1580,7 @@ Encapsulation can make `health` private so it cannot be changed directly to an i
 
 Attempt the questions before checking the mark scheme.
 
-Total: 30 marks.
+Score the numbered questions with marks. Treat the linked Review items as extra recall practice.
 
 ---
 
@@ -1580,10 +1605,10 @@ passed = true
 <summary>Mark Scheme Style Answer</summary>
 
 ```text
-studentName: string
-score: integer
-price: real / float
-passed: Boolean
+studentName: String
+score: int
+price: double
+passed: boolean
 ```
 
 </details>
@@ -1592,24 +1617,23 @@ passed: Boolean
 
 ### Question 3 [6 marks]
 
-Write pseudocode to input 10 scores and output the highest score.
+Read ten scores and print the highest score.
 
 <details>
-<summary>Mark Scheme Style Answer</summary>
+<summary>Java answer and check</summary>
 
-```text
-INPUT score
-highest ← score
+*Inside main · fragment*
 
-FOR count ← 2 TO 10
-    INPUT score
-    IF score > highest THEN
-        highest ← score
-    ENDIF
-ENDFOR
-
-OUTPUT highest
+```java
+int highest = input.nextInt();
+for (int count = 1; count < 10; count++) {
+    int score = input.nextInt();
+    if (score > highest) highest = score;
+}
+System.out.println(highest);
 ```
+
+The first score initialises the maximum. Try ten negative scores to expose an incorrect initial value of zero.
 
 </details>
 
@@ -1617,22 +1641,22 @@ OUTPUT highest
 
 ### Question 4 [6 marks]
 
-Write pseudocode to count the number of values in `numbers` that are equal to 0.
+Count and print how many values in the integer array `numbers` equal zero.
 
 <details>
-<summary>Mark Scheme Style Answer</summary>
+<summary>Java answer and check</summary>
 
-```text
-zeroCount ← 0
+*Inside main · fragment*
 
-FOR index ← 0 TO length(numbers) - 1
-    IF numbers[index] = 0 THEN
-        zeroCount ← zeroCount + 1
-    ENDIF
-ENDFOR
-
-OUTPUT zeroCount
+```java
+int zeroCount = 0;
+for (int number : numbers) {
+    if (number == 0) zeroCount++;
+}
+System.out.println(zeroCount);
 ```
+
+For `{0, 3, 0, -2}`, expect `2`.
 
 </details>
 
@@ -1640,18 +1664,18 @@ OUTPUT zeroCount
 
 ### Question 5 [6 marks]
 
-Trace the following pseudocode.
+Trace this Java fragment.
 
-```text
-x ← 2
-total ← 0
+*Inside main · fragment*
 
-WHILE x <= 6
-    total ← total + x
-    x ← x + 2
-ENDWHILE
-
-OUTPUT total
+```java
+int x = 2;
+int total = 0;
+while (x <= 6) {
+    total += x;
+    x += 2;
+}
+System.out.println(total);
 ```
 
 <details>
@@ -1694,7 +1718,7 @@ A function returns a value to the part of the program that called it, while a pr
 
 Attempt the questions before checking the mark scheme.
 
-Total: 30 marks.
+Score the numbered questions with marks. Treat the linked Review items as extra recall practice.
 
 ---
 
@@ -1799,7 +1823,7 @@ Encapsulation can make the `price` attribute private so it cannot be changed dir
 | string and integer confused | IDs may not be used for arithmetic | choose type by use |
 | assignment treated as equality | tracing becomes wrong | assignment updates variable |
 | loop boundary wrong | off-by-one error | trace first and last iteration |
-| accumulator not initialized | total may be wrong | set total ← 0 |
+| accumulator not initialized | total may be wrong | set `int total = 0;` |
 | highest initialized to 0 | fails for negative numbers | use first input as starting highest |
 | output inside loop accidentally | repeated output | check indentation/placement |
 | array index wrong | wrong element accessed | check indexing convention |
@@ -1817,7 +1841,7 @@ Before a programming/OOP test, students should be able to:
 
 - [ ] define variable and constant
 - [ ] choose suitable data types
-- [ ] evaluate expressions with DIV and MOD
+- [ ] evaluate Java expressions with integer division `/` and remainder `%`
 - [ ] write IF/ELSE statements
 - [ ] write FOR and WHILE loops
 - [ ] use counters and accumulators

@@ -4,50 +4,15 @@ outline: [2, 2]
 
 # Overfitting and Underfitting
 
+**HL extension** · [Checklist](#study-checklist) · [Details](#detailed-explanations-and-worked-examples) · [Try it](#independent-practice) · [Recap](#one-page-revision-summary)
+
 ::: info Study scope
 Detailed training, model fitting and tuning are A4.3.3 (HL). This is optional depth after the [SL learning types and applications](./ml-fundamentals).
 :::
 
-## 1. Lesson Goals
-
-By the end of this lesson, students should be able to:
-
-- define overfitting
-- define underfitting
-- explain the difference between overfitting and underfitting
-- explain generalization
-- identify overfitting and underfitting from training/testing results
-- explain why overfitting causes poor performance on unseen data
-- explain why underfitting causes poor performance overall
-- identify common causes of overfitting
-- identify common causes of underfitting
-- suggest ways to reduce overfitting and underfitting
-- connect overfitting and underfitting to training, testing, validation, model evaluation, data quality, and model complexity
-- apply these ideas to classification and regression examples
-- answer exam-style questions about overfitting and underfitting
-
----
-
-## 2. Syllabus Mapping
-
-| Item | Detail |
-|---|---|
-| Unit | A4 Machine Learning |
-| Label | HL extension |
-| Main skill | Understanding why models may fail to generalize to new data |
-| Connected topics | ML fundamentals, data/features/labels, supervised learning, training/testing/validation, model evaluation, classification/regression |
-| Practical focus | Interpreting training and testing performance patterns |
-| Exam relevance | Definitions, training/testing comparison, causes, effects, solutions, scenario explanation |
-
-::: tip Learning Focus
-Overfitting means a model learns the training data too specifically and performs poorly on new data. Underfitting means a model is too simple or poorly trained and performs poorly on both training and new data.
-:::
-
----
-
 ## Start here: compare training and unseen data
 
-[Detailed explanations](#detailed-explanations-and-worked-examples) · [Find the syllabus skill](../course-overview/syllabus-checklist)
+**Interactive** · [Change model complexity (HL)](../interactive-demos/overfitting-underfitting-visualizer#interactive-demo)
 
 The aim is **generalization**: useful performance on new, unseen data.
 
@@ -82,9 +47,26 @@ After studying this page, you should be able to:
 
 ---
 
+## Syllabus mapping
+
+| Item | Detail |
+|---|---|
+| Unit | A4 Machine Learning |
+| Label | HL extension |
+| Main skill | Understanding why models may fail to generalize to new data |
+| Connected topics | ML fundamentals, data/features/labels, supervised learning, training/testing/validation, model evaluation, classification/regression |
+| Practical focus | Interpreting training and testing performance patterns |
+| Exam relevance | Definitions, training/testing comparison, causes, effects, solutions, scenario explanation |
+
+::: tip Learning Focus
+Overfitting means a model learns the training data too specifically and performs poorly on new data. Underfitting means a model is too simple or poorly trained and performs poorly on both training and new data.
+:::
+
+---
+
 ## Detailed explanations and worked examples
 
-Use these sections when you need another explanation or a different example. For a first pass, complete the core route above and then attempt the practice below.
+Use the examples below for extra help, or [try the independent practice](#independent-practice) now.
 
 ### 3. Key Terms
 
@@ -1247,23 +1229,21 @@ Add more relevant features such as house size, location, number of bedrooms, and
 
 ---
 
-## 40. Independent Practice
+## Independent practice
 
-### Question 1 (Review)
+### Three plant detectors
 
-[Review: Define overfitting](../exam-practice/a3-a4-practice#review-ce14af711f). Attempt the linked question again from memory before checking the explanation. This returns to the original exercise rather than introducing a new question.
+Training and validation accuracies for three models are A (99%, 64%), B (63%, 62%) and C (91%, 89%). The same balanced task has a 50% baseline. Which model would you investigate or select?
 
----
+<details><summary>Check your answer</summary>
 
-### Question 2 (Review)
+A's large gap suggests overfitting. Check the split and try a simpler model. B performs poorly on both sets, suggesting underfitting. Check features and model capacity. C has the strongest validation result with a small gap. Evaluate the chosen model once on separate test data.
 
-[Review: Define underfitting](../exam-practice/a3-a4-practice#review-926a8f361c). Attempt the linked question again from memory before checking the explanation. This returns to the original exercise rather than introducing a new question.
+</details>
 
----
+**Review from memory** · [Review: Define overfitting](../exam-practice/a3-a4-practice#review-ce14af711f) · [Review: Define underfitting](../exam-practice/a3-a4-practice#review-926a8f361c)
 
 <a id="review-8495c6c8df"></a>
-
-### Question 3
 
 Explain generalization.
 
@@ -1273,36 +1253,6 @@ Explain generalization.
 Generalization is a model’s ability to make useful predictions for unseen data drawn from the task it is intended to perform. Strong training performance alone does not demonstrate this ability; performance must be checked using appropriate unseen data.
 
 </details>
-
----
-
-### Question 4
-
-Explain the difference between overfitting and underfitting.
-
-### Question 5
-
-A model has high training accuracy and low testing accuracy. Explain what this suggests.
-
-### Question 6
-
-A model has low training accuracy and low testing accuracy. Explain what this suggests.
-
-### Question 7
-
-Give three possible causes of overfitting.
-
-### Question 8
-
-Give three possible causes of underfitting.
-
-### Question 9
-
-Suggest two ways to reduce overfitting.
-
-### Question 10
-
-Suggest two ways to reduce underfitting.
 
 ---
 
@@ -1426,56 +1376,7 @@ Students recommend fixes.
 
 ---
 
-## 43. Independent practice
-### Independent practice part A: Concept Explanation
-
-In 6-8 sentences, explain the difference between overfitting and underfitting.
-
----
-
-### Independent practice part B: Result Interpretation
-
-For each result, identify the likely problem:
-
-```text
-1. training accuracy 98%, testing accuracy 62%
-2. training accuracy 60%, testing accuracy 58%
-3. training accuracy 90%, testing accuracy 88%
-4. training MAE 2,000, testing MAE 70,000
-5. training MAE 80,000, testing MAE 85,000
-```
-
----
-
-### Independent practice part C: Scenario Fixes
-
-For each scenario, suggest one fix:
-
-```text
-1. model is too complex and memorizes training data
-2. model uses too few useful features
-3. labels contain many mistakes
-4. dataset is very small
-5. model works on old data but not new data
-```
-
----
-
-### Independent practice part D: Misconception Correction
-
-Correct these statements:
-
-```text
-A model with high training accuracy must be good.
-Overfitting means the model is too simple.
-Underfitting means the model memorized the training data.
-Testing data should be used to tune the model many times.
-A good model only needs to perform well on training data.
-```
-
----
-
-## 44. One-page Revision Summary
+## One-page Revision Summary
 
 | Point | Summary |
 |---|---|
@@ -1498,9 +1399,9 @@ A good model only needs to perform well on training data.
 
 ---
 
-## 45. Quick Self-test
+## Quick Self-test
 
-Before moving on, students should be able to answer these:
+Cover the [revision summary](#one-page-revision-summary). Answer from memory, then use the summary to check your terms.
 
 1. What is generalization?
 2. What is overfitting?

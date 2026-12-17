@@ -241,15 +241,6 @@
         </p>
       </article>
     </div>
-
-    <details class="exam-box">
-      <summary>Exam-style explanation</summary>
-      <p>
-        An array can be traversed using a loop. A counter can be used to count how many values meet a condition,
-        and an accumulator can be used to keep a running total. After the traversal, the average can be calculated
-        by dividing the sum by the count. The algorithm should avoid division by zero if no values meet the condition.
-      </p>
-    </details>
   </section>
 </template>
 
@@ -589,8 +580,7 @@ function displayAverage(value) {
 .rule-panel,
 .pseudocode-panel,
 .trace-panel,
-.analysis-card,
-.exam-box {
+.analysis-card {
   border: 1px solid var(--vp-c-divider);
   border-radius: 16px;
   padding: 14px 16px;
@@ -779,15 +769,6 @@ th {
 tr.active {
   background: var(--vp-c-brand-soft);
   font-weight: 900;
-}
-
-.exam-box summary {
-  cursor: pointer;
-  font-weight: 900;
-}
-
-.exam-box p {
-  margin-bottom: 0;
 }
 
 @media (max-width: 850px) {

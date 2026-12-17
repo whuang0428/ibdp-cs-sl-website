@@ -1,7 +1,7 @@
 # A1 Computer Fundamentals
 
 ::: info Theme A
-Study the SL route below, then apply it to original problems. [Find each syllabus code](../course-overview/syllabus-checklist).
+Start with [the lessons in order](#lessons-and-worked-examples). Revising? Choose a **Try it** question in the [study map](#sl-study-map).
 :::
 
 ## What you will learn
@@ -21,41 +21,45 @@ Hardware → CPU and memory → instruction flow → storage and compression →
 
 ## SL study map
 
-| Code | Skill | Lesson |
-|---|---|---|
-| A1.1.1 | Explain the CPU parts, buses and processor types | [Open](./cpu-components) |
-| A1.1.2 | Explain a GPU use case | [Open](./computer-hardware) |
-| A1.1.4 | Explain RAM, ROM, cache levels, registers, hits and misses | [Open](./primary-memory) |
-| A1.1.5 | Trace an instruction through fetch, decode and execute | [Open](./fetch-decode-execute) |
-| A1.1.7 | Choose internal, external or network storage | [Open](./secondary-storage) |
-| A1.1.8 | Explain and compare compression methods | [Open](./compression) |
-| A1.1.9 | Choose SaaS, PaaS or IaaS for a user need | [Open](./cloud-computing) |
-| A1.2.1 | Convert binary, decimal and hexadecimal integers | [Open](./data-representation) |
-| A1.2.2 | Explain binary text, image, audio and video data | [Open](./data-representation) |
-| A1.2.3 | Use all seven required logic gates | [Open](./logic-gates) |
-| A1.2.4 | Build truth tables and simplify with Karnaugh maps or algebra | [Open](./logic-gates) |
-| A1.2.5 | Translate between gate diagrams and expressions | [Open](./logic-gates) |
-| A1.3.1 | Explain hardware abstraction by the OS | [Open](./operating-systems) |
-| A1.3.2 | Match OS services to resource needs | [Open](./operating-systems) |
-| A1.3.3 | Reason about scheduling approaches | [Open](./operating-systems) |
-| A1.3.4 | Choose polling or interrupts for a scenario | [Open](./operating-systems) |
+| Code | Skill | Lesson | Practice |
+|---|---|---|---|
+| A1.1.1 | Explain the CPU parts, buses and processor types | [Open](./cpu-components) | [Try it](./cpu-components#practice-a1-1-1) |
+| A1.1.2 | Explain a GPU use case | [Open](./computer-hardware) | [Try it](./computer-hardware#practice-a1-1-2) |
+| A1.1.4 | Explain RAM, ROM, cache levels, registers, hits and misses | [Open](./primary-memory) | [Try it](./primary-memory#practice-a1-1-4) |
+| A1.1.5 | Trace an instruction through fetch, decode and execute | [Open](./fetch-decode-execute) | [Try it](./fetch-decode-execute#practice-a1-1-5) |
+| A1.1.7 | Choose internal, external or network storage | [Open](./secondary-storage) | [Try it](./secondary-storage#practice-a1-1-7) |
+| A1.1.8 | Explain and compare compression methods | [Open](./compression) | [Try it](./compression#practice-a1-1-8) |
+| A1.1.9 | Choose SaaS, PaaS or IaaS for a user need | [Open](./cloud-computing) | [Try it](./cloud-computing#practice-a1-1-9) |
+| A1.2.1 | Convert binary, decimal and hexadecimal integers | [Open](./data-representation) | [Try it](./data-representation#practice-a1-2-1) |
+| A1.2.2 | Explain binary text, image, audio and video data | [Open](./data-representation) | [Try it](./data-representation#practice-a1-2-2) |
+| A1.2.3 | Use all seven required logic gates | [Open](./logic-gates) | [Try it](./logic-gates#practice-a1-2-3) |
+| A1.2.4 | Build truth tables and simplify with Karnaugh maps and Boolean algebra | [Open](./logic-gates) | [Try it](./logic-gates#practice-a1-2-4) |
+| A1.2.5 | Translate between gate diagrams and expressions | [Open](./logic-gates) | [Try it](./logic-gates#practice-a1-2-5) |
+| A1.3.1 | Explain hardware abstraction by the OS | [Open](./operating-systems) | [Try it](./operating-systems#practice-a1-3-1) |
+| A1.3.2 | Match OS services to resource needs | [Open](./operating-systems) | [Try it](./operating-systems#practice-a1-3-2) |
+| A1.3.3 | Reason about scheduling approaches | [Open](./operating-systems) | [Try it](./operating-systems#practice-a1-3-3) |
+| A1.3.4 | Choose polling or interrupts for a scenario | [Open](./operating-systems) | [Try it](./operating-systems#practice-a1-3-4) |
 
 ## Lessons and worked examples
 
-- [CPU Components](./cpu-components)
-- [Computer Hardware](./computer-hardware)
-- [Primary Memory](./primary-memory)
-- [Fetch-Decode-Execute Cycle](./fetch-decode-execute)
-- [Secondary Storage](./secondary-storage)
-- [Compression](./compression)
-- [Cloud Computing](./cloud-computing)
-- [Data Representation](./data-representation)
-- [Logic Gates](./logic-gates)
-- [Operating Systems](./operating-systems)
+1. [Computer Hardware](./computer-hardware)
+2. [CPU Components](./cpu-components)
+3. [Primary Memory](./primary-memory)
+4. [Fetch-Decode-Execute Cycle](./fetch-decode-execute)
+5. [Secondary Storage](./secondary-storage)
+6. [Compression](./compression)
+7. [Cloud Computing](./cloud-computing)
+8. [Data Representation](./data-representation)
+9. [Logic Gates](./logic-gates)
+10. [Operating Systems](./operating-systems)
 
 ## Supporting and optional material
 
+<details><summary>Extra examples and HL topics</summary>
+
 - [Control Systems — HL extension](./control-systems)
+
+</details>
 
 ## Practice and review
 

@@ -4,55 +4,11 @@ outline: [2, 2]
 
 # Bias, Ethics and Privacy
 
-## Page map
-
-- [Lesson goals](#_1-lesson-goals)
-- [Syllabus mapping](#_2-syllabus-mapping)
-- [Core checklist](#core-checklist)
-- [Key terms and detailed lesson](#_3-key-terms)
-
----
-
-## 1. Lesson Goals
-
-By the end of this lesson, students should be able to:
-
-- explain what bias means in machine learning
-- distinguish data bias, algorithm/model bias, and human/social bias
-- explain how biased training data can lead to unfair predictions
-- identify examples of bias in real-world machine learning systems
-- explain ethical concerns linked to machine learning
-- discuss fairness, accountability, transparency, explainability, and human oversight
-- explain privacy risks when collecting and using data for machine learning
-- explain data minimization, consent, anonymization, pseudonymization, retention, and access control
-- explain why sensitive data needs stronger protection
-- identify risks of using proxy variables
-- explain why high-stakes ML decisions need careful review
-- recommend ways to reduce bias, ethical risk, and privacy risk
-- answer exam-style questions about bias, ethics, and privacy in ML
-
----
-
-## 2. Syllabus Mapping
-
-| Item | Detail |
-|---|---|
-| Unit | A4 Machine Learning |
-| Label | SL Core |
-| Main skill | Understanding social, ethical, and privacy risks of machine learning systems |
-| Connected topics | ML fundamentals, data/features/labels, supervised learning, model evaluation, overfitting/underfitting, databases/security/privacy |
-| Practical focus | Explaining risks and recommending suitable controls in realistic scenarios |
-| Exam relevance | Bias, unfair outcomes, privacy principles, explainability, human oversight, ethical decision-making |
-
-::: tip Learning Focus
-Machine learning systems are not neutral just because they use data. If the data, features, labels, design, or use context is biased, the model may produce unfair or harmful outcomes.
-:::
-
----
+**SL · A4.4.1, A4.4.2** · [Checklist](#core-checklist) · [Details](#detailed-explanations-and-worked-examples) · [Try it](#independent-practice) · [Recap](#one-page-revision-summary)
 
 ## Start here: risk, impact, safeguard
 
-[Detailed explanations](#detailed-explanations-and-worked-examples) · [Find the syllabus skill](../course-overview/syllabus-checklist)
+**Interactive** · [Change the training sample](../interactive-demos/bias-training-data-simulator#interactive-demo)
 
 Machine learning systems can create ethical risks if data, design, or use is unfair or unsafe.
 
@@ -155,9 +111,26 @@ More students may include different ages, needs and vulnerabilities, so the orig
 
 ---
 
+## Syllabus mapping
+
+| Item | Detail |
+|---|---|
+| Unit | A4 Machine Learning |
+| Label | SL Core |
+| Main skill | Understanding social, ethical, and privacy risks of machine learning systems |
+| Connected topics | ML fundamentals, data/features/labels, supervised learning, model evaluation, overfitting/underfitting, databases/security/privacy |
+| Practical focus | Explaining risks and recommending suitable controls in realistic scenarios |
+| Exam relevance | Bias, unfair outcomes, privacy principles, explainability, human oversight, ethical decision-making |
+
+::: tip Learning Focus
+Machine learning systems are not neutral just because they use data. If the data, features, labels, design, or use context is biased, the model may produce unfair or harmful outcomes.
+:::
+
+---
+
 ## Detailed explanations and worked examples
 
-Use these sections when you need another explanation or a different example. For a first pass, complete the core route above and then attempt the practice below.
+Use the examples below for extra help, or [try the independent practice](#independent-practice) now.
 
 ### 3. Key Terms
 
@@ -1416,47 +1389,27 @@ The overall result hides unequal performance. The model may be unfair or unrelia
 
 ---
 
-## 41. Independent Practice
+## Independent practice
 
-### Question 1
+### A4.4.1 — A reading app ranks stories {#practice-a4-4-1}
 
-Define bias in machine learning.
+A school app recommends stories using past reading time. Pupils who share a device have shorter sessions, and some receive only beginner stories. Discuss the benefit, the fairness risk and how a pupil could challenge a recommendation.
 
-### Question 2
+<details><summary>Check your answer</summary>
 
-Explain how biased training data can lead to biased model outputs.
+Recommendations may help pupils discover suitable books quickly. Session length can reflect access to a device as much as reading ability. Restricting shared-device users to simpler material could reduce their opportunities and reinforce the pattern. Keep the full catalogue open, explain the recommendation and allow pupils to correct their preferences or ask a librarian for review. Compare outcomes for different access groups while minimizing personal data collection.
 
-### Question 3
+</details>
 
-Explain the difference between data bias and algorithmic bias.
+### A4.4.2 — When a headset becomes a tracker {#practice-a4-4-2}
 
-### Question 4
+A museum adds eye tracking to an optional VR tour. The supplier now wants to build visitor profiles for advertising. Discuss why the original policy needs review, including who could lose out and what evidence would change your recommendation.
 
-Explain what a proxy variable is and why it can be risky.
+<details><summary>Check your answer</summary>
 
-### Question 5
+Eye tracking introduces sensitive behavioural data and advertising changes the purpose of collection. Visitors who decline profiling could lose access if the museum makes it compulsory. Keep the tour usable without profiling, offer an accessible alternative and avoid retaining detailed gaze records without a justified need. Reassess the decision if the supplier changes retention, evidence shows unequal access or a local system can personalize a tour without sharing individual records.
 
-Explain why high accuracy does not always mean a model is fair.
-
-### Question 6
-
-Define data minimization and give an ML example.
-
-### Question 7
-
-Explain the difference between anonymization and pseudonymization.
-
-### Question 8
-
-Explain why human oversight is important in high-stakes ML decisions.
-
-### Question 9
-
-Recommend three ways to reduce privacy risk in an ML system.
-
-### Question 10
-
-Recommend three ways to reduce bias or ethical risk in an ML system.
+</details>
 
 ---
 
@@ -1585,64 +1538,7 @@ They debate whether an ML system should be used and what safeguards are required
 
 ---
 
-## 44. Independent practice
-### Independent practice part A: Concept Explanation
-
-In 6-8 sentences, explain why bias, ethics, and privacy matter in machine learning.
-
----
-
-### Independent practice part B: Scenario Analysis
-
-Choose one ML system:
-
-```text
-hiring model
-student risk model
-medical screening model
-facial recognition system
-loan approval model
-recommendation system
-fraud detection system
-```
-
-Write:
-
-```text
-1. possible data used
-2. possible bias risk
-3. possible privacy risk
-4. possible ethical concern
-5. three safeguards
-```
-
----
-
-### Independent practice part C: Misconception Correction
-
-Correct these statements:
-
-```text
-Machine learning is always fair because it uses data.
-Removing sensitive attributes removes all bias.
-High overall accuracy proves the model is fair.
-Unlabelled data cannot create privacy risk.
-Human oversight is not needed if the model is accurate.
-```
-
----
-
-### Independent practice part D: Short Exam Answer
-
-Answer in exam style:
-
-```text
-A company uses customer data to train a recommendation model. Explain two privacy risks and two methods to reduce those risks.
-```
-
----
-
-## 45. One-page Revision Summary
+## One-page Revision Summary
 
 | Point | Summary |
 |---|---|
@@ -1668,9 +1564,9 @@ A company uses customer data to train a recommendation model. Explain two privac
 
 ---
 
-## 46. Quick Self-test
+## Quick Self-test
 
-Before moving on, students should be able to answer these:
+Cover the [revision summary](#one-page-revision-summary). Answer from memory, then use the summary to check your terms.
 
 1. What is bias in machine learning?
 2. How can training data create bias?

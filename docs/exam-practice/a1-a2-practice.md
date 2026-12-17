@@ -4,81 +4,25 @@ outline: [2, 2]
 
 # A1 and A2 Practice
 
-::: tip Choose a practice mode
-This collection mixes new exercises with explicit Review links for retrieval practice. It is not a single timed paper. For a self-contained test, use the [original mock bank](./mini-mock-exam-bank) or the [Paper 2 integrated set](./paper-2-integrated-practice).
-:::
-
 ## SL practice route
 
-SL starts with CPU/memory, binary/hexadecimal, logic, OS functions, cloud, network types, devices, packets, transmission, firewalls and encryption. Also practise compression, three-variable Boolean simplification, scheduling and network addressing through the linked lessons. Full TCP/IP layer-model analysis and compiler/interpreter detail are labelled further study.
+Choose one skill and answer without notes. Open the suggested answer, correct a specific mistake and retry a different scenario. **Review** links return to earlier questions. For a timed paper, use [Mock 10](./mini-mock-exam-bank).
 
-[Compression practice](../a1-computer-fundamentals/compression) · [Network addressing practice](../a2-networks/network-architecture-addressing) · [SL syllabus checklist](../course-overview/syllabus-checklist)
+| Area | Try a new problem |
+|---|---|
+| A1 hardware | [Instruction trace](../a1-computer-fundamentals/fetch-decode-execute#practice-a1-1-5) · [Compression](../a1-computer-fundamentals/compression#practice-a1-1-8) · [Cloud services](../a1-computer-fundamentals/cloud-computing#practice-a1-1-9) |
+| Representation and logic | [Convert a byte](../a1-computer-fundamentals/data-representation#practice-a1-2-1) · [XNOR](../a1-computer-fundamentals/logic-gates#practice-a1-2-3) · [Karnaugh map](../a1-computer-fundamentals/logic-gates#practice-a1-2-4) · [Draw a circuit](../a1-computer-fundamentals/logic-gates#practice-a1-2-5) |
+| OS | [Scheduling](../a1-computer-fundamentals/operating-systems#practice-a1-3-3) · [Polling or interrupts](../a1-computer-fundamentals/operating-systems#practice-a1-3-4) |
+| A2 network design | [Devices](../a2-networks/network-devices#practice-a2-1-3) · [Topology](../a2-networks/network-architecture-addressing#practice-a2-2-1) · [VLANs and subnets](../a2-networks/network-architecture-addressing#practice-a2-2-4) · [IP and NAT](../a2-networks/network-architecture-addressing#practice-a2-3-1) |
+| Transmission and protection | [Packet journey](../a2-networks/packet-switching#practice-a2-3-3) · [Firewall policy](../a2-networks/network-security#practice-a2-4-1) · [Certificates](../a2-networks/encryption-vpn-nat#practice-a2-4-4) |
 
-## Page map
+## Choose a set
 
-- [Page purpose](#_1-page-purpose)
-- [Practice targets](#_2-a1-and-a2-practice-targets)
-- [Quick revision map](#_4-quick-revision-map)
-- [Exam technique](#_5-exam-technique-for-a1-and-a2)
+Use sets 1–9, 11, 13 and 15 for core skills. Set 7 includes one optional translation question. Set 10 covers additional HL layer detail. Sets 12 and 14 provide supporting web and threat examples. Practise SL firewall decisions using the link above.
 
----
+[All SL skills and questions](../course-overview/syllabus-checklist) · [Start A1](#a1-practice) · [Start A2](#a2-practice)
 
-## 1. Page Purpose
-
-This page provides exam-style practice for **A1 Computer Fundamentals** and **A2 Networks**.
-
-It focuses on:
-
-```text
-CPU and registers
-fetch-decode-execute cycle
-primary memory and secondary storage
-binary and hexadecimal
-logic gates and truth tables
-operating systems
-cloud computing
-compiled and interpreted code
-LAN and WAN
-network devices
-client-server and peer-to-peer networks
-TCP/IP model
-packet switching
-DNS and web access
-wired and wireless transmission
-network security
-encryption, VPN, NAT, and firewalls
-```
-
-The goal is to help students answer Paper 1-style questions using precise technical vocabulary and mark scheme style explanations.
-
----
-
-## 2. A1 and A2 Practice Targets
-
-By the end of this practice page, students should be able to:
-
-- define key hardware and networking terms
-- explain the role of CPU components and registers
-- describe the fetch-decode-execute cycle
-- distinguish RAM, ROM, cache, and secondary storage
-- perform basic binary and hexadecimal conversions
-- complete simple truth tables
-- explain common operating system functions
-- distinguish cloud service models
-- compare compiled and interpreted code
-- distinguish LAN and WAN
-- explain the role of routers, switches, servers, and clients
-- describe client-server and peer-to-peer networks
-- explain the TCP/IP model at a basic level
-- describe packet switching
-- explain how DNS and web access work
-- compare wired and wireless transmission
-- explain common network security threats and protections
-- write scenario-linked answers for security questions
-
----
-
-## 3. Key Mark Scheme Phrases
+## Useful terms
 
 | Topic | Mark Scheme Style Phrase |
 |---|---|
@@ -113,35 +57,7 @@ By the end of this practice page, students should be able to:
 
 ---
 
-## 4. Quick Revision Map
-
-```text
-A1 and A2 Practice
-├── A1 Computer Fundamentals
-│   ├── CPU components
-│   ├── registers
-│   ├── fetch-decode-execute
-│   ├── memory and storage
-│   ├── binary and hexadecimal
-│   ├── logic gates
-│   ├── operating systems
-│   ├── cloud computing
-│   └── compiled vs interpreted code
-└── A2 Networks
-    ├── LAN and WAN
-    ├── network devices
-    ├── client-server and peer-to-peer
-    ├── TCP/IP model
-    ├── packet switching
-    ├── DNS and web access
-    ├── wired and wireless transmission
-    ├── network security
-    └── encryption / VPN / NAT
-```
-
----
-
-## 5. Exam Technique for A1 and A2
+## Exam Technique for A1 and A2
 
 ### For Hardware Questions
 
@@ -195,7 +111,7 @@ Encryption protects data during transmission by converting it into unreadable ci
 
 ---
 
-## 6. Practice Set 1: CPU and Registers
+## Practice Set 1: CPU and Registers {#a1-practice}
 
 <a id="review-22f022a133"></a>
 
@@ -264,11 +180,11 @@ The accumulator is a CPU register used to store intermediate results during arit
 
 ---
 
-## 7. Practice Set 2: Fetch-Decode-Execute Cycle
+## Practice Set 2: Fetch-Decode-Execute Cycle
 
 ### Question 1 (Review)
 
-[Review: Describe the fetch stage of the fetch-decode-execute cycle](../a1-computer-fundamentals/fetch-decode-execute#review-29882ccb3f). Attempt the linked question again from memory before checking the explanation. This returns to the original exercise rather than introducing a new question.
+[Review: Describe the fetch stage of the fetch-decode-execute cycle](../a1-computer-fundamentals/fetch-decode-execute#review-29882ccb3f).
 
 ---
 
@@ -311,11 +227,11 @@ Registers are used because they provide very fast storage inside the CPU. The pr
 
 ---
 
-## 8. Practice Set 3: Memory and Storage
+## Practice Set 3: Memory and Storage
 
 ### Question 1 (Review)
 
-[Review: Distinguish between RAM and ROM](../a1-computer-fundamentals/primary-memory#review-356b4f58ca). Attempt the linked question again from memory before checking the explanation. This returns to the original exercise rather than introducing a new question.
+[Review: Distinguish between RAM and ROM](../a1-computer-fundamentals/primary-memory#review-356b4f58ca).
 
 ---
 
@@ -358,7 +274,7 @@ Capacity affects choice because large files or backups require more storage spac
 
 ---
 
-## 9. Practice Set 4: Binary and Hexadecimal
+## Practice Set 4: Binary and Hexadecimal
 
 ### Question 1 [2 marks]
 
@@ -446,7 +362,7 @@ Hexadecimal is shorter and easier for humans to read than long binary strings. E
 
 ---
 
-## 10. Practice Set 5: Logic Gates and Truth Tables
+## Practice Set 5: Logic Gates and Truth Tables
 
 ### Question 1 [3 marks]
 
@@ -522,7 +438,7 @@ AND outputs 1 only when both inputs are 1. OR outputs 1 when at least one input 
 
 ---
 
-## 11. Practice Set 6: Operating Systems
+## Practice Set 6: Operating Systems
 
 <a id="review-86c94b02e8"></a>
 
@@ -580,7 +496,7 @@ A user interface allows users to interact with the computer system without direc
 
 ---
 
-## 12. Practice Set 7: Cloud Computing and Software Translation
+## Practice Set 7: Cloud Computing and Software Translation
 
 ::: info Study scope
 Cloud computing is SL core. Compiler/interpreter questions in this set are HL extension.
@@ -614,14 +530,14 @@ PaaS provides a ready-made development and deployment environment, so developers
 
 <a id="review-290f28b590"></a>
 
-### Question 3 [4 marks]
+### Question 3 [4 marks] — HL extension
 
 Compare and contrast compiled and interpreted code.
 
 <details>
 <summary>Mark Scheme Style Answer</summary>
 
-Compiled code is translated into machine code before execution, often producing an executable file that can run without the compiler. Interpreted code is translated and executed line by line at runtime. Compiled programs may run faster, while interpreted programs may be easier to test and debug interactively.
+Both approaches let a computer run source programs. Ahead-of-time compilation translates code before execution, often to an executable. An interpreter executes instructions at runtime, sometimes using intermediate bytecode. A system can combine these methods. Compiled programs may run faster, while interpreted programs may be easier to test and debug interactively.
 
 </details>
 
@@ -640,7 +556,7 @@ Cloud storage improves accessibility because users can access files from differe
 
 ---
 
-## 13. Practice Set 8: LAN, WAN and Network Devices
+## Practice Set 8: LAN, WAN and Network Devices {#a2-practice}
 
 ### Question 1 [4 marks]
 
@@ -694,7 +610,7 @@ A switch connects devices within the same LAN and forwards frames using MAC addr
 
 ---
 
-## 14. Practice Set 9: Client-Server and Peer-to-Peer
+## Practice Set 9: Client-Server and Peer-to-Peer
 
 ### Question 1 [4 marks]
 
@@ -724,11 +640,11 @@ In a peer-to-peer network, devices communicate directly and can share resources 
 
 ### Question 3 (Review)
 
-[Review: Compare and contrast client-server and peer-to-peer networks](../a2-networks/client-server-peer-to-peer#review-c1ecde445d). Attempt the linked question again from memory before checking the explanation. This returns to the original exercise rather than introducing a new question.
+[Review: Compare and contrast client-server and peer-to-peer networks](../a2-networks/client-server-peer-to-peer#review-c1ecde445d).
 
 ---
 
-## 15. Practice Set 10: TCP/IP Model
+## Practice Set 10: TCP/IP Model
 
 ::: info Study scope
 HL extension: full layer-model analysis. SL still needs the device/layer associations and named protocol roles.
@@ -789,7 +705,7 @@ Protocols are needed because they define agreed rules for communication between 
 
 ---
 
-## 16. Practice Set 11: Packet Switching
+## Practice Set 11: Packet Switching
 
 <a id="review-fd8271c9c1"></a>
 
@@ -808,7 +724,7 @@ Packet switching splits data into smaller packets before transmission. Each pack
 
 ### Question 2 (Review)
 
-[Review: Explain one advantage of packet switching](../interactive-demos/packet-switching#review-f36299771b). Attempt the linked question again from memory before checking the explanation. This returns to the original exercise rather than introducing a new question.
+[Review: Explain one advantage of packet switching](../interactive-demos/packet-switching#review-f36299771b).
 
 ---
 
@@ -838,7 +754,7 @@ Error checking helps detect whether a packet has been corrupted during transmiss
 
 ---
 
-## 17. Practice Set 12: DNS and Web Access
+## Practice Set 12: DNS and Web Access (supporting example)
 
 ### Question 1 [3 marks]
 
@@ -881,7 +797,7 @@ A web server stores or generates web pages and resources. It responds to request
 
 ---
 
-## 18. Practice Set 13: Wired and Wireless Transmission
+## Practice Set 13: Wired and Wireless Transmission
 
 ### Question 1 [4 marks]
 
@@ -946,7 +862,7 @@ A school may use wired connections for fixed devices such as servers or desktop 
 
 ---
 
-## 19. Practice Set 14: Network Security
+## Practice Set 14: Network Security (additional threats and HL controls)
 
 ### Question 1 [4 marks]
 
@@ -1000,7 +916,7 @@ Software updates often include patches for known vulnerabilities. Installing upd
 
 ---
 
-## 20. Practice Set 15: Encryption, VPN and NAT
+## Practice Set 15: Encryption, VPN and NAT
 
 ### Question 1 [4 marks]
 
@@ -1056,7 +972,7 @@ Authentication verifies the identity of a user or device, such as checking a use
 
 ---
 
-## 21. Practice Set 16: Mixed A1 Exam Questions
+## Practice Set 16: Mixed A1 Exam Questions
 
 ::: info Study scope
 Use the syllabus checklist: compiler/interpreter questions in this mixed set are HL extension.
@@ -1119,7 +1035,7 @@ Cloud computing can reduce upfront hardware costs because the business can rent 
 
 ---
 
-## 22. Practice Set 17: Mixed A2 Exam Questions
+## Practice Set 17: Mixed A2 Exam Questions
 
 ### Question 1 [4 marks]
 
@@ -1173,7 +1089,7 @@ Allowing personal devices can reduce hardware costs and improve convenience beca
 
 ---
 
-## 23. Mixed Topic Review: A1 Computer Fundamentals
+## Mixed Topic Review: A1 Computer Fundamentals
 
 ### Instructions
 
@@ -1271,7 +1187,7 @@ An operating system manages memory by allocating memory to running programs and 
 
 ### Question 6 (Review)
 
-[Review: Compare and contrast compiled and interpreted code](#review-290f28b590). Attempt the linked question again from memory before checking the explanation. This returns to the original exercise rather than introducing a new question.
+[HL review: Compare and contrast compiled and interpreted code](#review-290f28b590).
 
 ---
 
@@ -1288,7 +1204,7 @@ One advantage of cloud storage is accessibility because users can access files f
 
 ---
 
-## 24. Mixed Topic Review: A2 Networks
+## Mixed Topic Review: A2 Networks
 
 ### Instructions
 
@@ -1350,7 +1266,7 @@ DNS translates a human-readable domain name into an IP address. This allows a br
 
 ### Question 4 (Review)
 
-[Review: Describe packet switching](#review-fd8271c9c1). Attempt the linked question again from memory before checking the explanation. This returns to the original exercise rather than introducing a new question.
+[Review: Describe packet switching](#review-fd8271c9c1).
 
 ---
 
@@ -1369,7 +1285,7 @@ Encryption converts data into unreadable ciphertext using a key. If the data is 
 
 ### Question 6 (Review)
 
-[Review: Compare and contrast client-server and peer-to-peer networks](../a2-networks/client-server-peer-to-peer#review-c1ecde445d). Attempt the linked question again from memory before checking the explanation. This returns to the original exercise rather than introducing a new question.
+[Review: Compare and contrast client-server and peer-to-peer networks](../a2-networks/client-server-peer-to-peer#review-c1ecde445d).
 
 ---
 
@@ -1386,7 +1302,7 @@ A firewall can filter traffic using security rules, blocking unauthorized or sus
 
 ---
 
-## 25. Common A1 and A2 Mistakes
+## Common A1 and A2 Mistakes
 
 | Mistake | Why It Loses Marks | Fix |
 |---|---|---|
@@ -1406,33 +1322,15 @@ A firewall can filter traffic using security rules, blocking unauthorized or sus
 
 ---
 
-## 26. A1 and A2 Exam Checklist
+## SL self-check
 
-Before an A1/A2 test, students should be able to:
+- [ ] Trace a fetch and distinguish registers, caches, RAM and storage.
+- [ ] Convert a value, choose compression, simplify a truth table and draw a circuit.
+- [ ] Choose cloud services, compare scheduling policies and justify polling or interrupts.
+- [ ] Choose a topology, devices, protocols and transmission media for a new site.
+- [ ] Trace packets and explain segmentation, addresses, firewall rules and certificates.
 
-- [ ] define CPU, ALU, control unit, register
-- [ ] explain accumulator, PC, MAR, MDR
-- [ ] describe fetch-decode-execute cycle
-- [ ] distinguish RAM, ROM, cache, secondary storage
-- [ ] convert between binary and hexadecimal
-- [ ] complete truth tables
-- [ ] explain operating system functions
-- [ ] distinguish IaaS, PaaS, SaaS
-- [ ] compare compiled and interpreted code
-- [ ] distinguish LAN and WAN
-- [ ] explain router, switch, server, client
-- [ ] compare client-server and peer-to-peer
-- [ ] explain TCP/IP layers at a basic level
-- [ ] describe packet switching
-- [ ] explain DNS and web access
-- [ ] compare wired and wireless transmission
-- [ ] explain firewall, encryption, VPN, NAT
-- [ ] explain authentication and authorization
-- [ ] answer security scenario questions with controls and impacts
-
----
-
-## 27. One-page A1 and A2 Practice Summary
+## One-page A1 and A2 Practice Summary
 
 | Skill | What to Remember |
 |---|---|

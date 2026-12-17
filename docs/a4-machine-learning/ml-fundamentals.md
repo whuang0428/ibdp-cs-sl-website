@@ -4,55 +4,9 @@ outline: [2, 2]
 
 # Machine Learning Fundamentals
 
-## Page map
-
-- [Lesson goals](#_1-lesson-goals)
-- [Syllabus mapping](#_2-syllabus-mapping)
-- [Core checklist](#core-checklist)
-- [Key terms and detailed lesson](#_3-key-terms)
-
----
-
-## 1. Lesson Goals
-
-By the end of this lesson, students should be able to:
-
-- explain what machine learning is
-- distinguish artificial intelligence and machine learning at a basic level
-- explain why machine learning is used
-- describe the basic machine learning process
-- explain the roles of data, features, labels, model, training, and prediction
-- distinguish training and using a trained model
-- explain supervised and unsupervised learning at a preview level
-- identify common machine learning applications
-- explain common limitations of machine learning systems
-- explain why data quality affects model quality
-- explain why machine learning predictions may be wrong
-- connect machine learning to databases, privacy, bias, ethics, and real-world decision-making
-- answer exam-style questions about machine learning fundamentals
-
----
-
-## 2. Syllabus Mapping
-
-| Item | Detail |
-|---|---|
-| Unit | A4 Machine Learning |
-| Label | SL Core |
-| Main skill | Understanding how machine learning systems use data to train models and make predictions |
-| Connected topics | Data, features and labels; supervised learning; unsupervised learning; training/testing/validation; model evaluation; bias, ethics and privacy |
-| Practical focus | Explaining ML using realistic scenarios rather than only memorizing definitions |
-| Exam relevance | Definitions, process explanation, scenario identification, advantages/limitations, ethical awareness |
-
-::: tip Learning Focus
-Machine learning is about systems learning patterns from data. A model is trained using data, then used to make predictions or decisions on new data.
-:::
-
----
+**SL · A4.1.1** · [Checklist](#core-checklist) · [Details](#detailed-explanations-and-worked-examples) · [Try it](#independent-practice) · [Recap](#one-page-revision-summary)
 
 ## Start here: machine learning learns patterns from data
-
-[Detailed explanations](#detailed-explanations-and-worked-examples) · [Find the syllabus skill](../course-overview/syllabus-checklist)
 
 **Machine learning** is a way for a computer system to learn patterns from data and use those patterns to make a prediction.
 
@@ -70,142 +24,9 @@ machine learning = data + training process -> model -> prediction
 
 ## Core checklist
 
-After studying this page, you should be able to:
-
-- explain how machine learning differs from writing every rule explicitly
-- distinguish dataset, feature, label, model, training, and prediction
-- describe the basic data-to-prediction workflow in order
-- distinguish classification, regression, supervised learning, and unsupervised learning at a basic level
-- explain why separate testing data is needed
-- identify how poor data, bias, or overfitting can make predictions unreliable
-
----
-
-## Big picture workflow
-
-| Step | What happens | Student-friendly meaning |
-|---:|---|---|
-| 1 | Collect data. | Gather examples related to the problem. |
-| 2 | Clean / preprocess data. | Fix missing, incorrect, duplicate, or unsuitable data. |
-| 3 | Choose features and labels. | Choose inputs and, for supervised learning, the target answer. |
-| 4 | Train the model. | Use training data so the model learns patterns. |
-| 5 | Test / evaluate the model. | Check performance using data not used for training. |
-| 6 | Use the model to make predictions. | Give new input data and receive an output. |
-| 7 | Monitor whether the model remains useful. | Check if data, users, or real-world conditions change. |
-
----
-
-## ML workflow diagram
-
-```mermaid
-flowchart LR
-    A["Raw data"] --> B["Preprocessing"]
-    B --> C["Features / labels"]
-    C --> D["Training"]
-    D --> E["Model"]
-    E --> F["Testing / evaluation"]
-    F --> G["Prediction"]
-    G --> H["Monitor performance"]
-```
-
----
-
-## Key terms exam table
-
-| Term | Simple Chinese explanation | Short English mark-scheme phrase | Simple example |
-|---|---|---|---|
-| Dataset | 一组用于机器学习的数据例子 | Collection of data examples used for training, testing, or prediction | A table of student attendance, study hours, and pass/fail result |
-| Training data | 用来训练 model 的数据 | Data used to adjust or build the model | Labelled past emails used to train a spam filter |
-| Testing data | 用来测试 trained model 的 unseen data | Data used to evaluate performance on unseen examples | Emails kept separate to test the spam model |
-| Validation data | 用来选择或调整 model 设置的数据 | Data used to tune or choose a model | A separate set used to choose the best model settings |
-| Feature | 输入变量，model 用它来预测 | Input variable used by the model | Number of bedrooms in house price prediction |
-| Label | 正确答案 / 目标输出 | Target output the model is trained to predict | House sale price or spam/not spam |
-| Model | 训练后用于预测的系统 | Trained system that uses learned patterns to make predictions | A trained spam classifier |
-| Algorithm | 训练或使用 model 的方法 | Method used to train or use a model | Decision tree or regression algorithm |
-| Prediction | model 对新数据给出的输出 | Output produced by a trained model for new data | "Spam" for a new email |
-| Classification | 预测类别 | Predicts a category or class | Cat/dog, spam/not spam, pass/fail |
-| Regression | 预测数值 | Predicts a numerical value | House price or delivery time |
-| Accuracy | 正确预测的比例 | Measure of how often predictions are correct | 90 correct predictions out of 100 |
-| Bias | 数据或 model 中的系统性不公平 / 偏差 | Systematic error or unfairness in data, model, or output | A model works worse for one group |
-| Overfitting | model 太贴合 training data，新数据表现差 | Model learns training data too specifically and performs poorly on new data | Perfect on training emails but poor on new emails |
-| Underfitting | model 太简单，没有学到有用 pattern | Model is too simple to learn useful patterns | Poor results on both training and testing data |
-
----
-
-## Traditional programming vs machine learning
-
-| Comparison point | Traditional programming | Machine learning |
-|---|---|---|
-| How rules are created | Human programmer writes explicit rules | Model learns patterns from data |
-| Role of data | Data is processed by fixed rules | Data is used to train and evaluate the model |
-| Typical output | Output follows programmed logic | Output is a prediction, classification, recommendation, or decision |
-| Advantage | Clear and predictable when rules are simple | Useful when patterns are complex or hard to write manually |
-| Limitation | Difficult when rules are hidden or too complex | Depends on data quality and may be biased or wrong |
-| Student-friendly example | `if mark >= 50 then Pass` | Spam filter trained on many labelled emails |
-
----
-
-## Classification vs regression
-
-| Point | Classification | Regression |
-|---|---|---|
-| Expected output type | Category/class | Numerical value |
-| Example input | Email text, sender, links | House size, location, number of rooms |
-| Example output | Spam or not spam | Predicted house price |
-| Common exam wording | "predicts a category" / "classifies into a group" | "predicts a numerical value" / "estimates a number" |
-
----
-
-## Exam focus
-
-| Command term | What to write | Mark strategy |
-|---|---|---|
-| State | Give a brief correct term or definition | For 2 marks, name the concept and one precise role |
-| Outline | Give the main idea with one example | For 3 marks, add a short scenario link |
-| Describe | Give several key features | For 4 marks, include data, model, training, and prediction where relevant |
-| Explain | Link process and reason | For 5-6 marks, show how data is used to train/evaluate a model and why this matters |
-| Compare and contrast | Give clear similarities and differences | Compare traditional programming vs ML, or classification vs regression |
-
-Avoid vague answers such as:
-
-```text
-AI thinks like humans.
-The computer learns by itself.
-More data always means a better model.
-```
-
-Better exam wording:
-
-```text
-Machine learning uses training data to train a model to identify patterns and make predictions on new data. Model quality depends on data quality, not just data quantity.
-```
-
----
-
-## Reusable mark-scheme phrases
-
-- "Machine learning uses data to train a model to identify patterns and make predictions on new data."
-- "A feature is an input variable used by the model."
-- "A label is the target output the model is trained to predict."
-- "Training data is used to adjust the model."
-- "Testing data is used to evaluate how well the model performs on unseen data."
-- "Classification predicts a category, while regression predicts a numerical value."
-
----
-
-## Common mistakes
-
-| Mistake | Why it is wrong | Better understanding |
-|---|---|---|
-| Confusing AI and ML | ML is part of AI, not exactly the same thing | AI is broader; ML is one approach using data |
-| Confusing feature and label | Feature is input; label is target output | In house price prediction, size is a feature and price is a label |
-| Confusing training and testing data | Training builds the model; testing evaluates it | Keep testing data separate from training data |
-| Saying testing data is used to train the model | This gives a misleading evaluation | Testing data checks performance on unseen examples |
-| Forgetting that models can be biased | Models can learn bias from data or design | Check data quality and performance across groups |
-| Saying accuracy is the only evaluation measure | Accuracy can hide false positives, false negatives, or unfair performance | Choose metrics based on the scenario |
-| Over-explaining neural networks | Many ML fundamentals questions do not need advanced algorithms | Focus on data, features, labels, model, training, testing, and prediction |
-
----
+- Explain how learning patterns from data differs from writing explicit rules.
+- Recognize five approaches, giving a use and a limitation for each.
+- Explain why more than one approach can describe the same application.
 
 ## SL learning types and applications
 
@@ -235,13 +56,71 @@ This is reinforcement learning: actions lead to feedback from the environment. A
 
 </details>
 
-Continue with [ML hardware and deployment](./ml-hardware-deployment), then [ethical decisions](./bias-ethics-privacy).
+[Try the recycling scenario](#practice-a4-1-1), then study [hardware](./ml-hardware-deployment) and [ethical decisions](./bias-ethics-privacy).
+
+---
+
+## Supporting vocabulary
+
+A feature is an input. A label is the target answer for a supervised example. In supervised classification the answer is a category. In regression it is a numerical quantity. A model can perform poorly on new examples if the training data were biased or unrepresentative.
+
+### Example workflow for prediction
+
+```mermaid
+flowchart LR
+    A["Raw data"] --> B["Preprocessing"]
+    B --> C["Features / labels"]
+    C --> D["Training"]
+    D --> E["Model"]
+    E --> F["Testing / evaluation"]
+    F --> G["Prediction"]
+    G --> H["Monitor performance"]
+```
+
+---
+
+## Explain your choice
+
+A factory labels photographs as scratched or undamaged. A supervised model can learn from the labels. If the camera or lighting changes, it may make more mistakes. Check fresh examples from the new production line before relying on it.
+
+For more help, use [features and labels](./data-features-labels) or [classification and regression](./classification-regression).
+
+## Common mistakes
+
+| Mistake | Why it is wrong | Better understanding |
+|---|---|---|
+| Confusing AI and ML | ML is part of AI, not exactly the same thing | AI is broader; ML is one approach using data |
+| Confusing feature and label | Feature is input; label is target output | In house price prediction, size is a feature and price is a label |
+| Confusing training and testing data | Training builds the model; testing evaluates it | Keep testing data separate from training data |
+| Saying testing data is used to train the model | This gives a misleading evaluation | Testing data checks performance on unseen examples |
+| Forgetting that models can be biased | Models can learn bias from data or design | Check data quality and performance across groups |
+| Saying accuracy is the only evaluation measure | Accuracy can hide false positives, false negatives, or unfair performance | Choose metrics based on the scenario |
+| Over-explaining neural networks | Many ML fundamentals questions do not need advanced algorithms | Focus on data, features, labels, model, training, testing, and prediction |
+
+---
+
+## Syllabus mapping
+
+| Item | Detail |
+|---|---|
+| Unit | A4 Machine Learning |
+| Label | SL Core |
+| Main skill | Understanding how machine learning systems use data to train models and make predictions |
+| Connected topics | Data, features and labels; supervised learning; unsupervised learning; training/testing/validation; model evaluation; bias, ethics and privacy |
+| Practical focus | Explaining ML using realistic scenarios rather than only memorizing definitions |
+| Exam relevance | Definitions, process explanation, scenario identification, advantages/limitations, ethical awareness |
+
+::: tip Learning Focus
+Machine learning is about systems learning patterns from data. A model is trained using data, then used to make predictions or decisions on new data.
+:::
 
 ---
 
 ## Detailed explanations and worked examples
 
-Use these sections when you need another explanation or a different example. For a first pass, complete the core route above and then attempt the practice below.
+The reference below includes extra vocabulary and model evaluation examples. A4.1.1 focuses on the five learning approaches and their applications.
+
+Use the examples below for extra help, or [try the independent practice](#independent-practice) now.
 
 ### 3. Key Terms
 
@@ -1547,53 +1426,31 @@ The model may learn biased patterns from the data and make unfair or inaccurate 
 
 ---
 
-## 38. Independent Practice
+## Independent practice
 
-### Question 1 (Review)
+### A4.1.1 — Five tasks at a recycling plant {#practice-a4-1-1}
 
-[Review: Define machine learning](../exam-practice/a3-a4-practice#review-450434afea). Attempt the linked question again from memory before checking the explanation. This returns to the original exercise rather than introducing a new question.
+Match each task to a learning approach. Explain which approaches could overlap.
 
----
+1. Learn from packages already labelled glass or plastic.
+2. Group unlabelled waste by similar measurements.
+3. Train a robot in simulation using rewards for correct sorting.
+4. Recognize complex image patterns using many neural-network layers.
+5. Adapt a model already trained on common objects to recognize damaged cans.
 
-### Question 2
+<details><summary>Check your answer</summary>
 
-Explain the difference between artificial intelligence and machine learning.
+1. **Supervised learning** uses the known material labels as targets.
+2. **Unsupervised learning** finds groups without target labels.
+3. **Reinforcement learning** uses rewards from actions in the environment.
+4. **Deep learning** learns representations through many layers.
+5. **Transfer learning** reuses knowledge from earlier training.
 
-### Question 3
+The plant could adapt a deep image model using labelled packages. That combines transfer learning, deep learning and supervised learning in one system.
 
-Explain the difference between traditional programming and machine learning.
+</details>
 
-### Question 4
-
-Define data, feature, label, model, training, and prediction.
-
-### Question 5
-
-Give one example of supervised learning and identify the features and label.
-
-### Question 6
-
-Give one example of unsupervised learning.
-
-### Question 7 (Review)
-
-[Review: Explain the difference between classification and regression](./classification-regression#review-59ed919533). Attempt the linked question again from memory before checking the explanation. This returns to the original exercise rather than introducing a new question.
-
----
-
-### Question 8 (Review)
-
-[Review: Explain why data quality affects model performance](./data-features-labels#review-73a60c4385). Attempt the linked question again from memory before checking the explanation. This returns to the original exercise rather than introducing a new question.
-
----
-
-### Question 9
-
-Give two limitations of machine learning.
-
-### Question 10
-
-Explain why human oversight may be important for high-risk ML decisions.
+**Review from memory** · [Review: Define machine learning](../exam-practice/a3-a4-practice#review-450434afea) · [Review: Explain the difference between classification and regression](./classification-regression#review-59ed919533) · [Review: Explain why data quality affects model performance](./data-features-labels#review-73a60c4385)
 
 ---
 
@@ -1703,59 +1560,7 @@ The features are the input variables used by the model, such as attendance, miss
 
 ---
 
-## 40. Independent practice
-### Independent practice part A: Concept Explanation
-
-In 6-8 sentences, explain what machine learning is and how it differs from traditional programming.
-
----
-
-### Independent practice part B: Scenario Table
-
-Choose three ML applications.
-
-For each one, create a table with:
-
-```text
-application
-input data
-features
-label if supervised
-prediction output
-possible limitation or risk
-```
-
----
-
-### Independent practice part C: Classification or Regression
-
-Classify each as classification or regression and explain why:
-
-```text
-1. predicting house price
-2. detecting spam email
-3. predicting exam score
-4. classifying images as cat or dog
-5. predicting delivery time
-```
-
----
-
-### Independent practice part D: Misconception Correction
-
-Correct these statements:
-
-```text
-Machine learning and AI mean exactly the same thing.
-A model is the same as the dataset.
-Machine learning predictions are always correct.
-More data is always better, even if it is biased.
-Classification predicts a number.
-```
-
----
-
-## 41. One-page Revision Summary
+## One-page Revision Summary
 
 | Point | Summary |
 |---|---|
@@ -1781,9 +1586,9 @@ Classification predicts a number.
 
 ---
 
-## 42. Quick Self-test
+## Quick Self-test
 
-Before moving on, students should be able to answer these:
+Cover the [revision summary](#one-page-revision-summary). Answer from memory, then use the summary to check your terms.
 
 1. What is machine learning?
 2. How is machine learning related to AI?

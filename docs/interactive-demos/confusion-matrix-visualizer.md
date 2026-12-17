@@ -8,6 +8,8 @@ import ConfusionMatrixVisualizer from '../.vitepress/components/demos/ConfusionM
 
 # Confusion Matrix Visualizer
 
+[Lesson · Model Evaluation](../a4-machine-learning/model-evaluation) · [Run the demo](#interactive-demo) · [Test yourself](#quick-practice)
+
 ::: info Study scope
 HL evaluation detail (A4.3.3). This demo is optional for SL; start with the learning-types and ethics lessons.
 :::
@@ -98,3 +100,4 @@ Precision = 0.8 = 80%
 
 </details>
 
+[Apply this in the lesson practice](../a4-machine-learning/model-evaluation#independent-practice) · [All demos](./)

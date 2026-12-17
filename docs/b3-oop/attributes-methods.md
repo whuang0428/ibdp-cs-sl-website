@@ -4,43 +4,9 @@ outline: [2, 2]
 
 # Attributes and Methods
 
-## 1. Lesson Goals
-
-By the end of this lesson, students should be able to:
-
-- explain what an **attribute** is
-- explain what a **method** is
-- distinguish object state and object behaviour
-- identify attributes and methods in a Java class
-- explain the difference between attributes, local variables, and parameters
-- write simple methods that use object attributes
-- distinguish `void` methods and methods with return values
-- call object methods using dot notation
-- trace how method calls change object state
-- answer exam-style questions about attributes and methods
-
----
-
-## 2. Syllabus Mapping
-
-| Item | Detail |
-|---|---|
-| Unit | B3 Object-Oriented Programming |
-| Label | SL Core, with Java support |
-| Main skill | Understanding object data and object behaviour |
-| Connected topics | Classes, objects, constructors, encapsulation, accessors/mutators, UML |
-| Programming language focus | Java |
-| Exam relevance | OOP vocabulary, method tracing, object state, code interpretation |
-
-::: tip Learning Focus
-A class usually contains **attributes** and **methods**. Attributes describe what an object knows or stores. Methods describe what an object can do.
-:::
-
----
-
 ## Start here: attributes store data, methods do actions
 
-[Detailed explanations](#detailed-explanations-and-worked-examples) · [Find the syllabus skill](../course-overview/syllabus-checklist)
+[Run two files](#run-example) · [Try it](#independent-practice) · [Detailed explanations](#detailed-explanations-and-worked-examples) · [Find the syllabus skill](../course-overview/syllabus-checklist)
 
 An attribute stores data about an object.
 
@@ -128,6 +94,8 @@ When reading attributes and methods code, use this order:
 
 **B3.1.3 — SL core.** An instance field belongs to one object; a static field belongs to the class and is shared. An instance method acts on a particular object. A static method can be called through the class and has no implicit current object, so it cannot directly access an instance field without an object reference.
 
+*Companion file · Counter.java*
+
 ```java
 class Counter {
     private int value;
@@ -146,15 +114,48 @@ class Counter {
 
 For `Counter a = new Counter(2); Counter b = new Counter(8); a.increment();`, a's value is 3, b's value is 8 and `Counter.getCreated()` is 2. Making `value` static would incorrectly share the counter value across objects.
 
-Python expresses instance state through attributes such as `self.value`; a class attribute can store shared state. A `@staticmethod` receives no automatic `self` argument. Do not assume Python enforces Java-style private access: a leading underscore is a convention, not a security boundary.
-
 **Quick check:** A shop tracks each basket's total and the number of baskets created. Use instance state for each total and class-level state for the shared count.
 
 ---
 
+<details>
+<summary>Lesson goals and syllabus mapping</summary>
+
+### 1. Lesson Goals
+
+By the end of this lesson, students should be able to:
+
+- explain what an **attribute** is
+- explain what a **method** is
+- distinguish object state and object behaviour
+- identify attributes and methods in a Java class
+- explain the difference between attributes, local variables, and parameters
+- write simple methods that use object attributes
+- distinguish `void` methods and methods with return values
+- call object methods using dot notation
+- trace how method calls change object state
+- answer exam-style questions about attributes and methods
+
+### 2. Syllabus Mapping
+
+| Item | Detail |
+|---|---|
+| Unit | B3 Object-Oriented Programming |
+| Label | SL Core, with Java support |
+| Main skill | Understanding object data and object behaviour |
+| Connected topics | Classes, objects, constructors, encapsulation, accessors/mutators, UML |
+| Programming language focus | Java |
+| Exam relevance | OOP vocabulary, method tracing, object state, code interpretation |
+
+::: tip Learning Focus
+A class usually contains **attributes** and **methods**. Attributes describe what an object knows or stores. Methods describe what an object can do.
+:::
+
+</details>
+
 ## Detailed explanations and worked examples
 
-Use these sections when you need another explanation or a different example. For a first pass, complete the core route above and then attempt the practice below.
+Ready to try it? [Go to independent practice](#independent-practice). If you need another explanation or a worked example, keep reading.
 
 ### 3. Key Terms
 
@@ -332,6 +333,8 @@ An attribute is a variable that belongs to an object.
 
 Example:
 
+*Companion file · Student.java*
+
 ```java
 public class Student {
     String name;
@@ -353,6 +356,8 @@ Each Student object has its own copy of these attributes.
 State change example: two objects can have different current values even when they come from the same class.
 
 If we create two objects:
+
+*Inside main · fragment*
 
 ```java
 Student s1 = new Student();
@@ -386,6 +391,8 @@ A method is a block of code that performs an action or returns a value.
 
 Example:
 
+*Class member · outside main*
+
 ```java
 public void displayInfo() {
     System.out.println(name + " scored " + mark);
@@ -401,6 +408,8 @@ This method uses the object's attributes `name` and `mark`.
 Code-reading example: dot notation shows which object is asked to run which method.
 
 To run a method, call it using dot notation:
+
+*Inside main · fragment*
 
 ```java
 s1.displayInfo();
@@ -426,6 +435,8 @@ Code-reading example: read the attributes first, then follow the method calls in
 
 #### Student.java
 
+<p id="run-example"><em>Companion file · Student.java</em></p>
+
 ```java
 public class Student {
     String name;
@@ -446,6 +457,8 @@ public class Student {
 ```
 
 #### TestStudent.java
+
+*Run TestStudent.java with Student.java*
 
 ```java
 public class TestStudent {
@@ -497,6 +510,8 @@ State change example: this trace shows how repeated method calls update `s1.mark
 
 #### Code
 
+*Inside main · fragment*
+
 ```java
 Student s1 = new Student();
 
@@ -531,6 +546,8 @@ A `void` method performs an action but does not return a value.
 
 Example:
 
+*Class member · outside main*
+
 ```java
 public void displayInfo() {
     System.out.println(name + " scored " + mark);
@@ -541,11 +558,15 @@ This method outputs information, but does not send a value back.
 
 #### Method Call
 
+*Inside main · fragment*
+
 ```java
 s1.displayInfo();
 ```
 
 You should not write:
+
+*Debugging exercise · fragment*
 
 ```java
 int result = s1.displayInfo(); // wrong
@@ -563,6 +584,8 @@ A method can return a value.
 
 Example:
 
+*Class member · outside main*
+
 ```java
 public boolean hasPassed() {
     return mark >= 50;
@@ -573,11 +596,15 @@ This method returns a Boolean value.
 
 #### Method Call
 
+*Inside main · fragment*
+
 ```java
 boolean passed = s1.hasPassed();
 ```
 
 or:
+
+*Inside main · fragment*
 
 ```java
 if (s1.hasPassed()) {
@@ -594,6 +621,8 @@ s1.mark = 85
 ```
 
 then:
+
+*Syntax fragment · read only*
 
 ```java
 s1.hasPassed()
@@ -613,6 +642,8 @@ Parameter example: `amount` receives the argument value used by `increaseMark`.
 
 A **parameter** is a variable listed in a method definition.
 
+*Class member · outside main*
+
 ```java
 public void increaseMark(int amount) {
     mark = mark + amount;
@@ -622,6 +653,8 @@ public void increaseMark(int amount) {
 Here, `amount` is a parameter.
 
 An **argument** is the actual value supplied when calling the method.
+
+*Inside main · fragment*
 
 ```java
 s1.increaseMark(5);
@@ -642,6 +675,8 @@ State change example: the parameter value is used to update the object's `mark` 
 
 #### Code
 
+*Inside main · fragment*
+
 ```java
 Student s1 = new Student();
 
@@ -652,6 +687,8 @@ s1.increaseMark(10);
 ```
 
 #### Method Definition
+
+*Class member · outside main*
 
 ```java
 public void increaseMark(int amount) {
@@ -681,6 +718,8 @@ This is a very common confusion.
 
 #### Example
 
+*Companion file · Student.java*
+
 ```java
 public class Student {
     String name;     // attribute
@@ -707,6 +746,8 @@ public class Student {
 
 Methods can use selection.
 
+*Class member · outside main*
+
 ```java
 public String getResult() {
     if (mark >= 50) {
@@ -718,6 +759,8 @@ public String getResult() {
 ```
 
 #### Method Call
+
+*Inside main · fragment*
 
 ```java
 System.out.println(s1.getResult());
@@ -743,6 +786,8 @@ State change example: this method directly changes the stored value of `mark`.
 
 Some methods change attribute values.
 
+*Class member · outside main*
+
 ```java
 public void setMarkToZero() {
     mark = 0;
@@ -756,6 +801,8 @@ Before:
 | s1 | 85 |
 
 After:
+
+*Inside main · fragment*
 
 ```java
 s1.setMarkToZero();
@@ -774,6 +821,8 @@ Some methods only return or output information. Other methods change the object'
 ### 18. Method that Does Not Change Object State
 
 Return value example: this method reads `mark` and returns a result without changing the object.
+
+*Class member · outside main*
 
 ```java
 public boolean hasPassed() {
@@ -800,6 +849,8 @@ The state stays the same.
 ---
 
 ### 19. Improved Student Class with Clear Methods
+
+*Companion file · Student.java*
 
 ```java
 public class Student {
@@ -914,6 +965,8 @@ Classify each method as likely `void` or returning a value.
 
 Given:
 
+*Inside main · fragment*
+
 ```java
 Student s1 = new Student();
 s1.name = "Ben";
@@ -939,11 +992,15 @@ What is the final state?
 
 If:
 
+*Inside main · fragment*
+
 ```java
 s1.mark = 45;
 ```
 
 What does this return?
+
+*Syntax fragment · read only*
 
 ```java
 s1.hasPassed()
@@ -966,11 +1023,15 @@ because `45 >= 50` is false.
 
 ### Practice 5: Find the Mistake
 
+*Debugging exercise · fragment*
+
 ```java
 int result = s1.displayInfo();
 ```
 
 Assume `displayInfo()` is declared as:
+
+*Declaration · read only*
 
 ```java
 public void displayInfo()
@@ -985,6 +1046,8 @@ What is wrong?
 
 Correct method call:
 
+*Inside main · fragment*
+
 ```java
 s1.displayInfo();
 ```
@@ -993,72 +1056,51 @@ s1.displayInfo();
 
 ---
 
-## 22. Independent Practice
+## 22. Independent practice {#independent-practice}
 
-### Question 1
+### B3.1.3 · Track visits at two gates {#practice-b3-1-3}
 
-Explain the difference between an attribute and a method.
+Create a class with a separate visit count for each gate and a shared count for the whole site. Use an instance method for one visitor and a static method to read the site total. Trace two visits at the east gate and one at the west. What breaks if both fields are static?
 
-### Question 2
+<details>
+<summary>Run Gate.java and compare the state after each call</summary>
 
-For a `GameCharacter` class, suggest four attributes and four methods.
-
-### Question 3
-
-Write a `Book` class with attributes:
-
-```text
-title
-author
-pages
-```
-
-and a method:
-
-```text
-displayInfo()
-```
-
-### Question 4
-
-Add a method to your `Book` class called `isLongBook()` that returns true if pages are more than 300.
-
-### Question 5
-
-Create two Book objects and trace their states.
-
-### Question 6
-
-Explain the difference between a parameter and an argument.
-
-### Question 7
-
-Explain the difference between an attribute and a local variable.
-
-### Question 8
-
-Write a method called `increaseScore(int amount)` for a `Player` class.
-
-### Question 9
-
-Identify whether each method changes object state:
-
-```text
-displayInfo()
-getResult()
-increaseMark()
-setMarkToZero()
-```
-
-### Question 10
-
-Correct this method:
+*Complete program · Gate.java*
 
 ```java
-public int hasPassed() {
-    return mark >= 50;
+public class Gate {
+    private int visits;
+    private static int total;
+
+    public void enter() {
+        visits++;
+        total++;
+    }
+
+    public static int siteTotal() {
+        return total;
+    }
+
+    public static void main(String[] args) {
+        Gate east = new Gate();
+        Gate west = new Gate();
+        east.enter();
+        east.enter();
+        west.enter();
+        System.out.println(east.visits + " " + west.visits + " " + Gate.siteTotal());
+    }
 }
 ```
+
+| After | East | West | Site |
+|---|---:|---:|---:|
+| First east visit | 1 | 0 | 1 |
+| Second east visit | 2 | 0 | 2 |
+| West visit | 2 | 1 | 3 |
+
+Expect `2 1 3`. Each call to `enter()` acts on one gate. The method `siteTotal()` needs no gate because it reads shared state. Making `visits` static as well would produce `3 3 3` and lose the separate counts.
+
+</details>
 
 ---
 
@@ -1127,6 +1169,8 @@ A `void` method performs an action but does not return a value to the calling co
 
 Trace the final object state.
 
+*Inside main · fragment*
+
 ```java
 Student s1 = new Student();
 s1.name = "Alice";
@@ -1172,64 +1216,7 @@ Attributes are useful because they store the data or state of an object. Each ob
 
 ---
 
-## 24. Independent practice
-### Independent practice part A: Concept Explanation
-
-In 5-6 sentences, explain the difference between attributes and methods using one example class.
-
----
-
-### Independent practice part B: Design Task
-
-Design a `Laptop` class.
-
-Include:
-
-```text
-at least 4 attributes
-at least 4 methods
-identify which methods return values and which are void
-```
-
----
-
-### Independent practice part C: Java Code
-
-Write a `Player` class with:
-
-```text
-name
-score
-displayInfo()
-increaseScore(int amount)
-hasWon()
-```
-
-`hasWon()` should return true if score is at least 100.
-
----
-
-### Independent practice part D: Trace
-
-Given:
-
-```java
-Player p1 = new Player();
-p1.name = "Hero";
-p1.score = 80;
-p1.increaseScore(15);
-p1.increaseScore(10);
-```
-
-Create the final object state table and state the result of:
-
-```java
-p1.hasWon()
-```
-
----
-
-## 25. One-page Revision Summary
+## 24. One-page Revision Summary
 
 | Point | Summary |
 |---|---|
@@ -1249,18 +1236,21 @@ p1.hasWon()
 
 ---
 
-## 26. Quick Self-test
+## 25. Quick Self-test
 
-Before moving on, students should be able to answer these:
+Answer from memory, then check your reasoning.
 
 1. What is an attribute?
-2. What is a method?
-3. What is object state?
-4. What is object behaviour?
-5. What is a method call?
-6. What is dot notation?
-7. What is a `void` method?
-8. What is a return value?
-9. What is the difference between parameter and argument?
-10. How can a method change object state?
+2. What is a `void` method?
+3. What is the difference between parameter and argument?
+4. When would a static field be appropriate?
 
+<details>
+<summary>Check your answers</summary>
+
+1. A field that stores part of the state.
+2. A method that returns no value to the caller.
+3. A parameter is declared in a method definition. An argument supplies a value in a call.
+4. Use one shared count for the whole class, such as the number of tickets issued by every kiosk.
+
+</details>

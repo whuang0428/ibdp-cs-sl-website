@@ -142,14 +142,6 @@
         </p>
       </details>
     </div>
-
-    <details class="exam-box">
-      <summary>Exam-style explanation</summary>
-      <p>
-        A trace table is used to dry run an algorithm by recording the value of each variable as the algorithm executes.
-        It helps find the final output and can also reveal logic errors. Each row should show how the variables change after each important instruction.
-      </p>
-    </details>
   </section>
 </template>
 
@@ -552,8 +544,7 @@ function displayOutput(output) {
 .panel,
 .state-panel,
 .trace-panel,
-.practice-panel,
-.exam-box {
+.practice-panel {
   border: 1px solid var(--vp-c-divider);
   border-radius: 16px;
   padding: 14px 16px;
@@ -730,14 +721,9 @@ tr.active {
   margin-top: 10px;
 }
 
-.practice-panel summary,
-.exam-box summary {
+.practice-panel summary {
   cursor: pointer;
   font-weight: 900;
-}
-
-.exam-box p {
-  margin-bottom: 0;
 }
 
 @media (max-width: 850px) {

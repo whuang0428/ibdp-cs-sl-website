@@ -1,7 +1,7 @@
 ﻿# HL Multiple Classes
 
 ::: warning Extension / enrichment content
-This page is for extension learning or HL-related enrichment. It is not a required SL core topic unless your teacher tells you to study it.
+This optional page goes beyond the SL single-class requirement. For the SL project, use [Equipment loans](./equipment-project).
 :::
 
 ## 1. Lesson Goals
@@ -200,6 +200,8 @@ A model class represents an entity.
 
 Example:
 
+*Companion file · Student.java*
+
 ```java
 public class Student {
     private String name;
@@ -233,6 +235,8 @@ public class Student {
 ### Main/Test Class
 
 A main class creates and uses objects.
+
+*Run TestStudent.java with Student.java*
 
 ```java
 public class TestStudent {
@@ -284,6 +288,8 @@ This means the `Course` object is responsible for managing student objects.
 
 ### Student.java
 
+*Companion file · Student.java*
+
 ```java
 public class Student {
     private String name;
@@ -316,6 +322,8 @@ public class Student {
 
 ### Course.java
 
+*Companion file · Course.java*
+
 ```java
 public class Course {
     private String courseName;
@@ -334,6 +342,8 @@ public class Course {
 ```
 
 ### TestCourse.java
+
+*Run TestCourse.java with Student.java and Course.java*
 
 ```java
 public class TestCourse {
@@ -375,6 +385,8 @@ It only needs to call the method.
 
 ### Code
 
+*Inside main · fragment*
+
 ```java
 Student s1 = new Student("Alice", 85);
 Course c1 = new Course("Computer Science", s1);
@@ -401,6 +413,8 @@ It stores a reference to the Student object.
 A course usually has more than one student.
 
 ### Course.java
+
+*Companion file · Course.java*
 
 ```java
 public class Course {
@@ -432,6 +446,8 @@ public class Course {
 ```
 
 ### TestCourse.java
+
+*Run TestCourse.java with Student.java and Course.java*
 
 ```java
 public class TestCourse {
@@ -466,6 +482,8 @@ Clara scored 90
 
 This line creates an array that can store Student object references:
 
+*Fragment · inside an instance method*
+
 ```java
 students = new Student[maxStudents];
 ```
@@ -479,6 +497,8 @@ This creates an empty array of references:
 ```
 
 Then this line stores a Student object reference:
+
+*Fragment · inside an instance method*
 
 ```java
 students[studentCount] = student;
@@ -508,6 +528,8 @@ The `Course` class can use student methods to process student data.
 
 ### Course.java Method
 
+*Class member · outside main*
+
 ```java
 public double calculateAverage() {
     int total = 0;
@@ -525,6 +547,8 @@ public double calculateAverage() {
 ```
 
 ### Test
+
+*Inside main · fragment*
 
 ```java
 System.out.println(cs.calculateAverage());
@@ -548,6 +572,8 @@ Average:
 
 It uses:
 
+*Syntax fragment · read only*
+
 ```java
 students[i].getMark()
 ```
@@ -562,6 +588,8 @@ We can search an array of objects by checking an attribute through a getter.
 
 ### Method in Course.java
 
+*Class member · outside main*
+
 ```java
 public Student findStudent(String targetName) {
     for (int i = 0; i < studentCount; i++) {
@@ -575,6 +603,8 @@ public Student findStudent(String targetName) {
 ```
 
 ### Test
+
+*Inside main · fragment*
 
 ```java
 Student result = cs.findStudent("Ben");
@@ -617,6 +647,8 @@ GameCharacter has a Weapon
 
 ### Simple Example
 
+*Companion file · Weapon.java*
+
 ```java
 public class Weapon {
     private String name;
@@ -637,6 +669,8 @@ public class Weapon {
 }
 ```
 
+*Companion file · GameCharacter.java*
+
 ```java
 public class GameCharacter {
     private String name;
@@ -654,6 +688,8 @@ public class GameCharacter {
 ```
 
 ### Test
+
+*Inside main · fragment*
 
 ```java
 Weapon sword = new Weapon("Sword", 20);
@@ -789,6 +825,8 @@ For a school system, match the responsibility.
 
 What does this mean?
 
+*Class member · outside main*
+
 ```java
 private Student student;
 ```
@@ -806,6 +844,8 @@ It means the class has a private attribute called `student` that stores a refere
 
 Does this create three Student objects?
 
+*Inside main · fragment*
+
 ```java
 Student[] students = new Student[3];
 ```
@@ -822,6 +862,8 @@ No. It creates an array that can store three Student references. The entries are
 ### Practice 4: Trace Student Count
 
 Given:
+
+*Inside main · fragment*
 
 ```java
 Course cs = new Course("CS", 3);
@@ -857,60 +899,55 @@ Because `mark` should be private inside the Student class. Using `getMark()` res
 
 ---
 
-## 21. Independent Practice
+## 21. Independent practice {#independent-practice}
 
-### Question 1
+### Optional challenge · Share a book reference
 
-Explain why large programs often use multiple classes.
+Create a `Book` with a title and a loan flag. A `Shelf` keeps a reference to the book. Borrow it using the original reference and check its availability through the shelf. Explain what the two references point to.
 
-### Question 2
+<details>
+<summary>Run Shelf.java and check both references</summary>
 
-Explain the difference between a model class and a main/test class.
+*Complete program · Shelf.java*
 
-### Question 3
+```java
+class Book {
+    private String title;
+    private boolean onLoan;
 
-Design two classes for a library system:
+    Book(String title) {
+        this.title = title;
+    }
 
-```text
-Book
-Library
+    void borrow() {
+        onLoan = true;
+    }
+
+    String status() {
+        return title + " on loan " + onLoan;
+    }
+}
+
+public class Shelf {
+    private Book book;
+
+    public Shelf(Book book) {
+        this.book = book;
+    }
+
+    public static void main(String[] args) {
+        Book atlas = new Book("Atlas");
+        Shelf shelf = new Shelf(atlas);
+        System.out.println(shelf.book.status());
+        atlas.borrow();
+        System.out.println(shelf.book.status());
+    }
+}
 ```
 
-List attributes and methods for each.
+Expect `Atlas on loan false` then `Atlas on loan true`. Both references point to the same object, so changing its state is visible through either reference. Creating another `new Book("Atlas")` inside the shelf would create a separate copy with its own state.
 
-### Question 4
-
-Write a `Book` class with private attributes:
-
-```text
-title
-author
-pages
-```
-
-### Question 5
-
-Write a `Library` class that stores an array of `Book` objects.
-
-### Question 6
-
-Write an `addBook(Book book)` method.
-
-### Question 7
-
-Write a method to display all books in the library.
-
-### Question 8
-
-Explain what `null` means in an array of objects.
-
-### Question 9
-
-Create a simple UML text diagram for `Library` and `Book`.
-
-### Question 10
-
-Explain one advantage and one difficulty of using multiple classes.
+</details>
 
 ---
 
@@ -959,6 +996,8 @@ An array may have a fixed maximum size, but it may not be completely full. `stud
 
 Explain what happens in this code.
 
+*Inside main · fragment*
+
 ```java
 Student s1 = new Student("Alice", 85);
 Course c1 = new Course("Computer Science", s1);
@@ -987,61 +1026,7 @@ Explain why calling a method on `null` can cause a runtime error.
 
 ---
 
-## 23. Independent practice
-### Independent practice part A: Concept Explanation
-
-In 5-6 sentences, explain how objects from different classes can work together.
-
----
-
-### Independent practice part B: Java Code
-
-Create a `Book` class and a `Library` class.
-
-`Library` should:
-
-```text
-store an array of Book objects
-add a book
-display all books
-count how many books have more than 300 pages
-```
-
----
-
-### Independent practice part C: UML
-
-Draw text-based UML for:
-
-```text
-Book
-Library
-```
-
-Show attributes, constructors, and methods.
-
----
-
-### Independent practice part D: Trace
-
-Given:
-
-```java
-Library lib = new Library("School Library", 3);
-lib.addBook(new Book("Dune", "Frank Herbert", 412));
-lib.addBook(new Book("Animal Farm", "George Orwell", 112));
-```
-
-Trace:
-
-```text
-bookCount
-array contents
-```
-
----
-
-## 24. One-page Revision Summary
+## 23. One-page Revision Summary
 
 | Point | Summary |
 |---|---|
@@ -1060,18 +1045,21 @@ array contents
 
 ---
 
-## 25. Quick Self-test
+## 24. Quick Self-test
 
-Before finishing this topic, students should be able to answer these:
+Answer from memory, then check your reasoning.
 
-1. Why use multiple classes?
-2. What is a model class?
-3. What is a main/test class?
-4. What does object collaboration mean?
-5. What does `private Student student;` mean?
-6. Does `new Student[5]` create five Student objects?
-7. Why is `studentCount` useful?
-8. What does `null` mean?
-9. Why should objects use getters instead of direct private access?
-10. What is one advantage of separating class responsibilities?
+1. What does object collaboration mean?
+2. What does `private Student student;` mean?
+3. Does `new Student[5]` create five Student objects?
+4. Why is `studentCount` useful?
 
+<details>
+<summary>Check your answers</summary>
+
+1. An object asks another object to perform part of a task by calling a method.
+2. A private field named `student` holds a reference to a Student object or `null`.
+3. No. It creates an array of five references, initially all `null`.
+4. It records how many positions are in use, which may be less than the array capacity.
+
+</details>

@@ -4,95 +4,49 @@ outline: [2, 2]
 
 # Network Security
 
+**SL · A2.4.1** · [Checklist](#study-checklist) · [Details](#detailed-explanations-and-worked-examples) · [Try it](#independent-practice) · [Recap](#one-page-revision-summary)
+
 ::: info Study scope
 For SL, focus on firewall rules, effectiveness and limitations (A2.4.1), plus [encryption and certificates](./encryption-vpn-nat) (A2.4.4). The extended vulnerability and countermeasure catalogues below support HL A2.4.2–A2.4.3 or project study.
 :::
 
-## Page map
+## Start here: what traffic should pass?
 
-- [Lesson goals](#_1-lesson-goals)
-- [Syllabus mapping](#_2-syllabus-mapping)
-- [Core checklist](#study-checklist)
-- [Key terms and detailed lesson](#_3-key-terms)
+**Interactive** · [Test firewall rules](../interactive-demos/firewall-rule-simulator#interactive-demo)
 
----
-
-## 1. Lesson Goals
-
-By the end of this lesson, students should be able to:
-
-- explain what network security means
-- explain why networks need security
-- identify common network threats
-- explain unauthorized access, malware, phishing, denial-of-service attacks, interception, and social engineering
-- explain common protection methods such as authentication, passwords, firewalls, encryption, anti-malware, updates, permissions, and backups
-- distinguish prevention, detection, and recovery controls
-- explain the importance of access control and user permissions
-- explain how firewalls help protect networks
-- explain why security is a balance between usability, cost, and protection
-- apply security measures to home, school, business, and cloud scenarios
-- avoid common misconceptions about network security
-- answer exam-style questions about network security
-
----
-
-## Start here: core exam focus
-
-[Detailed explanations](#detailed-explanations-and-worked-examples) · [Find the syllabus skill](../course-overview/syllabus-checklist)
-
-This page belongs to **A2 Networks**. In Paper 1, network security often appears as a **scenario question**: a school, business, hospital, website, or cloud system has a risk, and you must explain how to reduce it.
-
-Do not try to memorize every security term first. Start with this exam pattern:
-
-1. identify the threat
-2. explain the risk
-3. choose a suitable control
-4. justify why it fits the scenario
-
-::: tip Exam focus
-Strong answers connect a threat to a specific scenario. For example, do not only write "use a firewall"; explain what traffic or access the firewall helps control in that network.
-:::
+A firewall checks traffic against rules. Start with a service people need, decide who should reach it and explain what the rule cannot prevent.
 
 ## Study checklist
 
-After studying this page, you should be able to:
-
-- identify common network threats
-- explain how each threat affects confidentiality, integrity, or availability
-- choose suitable protection methods
-- explain why a control is suitable for a specific scenario
-- distinguish prevention, detection, and recovery
+- Identify the source, destination, direction and service.
+- Compare an allowlist with a blocklist.
+- Explain one strength and one limitation of the firewall in context.
+- Distinguish a firewall's filtering decision from NAT's address translation.
 
 ## Must know for SL
 
-Focus on these first:
+| Policy | How the firewall decides | Trade-off |
+|---|---|---|
+| Allowlist (whitelist) | Permit approved traffic and deny the rest by default | Limits unexpected access but new services may need a rule change |
+| Blocklist (blacklist) | Deny listed traffic and allow the rest by default | Convenient for open access but misses unknown threats |
 
-| Threats / weaknesses | Protection methods |
-|---|---|
-| malware | firewall |
-| phishing / social engineering | encryption |
-| unauthorized access | access control |
-| denial of service | authentication |
-| weak passwords | backup / recovery |
+A **stateful firewall** can recognize replies to permitted connections. NAT can reduce direct reachability when no inbound mapping exists. It translates addresses and does not replace a filtering policy.
 
 ## Scenario answer pattern
 
-A good network security answer often follows this pattern:
+A gallery wants visitors to reach its public web server while keeping the staff database private.
 
-1. Name the threat or weakness.
-2. Explain what could happen in the given scenario.
-3. Choose a suitable security measure.
-4. Explain why that measure reduces the risk.
+| Direction | Decision | Reason |
+|---|---|---|
+| Incoming from the internet | Permit HTTPS to the public web server | Visitors can browse the gallery |
+| Incoming from the internet | Deny direct connections to the staff database | Visitors have no need for database access |
+| Outgoing from a display kiosk | Allow only approved update and content services, including required supporting traffic | Reduces unnecessary connections |
 
-Example:
+A firewall limits reachable services but can still pass a harmful file inside permitted traffic. An encrypted connection to a phishing site can still trick a user. A useful answer links a rule to a risk and then identifies a remaining risk.
 
-```text
-Phishing could trick school staff into revealing login details, allowing attackers to access student records. Multi-factor authentication reduces this risk because a stolen password alone is not enough to log in.
-```
+[Try the library scenario](#practice-a2-4-1) before exploring the additional HL security examples.
 
----
-
-## 2. Syllabus Mapping
+## Syllabus mapping
 
 | Item | Detail |
 |---|---|
@@ -111,7 +65,7 @@ Network security is not one single tool. It is a combination of people, policies
 
 ## Detailed explanations and worked examples
 
-Use these sections when you need another explanation or a different example. For a first pass, complete the core route above and then attempt the practice below.
+Use the examples below for extra help, or [try the independent practice](#independent-practice) now.
 
 ### 3. Key Terms
 
@@ -353,7 +307,7 @@ limitation
 
 ### 8. Common Network Threats Overview
 
-The threats below are useful examples. For SL exam preparation, focus first on the must-know threats in the table near the top of this page, then use the extra examples to build stronger scenario answers.
+The threat catalogue below supports HL A2.4.2–A2.4.3 and project work. For SL, focus on [firewall policy and limitations](#must-know-for-sl).
 
 | Threat | What It Does |
 |---|---|
@@ -1571,51 +1525,21 @@ Phishing tricks the user into giving information or clicking a link. Even if som
 
 ---
 
-## 40. Independent Practice
+## Independent practice
 
-### Question 1
+### A2.4.1 — A library's public computers {#practice-a2-4-1}
 
-Define network security.
+Visitors must open an approved online catalogue but cannot reach staff computers. Compare an allowlist with a blocklist. Specify one outbound rule and one inbound rule. Explain one remaining risk even with NAT and a firewall.
 
-### Question 2
+<details><summary>Check your answer</summary>
 
-Explain the difference between threat, vulnerability, and attack.
+An allowlist permits named traffic and denies other traffic by default. A blocklist denies known unwanted traffic but can miss new destinations. For tightly controlled terminals, permit outbound access to the catalogue over HTTPS plus required services such as approved DNS, then deny access to the staff network and other destinations. Block unsolicited inbound connections and allow replies to permitted sessions.
 
-### Question 3
+NAT may reduce direct reachability when no inbound mapping exists. It does not inspect every message or replace the rules. A compromised approved site could still send harmful content through an allowed connection.
 
-Describe three common network threats.
+</details>
 
-### Question 4
-
-Explain how phishing can lead to unauthorized access.
-
-### Question 5 (Review)
-
-[Review: Explain the role of a firewall](./network-devices#review-402f76db43). Attempt the linked question again from memory before checking the explanation. This returns to the original exercise rather than introducing a new question.
-
----
-
-### Question 6 (Review)
-
-[Review: Distinguish between authentication and authorization](../exam-practice/a1-a2-practice#review-74cb27133c). Attempt the linked question again from memory before checking the explanation. This returns to the original exercise rather than introducing a new question.
-
----
-
-### Question 7
-
-Explain why encryption is useful for data sent over a network.
-
-### Question 8
-
-Explain why backups are important for network security.
-
-### Question 9
-
-A school wants to protect student records. Recommend four security measures and justify them.
-
-### Question 10
-
-Explain why network security needs both technical controls and user education.
+**Review from memory** · [Review: Explain the role of a firewall](./network-devices#review-402f76db43) · [Review: Distinguish between authentication and authorization](../exam-practice/a1-a2-practice#review-74cb27133c)
 
 ---
 
@@ -1686,59 +1610,7 @@ One threat is unauthorized access, where a student or attacker may try to view o
 
 ---
 
-## 42. Independent practice
-### Independent practice part A: Concept Explanation
-
-In 6-8 sentences, explain why network security is important for a school.
-
----
-
-### Independent practice part B: Threat Table
-
-Create a table for:
-
-```text
-unauthorized access
-malware
-phishing
-DDoS
-interception
-insider threat
-```
-
-Include:
-
-```text
-meaning
-possible impact
-one protection method
-```
-
----
-
-### Independent practice part C: Scenario Recommendation
-
-A small business stores customer data and uses cloud storage.
-
-Recommend five security measures and explain why each is useful.
-
----
-
-### Independent practice part D: Misconception Correction
-
-Correct these statements:
-
-```text
-A firewall stops every network attack.
-HTTPS means a website must be trustworthy.
-Backups are only useful for hardware failure.
-Strong passwords remove the need for MFA.
-Network security is only the IT department's job.
-```
-
----
-
-## 43. One-page Revision Summary
+## One-page Revision Summary
 
 | Point | Summary |
 |---|---|
@@ -1766,9 +1638,9 @@ Network security is only the IT department's job.
 
 ---
 
-## 44. Quick Self-test
+## Quick Self-test
 
-Before moving on, students should be able to answer these:
+Cover the [revision summary](#one-page-revision-summary). Answer from memory, then use the summary to check your terms.
 
 1. What is network security?
 2. What are confidentiality, integrity, and availability?

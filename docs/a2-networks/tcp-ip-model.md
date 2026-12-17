@@ -4,33 +4,13 @@ outline: [2, 2]
 
 # TCP/IP Model
 
+**SL device associations; HL model depth** · [Checklist](#study-checklist) · [Details](#detailed-explanations-and-worked-examples) · [Try it](#independent-practice) · [Recap](#one-page-revision-summary)
+
 ::: info Study scope
 SL includes matching devices to layers (A2.1.3) and the named protocols (A2.1.4). The full layer-function and encapsulation walkthrough is A2.1.5 (HL). Start with the [SL device and protocol reference](./network-devices#devices-layers-and-dhcp).
 :::
 
-## 1. Lesson Goals
-
-By the end of this lesson, students should be able to:
-
-- explain why network communication is divided into layers
-- define the TCP/IP model
-- identify the main layers of the TCP/IP model
-- explain the role of the application layer
-- explain the role of the transport layer
-- explain the role of the internet layer
-- explain the role of the network access layer
-- describe how data moves down the layers when sending
-- describe how data moves up the layers when receiving
-- explain the basic roles of TCP, UDP, IP, HTTP, HTTPS, DNS, Ethernet, and Wi-Fi
-- explain encapsulation at a simple level
-- connect the TCP/IP model to web access, packet switching, DNS, and network security
-- answer exam-style questions about the TCP/IP model
-
----
-
 ## Start here: TCP/IP is a layered model
-
-[Detailed explanations](#detailed-explanations-and-worked-examples) · [Find the syllabus skill](../course-overview/syllabus-checklist)
 
 TCP/IP is used to describe how data is prepared, addressed, sent, routed, and received across networks.
 
@@ -109,7 +89,7 @@ Use this order when answering TCP/IP or layer questions:
 
 ---
 
-## 2. Syllabus Mapping
+## Syllabus mapping
 
 | Item | Detail |
 |---|---|
@@ -128,7 +108,7 @@ The TCP/IP model helps explain how data is prepared, addressed, transmitted, and
 
 ## Detailed explanations and worked examples
 
-Use these sections when you need another explanation or a different example. For a first pass, complete the core route above and then attempt the practice below.
+Use the examples below for extra help, or [try the independent practice](#independent-practice) now.
 
 ### 3. Key Terms
 
@@ -950,47 +930,17 @@ Encapsulation means each layer adds its own control information, such as headers
 
 ---
 
-## 29. Independent Practice
+## Independent practice
 
-### Question 1
+### A message crosses a router
 
-Define TCP/IP model.
+Explain how a web request passes through the four TCP/IP layers. Which addresses change when an ordinary router forwards the packet without NAT?
 
-### Question 2
+<details><summary>Check your answer</summary>
 
-Name the four layers of the TCP/IP model.
+The application prepares an HTTP request. In an HTTP/1.1 example TCP handles ordered delivery and ports, IP handles routing, and the network interface sends a local frame. At a router the next link needs a fresh frame with appropriate local addresses. The source and destination IP addresses normally stay the same on this route.
 
-### Question 3
-
-Explain the role of the application layer.
-
-### Question 4
-
-Explain the role of the transport layer.
-
-### Question 5
-
-Explain the role of the internet layer.
-
-### Question 6
-
-Explain the role of the network access layer.
-
-### Question 7
-
-Compare and contrast TCP and UDP.
-
-### Question 8
-
-Explain encapsulation using a web request example.
-
-### Question 9
-
-Explain how DNS and IP work together when accessing a website.
-
-### Question 10
-
-Explain why layered models are useful for network communication.
+</details>
 
 ---
 
@@ -1061,57 +1011,7 @@ Encapsulation is the process where each layer adds its own control information, 
 
 ---
 
-## 31. Independent practice
-### Independent practice part A: Concept Explanation
-
-In 5-6 sentences, explain why the TCP/IP model uses layers.
-
----
-
-### Independent practice part B: Layer Table
-
-Create a table for the four TCP/IP layers.
-
-For each layer, include:
-
-```text
-main role
-two example protocols/technologies if possible
-one example from web access
-```
-
----
-
-### Independent practice part C: Scenario Explanation
-
-A student opens an HTTPS website on school Wi-Fi.
-
-Explain what happens at:
-
-```text
-application layer
-transport layer
-internet layer
-network access layer
-```
-
----
-
-### Independent practice part D: Misconception Correction
-
-Correct these statements:
-
-```text
-TCP and IP do exactly the same job.
-HTTP is a transport layer protocol.
-DNS sends webpage files.
-Ethernet is an application layer protocol.
-IP guarantees that all packets arrive in order.
-```
-
----
-
-## 32. One-page Revision Summary
+## One-page Revision Summary
 
 | Point | Summary |
 |---|---|
@@ -1132,9 +1032,9 @@ IP guarantees that all packets arrive in order.
 
 ---
 
-## 33. Quick Self-test
+## Quick Self-test
 
-Before moving on, students should be able to answer these:
+Cover the [revision summary](#one-page-revision-summary). Answer from memory, then use the summary to check your terms.
 
 1. What is the TCP/IP model?
 2. Why are layers useful?

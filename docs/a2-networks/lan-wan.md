@@ -4,53 +4,9 @@ outline: [2, 2]
 
 # LAN and WAN
 
-## Page map
-
-- [Lesson goals](#_1-lesson-goals)
-- [Syllabus mapping](#_2-syllabus-mapping)
-- [Core checklist](#core-checklist)
-- [Key terms and detailed lesson](#_3-key-terms)
-
----
-
-## 1. Lesson Goals
-
-By the end of this lesson, students should be able to:
-
-- define LAN and WAN
-- distinguish LAN and WAN by geographical coverage
-- explain common characteristics of LANs
-- explain common characteristics of WANs
-- describe examples of LANs and WANs
-- explain the internet as a WAN / network of networks
-- compare ownership, speed, cost, security, and reliability of LANs and WANs
-- explain why organizations use LANs and WANs
-- apply LAN/WAN concepts to school, home, business, and cloud scenarios
-- avoid common misconceptions about LANs and WANs
-- answer exam-style questions about LAN and WAN
-
----
-
-## 2. Syllabus Mapping
-
-| Item | Detail |
-|---|---|
-| Unit | A2 Networks |
-| Label | SL Core |
-| Main skill | Understanding different network scales and their uses |
-| Connected topics | Network fundamentals, network devices, routers, switches, internet, client-server, cloud computing, network security |
-| Practical focus | Classifying and comparing networks by coverage, ownership, and purpose |
-| Exam relevance | Definitions, comparisons, scenario identification, advantages and disadvantages |
-
-::: tip Learning Focus
-LAN and WAN are mainly distinguished by scale and coverage. A LAN covers a small local area, while a WAN covers a large geographical area and often connects multiple LANs.
-:::
-
----
+**SL comparison practice · A2.1.1** · [Checklist](#core-checklist) · [Details](#detailed-explanations-and-worked-examples) · [Try it](#independent-practice) · [Recap](#one-page-revision-summary)
 
 ## Start here: choose the network type by scenario
-
-[Detailed explanations](#detailed-explanations-and-worked-examples) · [Find the syllabus skill](../course-overview/syllabus-checklist)
 
 For exams, do not only say "LAN is small and WAN is big". Use technical details from the scenario.
 
@@ -180,9 +136,26 @@ A LAN connects devices within a limited geographical area, such as a school camp
 
 ---
 
+## Syllabus mapping
+
+| Item | Detail |
+|---|---|
+| Unit | A2 Networks |
+| Label | SL Core |
+| Main skill | Understanding different network scales and their uses |
+| Connected topics | Network fundamentals, network devices, routers, switches, internet, client-server, cloud computing, network security |
+| Practical focus | Classifying and comparing networks by coverage, ownership, and purpose |
+| Exam relevance | Definitions, comparisons, scenario identification, advantages and disadvantages |
+
+::: tip Learning Focus
+LAN and WAN are mainly distinguished by scale and coverage. A LAN covers a small local area, while a WAN covers a large geographical area and often connects multiple LANs.
+:::
+
+---
+
 ## Detailed explanations and worked examples
 
-Use these sections when you need another explanation or a different example. For a first pass, complete the core route above and then attempt the practice below.
+Use the examples below for extra help, or [try the independent practice](#independent-practice) now.
 
 ### 3. Key Terms
 
@@ -1312,49 +1285,19 @@ WAN means Wide Area Network. It describes a network covering a large geographica
 
 ---
 
-## 31. Independent Practice
+## Independent practice
 
-### Question 1 (Review)
+### A disconnected branch
 
-[Review: Define LAN](../exam-practice/a1-a2-practice#review-de476ac431). Attempt the linked question again from memory before checking the explanation. This returns to the original exercise rather than introducing a new question.
+The city link fails. Staff at one branch can still print locally but cannot open a second branch's shared files. Explain the difference.
 
----
+<details><summary>Check your answer</summary>
 
-### Question 2
+The printer can communicate across the local LAN without crossing the city link. Remote files need a path across the WAN. The working printer supports a local-connectivity diagnosis. Check the branch gateway or WAN link before replacing workstations.
 
-Define WAN.
+</details>
 
-### Question 3
-
-Give three examples of LANs.
-
-### Question 4
-
-Give three examples of WANs.
-
-### Question 5
-
-Explain why the internet is considered a WAN.
-
-### Question 6
-
-Compare and contrast LAN and WAN in terms of coverage, ownership, speed, and security.
-
-### Question 7
-
-A school has a local file server and printers. Explain how a LAN helps.
-
-### Question 8
-
-A bank connects ATMs and branches across a country. Explain why this is a WAN.
-
-### Question 9
-
-Explain why Wi-Fi does not automatically mean WAN.
-
-### Question 10
-
-Explain two advantages and two disadvantages of using a WAN for a company.
+**Review from memory** · [Review: Define LAN](../exam-practice/a1-a2-practice#review-de476ac431)
 
 ---
 
@@ -1464,59 +1407,7 @@ A VPN can allow the teacher to access private school network resources over the 
 
 ---
 
-## 33. Independent practice
-### Independent practice part A: Concept Explanation
-
-In 5-6 sentences, explain the difference between LAN and WAN using a school example.
-
----
-
-### Independent practice part B: Comparison Table
-
-Create a table comparing LAN and WAN using:
-
-```text
-coverage
-ownership
-speed
-latency
-cost
-security
-examples
-```
-
----
-
-### Independent practice part C: Scenario Analysis
-
-A company has one office in Melbourne, one in Tokyo, and one in London.
-
-Explain:
-
-```text
-1. what type of network connects computers within each office
-2. what type of network connects the offices together
-3. two benefits of this setup
-4. two risks or challenges
-```
-
----
-
-### Independent practice part D: Misconception Correction
-
-Correct these statements:
-
-```text
-WAN means wireless area network.
-A LAN cannot have many devices.
-The internet is a LAN.
-Wi-Fi always means WAN.
-A LAN is always secure.
-```
-
----
-
-## 34. One-page Revision Summary
+## One-page Revision Summary
 
 | Point | Summary |
 |---|---|
@@ -1539,9 +1430,9 @@ A LAN is always secure.
 
 ---
 
-## 35. Quick Self-test
+## Quick Self-test
 
-Before moving on, students should be able to answer these:
+Cover the [revision summary](#one-page-revision-summary). Answer from memory, then use the summary to check your terms.
 
 1. What does LAN stand for?
 2. What does WAN stand for?

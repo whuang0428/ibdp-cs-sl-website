@@ -4,44 +4,9 @@ outline: [2, 2]
 
 # Secondary Storage
 
-## 1. Lesson Goals
-
-By the end of this lesson, students should be able to:
-
-- explain what secondary storage is
-- distinguish secondary storage from primary memory
-- explain why computers need secondary storage
-- describe common types of secondary storage
-- compare SSD, HDD, optical storage, flash storage, and cloud storage
-- explain storage characteristics such as capacity, speed, portability, durability, and cost
-- choose suitable storage for different scenarios
-- explain backup and archiving at a basic level
-- explain how storage choice affects performance and reliability
-- avoid common misconceptions about storage
-- answer exam-style questions about secondary storage
-
----
-
-## 2. Syllabus Mapping
-
-| Item | Detail |
-|---|---|
-| Unit | A1 Computer Fundamentals |
-| Label | SL Core |
-| Main skill | Understanding long-term storage devices and storage choices |
-| Connected topics | Computer hardware, primary memory, operating systems, backup, cloud computing, databases |
-| Practical focus | Choosing suitable storage media for real-world scenarios |
-| Exam relevance | Definitions, comparisons, scenario recommendations, advantages and disadvantages |
-
-::: tip Learning Focus
-Secondary storage stores data and programs long term. It is usually non-volatile, meaning data remains when power is turned off.
-:::
-
----
+**SL · A1.1.7** · [Checklist](#core-checklist) · [Details](#detailed-explanations-and-worked-examples) · [Try it](#independent-practice) · [Recap](#one-page-revision-summary)
 
 ## Start here: storage keeps data long term
-
-[Detailed explanations](#detailed-explanations-and-worked-examples) · [Find the syllabus skill](../course-overview/syllabus-checklist)
 
 Secondary storage keeps data even when the power is off.
 
@@ -141,9 +106,26 @@ NAS is a storage device or system on a network; cloud storage is a service deliv
 
 ---
 
+## Syllabus mapping
+
+| Item | Detail |
+|---|---|
+| Unit | A1 Computer Fundamentals |
+| Label | SL Core |
+| Main skill | Understanding long-term storage devices and storage choices |
+| Connected topics | Computer hardware, primary memory, operating systems, backup, cloud computing, databases |
+| Practical focus | Choosing suitable storage media for real-world scenarios |
+| Exam relevance | Definitions, comparisons, scenario recommendations, advantages and disadvantages |
+
+::: tip Learning Focus
+Secondary storage stores data and programs long term. It is usually non-volatile, meaning data remains when power is turned off.
+:::
+
+---
+
 ## Detailed explanations and worked examples
 
-Use these sections when you need another explanation or a different example. For a first pass, complete the core route above and then attempt the practice below.
+Use the examples below for extra help, or [try the independent practice](#independent-practice) now.
 
 ### 3. Key Terms
 
@@ -1032,51 +1014,19 @@ Because USB drives are easy to lose. Encryption protects the data if someone una
 
 ---
 
-## 27. Independent Practice
+## Independent practice
 
-### Question 1
+### A1.1.7 — Recording a field trip {#practice-a1-1-7}
 
-Define secondary storage.
+A film club edits on a laptop, takes a copy to a venue with no internet and shares recordings with three editors back at school. Choose a storage device for each stage and explain one risk.
 
-### Question 2
+<details><summary>Check your answer</summary>
 
-Explain why secondary storage is needed.
+An internal SSD supports fast access while editing. An external SSD or flash drive works offline at the venue. Network-attached storage (NAS) gives editors a shared location on the school network. A lost drive or a failed NAS could destroy the only copy, so keep an independent backup and check that files can be restored.
 
-### Question 3 (Review)
+</details>
 
-[Review: Compare and contrast RAM and secondary storage](./primary-memory#review-a7b50cc4f9). Attempt the linked question again from memory before checking the explanation. This returns to the original exercise rather than introducing a new question.
-
----
-
-### Question 4 (Review)
-
-[Review: Compare and contrast SSD and HDD](#review-3cf3dba2e3). Attempt the linked question again from memory before checking the explanation. This returns to the original exercise rather than introducing a new question.
-
----
-
-### Question 5
-
-Give two advantages and two disadvantages of cloud storage.
-
-### Question 6
-
-Choose suitable storage for a video editing workstation and justify your answer.
-
-### Question 7
-
-Choose suitable storage for long-term school record archiving and justify your answer.
-
-### Question 8
-
-Explain the difference between backup and archive.
-
-### Question 9
-
-Explain how storage can affect system performance.
-
-### Question 10
-
-Explain two security risks related to storage devices.
+**Review from memory** · [Review: Compare and contrast RAM and secondary storage](./primary-memory#review-a7b50cc4f9) · [Review: Compare and contrast SSD and HDD](#review-3cf3dba2e3)
 
 ---
 
@@ -1214,60 +1164,7 @@ how restore is tested
 
 ---
 
-## 30. Independent practice
-### Independent practice part A: Concept Explanation
-
-In 5-6 sentences, explain what secondary storage is and why it is needed.
-
----
-
-### Independent practice part B: Comparison Table
-
-Create a comparison table for:
-
-```text
-SSD
-HDD
-USB flash drive
-cloud storage
-magnetic tape
-```
-
-Include:
-
-```text
-capacity
-speed
-portability
-cost
-best use
-```
-
----
-
-### Independent practice part C: Scenario Recommendation
-
-Recommend suitable storage for each:
-
-```text
-1. a laptop used for programming
-2. a school server backup
-3. a camera
-4. a large video archive
-5. sharing documents between home and school
-```
-
-Explain each choice.
-
----
-
-### Independent practice part D: Written Answer
-
-Explain why backup and storage security are important when storing personal data.
-
----
-
-## 31. One-page Revision Summary
+## One-page Revision Summary
 
 | Point | Summary |
 |---|---|
@@ -1289,9 +1186,9 @@ Explain why backup and storage security are important when storing personal data
 
 ---
 
-## 32. Quick Self-test
+## Quick Self-test
 
-Before moving on, students should be able to answer these:
+Cover the [revision summary](#one-page-revision-summary). Answer from memory, then use the summary to check your terms.
 
 1. What is secondary storage?
 2. Why is secondary storage needed?

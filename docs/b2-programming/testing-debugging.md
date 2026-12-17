@@ -4,41 +4,9 @@ outline: [2, 2]
 
 # Testing and Debugging
 
-## 1. Lesson Goals
-
-By the end of this lesson, students should be able to:
-
-- explain the difference between testing and debugging
-- distinguish syntax errors, runtime errors, and logic errors
-- design normal, boundary, invalid, and extreme test data
-- create a test table with expected and actual results
-- use trace tables to find logic errors
-- identify common Java programming errors
-- explain why testing is needed before a program is used
-- write exam-style answers about testing, debugging, and error correction
-
----
-
-## 2. Syllabus Mapping
-
-| Item | Detail |
-|---|---|
-| Unit | B2 Programming |
-| Label | SL Core |
-| Main skill | Checking, finding, and fixing errors in programs |
-| Connected topics | Variables, data types, selection, loops, arrays, searching, sorting |
-| Programming language focus | learning pseudocode + Java |
-| Exam relevance | Test data design, trace tables, error classification, debugging explanation |
-
-::: tip Learning Focus
-Testing is not just “running the program once”. Good testing uses carefully chosen data to check whether the program works correctly in normal, boundary, and invalid situations.
-:::
-
----
-
 ## Start here: testing finds problems, debugging fixes them
 
-[Detailed explanations](#detailed-explanations-and-worked-examples) · [Find the syllabus skill](../course-overview/syllabus-checklist)
+[Run the example](#run-example) · [Try it](#independent-practice) · [Detailed explanations](#detailed-explanations-and-worked-examples) · [Find the syllabus skill](../course-overview/syllabus-checklist)
 
 Testing checks whether a program works as expected.
 
@@ -47,6 +15,35 @@ Debugging is the process of finding and fixing errors.
 First understand what kind of test data to use, then learn how to explain errors and fixes. In exam questions, the key skill is linking a test case or error to the program behaviour.
 
 ---
+
+## Run a failing test
+
+Admission costs 3 dollars for ages 12 and over. Younger visitors pay 1 dollar. First write the expected prices for ages 11, 12 and 13 on paper. Run the program and compare each line with your prediction.
+
+<p id="run-example"><em>Debugging exercise · Admission.java</em></p>
+
+```java
+public class Admission {
+    static int price(int age) {
+        if (age > 12) {
+            return 3;
+        }
+        return 1;
+    }
+
+    public static void main(String[] args) {
+        System.out.println(price(11));
+        System.out.println(price(12));
+        System.out.println(price(13));
+    }
+}
+```
+
+<details><summary>Locate the fault and retest</summary>
+
+Expected prices are 1, 3 and 3. The program prints 1, 1 and 3. For age 12, `12 > 12` is false. Change the condition to `age >= 12`. Repeat **all three** tests to check the boundary and both sides.
+
+</details>
 
 ## Testing workflow
 
@@ -130,9 +127,42 @@ When you meet a debugging or trace question, use this order:
 
 ---
 
+<details>
+<summary>Lesson goals and syllabus mapping</summary>
+
+### 1. Lesson Goals
+
+By the end of this lesson, students should be able to:
+
+- explain the difference between testing and debugging
+- distinguish syntax errors, runtime errors, and logic errors
+- design normal, boundary, invalid, and extreme test data
+- create a test table with expected and actual results
+- use trace tables to find logic errors
+- identify common Java programming errors
+- explain why testing is needed before a program is used
+- write exam-style answers about testing, debugging, and error correction
+
+### 2. Syllabus Mapping
+
+| Item | Detail |
+|---|---|
+| Unit | B2 Programming |
+| Label | SL Core |
+| Main skill | Checking, finding, and fixing errors in programs |
+| Connected topics | Variables, data types, selection, loops, arrays, searching, sorting |
+| Programming language focus | learning pseudocode + Java |
+| Exam relevance | Test data design, trace tables, error classification, debugging explanation |
+
+::: tip Learning Focus
+Testing is not just “running the program once”. Good testing uses carefully chosen data to check whether the program works correctly in normal, boundary, and invalid situations.
+:::
+
+</details>
+
 ## Detailed explanations and worked examples
 
-Use these sections when you need another explanation or a different example. For a first pass, complete the core route above and then attempt the practice below.
+Ready to try it? [Go to independent practice](#independent-practice). If you need another explanation or a worked example, keep reading.
 
 ### 3. Key Terms
 
@@ -174,6 +204,8 @@ debugging = 找出问题并修复
 
 例如，一个程序应该判断成绩是否通过：
 
+*Debugging exercise · fragment*
+
 ```java
 if (mark > 50) {
     System.out.println("Pass");
@@ -208,6 +240,8 @@ debugging = finding the problem and fixing it
 ```
 
 For example, a program should decide whether a mark is a pass:
+
+*Debugging exercise · fragment*
 
 ```java
 if (mark > 50) {
@@ -289,6 +323,8 @@ A syntax error happens when the program breaks the grammar rules of the language
 
 ##### Syntax error example
 
+*Debugging exercise · fragment*
+
 ```java
 System.out.println("Hello")
 ```
@@ -300,6 +336,8 @@ Missing semicolon
 ```
 
 Corrected:
+
+*Inside main · fragment*
 
 ```java
 System.out.println("Hello");
@@ -321,6 +359,8 @@ A runtime error happens while the program is running.
 
 ##### Runtime error example: divide by zero
 
+*Debugging exercise · fragment*
+
 ```java
 int result = 10 / 0;
 ```
@@ -328,6 +368,8 @@ int result = 10 / 0;
 The program compiles, but crashes when this line runs.
 
 ##### Runtime error example: array index out of bounds
+
+*Debugging exercise · fragment*
 
 ```java
 int[] values = {2, 4, 6};
@@ -349,6 +391,8 @@ Index `3` does not exist.
 A logic error happens when the program runs but gives the wrong result.
 
 ##### Logic error example
+
+*Debugging exercise · fragment*
 
 ```java
 int mark = 50;
@@ -373,6 +417,8 @@ Pass
 ```
 
 Corrected condition:
+
+*Syntax fragment · read only*
 
 ```java
 if (mark >= 50) {
@@ -505,6 +551,8 @@ Boundary test data example: this bug appears because the boundary values are inc
 
 #### Problem Code
 
+*Debugging exercise · fragment*
+
 ```java
 int mark = 100;
 
@@ -537,6 +585,8 @@ A valid mark is from 0 to 100 inclusive.
 
 The code uses:
 
+*Debugging exercise · fragment*
+
 ```java
 mark > 0 && mark < 100
 ```
@@ -544,6 +594,8 @@ mark > 0 && mark < 100
 This excludes 0 and 100.
 
 #### Corrected Code
+
+*Inside main · fragment*
 
 ```java
 if (mark >= 0 && mark <= 100) {
@@ -560,6 +612,8 @@ if (mark >= 0 && mark <= 100) {
 Runtime error example: this bug happens when the loop tries to access an array index that does not exist.
 
 #### Problem Code
+
+*Debugging exercise · fragment*
 
 ```java
 int[] values = {3, 6, 9};
@@ -585,6 +639,8 @@ But the loop condition `i <= values.length` allows `i` to become 3.
 
 Then the program tries:
 
+*Debugging exercise · fragment*
+
 ```java
 values[3]
 ```
@@ -592,6 +648,8 @@ values[3]
 This index does not exist.
 
 #### Corrected Code
+
+*Inside main · fragment*
 
 ```java
 for (int i = 0; i < values.length; i++) {
@@ -608,6 +666,8 @@ Debugging trace example: this trace table shows where the total first follows th
 #### Problem Code
 
 This code should calculate the total of values greater than 5.
+
+*Debugging exercise · fragment*
 
 ```java
 int[] values = {2, 8, 4, 10};
@@ -655,17 +715,23 @@ Expected output:
 
 The condition is wrong:
 
+*Debugging exercise · fragment*
+
 ```java
 values[i] < 5
 ```
 
 It should be:
 
+*Syntax fragment · read only*
+
 ```java
 values[i] > 5
 ```
 
 #### Corrected Code
+
+*Inside main · fragment*
 
 ```java
 if (values[i] > 5) {
@@ -723,6 +789,8 @@ Defensive programming means writing code that expects possible problems.
 
 #### Example: Avoid Divide by Zero
 
+*Inside main · fragment*
+
 ```java
 if (divisor != 0) {
     result = number / divisor;
@@ -733,6 +801,8 @@ if (divisor != 0) {
 ```
 
 #### Example: Check Array Index
+
+*Inside main · fragment*
 
 ```java
 if (index >= 0 && index < values.length) {
@@ -752,6 +822,8 @@ It can prevent runtime errors and make the program more robust.
 
 ### Practice 1: Identify Error Type
 
+*Debugging exercise · fragment*
+
 ```java
 System.out.println("Hello")
 ```
@@ -763,6 +835,8 @@ This is a syntax error because the semicolon is missing.
 
 Corrected:
 
+*Inside main · fragment*
+
 ```java
 System.out.println("Hello");
 ```
@@ -772,6 +846,8 @@ System.out.println("Hello");
 ---
 
 ### Practice 2: Identify Error Type
+
+*Debugging exercise · fragment*
 
 ```java
 int[] data = {5, 10, 15};
@@ -788,6 +864,8 @@ This is a runtime error because the program tries to access index 3, but valid i
 ---
 
 ### Practice 3: Logic Error
+
+*Debugging exercise · fragment*
 
 ```java
 int mark = 50;
@@ -807,6 +885,8 @@ Assume 50 is a pass mark. What is wrong?
 The condition should be `mark >= 50`, not `mark > 50`.
 
 Corrected:
+
+*Inside main · fragment*
 
 ```java
 if (mark >= 50) {
@@ -845,6 +925,8 @@ A program accepts age from 0 to 120 inclusive. Choose:
 
 ### Practice 5: Debug Array Loop
 
+*Debugging exercise · fragment*
+
 ```java
 int[] values = {2, 4, 6};
 
@@ -859,6 +941,8 @@ for (int i = 0; i <= values.length; i++) {
 The condition should be `i < values.length`, not `i <= values.length`.
 
 Corrected:
+
+*Inside main · fragment*
 
 ```java
 for (int i = 0; i < values.length; i++) {
@@ -899,84 +983,37 @@ Fill expected results.
 
 ---
 
-## 18. Independent Practice
+## 18. Independent practice {#independent-practice}
 
-### Question 1
+### B2.1.4 · Find the missing free ride {#practice-b2-1-4}
 
-Define testing and debugging.
+Riders aged 5 or younger travel free. The program charges everyone else 3 credits. It assumes a non-negative age. Choose tests on either side of the boundary, find the first mismatch, then use a breakpoint or diagnostic output to explain and fix it.
 
-### Question 2
-
-Give one example of a syntax error, runtime error, and logic error.
-
-### Question 3
-
-A program accepts a quantity from 1 to 50 inclusive. Create a test table with:
-
-- normal test data
-- lower boundary
-- upper boundary
-- just below lower boundary
-- just above upper boundary
-
-### Question 4
-
-Find and correct the error:
+*Debugging exercise · fragment*
 
 ```java
-String name = "Alice";
-
-if (name == "Alice") {
-    System.out.println("Found");
+int age = 5;
+int fare = 3;
+if (age < 5) {
+    fare = 0;
 }
+System.out.println(fare);
 ```
 
-### Question 5
+<details>
+<summary>Compare the expected and observed values</summary>
 
-Find and correct the error:
+| Age | Expected | Before the fix | After the fix |
+|---:|---:|---:|---:|
+| 4 | 0 | 0 | 0 |
+| 5 | 0 | 3 | 0 |
+| 6 | 3 | 3 | 3 |
 
-```java
-int[] values = {1, 2, 3};
+Pause at the `if` statement. Inspect `age` and `fare`, then step once. With `age = 5` the program skips the assignment because `5 < 5` is false. You can also print `System.out.println(age + " " + (age < 5));` just before the decision to see `5 false`.
 
-for (int i = 1; i <= values.length; i++) {
-    System.out.println(values[i]);
-}
-```
+Use `if (age <= 5)`. Remove the diagnostic line, recompile and repeat all three tests. This is a logic error. Compilation succeeded, but the original rule excluded one eligible age.
 
-### Question 6
-
-Trace the code and find the logic error:
-
-```java
-int[] scores = {40, 55, 70};
-int passCount = 0;
-
-for (int i = 0; i < scores.length; i++) {
-    if (scores[i] > 50) {
-        passCount++;
-    }
-}
-
-System.out.println(passCount);
-```
-
-Assume a pass mark is 50 or above.
-
-### Question 7
-
-Write Java code that checks whether an index is valid before accessing an array.
-
-### Question 8
-
-Explain why boundary testing is important.
-
-### Question 9
-
-Explain why actual result and expected result should both be recorded.
-
-### Question 10
-
-Create a trace table for a loop that calculates a total.
+</details>
 
 ---
 
@@ -1021,6 +1058,8 @@ Marks awarded for including normal, boundary, and invalid data, and for giving c
 
 Identify the error type and explain the cause.
 
+*Debugging exercise · fragment*
+
 ```java
 int[] values = {10, 20, 30};
 System.out.println(values[3]);
@@ -1039,6 +1078,8 @@ This is a runtime error because the program may compile but fails when it runs. 
 
 A program should count marks that are 50 or above. The code is:
 
+*Debugging exercise · fragment*
+
 ```java
 if (mark > 50) {
     count++;
@@ -1051,6 +1092,8 @@ Explain the logic error and correct it.
 <summary>Mark Scheme Style Answer</summary>
 
 The logic error is that the condition uses `mark > 50`, so a mark of exactly 50 is not counted. If 50 is a pass mark, the condition should include 50. The corrected condition is:
+
+*Inside main · fragment*
 
 ```java
 if (mark >= 50) {
@@ -1077,72 +1120,7 @@ A trace table records the values of variables step by step as a program or algor
 
 ---
 
-## 20. Independent practice
-### Independent practice part A: Test Table
-
-Create a test table for a program that accepts a password length from 8 to 20 characters inclusive.
-
-Include:
-
-- normal value
-- lower boundary
-- upper boundary
-- just below lower boundary
-- just above upper boundary
-- extreme value
-
----
-
-### Independent practice part B: Debug Code
-
-Find and fix all errors:
-
-```java
-int[] marks = {50, 72, 43, 90};
-int count = 0;
-
-for (int i = 0; i <= marks.length; i++) {
-    if (marks[i] > 50) {
-        count = count + 1;
-    }
-}
-
-System.out.println(count);
-```
-
-Assume 50 is a pass mark.
-
----
-
-### Independent practice part C: Explanation
-
-In 4-5 sentences, explain the difference between syntax, runtime, and logic errors.
-
----
-
-### Independent practice part D: Trace
-
-Trace this code:
-
-```java
-int total = 0;
-
-for (int i = 1; i <= 4; i++) {
-    total = total + i;
-}
-
-System.out.println(total);
-```
-
-Create a trace table with columns:
-
-```text
-i, total before, total after
-```
-
----
-
-## 21. One-page Revision Summary
+## 20. One-page Revision Summary
 
 | Point | Summary |
 |---|---|
@@ -1163,17 +1141,21 @@ i, total before, total after
 
 ---
 
-## 22. Quick Self-test
+## 21. Quick Self-test
 
-Before finishing this topic, students should be able to answer these:
+Answer from memory, then check your reasoning.
 
-1. What is testing?
-2. What is debugging?
-3. What is a syntax error?
-4. What is a runtime error?
-5. What is a logic error?
-6. Why is boundary testing important?
-7. What is the difference between expected and actual result?
-8. How can a trace table help find a bug?
-9. Why is `i < array.length` safer than `i <= array.length`?
-10. Why should a program test invalid input?
+1. What is debugging?
+2. Why is boundary testing important?
+3. What is the difference between expected and actual result?
+4. How can a trace table help find a bug?
+
+<details>
+<summary>Check your answers</summary>
+
+1. Locate the cause of a fault, correct it and repeat the tests.
+2. A comparison using the wrong operator often fails exactly at a limit.
+3. The expected result comes from the specification. The actual result is what the program produced.
+4. Find the first row where a value differs from the prediction, then inspect the statement that changed it.
+
+</details>

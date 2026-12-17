@@ -8,6 +8,8 @@ import InsertionSortVisualizer from '../.vitepress/components/demos/InsertionSor
 
 # Insertion Sort Visualizer
 
+[Lesson · Sorting](../b2-programming/sorting) · [Run the demo](#interactive-demo) · [Test yourself](#quick-practice)
+
 ::: info Study scope
 Optional sorting comparison. The SL required sorting algorithms are bubble sort and selection sort.
 :::
@@ -89,3 +91,4 @@ Insertion sort can work well when the data is already almost sorted, because few
 
 </details>
 
+[Apply this in the lesson practice](../b2-programming/sorting#independent-practice) · [All demos](./)

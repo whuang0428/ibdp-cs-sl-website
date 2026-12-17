@@ -4,61 +4,13 @@ outline: [2, 2]
 
 # Training, Testing and Validation
 
+**Further study / HL** · [Checklist](#study-checklist) · [Details](#detailed-explanations-and-worked-examples) · [Try it](#independent-practice) · [Recap](#one-page-revision-summary)
+
 ::: info Study scope
 This page develops training, validation and evaluation beyond the SL description of learning approaches. Use it as supporting project knowledge or HL preparation after the [SL route](./).
 :::
 
-## Page map
-
-- [Lesson goals](#_1-lesson-goals)
-- [Syllabus mapping](#_2-syllabus-mapping)
-- [Core checklist](#study-checklist)
-- [Key terms and detailed lesson](#_3-key-terms)
-
----
-
-## 1. Lesson Goals
-
-By the end of this lesson, students should be able to:
-
-- explain why a machine learning dataset is split into different parts
-- define training data, validation data, and testing data
-- explain the purpose of each data split
-- distinguish training, validation, and testing
-- explain why a model should be tested on unseen data
-- explain the basic machine learning workflow using data splits
-- identify problems caused by testing on training data
-- explain overfitting and underfitting at a preview level
-- explain generalization
-- explain why validation data is used to choose or tune a model
-- explain why the test set should be kept separate until final evaluation
-- identify common data splitting mistakes
-- apply data splitting to classification and regression examples
-- connect training/testing/validation to model evaluation, fairness, and real-world use
-- answer exam-style questions about training, testing, and validation
-
----
-
-## 2. Syllabus Mapping
-
-| Item | Detail |
-|---|---|
-| Unit | A4 Machine Learning |
-| Label | Further study / HL |
-| Main skill | Understanding how datasets are split to train and evaluate machine learning models fairly |
-| Connected topics | ML fundamentals, data/features/labels, supervised learning, classification/regression, model evaluation, overfitting/underfitting |
-| Practical focus | Explaining why unseen data is needed for reliable evaluation |
-| Exam relevance | Definitions, data split purpose, workflow, generalization, overfitting, testing mistakes |
-
-::: tip Learning Focus
-Training data is used to teach the model. Validation data is used to tune or choose the model. Testing data is used only at the end to evaluate how well the final model performs on unseen data.
-:::
-
----
-
 ## Start here: why split the data?
-
-[Detailed explanations](#detailed-explanations-and-worked-examples) · [Find the syllabus skill](../course-overview/syllabus-checklist)
 
 A machine learning model should not be judged only on the data it learned from.
 
@@ -147,9 +99,26 @@ When answering a dataset split or training/testing question, use this order:
 
 ---
 
+## Syllabus mapping
+
+| Item | Detail |
+|---|---|
+| Unit | A4 Machine Learning |
+| Label | Further study / HL |
+| Main skill | Understanding how datasets are split to train and evaluate machine learning models fairly |
+| Connected topics | ML fundamentals, data/features/labels, supervised learning, classification/regression, model evaluation, overfitting/underfitting |
+| Practical focus | Explaining why unseen data is needed for reliable evaluation |
+| Exam relevance | Definitions, data split purpose, workflow, generalization, overfitting, testing mistakes |
+
+::: tip Learning Focus
+Training data is used to teach the model. Validation data is used to tune or choose the model. Testing data is used only at the end to evaluate how well the final model performs on unseen data.
+:::
+
+---
+
 ## Detailed explanations and worked examples
 
-Use these sections when you need another explanation or a different example. For a first pass, complete the core route above and then attempt the practice below.
+Use the examples below for extra help, or [try the independent practice](#independent-practice) now.
 
 ### 3. Key Terms
 
@@ -1264,49 +1233,19 @@ Because unseen test data gives a more reliable estimate of how the model will pe
 
 ---
 
-## 37. Independent Practice
+## Independent practice
 
-### Question 1
+### A model for handwritten digits
 
-Define training data.
+A team has 1,000 labelled images. Suggest a split for training, tuning and final evaluation. Why should photographs of the same written digit stay in one split?
 
-### Question 2
+<details><summary>Check your answer</summary>
 
-Define validation data.
+A possible allocation is 700 training, 150 validation and 150 test images. Learn model parameters from training data, choose settings using validation data and reserve the test set for the final evaluation. Near-duplicates across splits could inflate results through memorization.
 
-### Question 3
+</details>
 
-Define testing data.
-
-### Question 4
-
-Explain why data is split before training and evaluation.
-
-### Question 5
-
-Explain why testing on training data is a problem.
-
-### Question 6 (Review)
-
-[Review: Explain generalization](./overfitting-underfitting#review-8495c6c8df). Attempt the linked question again from memory before checking the explanation. This returns to the original exercise rather than introducing a new question.
-
----
-
-### Question 7
-
-Explain overfitting using training and testing scores.
-
-### Question 8
-
-Explain underfitting using training and testing scores.
-
-### Question 9
-
-Explain data leakage and give one example.
-
-### Question 10
-
-Explain why a model should still be monitored after deployment.
+**Review from memory** · [Review: Explain generalization](./overfitting-underfitting#review-8495c6c8df)
 
 ---
 
@@ -1377,67 +1316,7 @@ The test data may not be representative of current real-world conditions, for ex
 
 ---
 
-## 39. Independent practice
-### Independent practice part A: Concept Explanation
-
-In 6-8 sentences, explain why training, validation, and testing data are separated.
-
----
-
-### Independent practice part B: Scenario
-
-Choose one ML task:
-
-```text
-spam detection
-house price prediction
-student risk prediction
-fraud detection
-delivery time prediction
-game match prediction
-```
-
-Describe:
-
-```text
-features
-label
-training data use
-validation data use
-testing data use
-one possible data leakage risk
-```
-
----
-
-### Independent practice part C: Result Interpretation
-
-Explain what each result suggests:
-
-```text
-1. training accuracy 96%, testing accuracy 94%
-2. training accuracy 99%, testing accuracy 65%
-3. training accuracy 58%, testing accuracy 55%
-4. validation accuracy improves but final test accuracy is low
-```
-
----
-
-### Independent practice part D: Misconception Correction
-
-Correct these statements:
-
-```text
-Testing data is used to train the model.
-Validation data and testing data always mean exactly the same thing.
-High training accuracy always proves the model works well.
-The test set can be used many times to improve the model.
-Data leakage improves the trustworthiness of evaluation.
-```
-
----
-
-## 40. One-page Revision Summary
+## One-page Revision Summary
 
 | Point | Summary |
 |---|---|
@@ -1461,9 +1340,9 @@ Data leakage improves the trustworthiness of evaluation.
 
 ---
 
-## 41. Quick Self-test
+## Quick Self-test
 
-Before moving on, students should be able to answer these:
+Cover the [revision summary](#one-page-revision-summary). Answer from memory, then use the summary to check your terms.
 
 1. What is training data?
 2. What is validation data?

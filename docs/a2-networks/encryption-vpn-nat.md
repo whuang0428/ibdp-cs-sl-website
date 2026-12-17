@@ -4,54 +4,9 @@ outline: [2, 2]
 
 # Encryption, VPN and NAT
 
-## Page map
-
-- [Lesson goals](#_1-lesson-goals)
-- [Syllabus mapping](#_2-syllabus-mapping)
-- [Core checklist](#core-checklist)
-- [Key terms and detailed lesson](#_3-key-terms)
-
----
-
-## 1. Lesson Goals
-
-By the end of this lesson, students should be able to:
-
-- explain what encryption is
-- distinguish plaintext and ciphertext
-- explain the role of encryption keys
-- distinguish symmetric and asymmetric encryption at a basic level
-- explain how HTTPS protects web traffic
-- explain what a VPN is and why it is used
-- explain advantages and limitations of VPNs
-- explain what NAT is and why it is used
-- distinguish private and public IP addresses
-- explain how NAT allows multiple local devices to share one public IP address
-- compare encryption, VPN and NAT
-- answer exam-style questions about encryption, VPN and NAT
-
----
-
-## 2. Syllabus Mapping
-
-| Item | Detail |
-|---|---|
-| Unit | A2 Networks |
-| Label | SL Core |
-| Main skill | Understanding secure communication and address translation in networks |
-| Connected topics | TCP/IP, DNS and web access, packet switching, network security, LAN/WAN, routers |
-| Practical focus | HTTPS login, VPN on public Wi-Fi, NAT in home/school networks |
-| Exam relevance | Definitions, comparisons, advantages/limitations, process explanations |
-
-::: tip Learning Focus
-Encryption protects the content of data. A VPN creates an encrypted tunnel through a network. NAT translates private IP addresses to a public IP address so local devices can access the internet.
-:::
-
----
+**SL · A2.4.4** · [Checklist](#core-checklist) · [Details](#detailed-explanations-and-worked-examples) · [Try it](#independent-practice) · [Recap](#one-page-revision-summary)
 
 ## Start here: protect data, connect securely, translate addresses
-
-[Detailed explanations](#detailed-explanations-and-worked-examples) · [Find the syllabus skill](../course-overview/syllabus-checklist)
 
 This page focuses on two common network needs: protecting data during communication and managing internal/private addresses.
 
@@ -192,7 +147,10 @@ The VPN tunnel protects remote access across the public internet. NAT on the rou
 
 ---
 
-## Exam focus
+<details>
+<summary>Exam phrasing, common mistakes and extra questions</summary>
+
+### Exam focus
 
 | Command term | What to write |
 |---|---|
@@ -222,7 +180,7 @@ Better answers explain the exact mechanism: encryption changes plaintext into ci
 
 ---
 
-## Reusable mark-scheme style phrases
+### Reusable mark-scheme style phrases
 
 - "Encryption converts plaintext into ciphertext using a key."
 - "Decryption converts ciphertext back into readable plaintext."
@@ -236,7 +194,7 @@ Better answers explain the exact mechanism: encryption changes plaintext into ci
 
 ---
 
-## Common mistakes table
+### Common mistakes table
 
 | Mistake | Why it is wrong | Better wording |
 |---|---|---|
@@ -251,7 +209,7 @@ Better answers explain the exact mechanism: encryption changes plaintext into ci
 
 ---
 
-## Quick-check questions with short answers
+### Quick-check questions with short answers
 
 1. What is encryption?  
    **Answer:** Converting readable plaintext into unreadable ciphertext using a key.
@@ -285,7 +243,7 @@ Better answers explain the exact mechanism: encryption changes plaintext into ci
 
 ---
 
-## Exam-style practice: encryption, VPN and NAT
+### Exam-style practice: encryption, VPN and NAT
 
 ### Question A [6 marks]
 
@@ -324,7 +282,7 @@ The laptop, phone, and tablet use private IP addresses inside the LAN. When a de
 
 </details>
 
----
+</details>
 
 ## Digital certificates and key management
 
@@ -346,9 +304,26 @@ The certificate helps associate a public key with the named server and supports 
 
 ---
 
+## Syllabus mapping
+
+| Item | Detail |
+|---|---|
+| Unit | A2 Networks |
+| Label | SL Core |
+| Main skill | Understanding secure communication and address translation in networks |
+| Connected topics | TCP/IP, DNS and web access, packet switching, network security, LAN/WAN, routers |
+| Practical focus | HTTPS login, VPN on public Wi-Fi, NAT in home/school networks |
+| Exam relevance | Definitions, comparisons, advantages/limitations, process explanations |
+
+::: tip Learning Focus
+Encryption protects the content of data. A VPN creates an encrypted tunnel through a network. NAT translates private IP addresses to a public IP address so local devices can access the internet.
+:::
+
+---
+
 ## Detailed explanations and worked examples
 
-Use these sections when you need another explanation or a different example. For a first pass, complete the core route above and then attempt the practice below.
+Use the examples below for extra help, or [try the independent practice](#independent-practice) now.
 
 ### 3. Key Terms
 
@@ -1372,47 +1347,19 @@ Encryption protects the content of data. NAT translates addresses and does not e
 
 ---
 
-## 41. Independent Practice
+## Independent practice
 
-### Question 1
+### A2.4.4 — A replacement ticket server {#practice-a2-4-4}
 
-Define encryption.
+A venue installs a new ticket server. A browser reports that the server certificate is for a different domain. Explain why this matters even if traffic is encrypted. Describe the roles of the keys and a sensible response if the private key leaks.
 
-### Question 2
+<details><summary>Check your answer</summary>
 
-Distinguish between plaintext and ciphertext.
+A certificate binds a public key to an identity. The browser checks the domain, validity and trust chain. A mismatch means the intended server's identity has not been established, so a visitor should stop before sending details. During a typical TLS handshake the server proves control of its private key and the parties establish shared session keys. Symmetric encryption then protects bulk traffic. Keep the private key restricted. If exposed, replace it, revoke the affected certificate and issue a new one.
 
-### Question 3
+</details>
 
-Explain the difference between symmetric and asymmetric encryption.
-
-### Question 4
-
-Explain how HTTPS uses encryption to protect web traffic.
-
-### Question 5
-
-Define VPN.
-
-### Question 6
-
-Explain one advantage and one limitation of using a VPN on public Wi-Fi.
-
-### Question 7
-
-Define NAT.
-
-### Question 8
-
-Explain the difference between private and public IP addresses.
-
-### Question 9
-
-Explain how NAT allows several home devices to share one public IP address.
-
-### Question 10 (Review)
-
-[Review: Compare and contrast encryption, VPN and NAT](#review-7496177897). Attempt the linked question again from memory before checking the explanation. This returns to the original exercise rather than introducing a new question.
+**Review from memory** · [Review: Compare and contrast encryption, VPN and NAT](#review-7496177897)
 
 ---
 
@@ -1485,48 +1432,7 @@ Encryption protects the content of data by converting plaintext into ciphertext 
 
 ---
 
-## 43. Independent practice
-### Independent practice part A: Concept Explanation
-
-In 6-8 sentences, explain the difference between encryption, VPN and NAT.
-
----
-
-### Independent practice part B: Comparison Table
-
-Create a table for:
-
-```text
-encryption
-VPN
-NAT
-HTTPS
-```
-
-Include:
-
-```text
-main purpose
-what it protects or changes
-one example
-one limitation
-```
-
----
-
-### Independent practice part C: Scenario
-
-A family has five devices connected to one home router. Explain how NAT allows them to access websites using one public IP address.
-
----
-
-### Independent practice part D: Security Answer
-
-Explain why using a VPN on public Wi-Fi is helpful, but does not make the user completely safe.
-
----
-
-## 44. One-page Revision Summary
+## One-page Revision Summary
 
 | Point | Summary |
 |---|---|
@@ -1550,9 +1456,9 @@ Explain why using a VPN on public Wi-Fi is helpful, but does not make the user c
 
 ---
 
-## 45. Quick Self-test
+## Quick Self-test
 
-Before moving on, students should be able to answer these:
+Cover the [revision summary](#one-page-revision-summary). Answer from memory, then use the summary to check your terms.
 
 1. What is encryption?
 2. What is plaintext?

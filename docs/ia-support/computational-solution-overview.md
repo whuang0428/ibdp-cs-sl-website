@@ -13,7 +13,7 @@
 
 The total is 30 marks. These word allocations are recommendations, not separate limits or a guarantee of marks. The report limit is 2000 words. Use the latest guide and clarifications provided by your school when counting words and packaging evidence.
 
-Submit the main documentation as one PDF with A–E sections and the total word count on its first page. Submit a separate video of no more than five minutes and one appendix PDF containing the full source code and referred-to resources. The appendix is required but is not assessed evidence: place the code excerpts and explanations needed for marks in the report. OOP is not mandatory for the IA; choose an approach suited to your problem.
+Submit the main documentation as one PDF with A–E sections and the total word count on its first page. Submit a separate video of no more than five minutes and one appendix PDF containing the full source code and referred-to resources. The appendix is required but is not assessed evidence: place the code excerpts and explanations needed for marks in the report. Keep the working product locally for testing and recording. The examiner uses the video to assess functionality. See the [submission checklist](./submission-checklist) for the three files. Choose a programming approach suited to the problem. OOP is optional for the IA.
 
 ## 1. What Is a Computational Solution?
 

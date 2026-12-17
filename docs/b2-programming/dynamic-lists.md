@@ -4,15 +4,54 @@ outline: [2, 2]
 
 # ArrayList and Dynamic Lists
 
-::: info Programming practice
-Pseudocode tasks on this page are algorithm-planning drills. Paper 2 programming questions use your chosen Java or Python option. After planning an answer, implement it in that language; use the [integrated practice set](../exam-practice/paper-2-integrated-practice) for paired Java/Python questions.
-:::
+## Start here: size can change
 
-::: info SL core
-This lesson is part of B2 Programming. Study the core checklist first; any implementation material labelled optional is additional practice.
-:::
+[Run the example](#run-example) · [Try it](#independent-practice) · [Detailed explanations](#detailed-explanations-and-worked-examples) · [Find the syllabus skill](../course-overview/syllabus-checklist)
 
-## 1. Lesson Goals
+**B2.2.1–B2.2.2 — SL core.** A Java array has a fixed length after creation; an `ArrayList` can gain or lose elements. Fixed size does not mean immutable: an existing array element can still change.
+
+### Core checklist
+
+- Add, read, update, remove and traverse elements.
+- Distinguish logical size from allocated capacity.
+- Explain memory, resizing and access trade-offs.
+- Choose a structure for a scenario.
+
+Both fixed arrays and dynamic array-backed lists offer efficient indexed access. A dynamic list can reserve spare capacity; growing beyond it may allocate a larger backing area and copy elements. Inserting or removing near the front can shift later elements. A fixed-size structure suits a known number of readings; a dynamic list suits a registration list whose size changes. Neither is always faster for every operation.
+
+<p id="run-example"><em>Complete program · GuestList.java</em></p>
+
+```java
+public class GuestList {
+    public static void main(String[] args) {
+        java.util.ArrayList<String> names = new java.util.ArrayList<>();
+        names.add("Ari");
+        names.add("Bea");
+        names.set(0, "Chen");
+        names.remove(1);
+        for (String name : names) {
+            System.out.println(name); // Chen
+        }
+    }
+}
+```
+
+Run it again without the removal. Predict the two names and their order, then check for Chen followed by Bea.
+
+**Practice:** The list is `[8, 3, 8]`. Explain the difference between removing index 0 and removing the value 3. In Java `ArrayList<Integer>`, `remove(0)` uses an index, while `remove(Integer.valueOf(3))` removes a matching value.
+
+<details><summary>Answer</summary>
+
+Removing index 0 gives `[3, 8]`; removing the value 3 from the original list gives `[8, 8]`. Check the intended operation before tracing later indexes, since removals shift positions.
+
+</details>
+
+---
+
+<details>
+<summary>Lesson goals and syllabus mapping</summary>
+
+### 1. Lesson Goals
 
 By the end of this lesson, students should be able to:
 
@@ -28,9 +67,7 @@ By the end of this lesson, students should be able to:
 - explain why dynamic lists support flexible program design
 - answer exam-style questions about ArrayList and dynamic lists
 
----
-
-## 2. Syllabus Mapping
+### 2. Syllabus Mapping
 
 | Item | Detail |
 |---|---|
@@ -45,61 +82,11 @@ By the end of this lesson, students should be able to:
 A dynamic list can grow or shrink while a program is running. In Java, an `ArrayList` is a common dynamic list structure.
 :::
 
----
-
-## Start here: size can change
-
-[Detailed explanations](#detailed-explanations-and-worked-examples) · [Find the syllabus skill](../course-overview/syllabus-checklist)
-
-**B2.2.1–B2.2.2 — SL core.** A Java array has a fixed length after creation; an ArrayList or Python list supports changing its number of elements. Fixed size does not mean immutable: an existing array element can still change.
-
-### Core checklist
-
-- Add, read, update, remove and traverse elements.
-- Distinguish logical size from allocated capacity.
-- Explain memory, resizing and access trade-offs.
-- Choose a structure for a scenario.
-
-Both fixed arrays and dynamic array-backed lists offer efficient indexed access. A dynamic list can reserve spare capacity; growing beyond it may allocate a larger backing area and copy elements. Inserting or removing near the front can shift later elements. A fixed-size structure suits a known number of readings; a dynamic list suits a registration list whose size changes. Neither is always faster for every operation.
-
-::: code-group
-
-```java
-java.util.ArrayList<String> names = new java.util.ArrayList<>();
-names.add("Ari");
-names.add("Bea");
-names.set(0, "Chen");
-names.remove(1);
-for (String name : names) {
-    System.out.println(name); // Chen
-}
-```
-
-```python
-names = []
-names.append("Ari")
-names.append("Bea")
-names[0] = "Chen"
-names.pop(1)
-for name in names:
-    print(name)  # Chen
-```
-
-:::
-
-**Practice:** The list is `[8, 3, 8]`. Explain the difference between removing index 0 and removing the value 3. In Java `ArrayList<Integer>`, `remove(0)` uses an index, while `remove(Integer.valueOf(3))` removes a matching value. In Python use `pop(0)` versus `remove(3)`.
-
-<details><summary>Answer</summary>
-
-Removing index 0 gives `[3, 8]`; removing the value 3 from the original list gives `[8, 8]`. Check the intended operation before tracing later indexes, since removals shift positions.
-
 </details>
-
----
 
 ## Detailed explanations and worked examples
 
-Use these sections when you need another explanation or a different example. For a first pass, complete the core route above and then attempt the practice below.
+Ready to try it? [Go to independent practice](#independent-practice). If you need another explanation or a worked example, keep reading.
 
 ### 3. Key Terms
 
@@ -143,6 +130,8 @@ list size can change while the program runs
 
 普通 array 往往是固定长度：
 
+*Inside main · fragment*
+
 ```java
 int[] scores = new int[5];
 ```
@@ -151,6 +140,8 @@ int[] scores = new int[5];
 如果后面学生数量变成 6 个，array 本身不能直接变长。
 
 但是 ArrayList 可以动态添加：
+
+*Inside main · import java.util.ArrayList above the class*
 
 ```java
 ArrayList<String> names = new ArrayList<String>();
@@ -161,6 +152,8 @@ names.add("Chen");
 
 现在 list 里有 3 个元素。  
 之后还可以继续：
+
+*Inside main · fragment*
 
 ```java
 names.add("Lina");
@@ -200,6 +193,8 @@ list size can change while the program runs
 
 A normal array often has fixed length:
 
+*Inside main · fragment*
+
 ```java
 int[] scores = new int[5];
 ```
@@ -208,6 +203,8 @@ This array has 5 positions from the start.
 If the number of students later becomes 6, the array itself cannot directly grow.
 
 An ArrayList can add items dynamically:
+
+*Inside main · import java.util.ArrayList above the class*
 
 ```java
 ArrayList<String> names = new ArrayList<String>();
@@ -218,6 +215,8 @@ names.add("Chen");
 
 Now the list has 3 elements.  
 Later, we can still add:
+
+*Inside main · fragment*
 
 ```java
 names.add("Lina");
@@ -292,17 +291,23 @@ In Java, `ArrayList` is a class used to create dynamic lists.
 
 #### Java Import
 
+*Import · place above the class*
+
 ```java
 import java.util.ArrayList;
 ```
 
 #### Create an ArrayList
 
+*Inside main · import java.util.ArrayList above the class*
+
 ```java
 ArrayList<String> names = new ArrayList<String>();
 ```
 
 #### Add Items
+
+*Inside main · fragment*
 
 ```java
 names.add("Ali");
@@ -357,6 +362,8 @@ An array is suitable when the number of elements is known in advance, while an A
 
 #### Java-style Example
 
+*Inside main · import java.util.ArrayList above the class*
+
 ```java
 ArrayList<String> names = new ArrayList<String>();
 
@@ -372,6 +379,8 @@ Result:
 ```
 
 #### Add at Specific Index
+
+*Inside main · fragment*
 
 ```java
 names.add(1, "Lina");
@@ -393,6 +402,8 @@ Adding at a specific index shifts later elements to the right.
 
 Use `get(index)`.
 
+*Inside main · fragment*
+
 ```java
 String firstName = names.get(0);
 ```
@@ -413,6 +424,8 @@ names.get(2) = "Chen"
 
 #### Boundary Error
 
+*Debugging exercise · fragment*
+
 ```java
 names.get(3)
 ```
@@ -430,6 +443,8 @@ Valid indexes:
 ### 11. Updating Items
 
 Use `set(index, newValue)`.
+
+*Inside main · fragment*
 
 ```java
 names.set(1, "Lina");
@@ -459,6 +474,8 @@ The set operation replaces the value stored at a given index.
 
 #### Remove by Index
 
+*Inside main · fragment*
+
 ```java
 names.remove(1);
 ```
@@ -476,6 +493,8 @@ After:
 ```
 
 #### Remove by Value
+
+*Inside main · fragment*
 
 ```java
 names.remove("Ali");
@@ -502,6 +521,8 @@ Removing an element shifts later elements left and changes indexes.
 ### 13. Getting the Size
 
 Use `size()`.
+
+*Inside main · fragment*
 
 ```java
 int numberOfNames = names.size();
@@ -532,6 +553,8 @@ names.size() = 3
 
 #### Java-style For Loop
 
+*Inside main · fragment*
+
 ```java
 for (int index = 0; index < names.size(); index++) {
     System.out.println(names.get(index));
@@ -539,6 +562,8 @@ for (int index = 0; index < names.size(); index++) {
 ```
 
 #### Enhanced For Loop
+
+*Inside main · fragment*
 
 ```java
 for (String name : names) {
@@ -563,6 +588,8 @@ Use `size()` as the loop boundary because the list may change size.
 ### 15. Searching an ArrayList
 
 #### Java-style Example
+
+*Inside main · fragment*
 
 ```java
 boolean found = false;
@@ -627,6 +654,8 @@ OUTPUT passCount
 
 #### Java-style Example
 
+*Inside main · fragment*
+
 ```java
 int passCount = 0;
 
@@ -657,6 +686,8 @@ OUTPUT average
 ```
 
 #### Java-style Example
+
+*Inside main · fragment*
 
 ```java
 int total = 0;
@@ -693,6 +724,8 @@ OUTPUT maximum
 
 #### Java-style Example
 
+*Inside main · fragment*
+
 ```java
 int maximum = scores.get(0);
 
@@ -717,6 +750,8 @@ Removing items while looping can cause skipped elements or index errors.
 
 #### Problem Example
 
+*Debugging exercise · fragment*
+
 ```java
 for (int index = 0; index < names.size(); index++) {
     if (names.get(index).equals("Ali")) {
@@ -729,6 +764,8 @@ After removing, later elements shift left.
 
 #### Safer Approach: Loop Backwards
 
+*Inside main · fragment*
+
 ```java
 for (int index = names.size() - 1; index >= 0; index--) {
     if (names.get(index).equals("Ali")) {
@@ -739,15 +776,19 @@ for (int index = names.size() - 1; index >= 0; index--) {
 
 #### Why Backwards?
 
-Removing an item does not affect indexes of elements that have already been checked.
+Removing index `i` shifts the items to its right one place left. A backwards loop has already checked those items. The items still to check, from `i - 1` down to 0, keep their indexes.
 
 ---
 
 ### 20. ArrayList with Objects
 
+You can return to this section after [classes and objects](../b3-oop/classes-objects).
+
 ArrayList can store objects.
 
 #### Example Class
+
+*Companion file · Student.java*
 
 ```java
 class Student {
@@ -757,6 +798,8 @@ class Student {
 ```
 
 #### ArrayList of Objects
+
+*Inside main · import java.util.ArrayList above the class*
 
 ```java
 ArrayList<Student> students = new ArrayList<Student>();
@@ -786,6 +829,8 @@ In Java, `ArrayList` stores objects, not primitive types directly.
 
 #### Primitive
 
+*Illustration · read only*
+
 ```java
 int
 double
@@ -794,6 +839,8 @@ boolean
 
 #### Wrapper Classes
 
+*Illustration · read only*
+
 ```java
 Integer
 Double
@@ -801,6 +848,8 @@ Boolean
 ```
 
 #### Example
+
+*Inside main · import java.util.ArrayList above the class*
 
 ```java
 ArrayList<Integer> scores = new ArrayList<Integer>();
@@ -1313,97 +1362,39 @@ An array is suitable because the number of months is fixed and known in advance.
 
 ---
 
-## 35. Independent Practice
+## 35. Independent practice {#independent-practice}
 
-### Question 1 (Review)
+### B2.2.1 · Choose storage for a race {#practice-b2-2-1}
 
-[Review: Define dynamic list](#review-3052bd82f2). Attempt the linked question again from memory before checking the explanation. This returns to the original exercise rather than introducing a new question.
+A race has exactly eight timing lanes and an unknown number of entrants. Choose a structure for each. Explain how memory and update costs affect the choices. Write Java code to remove every occurrence of the withdrawn ID `P4` from `[P4, P4, P9]`. Trace what happens after the first removal.
+
+<details>
+<summary>Check the choices and the adjacent duplicates</summary>
+
+Use an 8-element array for the lanes. Its size is known, and each time can be updated directly by index. An `ArrayList` suits entrants because they can join or leave. It may reserve extra storage and copy existing entries when it grows. Removing near the front shifts later elements.
+
+*Inside main · fragment*
+
+```java
+java.util.ArrayList<String> entrants = new java.util.ArrayList<>();
+entrants.add("P4");
+entrants.add("P4");
+entrants.add("P9");
+for (int i = entrants.size() - 1; i >= 0; i--) {
+    if (entrants.get(i).equals("P4")) {
+        entrants.remove(i);
+    }
+}
+System.out.println(entrants);
+```
+
+Index 2 stays. Removing index 1 gives `[P4, P9]`. Index 0 still needs checking, so the second removal leaves `[P9]`. Try an empty list as well. The loop should perform zero iterations and print `[]`.
+
+</details>
 
 ---
 
-### Question 2
-
-Explain two advantages of ArrayList.
-
-### Question 3
-
-Explain two limitations of ArrayList.
-
-### Question 4
-
-Compare and contrast array and ArrayList.
-
-### Question 5
-
-Write pseudocode to add three names to a dynamic list.
-
-### Question 6
-
-Write pseudocode to output every item in a dynamic list.
-
-### Question 7
-
-Write pseudocode to find the largest number in a dynamic list.
-
-### Question 8
-
-Write pseudocode to remove all values below 0 from a dynamic list.
-
-### Question 9
-
-Explain why looping backward can help when removing items.
-
-### Question 10
-
-Give three scenarios where a dynamic list is more suitable than an array.
-
----
-
-## 36. Independent practice
-### Independent practice part A
-
-Explain dynamic lists and ArrayLists in 8-10 sentences using one real scenario.
-
-### Independent practice part B
-
-Write pseudocode for:
-
-```text
-1. add five items to a dynamic list
-2. output all items
-3. count items matching a condition
-4. search for a target item
-5. remove all items below a threshold
-```
-
-### Independent practice part C
-
-Compare and contrast arrays and dynamic lists using:
-
-```text
-size
-access
-add/remove
-memory/overhead
-suitable scenarios
-```
-
-### Independent practice part D
-
-Correct these misconceptions:
-
-```text
-ArrayLists cannot use indexes.
-ArrayLists always have fixed size.
-The last valid index is size.
-ArrayList<int> is standard Java syntax.
-Removing items never changes indexes.
-ArrayLists are always better than arrays.
-```
-
----
-
-## 37. One-page Revision Summary
+## 36. One-page Revision Summary
 
 | Point | Summary |
 |---|---|

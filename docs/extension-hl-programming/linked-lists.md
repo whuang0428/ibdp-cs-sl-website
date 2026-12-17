@@ -1177,98 +1177,78 @@ Set the new node's next reference to the current head, then update head to the n
 
 ---
 
-## 35. Independent Practice
+<a id="_35-independent-practice"></a>
+<a id="_36-independent-practice"></a>
 
-### Question 1 (Review)
+## 35. Independent practice {#independent-practice}
 
-[Review: Define linked list](#review-cf8861e377). Attempt the linked question again from memory before checking the explanation. This returns to the original exercise rather than introducing a new question.
+### Draw a playlist
 
----
+Use a non-circular singly linked list for this HL extension. Draw an empty playlist, one track A and then tracks A, B, C. Show what `head` stores. Insert X at the start, then remove B without losing C.
 
-### Question 2 (Review)
-
-[Review: Define node](#review-198a08ec0d). Attempt the linked question again from memory before checking the explanation. This returns to the original exercise rather than introducing a new question.
-
----
-
-### Question 3
-
-Explain the role of the head reference.
-
-### Question 4
-
-Draw a linked list with three nodes storing `A`, `B`, and `C`.
-
-### Question 5
-
-Write pseudocode to traverse a linked list and output all data values.
-
-### Question 6
-
-Write pseudocode to count the nodes in a linked list.
-
-### Question 7
-
-Explain how to insert a node at the start of a linked list.
-
-### Question 8
-
-Explain how to delete a node from the middle of a linked list.
-
-### Question 9
-
-Compare and contrast a singly linked list and a doubly linked list.
-
-### Question 10
-
-Compare and contrast linked lists and arrays.
-
----
-
-## 36. Independent practice
-### Independent practice part A
-
-Explain linked lists in 8-10 sentences using a playlist as an example.
-
-### Independent practice part B
-
-Draw diagrams for:
+<details>
+<summary>Check the links after each change</summary>
 
 ```text
-1. empty linked list
-2. linked list with one node
-3. linked list with three nodes
-4. insert new node at head
-5. delete middle node
+head → null
+head → A → null
+head → A → B → C → null
+head → X → A → B → C → null
+head → X → A → C → null
 ```
 
-### Independent practice part C
+Each node stores a track and the next reference. The head refers to the first node. Set `X.next = head` before `head = X` to keep the old chain. Remove B by setting `A.next = B.next`. The last node points to null. A circular list would link back to the start.
 
-Write pseudocode for:
+</details>
+
+### Traverse and calculate
+
+The tracks now store durations in seconds. Write pseudocode to output every duration, count tracks, total their duration and report whether a target duration occurs. Trace your solution on `180 → 240 → 150` for target 240, then try an empty list.
+
+<details>
+<summary>Check the loop, totals and empty case</summary>
 
 ```text
-1. traverse a linked list
-2. search for a target value
-3. count all nodes
-4. calculate total of numeric nodes
-5. insert at head
+current ← head
+count ← 0
+total ← 0
+found ← false
+WHILE current ≠ null
+    OUTPUT current.data
+    count ← count + 1
+    total ← total + current.data
+    IF current.data = target THEN
+        found ← true
+    ENDIF
+    current ← current.next
+ENDWHILE
+OUTPUT count, total, found
 ```
 
-### Independent practice part D
+The durations print in playlist order. Expect `3, 570, true`. An empty list prints no durations and gives `0, 0, false`. Continue after a match because the count and total still need the rest of the list.
 
-Correct these misconceptions:
+</details>
 
-```text
-A linked list is accessed by index just like an array.
-The head stores every value in the list.
-The last node points to the first node in every linked list.
-Deleting a node never needs pointer changes.
-Linked lists always use less memory than arrays.
-```
+### Choose a structure
+
+Compare a singly linked list, a doubly linked list and an array. Which would you use for frequent moves to the previous track? Which is better for jumping directly to track 100? Explain the memory cost.
+
+<details>
+<summary>Check your choice</summary>
+
+Both list types store links between nodes. A singly linked node only points forward. A doubly linked node also stores a previous reference, so a player holding the current node can step back directly. An array can access track 100 at index 99. A linked list must follow links to reach that position. Node references cost extra space, so a linked list can use more memory than an array.
+
+</details>
+
+**Recall check.** Answer from memory before opening the linked solutions.
+
+[Review: Define linked list](#review-cf8861e377) · [Review: Define node](#review-198a08ec0d)
 
 ---
 
-## 37. One-page Revision Summary
+<a id="_37-one-page-revision-summary"></a>
+
+## 36. One-page Revision Summary
 
 | Point | Summary |
 |---|---|

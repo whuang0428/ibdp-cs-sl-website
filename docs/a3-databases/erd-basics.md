@@ -4,45 +4,9 @@ outline: [2, 2]
 
 # ERD Basics
 
-## 1. Lesson Goals
-
-By the end of this lesson, students should be able to:
-
-- explain what an ERD is
-- explain why ERDs are used in database design
-- identify entities, attributes, primary keys, foreign keys, and relationships in an ERD
-- distinguish entity, attribute, and relationship
-- explain cardinality at a basic level
-- identify one-to-one, one-to-many, and many-to-many relationships from an ERD
-- convert a simple scenario into entities and relationships
-- convert a simple ERD idea into relational tables
-- explain why many-to-many relationships need a linking table
-- identify common ERD design mistakes
-- apply ERD design to school, library, shop, hospital, and game scenarios
-- answer exam-style questions about ERD basics
-
----
-
-## 2. Syllabus Mapping
-
-| Item | Detail |
-|---|---|
-| Unit | A3 Databases |
-| Label | SL Core |
-| Main skill | Modelling database structure before implementation |
-| Connected topics | Database fundamentals, tables/records/fields, primary/foreign keys, relationships, normalization, SQL |
-| Practical focus | Designing clear relational database structures from scenarios |
-| Exam relevance | Entity identification, attribute selection, relationship/cardinality explanation, table conversion |
-
-::: tip Learning Focus
-An ERD is a planning diagram for a database. It shows entities, their attributes, and the relationships between entities before tables are built.
-:::
-
----
+**SL · A3.2.2** · [Checklist](#core-checklist) · [Details](#detailed-explanations-and-worked-examples) · [Try it](#independent-practice) · [Recap](#one-page-revision-summary)
 
 ## Start here: from scenario to ERD
-
-[Detailed explanations](#detailed-explanations-and-worked-examples) · [Find the syllabus skill](../course-overview/syllabus-checklist)
 
 When an ERD question gives you a written scenario, turn the words into a database design step by step:
 
@@ -51,7 +15,7 @@ When an ERD question gives you a written scenario, turn the words into a databas
 3. Choose the main entities.
 4. Add key attributes for each entity.
 5. Identify relationships between entities.
-6. Decide the cardinality, such as one-to-one, one-to-many, or many-to-many.
+6. Mark the minimum (modality) and maximum (cardinality) at each end. For example, a member may have zero or many loans and a loan must have exactly one member.
 7. Check whether the ERD matches the original scenario.
 
 Keep the focus on database structure: tables, fields, keys, and relationships. An ERD is not a flowchart and not a UML class diagram.
@@ -66,7 +30,7 @@ After studying this page, you should be able to:
 - identify attributes that describe each entity
 - choose a suitable primary key
 - identify relationships between entities
-- decide basic cardinality
+- show cardinality and modality at both ends of a relationship
 - recognize when a link table may be needed
 - explain why an ERD helps database design
 
@@ -132,9 +96,26 @@ For one booking, rooms are `1..1`; for one room, bookings are `0..*`. Put RoomID
 
 ---
 
+## Syllabus mapping
+
+| Item | Detail |
+|---|---|
+| Unit | A3 Databases |
+| Label | SL Core |
+| Main skill | Modelling database structure before implementation |
+| Connected topics | Database fundamentals, tables/records/fields, primary/foreign keys, relationships, normalization, SQL |
+| Practical focus | Designing clear relational database structures from scenarios |
+| Exam relevance | Entity identification, attribute selection, relationship/cardinality explanation, table conversion |
+
+::: tip Learning Focus
+An ERD is a planning diagram for a database. It shows entities, their attributes, and the relationships between entities before tables are built.
+:::
+
+---
+
 ## Detailed explanations and worked examples
 
-Use these sections when you need another explanation or a different example. For a first pass, complete the core route above and then attempt the practice below.
+Use the examples below for extra help, or [try the independent practice](#independent-practice) now.
 
 ### 3. Key Terms
 
@@ -1477,47 +1458,24 @@ In `Order(OrderID, CustomerID, OrderDate)`, what is likely to be the foreign key
 
 ---
 
-## 33. Independent Practice
+## Independent practice
 
-### Question 1
+### A3.2.2 — Draw a repair-shop ERD {#practice-a3-2-2}
 
-Define ERD.
+A customer can register before making a booking. A booking belongs to exactly one customer and needs one or more jobs. A job belongs to just one booking. Draw the ERD and mark the minimum and maximum at both ends of each relationship.
 
-### Question 2
+<details><summary>Check your answer</summary>
 
-Define entity, attribute, and relationship.
+```text
+CUSTOMER ||--------o{ BOOKING
+BOOKING  ||--------|{ JOB
+```
 
-### Question 3
+Read the symbols beside the entity being counted. `||` means exactly one, `o{` means zero or many and `|{` means one or many. A customer can have zero bookings. A booking cannot have zero jobs. The minimum describes modality and the maximum describes cardinality.
 
-Explain why ERDs are useful before creating database tables.
+A possible implementation puts CustomerID in Booking and BookingID in Job as mandatory foreign keys. Ensuring every booking has at least one job also requires a rule when bookings are created or changed.
 
-### Question 4
-
-Identify three possible entities in a school database and three attributes for each.
-
-### Question 5
-
-Explain cardinality and give one example of one-to-many.
-
-### Question 6
-
-Explain why a many-to-many relationship needs a linking table.
-
-### Question 7
-
-Convert this scenario into entities and relationships: customers place orders, and orders contain products.
-
-### Question 8
-
-Draw or describe an ERD for a library loan system.
-
-### Question 9
-
-Explain two common ERD design mistakes.
-
-### Question 10
-
-Explain how an ERD can help reduce data redundancy.
+</details>
 
 ---
 
@@ -1594,64 +1552,7 @@ This design uses repeating attributes `Course1`, `Course2`, and `Course3`, which
 
 ---
 
-## 35. Independent practice
-### Independent practice part A: Concept Explanation
-
-In 6-8 sentences, explain what an ERD is and how it helps database design.
-
----
-
-### Independent practice part B: Scenario ERD
-
-For a library system, identify:
-
-```text
-entities
-attributes
-primary keys
-relationships
-foreign keys
-```
-
-Use at least:
-
-```text
-Book
-Member
-Loan
-```
-
----
-
-### Independent practice part C: Relationship Analysis
-
-For each scenario, identify the cardinality and whether a linking table is needed:
-
-```text
-1. customer places orders
-2. student takes courses
-3. person has passport
-4. order contains products
-5. player joins matches
-```
-
----
-
-### Independent practice part D: Misconception Correction
-
-Correct these statements:
-
-```text
-An ERD is the same as SQL code.
-An entity is one single record only.
-A many-to-many relationship does not need an extra table.
-Cardinality means data type.
-Course1, Course2, Course3 is a flexible way to store student courses.
-```
-
----
-
-## 36. One-page Revision Summary
+## One-page Revision Summary
 
 | Point | Summary |
 |---|---|
@@ -1675,9 +1576,9 @@ Course1, Course2, Course3 is a flexible way to store student courses.
 
 ---
 
-## 37. Quick Self-test
+## Quick Self-test
 
-Before moving on, students should be able to answer these:
+Cover the [revision summary](#one-page-revision-summary). Answer from memory, then use the summary to check your terms.
 
 1. What does ERD stand for?
 2. What is an entity?

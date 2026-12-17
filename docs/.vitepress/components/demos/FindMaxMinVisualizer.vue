@@ -238,15 +238,6 @@
         </p>
       </article>
     </div>
-
-    <details class="exam-box">
-      <summary>Exam-style explanation</summary>
-      <p>
-        To find the maximum or minimum value in an array, the first element can be stored as the current best value.
-        The algorithm then traverses the rest of the array. Each value is compared with the current best value.
-        If the new value is better, the best value and its index are updated. After the loop ends, the best value is output.
-      </p>
-    </details>
   </section>
 </template>
 
@@ -562,8 +553,7 @@ function displayValue(value) {
 .comparison-panel,
 .pseudocode-panel,
 .trace-panel,
-.analysis-card,
-.exam-box {
+.analysis-card {
   border: 1px solid var(--vp-c-divider);
   border-radius: 16px;
   padding: 14px 16px;
@@ -762,15 +752,6 @@ th {
 tr.active {
   background: var(--vp-c-brand-soft);
   font-weight: 900;
-}
-
-.exam-box summary {
-  cursor: pointer;
-  font-weight: 900;
-}
-
-.exam-box p {
-  margin-bottom: 0;
 }
 
 @media (max-width: 850px) {

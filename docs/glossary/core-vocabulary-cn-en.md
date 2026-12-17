@@ -6,56 +6,11 @@ outline: [2, 2]
 
 ## Page map
 
-- [Lesson goals](#_1-lesson-goals)
-- [How to use this page](#_2-how-to-use-this-page)
-- [Bilingual explanation](#_3-bilingual-explanation)
-- [Core answer formula](#_4-core-answer-formula)
+[A1](#a1) · [A2](#a2) · [A3](#a3) · [A4](#a4) · [B1](#b1) · [B2](#b2) · [B3](#b3) · [IA](#ia) · [Practice](#practice)
 
----
+Cover the English column and recall a term. Then explain how it applies in your own example. Some words support optional study. Check [SL skills](../course-overview/syllabus-checklist) for the assessed scope.
 
-## 1. Lesson Goals
-
-By the end of this page, students should be able to:
-
-- recognize important IBDP Computer Science SL vocabulary
-- translate key terms between Chinese and English
-- write clear definitions for common CS terms
-- use mark scheme-style phrases in exam answers
-- distinguish commonly confused terms
-- connect vocabulary to syllabus modules
-- revise vocabulary by topic rather than by random word lists
-- improve vague answers using precise technical wording
-- prepare for written questions, IA documentation, and programming explanations
-
-::: tip Learning Focus
-Do not only memorize translations. For each term, learn the **English term**, **Chinese meaning**, **definition**, and **exam-style sentence**.
-:::
-
----
-
-## 2. How to Use This Page
-
-Use this pattern for each term:
-
-```text
-English term → 中文意思 → simple definition → exam sentence → example
-```
-
-### Example
-
-```text
-Validation
-数据验证
-Checking whether input data follows required rules before it is accepted.
-Validation reduces input errors by rejecting data that does not match the required format or range.
-Example: checking that a mark is between 0 and 100.
-```
-
-This helps students move from understanding the idea to writing a strong exam answer.
-
----
-
-## 3. Bilingual Explanation
+## Bilingual Explanation
 
 <LangBlock>
 <template #cn>
@@ -145,7 +100,7 @@ This helps students write more accurate exam answers.
 
 ---
 
-## 4. Core Answer Formula
+## Core Answer Formula
 
 For most vocabulary questions, use:
 
@@ -169,9 +124,9 @@ A firewall monitors incoming and outgoing network traffic and blocks traffic tha
 
 ---
 
-# A1 Computer Fundamentals
+## A1 Computer Fundamentals {#a1}
 
-## 5. Hardware and Software
+### Hardware and Software
 
 | English Term | 中文 | Simple Meaning | Exam-style Phrase |
 |---|---|---|---|
@@ -180,6 +135,10 @@ A firewall monitors incoming and outgoing network traffic and blocks traffic tha
 | Input device | 输入设备 | device used to enter data | An input device allows data or commands to be entered into a computer. |
 | Output device | 输出设备 | device used to present results | An output device presents processed data to the user. |
 | Processor / CPU | 处理器 / 中央处理器 | executes instructions | The CPU fetches, decodes, and executes instructions. |
+| GPU | 图形处理器 | parallel processor | A GPU can perform many similar calculations at the same time. |
+| Scheduling | 调度 | selecting work for a processor | Round robin gives ready processes a turn for a limited time. |
+| Polling | 轮询 | repeated status checks | The processor repeatedly checks a device for data. |
+| Interrupt | 中断 | signal requesting attention | An interrupt lets a device signal that it needs service. |
 | Memory | 内存 | stores data/instructions currently used | Memory stores data and instructions needed during processing. |
 | Storage | 存储 | keeps data long-term | Secondary storage keeps data even when power is off. |
 | Peripheral | 外围设备 | external device connected to computer | A peripheral is an external device connected to a computer system. |
@@ -188,7 +147,7 @@ A firewall monitors incoming and outgoing network traffic and blocks traffic tha
 
 ---
 
-## 6. CPU and Memory
+### CPU and Memory
 
 | English Term | 中文 | Simple Meaning | Exam-style Phrase |
 |---|---|---|---|
@@ -205,11 +164,13 @@ A firewall monitors incoming and outgoing network traffic and blocks traffic tha
 
 ---
 
-## 7. Data Representation
+### Data Representation
 
 | English Term | 中文 | Simple Meaning | Exam-style Phrase |
 |---|---|---|---|
 | Binary | 二进制 | base-2 number system | Binary uses only 0 and 1 to represent data. |
+| Hexadecimal | 十六进制 | base 16 | One hexadecimal digit represents four bits. |
+| Compression | 压缩 | reducing the number of bits | Lossless compression allows exact recovery of the original data. |
 | Denary / Decimal | 十进制 | base-10 number system | Denary uses digits 0 to 9. |
 | Bit | 位 | single 0 or 1 | A bit is the smallest unit of data, either 0 or 1. |
 | Byte | 字节 | 8 bits | A byte is a group of 8 bits. |
@@ -224,7 +185,7 @@ A firewall monitors incoming and outgoing network traffic and blocks traffic tha
 
 ---
 
-## 8. Logic Gates
+### Logic Gates
 
 | English Term | 中文 | Simple Meaning | Exam-style Phrase |
 |---|---|---|---|
@@ -233,6 +194,8 @@ A firewall monitors incoming and outgoing network traffic and blocks traffic tha
 | OR gate | 或门 | output 1 if at least one input 1 | OR outputs 1 if at least one input is 1. |
 | NOT gate | 非门 | reverses input | NOT outputs the opposite of the input. |
 | XOR gate | 异或门 | output 1 if inputs are different | XOR outputs 1 when the inputs are different. |
+| XNOR gate | 同或门 | equality test | A two-input XNOR outputs 1 when its inputs match. |
+| Karnaugh map | 卡诺图 | arrangement of truth table outputs | Groups of adjacent ones can simplify a Boolean expression. |
 | NAND gate | 与非门 | opposite of AND | NAND outputs the opposite of AND. |
 | NOR gate | 或非门 | opposite of OR | NOR outputs the opposite of OR. |
 | Truth table | 真值表 | table of all input/output combinations | A truth table shows every possible input combination and the resulting output. |
@@ -240,14 +203,17 @@ A firewall monitors incoming and outgoing network traffic and blocks traffic tha
 
 ---
 
-# A2 Networks
+## A2 Networks {#a2}
 
-## 9. Network Basics
+### Network Basics
 
 | English Term | 中文 | Simple Meaning | Exam-style Phrase |
 |---|---|---|---|
 | Network | 网络 | connected devices sharing data/resources | A network connects devices so they can share data and resources. |
 | LAN | 局域网 | network in small area | A LAN covers a small geographical area such as a school or home. |
+| VLAN | 虚拟局域网 | logical LAN | A VLAN can group devices across different switches. |
+| NAT | 网络地址转换 | address translation | NAT changes address information as packets cross a network boundary. |
+| VPN | 虚拟专用网络 | private connection across a network | A remote user can use an encrypted tunnel to reach school resources. |
 | WAN | 广域网 | network over large area | A WAN connects networks over a large geographical area. |
 | Client | 客户端 | requests services/resources | A client requests services or resources from a server. |
 | Server | 服务器 | provides services/resources | A server provides services or resources to clients. |
@@ -259,7 +225,7 @@ A firewall monitors incoming and outgoing network traffic and blocks traffic tha
 
 ---
 
-## 10. Internet and Protocols
+### Internet and Protocols
 
 | English Term | 中文 | Simple Meaning | Exam-style Phrase |
 |---|---|---|---|
@@ -277,7 +243,7 @@ A firewall monitors incoming and outgoing network traffic and blocks traffic tha
 
 ---
 
-## 11. Network Security
+### Network Security
 
 | English Term | 中文 | Simple Meaning | Exam-style Phrase |
 |---|---|---|---|
@@ -298,9 +264,9 @@ A firewall monitors incoming and outgoing network traffic and blocks traffic tha
 
 ---
 
-# A3 Databases
+## A3 Databases {#a3}
 
-## 12. Database Fundamentals
+### Database Fundamentals
 
 | English Term | 中文 | Simple Meaning | Exam-style Phrase |
 |---|---|---|---|
@@ -318,7 +284,7 @@ A firewall monitors incoming and outgoing network traffic and blocks traffic tha
 
 ---
 
-## 13. Keys and Relationships
+### Keys and Relationships
 
 | English Term | 中文 | Simple Meaning | Exam-style Phrase |
 |---|---|---|---|
@@ -326,6 +292,8 @@ A firewall monitors incoming and outgoing network traffic and blocks traffic tha
 | Foreign key | 外键 | links to primary key in another table | A foreign key creates a relationship by referencing a primary key in another table. |
 | Composite key | 复合键 | multiple fields as key | A composite key uses more than one field to uniquely identify a record. |
 | Relationship | 关系 | link between tables | A relationship links data stored in different tables. |
+| Modality | 最小参与数 | minimum participation | A customer may place zero orders, so participation is optional. |
+| Denormalization | 反规范化 | deliberate redundancy | Copying a value may speed up reads but require more updates. |
 | One-to-one | 一对一 | one record linked to one record | In a one-to-one relationship, one record in a table links to one record in another table. |
 | One-to-many | 一对多 | one record linked to many | In a one-to-many relationship, one record links to multiple records in another table. |
 | Many-to-many | 多对多 | many linked to many | A many-to-many relationship is usually resolved using a junction table. |
@@ -335,7 +303,7 @@ A firewall monitors incoming and outgoing network traffic and blocks traffic tha
 
 ---
 
-## 14. SQL and Normalization
+### SQL and Normalization
 
 | English Term | 中文 | Simple Meaning | Exam-style Phrase |
 |---|---|---|---|
@@ -343,6 +311,9 @@ A firewall monitors incoming and outgoing network traffic and blocks traffic tha
 | SELECT | 选择查询 | choose fields to display | SELECT specifies which fields are returned in a query. |
 | FROM | 从哪个表 | specifies table | FROM specifies the table being queried. |
 | WHERE | 条件 | filters records | WHERE filters records based on a condition. |
+| JOIN | 连接 | combine related rows | An inner join keeps rows that match its condition. |
+| GROUP BY | 分组 | form groups of rows | Grouping by class puts records for the same class together. |
+| HAVING | 分组筛选 | filter groups | HAVING filters groups after grouping. |
 | ORDER BY | 排序 | sorts results | ORDER BY sorts query results by one or more fields. |
 | INSERT | 插入 | add new record | INSERT adds new data to a table. |
 | UPDATE | 更新 | modify existing data | UPDATE changes existing data in a table. |
@@ -354,9 +325,9 @@ A firewall monitors incoming and outgoing network traffic and blocks traffic tha
 
 ---
 
-# A4 Machine Learning
+## A4 Machine Learning {#a4}
 
-## 15. Machine Learning Basics
+### Machine Learning Basics
 
 | English Term | 中文 | Simple Meaning | Exam-style Phrase |
 |---|---|---|---|
@@ -374,12 +345,17 @@ A firewall monitors incoming and outgoing network traffic and blocks traffic tha
 
 ---
 
-## 16. Types and Evaluation
+### Types and Evaluation
+
+Use learning approaches for SL. Detailed metric calculations are HL extension.
 
 | English Term | 中文 | Simple Meaning | Exam-style Phrase |
 |---|---|---|---|
 | Supervised learning | 监督学习 | learns from labelled data | Supervised learning trains a model using labelled examples. |
 | Unsupervised learning | 无监督学习 | finds patterns without labels | Unsupervised learning finds patterns or groups in unlabelled data. |
+| Deep learning | 深度学习 | multi-layer neural networks | A network can learn image features across layers. |
+| Reinforcement learning | 强化学习 | learning from rewards | A game agent adapts its choices using rewards. |
+| Transfer learning | 迁移学习 | reuse a trained model | A model trained on many images can be adapted to local species. |
 | Classification | 分类 | predicts category | Classification predicts a discrete category or class. |
 | Regression | 回归 | predicts number | Regression predicts a continuous numerical value. |
 | Clustering | 聚类 | groups similar data | Clustering groups similar data points without predefined labels. |
@@ -394,9 +370,9 @@ A firewall monitors incoming and outgoing network traffic and blocks traffic tha
 
 ---
 
-# B1 Computational Thinking
+## B1 Computational Thinking {#b1}
 
-## 17. Problem Solving and Algorithms
+### Problem Solving and Algorithms
 
 | English Term | 中文 | Simple Meaning | Exam-style Phrase |
 |---|---|---|---|
@@ -415,7 +391,7 @@ A firewall monitors incoming and outgoing network traffic and blocks traffic tha
 
 ---
 
-## 18. Algorithm Quality
+### Algorithm Quality
 
 | English Term | 中文 | Simple Meaning | Exam-style Phrase |
 |---|---|---|---|
@@ -432,9 +408,9 @@ A firewall monitors incoming and outgoing network traffic and blocks traffic tha
 
 ---
 
-# B2 Programming
+## B2 Programming {#b2}
 
-## 19. Programming Basics
+### Programming Basics
 
 | English Term | 中文 | Simple Meaning | Exam-style Phrase |
 |---|---|---|---|
@@ -453,7 +429,7 @@ A firewall monitors incoming and outgoing network traffic and blocks traffic tha
 
 ---
 
-## 20. Control Structures
+### Control Structures
 
 | English Term | 中文 | Simple Meaning | Exam-style Phrase |
 |---|---|---|---|
@@ -470,11 +446,15 @@ A firewall monitors incoming and outgoing network traffic and blocks traffic tha
 
 ---
 
-## 21. Data Structures and Modular Programming
+### Data Structures and Modular Programming
 
 | English Term | 中文 | Simple Meaning | Exam-style Phrase |
 |---|---|---|---|
 | Array | 数组 | fixed-size indexed collection | An array stores multiple values of the same type using indexes. |
+| Stack | 栈 | last in, first out | Pop removes the most recently pushed item still on the stack. |
+| Queue | 队列 | first in, first out | Dequeue removes the item that has waited longest in a FIFO queue. |
+| Big O | 大 O 记号 | upper bound on growth | Linear search takes O(n) time in the worst case. |
+| Auxiliary space | 辅助空间 | extra working memory | Iterative binary search uses O(1) extra space. |
 | List | 列表 | ordered collection | A list stores ordered items and may allow dynamic size depending on language. |
 | Index | 索引 | position in collection | An index identifies the position of an element in an array or list. |
 | Element | 元素 | one item in collection | An element is one value stored in an array or list. |
@@ -490,7 +470,7 @@ A firewall monitors incoming and outgoing network traffic and blocks traffic tha
 
 ---
 
-## 22. Errors and Testing
+### Errors and Testing
 
 | English Term | 中文 | Simple Meaning | Exam-style Phrase |
 |---|---|---|---|
@@ -508,9 +488,27 @@ A firewall monitors incoming and outgoing network traffic and blocks traffic tha
 
 ---
 
-# IA and Exam Writing Vocabulary
+## B3 Object-oriented programming {#b3}
 
-## 23. IA Vocabulary
+| English term | 中文 | Simple meaning | Java example |
+|---|---|---|---|
+| Class | 类 | Defines a type with fields and methods | `Equipment` defines loan behaviour. |
+| Object / instance | 对象 / 实例 | One instance created from a class | Two cameras can have different loan states. |
+| Reference | 引用 | A way to access an object | Copying a reference can give two variables access to the same object. |
+| Attribute / field | 属性 / 字段 | Data stored by a class or object | Each camera has its own `id`. |
+| Method | 方法 | Behaviour defined in a class | `borrow()` attempts to change the loan status. |
+| Constructor | 构造方法 | Initializes a new object | `new Equipment("C1")` calls a constructor. |
+| Static member | 静态成员 | Belongs to the class | A static counter can be shared by all instances. |
+| Encapsulation | 封装 | Controls access to state | A private field can be changed through a method that checks a rule. |
+| Inheritance | 继承 | A subclass gains behaviour from a superclass | A camera is a type of equipment. |
+| Polymorphism | 多态 | A call can select different implementations | Each item type may override a fee calculation. |
+| UML class diagram | UML 类图 | Shows class name, fields and operations | A minus sign marks a private member. |
+
+Try the [equipment project](../b3-oop/equipment-project) to connect these terms to code.
+
+## IA and Exam Writing Vocabulary {#ia}
+
+### IA Vocabulary
 
 | English Term | 中文 | Simple Meaning | Exam-style Phrase |
 |---|---|---|---|
@@ -529,7 +527,7 @@ A firewall monitors incoming and outgoing network traffic and blocks traffic tha
 
 ---
 
-## 24. Exam Writing Connectors
+### Exam Writing Connectors
 
 | Purpose | Useful English Phrases |
 |---|---|
@@ -562,9 +560,9 @@ A firewall reduces unauthorized access by blocking traffic that does not match s
 
 ---
 
-# Confusing Terms
+## Confusing Terms
 
-## 25. Common Confusing Pair Table
+### Common Confusing Pair Table
 
 | Pair | Difference |
 |---|---|
@@ -584,7 +582,7 @@ A firewall reduces unauthorized access by blocking traffic that does not match s
 
 ---
 
-## 26. Quick Definition Bank
+### Quick Definition Bank
 
 ### A1
 
@@ -638,7 +636,7 @@ Function: reusable block of code that returns a value.
 
 ---
 
-## 27. Weak to Strong Vocabulary Answers
+### Weak to Strong Vocabulary Answers
 
 ### Example 1
 
@@ -720,170 +718,21 @@ Encryption converts plaintext into ciphertext using a key, so unauthorized users
 
 ---
 
-## 28. Independent Practice
+## Independent practice {#practice}
 
-### Question 1
+1. Translate 主键, 身份认证, 抽象, 栈 and 封装 into English.
+2. A technician says “Testing checks code.” Improve the answer using a mark of 101 in a system that only accepts 0–100.
+3. Explain why two references to the same camera can both show a new loan status after just one call to `borrow()`.
 
-Write definitions for these terms:
+<details><summary>Check the terms and reasoning</summary>
 
-```text
-algorithm
-database
-encryption
-validation
-machine learning
-primary key
-packet
-RAM
-function
-trace table
-```
+1. Primary key, authentication, abstraction, stack and encapsulation.
+2. An invalid input test supplies 101 and checks that the system rejects it and leaves the previous mark unchanged.
+3. Both variables refer to one object. The method changes that object's state, which both references can access.
 
-### Question 2
+</details>
 
-Translate into English:
-
-```text
-主键
-外键
-数据验证
-身份认证
-授权
-分解
-抽象
-训练数据
-过拟合
-异常处理
-```
-
-### Question 3
-
-Distinguish these pairs:
-
-```text
-validation vs verification
-authentication vs authorization
-primary key vs foreign key
-classification vs regression
-RAM vs storage
-```
-
-### Question 4
-
-Upgrade these weak answers:
-
-```text
-A router sends stuff.
-SQL is database.
-RAM saves things.
-Testing checks code.
-A model is smart.
-```
-
-### Question 5
-
-For each topic, write three exam-style sentences:
-
-```text
-A1 Computer Fundamentals
-A2 Networks
-A3 Databases
-A4 Machine Learning
-B1 Computational Thinking
-B2 Programming
-```
-
----
-
-## 29. Practice task
-### Activity 1: CN to EN Fast Recall
-
-Students translate terms quickly:
-
-```text
-算法 → algorithm
-主键 → primary key
-网络钓鱼 → phishing
-过拟合 → overfitting
-变量 → variable
-```
-
-Then they must write one full sentence using each English term.
-
----
-
-### Activity 2: Definition Upgrade
-
-Students improve weak definitions into mark scheme-style definitions.
-
-Example:
-
-```text
-Weak: A firewall protects.
-Strong: A firewall filters incoming and outgoing network traffic based on security rules.
-```
-
----
-
-### Activity 3: Confusing Pair Explanation
-
-Students choose one pair and explain:
-
-```text
-term 1 meaning
-term 2 meaning
-main difference
-one example for each
-```
-
----
-
-## 30. Independent practice
-### Independent practice part A
-
-Create a personal vocabulary table with:
-
-```text
-English term
-Chinese meaning
-definition
-example
-exam sentence
-```
-
-Use at least 30 terms.
-
-### Independent practice part B
-
-Choose 10 confusing pairs and write the difference in one sentence each.
-
-### Independent practice part C
-
-Rewrite these vague answers:
-
-```text
-Encryption protects data.
-A database is useful.
-An algorithm is code.
-A model learns from data.
-A firewall stops hackers.
-```
-
-### Independent practice part D
-
-Answer:
-
-```text
-1. Why should students learn exam-style sentences, not only translations?
-2. Why is validation not the same as verification?
-3. Why is authorization not the same as authentication?
-4. Why should answers avoid overclaiming?
-5. Why does precise vocabulary help gain marks?
-```
-
----
-
-## 32. One-page Core Vocabulary Sheet
+## One-page Core Vocabulary Sheet
 
 | Area | Must-know Terms |
 |---|---|
@@ -893,6 +742,7 @@ Answer:
 | A4 | machine learning, dataset, feature, label, training, testing, bias |
 | B1 | decomposition, abstraction, algorithm, flowchart, trace table |
 | B2 | variable, data type, array, function, parameter, loop, validation |
+| B3 | class, object, method, constructor, encapsulation, inheritance, polymorphism |
 | IA | client, requirement, success criterion, design, testing, evaluation |
 | Security | authentication, authorization, phishing, malware, access control |
 | Best study method | term → definition → example → exam sentence |

@@ -4,27 +4,9 @@ outline: [2, 2]
 
 # Data Representation
 
-## 1. Lesson Goals
-
-By the end of this lesson, students should be able to:
-
-- explain why computers represent data using binary
-- distinguish bit, nibble, byte, and word at a basic level
-- convert simple binary numbers to denary
-- convert simple denary numbers to binary
-- explain how integers, characters, images, and sound can be represented
-- explain character sets such as ASCII and Unicode at a basic level
-- explain bitmap image representation using pixels, colour depth, and resolution
-- explain sound representation using sampling rate and bit depth
-- explain the relationship between file size, resolution, colour depth, sampling rate, and bit depth
-- avoid common misconceptions about binary and file size
-- answer exam-style questions about data representation
-
----
+**SL · A1.2.1, A1.2.2** · [Checklist](#core-checklist) · [Details](#detailed-explanations-and-worked-examples) · [Try it](#independent-practice) · [Recap](#one-page-revision-summary)
 
 ## Start here: data is stored as binary
-
-[Detailed explanations](#detailed-explanations-and-worked-examples) · [Find the syllabus skill](../course-overview/syllabus-checklist)
 
 Computers store and process data using binary.
 
@@ -109,7 +91,7 @@ Use this order when answering data representation questions:
 
 ---
 
-## 2. Syllabus Mapping
+## Syllabus mapping
 
 | Item | Detail |
 |---|---|
@@ -163,7 +145,7 @@ Study [lossless run-length encoding and lossy transform coding](./compression) a
 
 ## Detailed explanations and worked examples
 
-Use these sections when you need another explanation or a different example. For a first pass, complete the core route above and then attempt the practice below.
+Use the examples below for extra help, or [try the independent practice](#independent-practice) now.
 
 ### 3. Key Terms
 
@@ -1174,61 +1156,48 @@ Calculate file size in bits.
 
 ---
 
-## 29. Independent Practice
+## Independent practice
 
-### Question 1
+### A1.2.1 — A sensor byte {#practice-a1-2-1}
 
-Explain why computers use binary.
+A river sensor returns hexadecimal `B4`. Show its eight-bit binary value and decimal value. A second reading is decimal 109. Convert it to eight-bit binary and hexadecimal.
 
-### Question 2
+<details><summary>Check your answer</summary>
 
-Define bit, nibble, and byte.
+- `B4` gives `1011 0100`. Its value is `11 × 16 + 4 = 180`.
+- `109 = 64 + 32 + 8 + 4 + 1`, so its bits are `0110 1101`. Each four-bit group gives one hexadecimal digit, producing `6D`.
 
-### Question 3
+Check the second answer in decimal using `6 × 16 + 13`.
 
-Convert these binary numbers to denary:
+</details>
 
-```text
-00001111
-01010101
-10000000
-```
+### A1.2.2 — A tiny video message {#practice-a1-2-2}
 
-### Question 4
+A doorbell stores a caption, a greyscale image, sound and a short video. Explain how each can be represented in binary. Find the size of one raw 80 × 60 frame at 8 bits per pixel, then 10 seconds at 5 frames per second. Ignore sound, headers and compression in the calculations.
 
-Convert these denary numbers to 8-bit binary:
+<details><summary>Check your answer</summary>
 
-```text
-12
-37
-200
-```
+A character encoding such as UTF-8 maps the caption to bytes. Each pixel stores a binary intensity value. The audio stores a sequence of quantized amplitude samples. The video contains a timed sequence of frames, often encoded using differences between frames.
 
-### Question 5
+- One frame uses `80 × 60 × 8 = 38,400` bits, or 4,800 bytes.
+- There are `10 × 5 = 50` frames, giving `50 × 4,800 = 240,000` bytes.
 
-Explain the difference between ASCII and Unicode.
-
-### Question 6
-
-Explain how a bitmap image is represented.
-
-### Question 7
-
-An image is 300 × 200 pixels with 24-bit colour depth. Calculate the uncompressed file size in bits and bytes.
-
-### Question 8
-
-Explain how sound is represented digitally.
-
-### Question 9
-
-A sound file has sampling rate 8000 Hz, bit depth 16 bits, duration 20 seconds, and 1 channel. Calculate the uncompressed file size in bits and bytes.
-
-### Question 10
-
-Explain why compression can make calculated raw file size different from actual file size.
+</details>
 
 ---
+
+### More practice with raw file sizes
+
+An image is 640 × 480 pixels at 24 bits per pixel. A mono sound clip lasts 30 seconds at 22,050 samples per second and 16 bits per sample. Calculate each uncompressed size in bits and bytes, ignoring headers.
+
+<details><summary>Check your answer</summary>
+
+- Image = `640 × 480 × 24 = 7,372,800` bits, or 921,600 bytes.
+- Sound = `22,050 × 16 × 30 = 10,584,000` bits, or 1,323,000 bytes.
+
+Divide by eight only once to convert the bit total to bytes. Stereo at the same settings would need twice the mono data.
+
+</details>
 
 ## 30. Exam-style Questions
 
@@ -1367,77 +1336,7 @@ quality
 
 ---
 
-## 32. Independent practice
-### Independent practice part A: Binary Practice
-
-Convert:
-
-```text
-00110011
-01100110
-11110000
-```
-
-to denary.
-
-Convert:
-
-```text
-25
-64
-173
-```
-
-to 8-bit binary.
-
----
-
-### Independent practice part B: Character Sets
-
-In 5-6 sentences, explain why Unicode is needed even though ASCII exists.
-
----
-
-### Independent practice part C: Image Calculation
-
-An image is:
-
-```text
-640 × 480 pixels
-colour depth = 24 bits
-```
-
-Calculate uncompressed file size in:
-
-```text
-bits
-bytes
-approximate MB
-```
-
-Use:
-
-```text
-1 MB ≈ 1,000,000 bytes
-```
-
----
-
-### Independent practice part D: Sound Calculation
-
-A mono audio file is:
-
-```text
-sampling rate = 22,050 Hz
-bit depth = 16 bits
-duration = 30 seconds
-```
-
-Calculate the uncompressed file size in bits and bytes.
-
----
-
-## 33. One-page Revision Summary
+## One-page Revision Summary
 
 | Point | Summary |
 |---|---|
@@ -1461,9 +1360,9 @@ Calculate the uncompressed file size in bits and bytes.
 
 ---
 
-## 34. Quick Self-test
+## Quick Self-test
 
-Before moving on, students should be able to answer these:
+Cover the [revision summary](#one-page-revision-summary). Answer from memory, then use the summary to check your terms.
 
 1. Why do computers use binary?
 2. How many bits are in a byte?

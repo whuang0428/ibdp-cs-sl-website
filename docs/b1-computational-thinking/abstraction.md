@@ -6,7 +6,7 @@ outline: [2, 2]
 
 ## Start here
 
-[Detailed explanations](#detailed-explanations-and-worked-examples) · [Find the syllabus skill](../course-overview/syllabus-checklist)
+[Try the independent practice](#independent-practice) · [Detailed explanations](#detailed-explanations-and-worked-examples) · [Find the syllabus skill](../course-overview/syllabus-checklist)
 
 **Abstraction** means focusing on the details that matter for a specific purpose and ignoring details that are unnecessary for that purpose. It helps you create a simpler **model**, **representation**, algorithm, or interface without trying to include every real-world detail.
 
@@ -174,7 +174,10 @@ flowchart TD
 
 ---
 
-## Exam focus
+<details>
+<summary>Exam phrasing, common mistakes and extra questions</summary>
+
+### Exam focus
 
 Command terms you may see:
 
@@ -206,7 +209,7 @@ Better answers say which details are relevant, which are irrelevant, and why tho
 
 ---
 
-## Common exam mistakes
+### Common exam mistakes
 
 | Mistake | Why it loses marks | Better answer habit |
 |---|---|---|
@@ -221,7 +224,7 @@ Better answers say which details are relevant, which are irrelevant, and why tho
 
 ---
 
-## Reusable mark-scheme style phrases
+### Reusable mark-scheme style phrases
 
 - **Abstraction focuses on relevant details and hides or removes unnecessary details.**
 - **Irrelevant details are ignored because they do not affect the solution.**
@@ -234,7 +237,7 @@ Better answers say which details are relevant, which are irrelevant, and why tho
 
 ---
 
-## Quick-check questions
+### Quick-check questions
 
 1. What is abstraction?
 2. What is a relevant detail?
@@ -265,7 +268,7 @@ Better answers say which details are relevant, which are irrelevant, and why tho
 
 ---
 
-## Exam-style practice: abstraction
+### Exam-style practice: abstraction
 
 ### Question A [4 marks]
 
@@ -300,18 +303,12 @@ Decomposition breaks the online shop into smaller sub-problems, such as login, p
 
 </details>
 
----
+</details>
 
-## Page map
+<details>
+<summary>Lesson goals and syllabus mapping</summary>
 
-- [Lesson goals](#_1-lesson-goals)
-- [Syllabus mapping](#_2-syllabus-mapping)
-- [Core checklist](#core-checklist)
-- [Key terms and detailed lesson](#_3-key-terms)
-
----
-
-## 1. Lesson Goals
+### 1. Lesson Goals
 
 By the end of this lesson, students should be able to:
 
@@ -327,9 +324,7 @@ By the end of this lesson, students should be able to:
 - connect abstraction to algorithms, flowcharts, data models, and programming
 - answer exam-style questions about abstraction
 
----
-
-## 2. Syllabus Mapping
+### 2. Syllabus Mapping
 
 | Item | Detail |
 |---|---|
@@ -344,11 +339,11 @@ By the end of this lesson, students should be able to:
 Abstraction means focusing on the important details of a problem and ignoring unnecessary details. It helps reduce complexity and makes algorithm design easier.
 :::
 
----
+</details>
 
 ## Detailed explanations and worked examples
 
-Use these sections when you need another explanation or a different example. For a first pass, complete the core route above and then attempt the practice below.
+Ready to try it? [Go to independent practice](#independent-practice). If you need another explanation or a worked example, keep reading.
 
 ### 3. Key Terms
 
@@ -522,71 +517,7 @@ abstraction = keep what matters, ignore what does not matter
 
 ---
 
-### 5. What Is Abstraction?
-
-Abstraction is the process of reducing complexity by focusing on relevant details and ignoring unnecessary details.
-
-#### Simple Definition
-
-```text
-Abstraction keeps the important details needed to solve a problem and leaves out details that are not needed.
-```
-
-#### Example
-
-Problem:
-
-```text
-Calculate whether a student passes.
-```
-
-Important details:
-
-```text
-student score
-pass mark
-comparison rule
-```
-
-Unnecessary details:
-
-```text
-student hair colour
-desk number
-font style on report
-classroom wall colour
-```
-
-::: tip Exam Phrase
-Abstraction reduces complexity by focusing on the important details of a problem and ignoring irrelevant details.
-:::
-
----
-
-### 6. Why Abstraction Is Useful
-
-Abstraction helps because real-world systems contain too much detail.
-
-#### Benefits
-
-| Benefit | Explanation |
-|---|---|
-| Reduces complexity | fewer details need to be considered |
-| Makes problem clearer | focus stays on what matters |
-| Helps algorithm design | steps can be based on relevant data |
-| Saves time | unnecessary details are not processed |
-| Improves communication | simplified models are easier to explain |
-| Supports reuse | general ideas can be reused in similar problems |
-| Makes testing easier | test important logic instead of irrelevant features |
-| Helps modelling | real systems can be represented in simpler forms |
-
-#### Key Idea
-
-A problem becomes easier when irrelevant detail is removed.
-
----
-
-### 7. Relevant and Irrelevant Details
+### 5. Relevant and Irrelevant Details
 
 The most important skill in abstraction is deciding what matters.
 
@@ -625,7 +556,7 @@ Always connect the detail to the purpose of the algorithm.
 
 ---
 
-### 8. Abstraction vs Decomposition
+### 6. Abstraction vs Decomposition
 
 Students often confuse abstraction and decomposition.
 
@@ -662,7 +593,7 @@ abstraction = simplify by detail selection
 
 ---
 
-### 9. Abstraction and Algorithms
+### 7. Abstraction and Algorithms
 
 Algorithms need only the details required for solving the problem.
 
@@ -699,7 +630,7 @@ Abstraction helps identify the variables and operations needed in the algorithm.
 
 ---
 
-### 10. Abstraction and Modelling
+### 8. Abstraction and Modelling
 
 A model is a simplified representation of a real system.
 
@@ -734,7 +665,7 @@ Abstraction is used to create simplified models that include important features 
 
 ---
 
-### 11. Abstraction in Maps
+### 9. Abstraction in Maps
 
 A map is a strong example of abstraction.
 
@@ -769,7 +700,7 @@ Different maps use different abstractions depending on purpose.
 
 ---
 
-### 12. Abstraction in Databases
+### 10. Abstraction in Databases
 
 A database stores important data about entities.
 
@@ -811,7 +742,7 @@ It is an abstract representation containing only useful data.
 
 ---
 
-### 13. Abstraction in Games
+### 11. Abstraction in Games
 
 Games use abstraction constantly.
 
@@ -846,7 +777,7 @@ More realistic games may include more details, but still not everything.
 
 ---
 
-### 14. Abstraction in User Interfaces
+### 12. Abstraction in User Interfaces
 
 A user interface hides complex internal details.
 
@@ -877,7 +808,7 @@ Interfaces use abstraction to make systems easier to use.
 
 ---
 
-### 15. Detail Hiding
+### 13. Detail Hiding
 
 Detail hiding means hiding internal complexity.
 
@@ -913,7 +844,7 @@ Functions, libraries, and APIs all use abstraction.
 
 ---
 
-### 16. Abstraction and Generalization
+### 14. Abstraction and Generalization
 
 Generalization means finding a common pattern from similar cases.
 
@@ -943,7 +874,7 @@ Abstraction helps move from one specific case to a more general solution.
 
 ---
 
-### 17. Abstraction Level
+### 15. Abstraction Level
 
 Abstraction can happen at different levels.
 
@@ -973,7 +904,7 @@ Exam answers usually need enough detail to show understanding, but not every imp
 
 ---
 
-### 18. Too Much or Too Little Detail
+### 16. Too Much or Too Little Detail
 
 Good abstraction keeps the right amount of detail.
 
@@ -1004,7 +935,7 @@ Ignore details that do not affect the solution.
 
 ---
 
-### 19. Risk of Bad Abstraction
+### 17. Risk of Bad Abstraction
 
 Bad abstraction can cause wrong solutions.
 
@@ -1036,34 +967,7 @@ Abstraction is useful, but important details must not be removed.
 
 ---
 
-### 20. How to Apply Abstraction
-
-A practical method:
-
-```text
-1. Read the problem.
-2. Identify the goal.
-3. Identify required inputs and outputs.
-4. List possible details.
-5. Decide which details affect the solution.
-6. Ignore details that do not affect the solution.
-7. Design the algorithm/model using the relevant details.
-```
-
-#### Helpful Questions
-
-```text
-Does this detail affect the output?
-Is this detail needed for a decision?
-Is this detail needed for a calculation?
-Is this detail needed for storage?
-Can the algorithm work without it?
-Would including it make the solution unnecessarily complex?
-```
-
----
-
-### 21. Worked Example: Login System
+### 18. Worked Example: Login System
 
 #### Problem
 
@@ -1108,7 +1012,7 @@ The algorithm keeps the details needed to check login and ignores visual details
 
 ---
 
-### 22. Worked Example: Route Planning
+### 19. Worked Example: Route Planning
 
 #### Problem
 
@@ -1143,7 +1047,7 @@ It ignores details that do not affect navigation.
 
 ---
 
-### 23. Worked Example: Grade Calculator
+### 20. Worked Example: Grade Calculator
 
 #### Problem
 
@@ -1188,7 +1092,7 @@ Only marks and grade boundaries are needed.
 
 ---
 
-### 24. Worked Example: Library Search
+### 21. Worked Example: Library Search
 
 #### Problem
 
@@ -1220,7 +1124,7 @@ It does not need every physical detail.
 
 ---
 
-### 25. Worked Example: Game Collision
+### 22. Worked Example: Game Collision
 
 #### Problem
 
@@ -1251,7 +1155,7 @@ Collision detection abstracts game objects as positions and hitboxes, not full r
 
 ---
 
-### 26. Worked Example: Shopping Discount
+### 23. Worked Example: Shopping Discount
 
 #### Problem
 
@@ -1298,7 +1202,7 @@ Only the data affecting final price is kept.
 
 ---
 
-### 27. Worked Example: Attendance System
+### 24. Worked Example: Attendance System
 
 #### Problem
 
@@ -1330,7 +1234,7 @@ The system abstracts students into records with fields needed for attendance, no
 
 ---
 
-### 28. Abstraction in Exam Answers
+### 25. Abstraction in Exam Answers
 
 When asked about abstraction, do not only say:
 
@@ -1363,7 +1267,7 @@ For a login system, the username and password are important because they determi
 
 ---
 
-### 29. Scenario Answer Bank
+### 26. Scenario Answer Bank
 
 #### If Asked: “Define abstraction”
 
@@ -1397,7 +1301,7 @@ Decomposition breaks the problem into smaller parts, while abstraction removes u
 
 ---
 
-### 30. Common Misconceptions
+### 27. Common Misconceptions
 
 | Mistake | Why it is wrong | Better understanding |
 |---|---|---|
@@ -1414,7 +1318,7 @@ Decomposition breaks the problem into smaller parts, while abstraction removes u
 
 ---
 
-## 31. Guided Practice
+## 28. Guided Practice
 
 ### Practice 1: Define
 
@@ -1481,53 +1385,30 @@ Too much important detail has been removed. The password is necessary for correc
 
 ---
 
-## 32. Independent Practice
+## 29. Independent practice {#independent-practice}
 
-### Question 1 (Review)
+### Select details for a bike rack display
 
-[Review: Define abstraction](../exam-practice/b1-practice#review-fd7c9290eb). Attempt the linked question again from memory before checking the explanation. This returns to the original exercise rather than introducing a new question.
+A sign displays how many working spaces are free. Each space has an ID, an occupied flag, a broken flag, a paint colour and an installation date. Choose the data the count needs, justify what you omit and test your model on three spaces.
 
----
+<details>
+<summary>Compare your model and check for a missing rule</summary>
 
-### Question 2
+Use the occupied and broken flags together. Colour and installation date have no effect on today's count. The ID helps update individual records but is unnecessary when counting a complete list of distinct spaces.
 
-Explain two benefits of abstraction.
+| Occupied | Broken | Count this space? |
+|---|---|---|
+| No | No | Yes |
+| No | Yes | No |
+| Yes | No | No |
 
-### Question 3
+The sign should show **1**. A model that drops the broken flag would display 2 and send riders to a space they cannot use. Splitting the work into reading sensors and updating the sign is decomposition. Choosing the flags is abstraction.
 
-Explain the difference between abstraction and decomposition.
-
-### Question 4
-
-For a password strength checker, identify four relevant details and two irrelevant details.
-
-### Question 5
-
-For a map app, identify four relevant details and three irrelevant details.
-
-### Question 6
-
-Explain why a database table is an example of abstraction.
-
-### Question 7
-
-Explain how abstraction helps algorithm design.
-
-### Question 8
-
-Give an example where removing too much detail causes a wrong solution.
-
-### Question 9
-
-Give an example where keeping too much detail makes a problem unnecessarily complex.
-
-### Question 10
-
-Explain how functions use abstraction in programming.
+</details>
 
 ---
 
-## 33. Exam-style Questions
+## 30. Exam-style Questions
 
 ### Question 1 [4 marks]
 
@@ -1594,123 +1475,7 @@ A risk of poor abstraction is that important details may be removed. For example
 
 ---
 
-## 34. Practice task
-### Activity 1: Keep or Ignore
-
-Use this scenario:
-
-```text
-Design a school attendance system.
-```
-
-Sort these details into relevant and irrelevant:
-
-```text
-student ID
-student name
-date
-attendance status
-desk colour
-student shoe size
-teacher name
-weather
-class
-```
-
----
-
-### Activity 2: Abstraction vs Decomposition Sort
-
-Classify each statement:
-
-```text
-split game into scoring and movement
-ignore background colour in score calculation
-split shop into cart and payment
-ignore product shelf colour for online checkout
-split library system into books and loans
-ignore book cover colour when searching by ISBN
-```
-
----
-
-### Activity 3: Model the System
-
-Choose one system:
-
-```text
-map app
-login system
-library system
-shopping discount calculator
-game collision system
-```
-
-List:
-
-```text
-important details
-ignored details
-why each ignored detail is unnecessary
-one risk if an important detail is removed
-```
-
----
-
-## 35. Independent practice
-### Independent practice part A: Concept Explanation
-
-In 6-8 sentences, explain what abstraction is and why it is useful in computational thinking.
-
----
-
-### Independent practice part B: Scenario Table
-
-Choose three systems and complete:
-
-```text
-system
-important details
-unnecessary details
-reason for ignoring those details
-risk of removing too much detail
-```
-
-Suggested systems:
-
-```text
-login system
-route planner
-grade calculator
-library search
-game collision
-shopping discount
-attendance system
-```
-
----
-
-### Independent practice part C: Compare
-
-Explain the difference between decomposition and abstraction using your own example.
-
----
-
-### Independent practice part D: Misconception Correction
-
-Correct these statements:
-
-```text
-Abstraction means removing all details.
-Abstraction and decomposition are exactly the same.
-Irrelevant details are the same for every problem.
-A model must include every detail of the real world.
-Abstraction is only useful for diagrams, not algorithms.
-```
-
----
-
-## 36. One-page Revision Summary
+## 31. One-page Revision Summary
 
 | Point | Summary |
 |---|---|
@@ -1732,17 +1497,21 @@ Abstraction is only useful for diagrams, not algorithms.
 
 ---
 
-## 37. Quick Self-test
+## 32. Quick Self-test
 
-Before moving on, students should be able to answer these:
+Answer from memory, then check your reasoning.
 
 1. What is abstraction?
-2. Why is abstraction useful?
-3. What is a relevant detail?
-4. What is an irrelevant detail?
-5. How is abstraction different from decomposition?
-6. Give two relevant details for a login system.
-7. Give two irrelevant details for a login algorithm.
-8. Why is a map an example of abstraction?
-9. What can go wrong if too much detail is removed?
-10. How does abstraction help algorithm design?
+2. How is abstraction different from decomposition?
+3. Why is a map an example of abstraction?
+4. What can go wrong if too much detail is removed?
+
+<details>
+<summary>Check your answers</summary>
+
+1. Keep the details needed for this task and hide or omit the rest.
+2. Decomposition splits the work into jobs. Abstraction chooses what each job needs to know.
+3. A route map shows paths and connections while leaving out building colours.
+4. Omitting a road closure could produce a route nobody can use.
+
+</details>

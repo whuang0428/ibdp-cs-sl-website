@@ -4,26 +4,11 @@ outline: [2, 2]
 
 # Sorting
 
-## 1. Lesson Goals
-
-By the end of this lesson, students should be able to:
-
-- explain what sorting means in programming
-- distinguish ascending and descending order
-- explain why sorting is useful before searching, reporting, or ranking data
-- trace a simple sorting algorithm step by step
-- explain the purpose of comparing and swapping values
-- write and trace **bubble sort** in learning pseudocode and Java
-- write and trace **selection sort** and explain its time and auxiliary-space complexity
-- use insertion sort as optional comparison practice
-- identify common sorting errors in nested loops and swap logic
-- answer exam-style tracing, debugging, and explanation questions
-
----
-
 ## Start here: sorting is repeated comparison and movement
 
-[Detailed explanations](#detailed-explanations-and-worked-examples) · [Find the syllabus skill](../course-overview/syllabus-checklist)
+[Run the example](#run-example) · [Try it](#independent-practice) · [Detailed explanations](#detailed-explanations-and-worked-examples) · [Find the syllabus skill](../course-overview/syllabus-checklist)
+
+**Interactive** · [Step through bubble sort](../interactive-demos/bubble-sort-visualizer#interactive-demo) · [Step through selection sort](../interactive-demos/selection-sort-visualizer#interactive-demo) · [Explore insertion sort (optional)](../interactive-demos/insertion-sort-visualizer#interactive-demo)
 
 Sorting means arranging values into an order, such as ascending or descending.
 
@@ -65,28 +50,11 @@ After studying this page, you should be able to:
 
 ---
 
-## 2. Syllabus Mapping
-
-| Item | Detail |
-|---|---|
-| Unit | B2 Programming |
-| Label | SL Core |
-| Main skill | Arranging array data into order |
-| Connected topics | Loops, arrays, selection, searching, testing |
-| Programming language focus | learning pseudocode + Java |
-| Exam relevance | Algorithm tracing, nested loops, comparison, swapping, output prediction |
-
-::: tip Learning Focus
-Sorting is difficult because it combines **arrays**, **selection**, **loops**, and often **nested loops**. Students should trace slowly and carefully.
-:::
-
----
-
 ## Selection sort: core algorithm
 
 **B2.4.3 — SL core.** Bubble sort and selection sort are the required sorting algorithms. Insertion sort later on this page is optional comparison practice. The method below belongs inside a Java class.
 
-::: code-group
+*Class member · outside main*
 
 ```java
 static void selectionSort(int[] values) {
@@ -102,20 +70,6 @@ static void selectionSort(int[] values) {
 }
 ```
 
-```python
-def selection_sort(values):
-    for start in range(len(values) - 1):
-        smallest = start
-        for index in range(start + 1, len(values)):
-            if values[index] < values[smallest]:
-                smallest = index
-        temp = values[start]
-        values[start] = values[smallest]
-        values[smallest] = temp
-```
-
-:::
-
 ### Worked trace
 
 | Pass | Array before | Smallest remaining value | Array after placement |
@@ -128,7 +82,7 @@ The algorithm still performs all minimum scans even though the array becomes sor
 
 Bubble sort also has O(n²) worst-case time and can operate in place. A version with an early-exit flag can stop after one unchanged pass on sorted data, giving O(n) best-case time. Analyse the actual code: the unoptimized version does not get that improvement. Read [algorithm efficiency](./algorithm-efficiency) before answering scaling questions.
 
-### Independent practice
+### Check one trace
 
 Trace selection sort on `[4, 1, 3, 2]`. Record the array after each outer-loop pass and count comparisons.
 
@@ -140,9 +94,44 @@ After pass 0: `[1, 4, 3, 2]`; after pass 1: `[1, 2, 3, 4]`; after pass 2: `[1, 2
 
 ---
 
+<details>
+<summary>Lesson goals and syllabus mapping</summary>
+
+### 1. Lesson Goals
+
+By the end of this lesson, students should be able to:
+
+- explain what sorting means in programming
+- distinguish ascending and descending order
+- explain why sorting is useful before searching, reporting, or ranking data
+- trace a simple sorting algorithm step by step
+- explain the purpose of comparing and swapping values
+- write and trace **bubble sort** in learning pseudocode and Java
+- write and trace **selection sort** and explain its time and auxiliary-space complexity
+- use insertion sort as optional comparison practice
+- identify common sorting errors in nested loops and swap logic
+- answer exam-style tracing, debugging, and explanation questions
+
+### 2. Syllabus Mapping
+
+| Item | Detail |
+|---|---|
+| Unit | B2 Programming |
+| Label | SL Core |
+| Main skill | Arranging array data into order |
+| Connected topics | Loops, arrays, selection, searching, testing |
+| Programming language focus | learning pseudocode + Java |
+| Exam relevance | Algorithm tracing, nested loops, comparison, swapping, output prediction |
+
+::: tip Learning Focus
+Sorting is difficult because it combines **arrays**, **selection**, **loops**, and often **nested loops**. Students should trace slowly and carefully.
+:::
+
+</details>
+
 ## Detailed explanations and worked examples
 
-Use these sections when you need another explanation or a different example. For a first pass, complete the core route above and then attempt the practice below.
+Ready to try it? [Go to independent practice](#independent-practice). If you need another explanation or a worked example, keep reading.
 
 ### 3. Key Terms
 
@@ -283,6 +272,8 @@ Sorting makes it easier to:
 
 If the left value is greater than the right value, swap:
 
+*Inside main · fragment*
+
 ```java
 if (values[i] > values[i + 1]) {
     // swap
@@ -292,6 +283,8 @@ if (values[i] > values[i + 1]) {
 #### Java Comparison for Descending
 
 If the left value is smaller than the right value, swap:
+
+*Inside main · fragment*
 
 ```java
 if (values[i] < values[i + 1]) {
@@ -323,6 +316,8 @@ array[index + 1] = temp
 
 ### 7.1 Wrong Swap
 
+*Debugging exercise · fragment*
+
 ```java
 a = b;
 b = a;
@@ -350,6 +345,8 @@ The value 5 is lost.
 
 ### 7.2 Correct Swap Using Temporary Variable
 
+*Inside main · fragment*
+
 ```java
 int temp = a;
 a = b;
@@ -375,6 +372,8 @@ b = 5
 ---
 
 ### 7.3 Swap Two Array Elements
+
+*Inside main · fragment*
 
 ```java
 int temp = values[i];
@@ -508,6 +507,8 @@ END FOR
 
 ### 10. Bubble Sort Java Code
 
+<p id="run-example"><em>Complete program · BubbleSortExample.java</em></p>
+
 ```java
 import java.util.Arrays;
 
@@ -555,6 +556,8 @@ Output:
 ::: warning Import Reminder
 `Arrays.toString(values)` needs:
 
+*Import · place above the class*
+
 ```java
 import java.util.Arrays;
 ```
@@ -569,6 +572,8 @@ Without it, Java will not recognize `Arrays`.
 Bubble sort can stop early if a full pass makes no swaps.
 
 #### Java Code
+
+*Complete program · OptimizedBubbleSort.java*
 
 ```java
 import java.util.Arrays;
@@ -669,6 +674,8 @@ Start:
 
 #### 13.3 Insertion Sort Java Code
 
+*Complete program · InsertionSortExample.java*
+
 ```java
 import java.util.Arrays;
 
@@ -737,11 +744,15 @@ Sorting names alphabetically requires comparing Strings.
 
 Java uses:
 
+*Syntax fragment · read only*
+
 ```java
 compareTo()
 ```
 
 Example:
+
+*Inside main · fragment*
 
 ```java
 if (names[i].compareTo(names[i + 1]) > 0) {
@@ -801,6 +812,8 @@ Watch for these mistakes in sorting questions:
 
 Given:
 
+*Inside main · fragment*
+
 ```java
 int a = 4;
 int b = 9;
@@ -859,6 +872,8 @@ After one pass:
 
 ### Practice 3: Predict Output
 
+*Complete program · Test.java*
+
 ```java
 import java.util.Arrays;
 
@@ -898,6 +913,8 @@ The algorithm sorts the array in ascending order.
 
 ### Practice 4: Find the Error
 
+*Debugging exercise · fragment*
+
 ```java
 for (int i = 0; i < values.length; i++) {
     if (values[i] > values[i + 1]) {
@@ -914,6 +931,8 @@ for (int i = 0; i < values.length; i++) {
 The loop condition is wrong because `values[i + 1]` is accessed. If `i` reaches the last index, `i + 1` is outside the array.
 
 Correct condition:
+
+*Syntax fragment · read only*
 
 ```java
 for (int i = 0; i < values.length - 1; i++) {
@@ -932,6 +951,8 @@ For adjacent bubble sort, what condition should be used to sort in descending or
 
 Use:
 
+*Inside main · fragment*
+
 ```java
 if (values[i] < values[i + 1]) {
     // swap
@@ -944,73 +965,68 @@ This swaps when the left value is smaller than the right value.
 
 ---
 
-## 18. Independent Practice
+## 18. Independent practice {#independent-practice}
 
-### Question 1
+### B2.4.3 · Rank four waiting times {#practice-b2-4-3}
 
-Trace one ascending bubble sort pass for:
+Sort `[6, 2, 4, 1]` into ascending order twice. Write Java methods for bubble sort with early exit and selection sort with a minimum scan. Use fresh data each time. Record the array after every pass, then compare the work on already sorted input.
 
-```text
-[7, 4, 2, 9]
-```
+<details>
+<summary>Run WaitTimes.java and compare each pass</summary>
 
-### Question 2
-
-Trace the full bubble sort for:
-
-```text
-[4, 1, 3]
-```
-
-### Question 3
-
-Write Java code to swap `values[0]` and `values[1]`.
-
-### Question 4
-
-Modify bubble sort so it sorts in descending order.
-
-### Question 5
-
-Explain why the inner loop condition often uses:
+*Complete program · WaitTimes.java*
 
 ```java
-i < values.length - 1 - pass
+public class WaitTimes {
+    static void bubble(int[] a) {
+        for (int end = a.length - 1; end > 0; end--) {
+            boolean changed = false;
+            for (int i = 0; i < end; i++) {
+                if (a[i] > a[i + 1]) {
+                    int temp = a[i];
+                    a[i] = a[i + 1];
+                    a[i + 1] = temp;
+                    changed = true;
+                }
+            }
+            System.out.println(java.util.Arrays.toString(a));
+            if (!changed) {
+                break;
+            }
+        }
+    }
+
+    static void selection(int[] a) {
+        for (int start = 0; start < a.length - 1; start++) {
+            int min = start;
+            for (int i = start + 1; i < a.length; i++) {
+                if (a[i] < a[min]) {
+                    min = i;
+                }
+            }
+            int temp = a[start];
+            a[start] = a[min];
+            a[min] = temp;
+            System.out.println(java.util.Arrays.toString(a));
+        }
+    }
+
+    public static void main(String[] args) {
+        bubble(new int[]{6, 2, 4, 1});
+        selection(new int[]{6, 2, 4, 1});
+    }
+}
 ```
 
-### Question 6
+| Pass | Bubble sort | Selection sort |
+|---:|---|---|
+| 1 | `[2, 4, 1, 6]` | `[1, 2, 4, 6]` |
+| 2 | `[2, 1, 4, 6]` | `[1, 2, 4, 6]` |
+| 3 | `[1, 2, 4, 6]` | `[1, 2, 4, 6]` |
 
-Find and correct the error:
+Now use `[1, 2, 4, 6]` in both calls. Bubble sort stops after 3 comparisons, giving O(n) best-case time. Selection sort still makes 6 comparisons, giving O(n²) best-case time. Both have O(n²) worst-case time and use O(1) auxiliary space **for sorting**. Exclude the diagnostic printing when measuring the sort.
 
-```java
-int temp = values[i];
-values[i] = values[i + 1];
-values[i + 1] = values[i];
-```
-
-### Question 7
-
-Trace insertion sort for:
-
-```text
-[6, 2, 5]
-```
-
-### Question 8
-
-Explain why sorted data may be useful before binary search.
-
-### Question 9
-
-Write a short comparison between bubble sort and insertion sort.
-
-### Question 10
-
-Write Java code to sort this array using bubble sort:
-
-```java
-int[] values = {10, 3, 8, 1};
-```
+</details>
 
 ---
 
@@ -1063,6 +1079,8 @@ Write Java code for one ascending bubble sort pass over an integer array called 
 <details>
 <summary>Mark Scheme Style Answer</summary>
 
+*Inside main · fragment*
+
 ```java
 for (int i = 0; i < values.length - 1; i++) {
     if (values[i] > values[i + 1]) {
@@ -1112,44 +1130,7 @@ Bubble sort and linear search are different algorithms. Linear search looks thro
 
 ---
 
-## 20. Independent practice
-### Independent practice part A: Trace
-
-Trace full bubble sort for:
-
-```text
-[3, 2, 5, 1]
-```
-
-Show each comparison and array state.
-
----
-
-### Independent practice part B: Write Code
-
-Write Java code that sorts this array in ascending order using bubble sort:
-
-```java
-int[] scores = {72, 91, 50, 88, 63};
-```
-
-Then output the sorted array.
-
----
-
-### Independent practice part C: Descending Order
-
-Modify your code from Part B to sort in descending order.
-
----
-
-### Independent practice part D: Explain
-
-In 4-5 sentences, explain why nested loops are often used in sorting algorithms.
-
----
-
-## 21. One-page Revision Summary
+## 20. One-page Revision Summary
 
 | Point | Summary |
 |---|---|
@@ -1168,18 +1149,21 @@ In 4-5 sentences, explain why nested loops are often used in sorting algorithms.
 
 ---
 
-## 22. Quick Self-test
+## 21. Quick Self-test
 
-Before moving on, students should be able to answer these:
+Answer from memory, then check your reasoning.
 
-1. What is sorting?
-2. What is ascending order?
-3. What is descending order?
-4. Why is a temporary variable needed for swapping?
-5. What does bubble sort compare?
-6. Why does bubble sort need several passes?
-7. What condition is used for ascending bubble sort?
-8. How do you change bubble sort to descending order?
-9. Why can `values[i + 1]` cause an out-of-bounds error?
-10. How is sorting different from searching?
+1. What does bubble sort compare?
+2. What condition is used for ascending bubble sort?
+3. Which item does ascending selection sort choose?
+4. Which version can finish after one unchanged pass?
 
+<details>
+<summary>Check your answers</summary>
+
+1. Adjacent values.
+2. Swap if the left value is greater than the right value.
+3. The smallest item in the remaining unsorted part.
+4. Bubble sort with a change flag. Selection sort still scans for a minimum on later passes.
+
+</details>

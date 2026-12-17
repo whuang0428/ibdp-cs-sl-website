@@ -95,9 +95,9 @@ Computational context means the technical setting of the solution. You should ex
 
 | Project type | Possible computational context |
 |---|---|
-| Desktop management system | Java or Python application with file/database storage |
+| Desktop management system | Java application with file/database storage |
 | Web-based tracker | HTML, CSS, JavaScript, and suitable storage approach |
-| Data visualisation tool | Python with data processing and charting libraries |
+| Data visualisation tool | Java with data processing and charting libraries |
 | Educational quiz system | Program with question bank, scoring logic, and persistent progress data |
 | Encryption/decryption utility | Program using string processing, validation, and algorithmic logic |
 
@@ -128,7 +128,7 @@ A small school library currently tracks borrowed books using paper or a simple s
 
 ### Computational context
 
-A Python or Java application with persistent storage would be suitable because it can store book and loan records, validate inputs, update borrowing status, and reload data later. The project can also be tested with normal cases, invalid data, duplicate IDs, and restart checks.
+A Java application with persistent storage would be suitable because it can store book and loan records, validate inputs, update borrowing status, and reload data later. The project can also be tested with normal cases, invalid data, duplicate IDs, and restart checks.
 
 ## 9. Common Mistakes in Criterion A
 

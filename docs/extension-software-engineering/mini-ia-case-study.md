@@ -51,20 +51,6 @@ These features are enough for a useful first version. More features can be added
 
 ## Suggested Project Structure
 
-A Python-style structure could look like this:
-
-```text
-library-project/
-├── main.py
-├── book.py
-├── borrower.py
-├── loan_record.py
-├── library_manager.py
-├── storage_manager.py
-├── validation.py
-└── README.md
-```
-
 A Java-style structure could look like this:
 
 ```text

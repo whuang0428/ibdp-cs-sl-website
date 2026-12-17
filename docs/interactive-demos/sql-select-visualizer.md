@@ -8,6 +8,8 @@ import SQLSelectVisualizer from '../.vitepress/components/demos/SQLSelectVisuali
 
 # SQL SELECT Visualizer
 
+[Lesson · SQL SELECT](../a3-databases/sql-select) · [Run the demo](#interactive-demo) · [Test yourself](#quick-practice)
+
 ## Learning Goals
 
 By the end of this demo, students should be able to:
@@ -107,3 +109,4 @@ The query displays the `Name` and `Score` fields from the `Students` table. It o
 
 </details>
 
+[Apply this in the lesson practice](../a3-databases/sql-select#independent-practice) · [All demos](./)

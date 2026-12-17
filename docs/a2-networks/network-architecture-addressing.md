@@ -1,5 +1,7 @@
 # Network Architecture and IP Addressing
 
+[Checklist](#core-checklist) · [Try it](#independent-practice)
+
 ## Start here
 
 Topology describes connections. Segmentation divides a network into smaller parts. Addressing identifies network interfaces so packets can be delivered. Use these three ideas together when designing or explaining a school network.
@@ -54,6 +56,38 @@ NAT rewrites addresses at a network boundary. Common home IPv4 NAT also tracks p
 A library needs 24 public computers, staff records and wireless guest access. Use a switched star for each room, with a hybrid layout across the building. Put staff and guests into separate VLANs/subnets; permit only necessary traffic between them. Use DHCP for ordinary clients and a stable address for a service that other devices must locate. Consider a redundant core if downtime is costly, rather than buying a full mesh for every desktop.
 
 ## Independent practice
+
+### A2.2.1 — A growing campsite {#practice-a2-2-1}
+
+Three buildings each need eight wired terminals. Adding a terminal should be easy, and losing one cable between buildings should leave another route. Compare a single star, a full mesh of terminals and a hybrid layout. Recommend a design.
+
+<details><summary>Check your answer</summary>
+
+A single star makes expansion straightforward, but a central failure can disconnect the site. A full mesh of 24 terminals would require `24 × 23 / 2 = 276` links. Use a switched star in each building with redundant links between the three building routers. This hybrid keeps the cost manageable and allows rerouting after a link fails if configured correctly. Full-duplex switched links avoid shared-medium collisions. Uplink capacity and traffic still limit speed.
+
+</details>
+
+### A2.2.4 — Visitors at a design studio {#practice-a2-2-4}
+
+Visitors and staff plug into the same switches. Visitors need internet access but must not read the design archive. Explain what a network segment, VLAN, subnet and access rule each contribute.
+
+<details><summary>Check your answer</summary>
+
+A segment is a separated part of the network. Put visitor ports and staff ports in separate VLANs to limit local broadcasts even on shared equipment. Allocate a different IP subnet to each VLAN. Route between networks only through a device that enforces rules, allowing visitor traffic to the internet while denying access to the archive. Segmentation limits unnecessary traffic. A VLAN alone does not set every access permission.
+
+</details>
+
+### A2.3.1 — Two tills on one internet connection {#practice-a2-3-1}
+
+Two tills receive `192.168.8.10` and `192.168.8.11` from DHCP and contact the same online shop through one public IPv4 address. Explain the return path. Would a static address make either till public? What changes with IPv6?
+
+<details><summary>Check your answer</summary>
+
+Both addresses are private and dynamically allocated. Typical port-based NAT records mappings from each private address and port to a public address and port. The router uses the mapping to deliver each reply to the correct till. Static allocation could keep the same private address. Allocation and public reachability are separate decisions. IPv6 uses 128-bit addresses instead of 32-bit IPv4 addresses, reducing the need to share addresses. Access rules still matter.
+
+</details>
+
+### More practice
 
 1. Explain one consequence of a cable failure and one consequence of central-switch failure in a star.
 2. Explain how a VLAN can separate staff and guests using the same physical switching equipment.

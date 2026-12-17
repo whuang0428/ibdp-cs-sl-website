@@ -2,15 +2,7 @@
 
 ## 1. Purpose of This Checklist
 
-This checklist helps you review your IA before final submission. Use it after the product, documentation, testing evidence, video, and appendix have been prepared.
-
-This checklist does not replace teacher or school instructions. Always follow the latest instructions from your teacher and school.
-
-The checklist is organised around the official IA criteria and main submission components.
-
-::: info Submission format
-Prepare one report PDF with Criteria A–E, a separate video of no more than five minutes, and one appendix PDF containing the full source code and referred-to resources. Put the report's total word count on its first page and keep it within 2000 words. The appendix is not assessed evidence; include essential explanations in the report. Follow your school's latest upload and word-count instructions.
-:::
+Use this checklist before you record the final video and again before submission. Follow your school’s current file naming, packaging and upload instructions.
 
 ::: tip Evidence rehearsal
 Before using this checklist, compare your own evidence chain with the [PantryTrack worked original example](./worked-evidence-example), especially its traceability matrix, failed-then-fixed test, video storyboard, and source log. Do not copy its project evidence.
@@ -18,16 +10,17 @@ Before using this checklist, compare your own evidence chain with the [PantryTra
 
 ## 2. Main Submission Components
 
-| Component | What to check |
+| File | Final check |
 |---|---|
-| Documentation / report | Covers Criteria A-E and stays within the current 2000-word maximum guidance |
-| Product | Working computational solution |
-| Video | Shows product functionality and examples of testing strategy; stays within the current 5-minute maximum guidance |
-| Appendix | Includes full source code and supporting material required by the current school guidance |
-| Sources / acknowledgements | External sources, libraries, tutorials, data, images, and AI use acknowledged where required |
-| Final authenticity | Work represents the student's own understanding, design, and development |
+| One report PDF | Separate A–E sections. Maximum 2,000 words. Show the word count on the first page. |
+| One video | Up to five minutes showing the product working and examples of testing. Check playback and readability. |
+| One appendix PDF | Full source code plus other resources referred to in the report. Cross-reference each item from the report. |
 
-Students must follow the final submission format required by their teacher and school. If the current official school guidance differs from this checklist, the school guidance takes priority.
+**Local preparation.** Build and run your final product locally. Keep that working version for your own checks. The executable product is excluded from the IB submission. The examiner judges functionality from the video.
+
+Count extended explanations even when they appear in a table, caption or annotation. Check the detailed exclusions with your school. Keep assessed explanations and selected code excerpts in the report. The appendix allows verification of your work. Missing full source code prevents full marks for Criterion D.
+
+These checks follow the [IB 2027 Computer science assessment instructions](https://ibpublishing.ibo.org/exinst/apps/exinst/index.html?chapter=3&doc=EX_instructions_2027_e&part=11).
 
 ## 3. Criteria A-E Completion Check
 
@@ -130,7 +123,7 @@ The video should support the documentation by showing the product working and sh
 - [ ] The video does not reveal private or sensitive data.
 - [ ] Any data shown is mock data or safe to show.
 
-The video should not be only a tour of screens. It should demonstrate functionality and testing examples.
+Keep code explanations, technical choices and proposed extensions in the report. Use the video time for observable behaviour and tests.
 
 ## 10. Video Storyboard Planner
 
@@ -143,7 +136,7 @@ Plan the video before recording. A clear video is usually short, direct, and lin
 | 1:30-2:30 | Data processing, search, save/load, calculation, or algorithmic logic | Shows computational thinking, not only screen navigation |
 | 2:30-3:30 | Valid and invalid test examples | Shows testing strategy and error handling |
 | 3:30-4:30 | Evidence of persistence, output, report, or final result | Shows the product produces useful results |
-| 4:30-5:00 | Brief final check or limitation if appropriate | Shows honest understanding without turning the video into a speech |
+| 4:30-5:00 | Repeat one previously failing test and show the result | Checks the fix on screen |
 
 Before recording, prepare:
 
@@ -208,8 +201,8 @@ The appendix should support the IA but should not replace clear explanation in t
 ## 15. Last 24-hour Checklist
 
 - [ ] Open every file needed for submission.
-- [ ] Run the product from the submitted files.
-- [ ] Test the main features again.
+- [ ] Compare the video and appendix with the final version tested locally.
+- [ ] Confirm the report points to the right appendix pages and video timestamps.
 - [ ] Check that the video file opens correctly.
 - [ ] Check that the appendix contains full source code.
 - [ ] Check that references and acknowledgements are included.
@@ -219,7 +212,7 @@ The appendix should support the IA but should not replace clear explanation in t
 - [ ] Submit before the deadline.
 - [ ] Keep a personal backup.
 
-## 15. Common Final Submission Mistakes
+## 16. Common Final Submission Mistakes
 
 | Mistake | Why it is risky | Safer action |
 |---|---|---|
@@ -229,14 +222,14 @@ The appendix should support the IA but should not replace clear explanation in t
 | No actual test results | Testing evidence is incomplete | Include expected and actual results |
 | Unacknowledged library or AI use | Academic integrity risk | Acknowledge sources according to guidance |
 | Private data visible | Privacy risk | Use mock data or anonymise |
-| Final product cannot run | Development evidence becomes weak | Test the submitted version before submission |
+| Video or code comes from an older version | Feature behaviour and source code may disagree | Replay the final tests locally and check the recording and appendix |
 | Submitting wrong version | Work may be incomplete | Check filenames and final export carefully |
 
-## 16. Final Self-confirmation
+## 17. Final Self-confirmation
 
 Before submission, I can explain what problem my product solves, how it was planned, how the system works, how it was developed, how it was tested, and how well it meets the success criteria. I can also explain my code and acknowledge any external help or tools I used.
 
-## 17. Quick Check
+## 18. Quick Check
 
 1. What should the appendix include?
 
@@ -283,11 +276,11 @@ Acknowledgement makes it clear which tools or help were used and which work is y
 
 </details>
 
-6. Why should students test the submitted version before final submission?
+6. Why should you test your working product locally before recording?
 
 <details>
 <summary>Answer</summary>
 
-The submitted version is the version that will be reviewed. Testing it helps catch missing files, broken features, wrong exports, or version mistakes before the deadline.
+Local checks catch missing files or broken features. Record tests on that working version and export its source code into the appendix. The examiner uses the video to see the product in action.
 
 </details>

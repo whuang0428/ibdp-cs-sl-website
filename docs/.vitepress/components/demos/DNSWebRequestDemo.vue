@@ -157,16 +157,6 @@
         Reset
       </button>
     </div>
-
-    <details class="exam-box">
-      <summary>Exam-style explanation</summary>
-      <p>
-        When a user enters a URL, the browser needs the server's IP address. If the IP address is not already cached,
-        a DNS lookup is performed. DNS servers translate the domain name into an IP address. The browser then uses the
-        IP address to contact the web server and sends an HTTP or HTTPS request. The server returns the requested resources,
-        and the browser renders the webpage for the user.
-      </p>
-    </details>
   </section>
 </template>
 
@@ -425,8 +415,7 @@ function useExample() {
 .step-card,
 .info-card,
 .request-box,
-.browser-panel,
-.exam-box {
+.browser-panel {
   border: 1px solid var(--vp-c-divider);
   border-radius: 16px;
   padding: 14px 16px;
@@ -660,15 +649,6 @@ function useExample() {
 .secondary-button:disabled {
   opacity: 0.45;
   cursor: not-allowed;
-}
-
-.exam-box summary {
-  cursor: pointer;
-  font-weight: 900;
-}
-
-.exam-box p {
-  margin-bottom: 0;
 }
 
 @media (max-width: 760px) {

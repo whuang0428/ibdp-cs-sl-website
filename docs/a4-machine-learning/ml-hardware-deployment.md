@@ -1,5 +1,7 @@
 # Machine Learning Hardware and Deployment
 
+[Checklist](#core-checklist) · [Try it](#independent-practice)
+
 ## Start here
 
 Training learns a model; inference uses it. The amount of data, response-time requirement, available power and deployment location determine which hardware is suitable. A large training system and a small device using the resulting model may need very different resources.
@@ -43,6 +45,18 @@ These are not mutually exclusive alternatives: a cloud platform may provide GPUs
 A remote camera has limited battery power and an unreliable connection. A compact model on an edge device can identify likely animal sightings locally and send only selected images. This reduces transfers and enables responses without a live connection. Its limited memory may rule out a large model; collecting and training a better model elsewhere can still be useful. It needs a safe way to update the model and check errors.
 
 ## Independent practice
+
+### A4.1.2 — Reading labels on a moving conveyor {#practice-a4-1-2}
+
+A team prototypes on a few hundred images, trains a larger model once a month and must make immediate sorting decisions without an internet connection. Recommend hardware for each stage. Explain when a specialized chip could help.
+
+<details><summary>Check your answer</summary>
+
+A laptop may handle the prototype if the data and model fit in memory. For larger training runs, rent cloud GPUs or TPUs for parallel work and allow for image storage and upload costs. Use an edge device beside the conveyor for offline inference. A dedicated ASIC can reduce energy per prediction at high volume, while an FPGA can be reconfigured if the processing pipeline changes. Test latency and accuracy on actual labels before investing.
+
+</details>
+
+### More practice
 
 1. A school trains a small attendance model from a few hundred records. Explain why a laptop may be more suitable than renting an HPC system.
 2. A service must train a large image model occasionally. Justify rented GPU resources and identify two costs beyond the advertised processing price.

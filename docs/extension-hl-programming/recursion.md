@@ -1333,96 +1333,67 @@ Each recursive call is stored on the call stack until it returns, so many recurs
 
 ---
 
-## 31. Independent Practice
+<a id="_31-independent-practice"></a>
+<a id="_32-independent-practice"></a>
 
-### Question 1 (Review)
+## 31. Independent practice {#independent-practice}
 
-[Review: Define recursion](#review-2917db8800). Attempt the linked question again from memory before checking the explanation. This returns to the original exercise rather than introducing a new question.
+### Trace calls and returns
 
----
+For this HL extension, use the definitions in Sections 10–12 and 18–19. Trace `factorial(5)` and `sumTo(5)` down to 1 and back. Predict both output orders for `show(4)`. Explain where each pending calculation waits.
 
-### Question 2
+<details>
+<summary>Check your trace</summary>
 
-Explain the role of a base case.
+Both computations call with 5, 4, 3, 2 and 1. At 1 the base case returns 1. Each waiting call has a frame on the call stack holding its own argument and where to resume.
 
-### Question 3
+| Argument returning | 1 | 2 | 3 | 4 | 5 |
+|---|---:|---:|---:|---:|---:|
+| Factorial | 1 | 2 | 6 | 24 | 120 |
+| Sum | 1 | 3 | 6 | 10 | 15 |
 
-Explain the role of a recursive case.
+Printing before the recursive call gives `4 3 2 1`. Printing after it gives `1 2 3 4` as the calls return. Neither version prints the stopping value 0.
 
-### Question 4
+</details>
 
-Trace `sumTo(5)`.
+### Design four recursive routines
 
-### Question 5
+Write pseudocode for countdown from a positive integer to 1, summing 1 to a positive integer, raising a non-zero base to a non-negative integer power and searching an array from index 0. Identify the stopping test and the change that brings each call closer to it.
 
-Write recursive pseudocode for counting down from `n` to 1.
+<details>
+<summary>Compare the base case and recursive step</summary>
 
-### Question 6 (Review)
+| Routine | Stop | Otherwise |
+|---|---|---|
+| `countdown(n)` | At 0, return | Output `n`, then call `countdown(n - 1)` |
+| `sumTo(n)` | At 1, return 1 | Return `n + sumTo(n - 1)` |
+| `power(b, e)` | At 0, return 1 | Return `b * power(b, e - 1)` |
+| `search(a, target, i)` | At `i = length(a)`, return false. For a match at `i`, return true. | Return `search(a, target, i + 1)` |
 
-[Review: Compare and contrast recursion and iteration](#review-f5cdcf8d48). Attempt the linked question again from memory before checking the explanation. This returns to the original exercise rather than introducing a new question.
+Check that `power(3, 0)` gives 1, `power(3, 3)` gives 27 and searching an empty array returns false before reading an element.
 
----
+</details>
 
-### Question 7
+### Diagnose a failed call
 
-Explain why recursion is suitable for tree traversal.
+A student says recursion is just a loop that uses less memory. Their countdown calls `countdown(n)` again with the same positive value. Explain the fault, suggest a fix and give two problems where recursion fits the data.
 
-### Question 8
+<details>
+<summary>Check your reasoning</summary>
 
-Identify the error in a recursive algorithm that calls itself with the same input every time.
+The unchanged argument never reaches zero. Check for zero, then print and call with `n - 1`. Recursion creates a new call frame each time. A simple loop can reuse one counter, so deep recursion can use more memory or overflow the stack. Both a folder tree and a family of nested menu items contain smaller structures of the same kind. Visit each child recursively until a node has no children.
 
-### Question 9
+</details>
 
-Explain how recursion uses the call stack.
+**Recall check.** Answer from memory before opening the linked solutions.
 
-### Question 10
-
-Give two examples of problems where recursion is suitable.
-
----
-
-## 32. Independent practice
-### Independent practice part A
-
-Explain recursion in 8-10 sentences using factorial or countdown as the example.
-
-### Independent practice part B
-
-Trace the following:
-
-```text
-factorial(5)
-sumTo(5)
-show(4) where output happens before recursive call
-show(4) where output happens after recursive call
-```
-
-### Independent practice part C
-
-Write recursive pseudocode for:
-
-```text
-1. countdown from n
-2. sum from 1 to n
-3. power(base, exponent)
-4. search an array recursively
-```
-
-### Independent practice part D
-
-Correct these misconceptions:
-
-```text
-Recursion means using a loop.
-A recursive algorithm does not need a base case.
-The recursive call can use the same input forever.
-Output before and after the recursive call gives the same order.
-Recursion always uses less memory than iteration.
-```
+[Review: Define recursion](#review-2917db8800) · [Review: Compare and contrast recursion and iteration](#review-f5cdcf8d48)
 
 ---
 
-## 33. One-page Revision Summary
+<a id="_33-one-page-revision-summary"></a>
+
+## 32. One-page Revision Summary
 
 | Point | Summary |
 |---|---|

@@ -4,43 +4,11 @@ outline: [2, 2]
 
 # Classes and Objects
 
-## 1. Lesson Goals
-
-By the end of this lesson, students should be able to:
-
-- explain what a **class** is
-- explain what an **object** is
-- distinguish clearly between a class and an object
-- describe a class as a blueprint and an object as an instance
-- identify attributes and methods in a simple class
-- create objects from a Java class using `new`
-- call object methods using dot notation
-- trace the state of different objects
-- explain why many objects can be created from the same class
-- answer exam-style questions about classes and objects
-
----
-
-## 2. Syllabus Mapping
-
-| Item | Detail |
-|---|---|
-| Unit | B3 Object-Oriented Programming |
-| Label | SL Core, with Java support |
-| Main skill | Understanding class-object relationship |
-| Connected topics | Variables, data types, methods, constructors, encapsulation, UML |
-| Programming language focus | Java |
-| Exam relevance | OOP vocabulary, Java class reading, object state tracing, class vs object explanation |
-
-::: tip Learning Focus
-If students confuse **class** and **object**, every later OOP topic becomes difficult. This page is the foundation of the whole B3 unit.
-:::
-
----
-
 ## Start here: class is the blueprint, object is the thing
 
-[Detailed explanations](#detailed-explanations-and-worked-examples) · [Find the syllabus skill](../course-overview/syllabus-checklist)
+[Run two files](#run-example) · [Try it](#independent-practice) · [Detailed explanations](#detailed-explanations-and-worked-examples) · [Find the syllabus skill](../course-overview/syllabus-checklist)
+
+**Interactive** · [Update an object](../interactive-demos/oop-object-interaction-demo#interactive-demo) · [Compare two references](../interactive-demos/object-reference-demo#interactive-demo) · [Explore inheritance (HL implementation)](../interactive-demos/inheritance-demo#interactive-demo)
 
 A class describes what objects of that type should have and do.
 
@@ -144,9 +112,44 @@ Book-copy objects can keep each copy's identifier and loan state separate, with 
 
 ---
 
+<details>
+<summary>Lesson goals and syllabus mapping</summary>
+
+### 1. Lesson Goals
+
+By the end of this lesson, students should be able to:
+
+- explain what a **class** is
+- explain what an **object** is
+- distinguish clearly between a class and an object
+- describe a class as a blueprint and an object as an instance
+- identify attributes and methods in a simple class
+- create objects from a Java class using `new`
+- call object methods using dot notation
+- trace the state of different objects
+- explain why many objects can be created from the same class
+- answer exam-style questions about classes and objects
+
+### 2. Syllabus Mapping
+
+| Item | Detail |
+|---|---|
+| Unit | B3 Object-Oriented Programming |
+| Label | SL Core, with Java support |
+| Main skill | Understanding class-object relationship |
+| Connected topics | Variables, data types, methods, constructors, encapsulation, UML |
+| Programming language focus | Java |
+| Exam relevance | OOP vocabulary, Java class reading, object state tracing, class vs object explanation |
+
+::: tip Learning Focus
+If students confuse **class** and **object**, every later OOP topic becomes difficult. This page is the foundation of the whole B3 unit.
+:::
+
+</details>
+
 ## Detailed explanations and worked examples
 
-Use these sections when you need another explanation or a different example. For a first pass, complete the core route above and then attempt the practice below.
+Ready to try it? [Go to independent practice](#independent-practice). If you need another explanation or a worked example, keep reading.
 
 ### 3. Key Terms
 
@@ -345,6 +348,8 @@ A Java class can describe a Student.
 
 #### Student.java
 
+<p id="run-example"><em>Companion file · Student.java</em></p>
+
 ```java
 public class Student {
     String name;
@@ -373,7 +378,11 @@ At this stage, the attributes are not private yet. Encapsulation will be improve
 
 A class alone is only the blueprint. To create an object, Java uses `new`.
 
-#### Main Program
+#### TestStudent.java
+
+Save the class above as `Student.java` and the program below as `TestStudent.java` in the same folder. Keep this pair in its own folder so later versions of `Student` cannot replace it. The test class provides a place to run the example. The only class you are modelling is `Student`.
+
+*Run TestStudent.java with Student.java*
 
 ```java
 public class TestStudent {
@@ -386,6 +395,15 @@ public class TestStudent {
         s1.displayInfo();
     }
 }
+```
+
+#### Compile and run
+
+In that folder, compile both files, then run the class containing `main`.
+
+```sh
+javac Student.java TestStudent.java
+java TestStudent
 ```
 
 #### Output
@@ -412,6 +430,8 @@ The **state** of an object means the current values of its attributes.
 
 #### Code
 
+*Inside main · fragment*
+
 ```java
 Student s1 = new Student();
 
@@ -426,6 +446,8 @@ s1.mark = 85;
 | s1 | Alice | 85 |
 
 If the mark changes:
+
+*Inside main · fragment*
 
 ```java
 s1.mark = 90;
@@ -448,6 +470,8 @@ In OOP, students should trace object state, not only local variable values.
 One class can create many objects.
 
 #### Java Code
+
+*Run TestStudents.java with Student.java*
 
 ```java
 public class TestStudents {
@@ -499,6 +523,8 @@ Attributes store data about an object.
 
 For a Student:
 
+*Inside main · fragment*
+
 ```java
 String name;
 int mark;
@@ -509,6 +535,8 @@ These describe the student's state.
 #### Method example
 
 Methods describe what an object can do.
+
+*Class member · outside main*
 
 ```java
 public void displayInfo() {
@@ -531,6 +559,8 @@ This method outputs information about the object.
 
 Later, students will learn constructors in detail. For now, preview this idea:
 
+*Companion file · Student.java*
+
 ```java
 public class Student {
     String name;
@@ -548,6 +578,8 @@ public class Student {
 ```
 
 Now object creation can provide initial values:
+
+*Inside main · fragment*
 
 ```java
 Student s1 = new Student("Alice", 85);
@@ -571,6 +603,8 @@ The constructor will be explained fully in the Constructors page. Here, students
 
 Java uses dot notation to access an object's attributes or methods.
 
+*Inside main · fragment*
+
 ```java
 s1.name = "Alice";
 s1.displayInfo();
@@ -584,6 +618,8 @@ s1.displayInfo();
 
 #### Dot notation example
 
+*Inside main · fragment*
+
 ```java
 s1.displayInfo();
 ```
@@ -596,6 +632,8 @@ Ask object s1 to run its displayInfo method.
 
 If there is also `s2`, then:
 
+*Inside main · fragment*
+
 ```java
 s2.displayInfo();
 ```
@@ -607,6 +645,8 @@ uses the state of `s2`, not `s1`.
 ### 14. State change example: Method Uses Object State
 
 #### Code
+
+*Inside main · fragment*
 
 ```java
 Student s1 = new Student();
@@ -637,6 +677,8 @@ The same method `displayInfo()` is defined in the class, but each object has its
 
 When Java creates an object:
 
+*Inside main · fragment*
+
 ```java
 Student s1 = new Student();
 ```
@@ -650,6 +692,8 @@ s1 points to one Student object
 ```
 
 If you create another object:
+
+*Inside main · fragment*
 
 ```java
 Student s2 = new Student();
@@ -748,6 +792,8 @@ Attributes store data. Methods describe behaviour.
 
 Given:
 
+*Inside main · fragment*
+
 ```java
 Student s1 = new Student();
 
@@ -774,6 +820,8 @@ The final assignment changes the mark from 90 to 95.
 ### Practice 4: Predict Output
 
 Given the `Student` class with `displayInfo()`:
+
+*Inside main · fragment*
 
 ```java
 Student s1 = new Student();
@@ -807,6 +855,8 @@ The method calls happen in the order written.
 
 ### Practice 5: Find the Mistake
 
+*Debugging exercise · fragment*
+
 ```java
 Student s1;
 s1.name = "Alice";
@@ -821,6 +871,8 @@ What is wrong?
 
 Correct:
 
+*Inside main · fragment*
+
 ```java
 Student s1 = new Student();
 s1.name = "Alice";
@@ -830,61 +882,22 @@ s1.name = "Alice";
 
 ---
 
-## 18. Independent Practice
+## 18. Independent practice {#independent-practice}
 
-### Question 1
+### B3.1.1 · Decide when a class helps {#practice-b3-1-1}
 
-Explain the difference between a class and an object.
+A museum has 60 audio guides. Each guide has its own ID, battery percentage and loan status. Visitors borrow and return them. A separate calculator converts minutes to seconds once. Evaluate the use of classes for each task. Explain how a future guide with a screen might reuse and vary the original behaviour.
 
-### Question 2
+<details>
+<summary>Check your decision against the two tasks</summary>
 
-Give one class and three possible objects created from that class.
+Model one `AudioGuide` class and create one object for each physical device. Each object has its own state. A public `borrow()` method can check a private loan flag before changing it. If G1 is borrowed, G2 must remain available. This is a useful test of state separation.
 
-### Question 3
+A screen-equipped guide could inherit common behaviour and provide its own version of `play()`. Calling `play()` on each type could then produce different behaviour. This illustrates inheritance and polymorphism. You only need to explain the principles here.
 
-For a `BankAccount` class, suggest three attributes and three methods.
+Writing and testing extra classes takes time. The museum benefits from applying the same rules across many changing objects. For a one-off calculation, a method returning `minutes * 60` is easier to follow.
 
-### Question 4
-
-Write a simple `Book` class with these attributes:
-
-```text
-title
-author
-pages
-```
-
-Add a method called `displayInfo()` that outputs the book information.
-
-### Question 5
-
-Create two `Book` objects and give them different values.
-
-### Question 6
-
-Create an object state table for your two `Book` objects.
-
-### Question 7
-
-Explain why one class can create many objects.
-
-### Question 8
-
-What does the keyword `new` do in Java?
-
-### Question 9
-
-Explain dot notation using one Java example.
-
-### Question 10
-
-Correct this code:
-
-```java
-Student s1;
-s1.mark = 80;
-s1.displayInfo();
-```
+</details>
 
 ---
 
@@ -955,6 +968,8 @@ A class defines a common structure, but many different objects can be created fr
 
 Trace the object states after the following code.
 
+*Inside main · fragment*
+
 ```java
 Student s1 = new Student();
 Student s2 = new Student();
@@ -997,64 +1012,7 @@ This is incorrect because a class is a blueprint or template, not a specific obj
 
 ---
 
-## 20. Independent practice
-### Independent practice part A: Concept Explanation
-
-In 5-6 sentences, explain the difference between a class and an object using your own example.
-
----
-
-### Independent practice part B: Design Task
-
-Design a `GameCharacter` class.
-
-Include:
-
-```text
-at least 4 attributes
-at least 4 methods
-at least 3 possible objects
-```
-
----
-
-### Independent practice part C: Java Code
-
-Write a simple Java class called `Book` with:
-
-```text
-title
-author
-pages
-displayInfo()
-```
-
-Then create two Book objects in a separate main class.
-
----
-
-### Independent practice part D: Trace
-
-Given this code:
-
-```java
-Student s1 = new Student();
-Student s2 = new Student();
-
-s1.name = "Eva";
-s1.mark = 76;
-
-s2.name = "Leo";
-s2.mark = 88;
-
-s1.mark = s2.mark;
-```
-
-Create the final object state table.
-
----
-
-## 21. One-page Revision Summary
+## 20. One-page Revision Summary
 
 | Point | Summary |
 |---|---|
@@ -1074,18 +1032,21 @@ Create the final object state table.
 
 ---
 
-## 22. Quick Self-test
+## 21. Quick Self-test
 
-Before moving on, students should be able to answer these:
+Answer from memory, then check your reasoning.
 
 1. What is a class?
 2. What is an object?
-3. What is an instance?
-4. Why is a class like a blueprint?
-5. Can one class create more than one object?
-6. What is an attribute?
-7. What is a method?
-8. What does `new` do in Java?
-9. What is dot notation?
-10. Why do different objects from the same class have different states?
+3. What does `new` do in Java?
+4. Why do different objects from the same class have different states?
 
+<details>
+<summary>Check your answers</summary>
+
+1. A class defines fields and methods for a type of object.
+2. An object is an instance of a class with its own identity.
+3. In an object creation expression, `new` creates an instance and invokes the chosen constructor.
+4. Each object has its own instance fields. Constructors and later calls can give them different values.
+
+</details>

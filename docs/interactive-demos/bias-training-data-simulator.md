@@ -8,6 +8,8 @@ import BiasTrainingDataSimulator from '../.vitepress/components/demos/BiasTraini
 
 # Bias in Training Data Simulator
 
+[Lesson · Bias, Ethics and Privacy](../a4-machine-learning/bias-ethics-privacy) · [Run the demo](#interactive-demo) · [Test yourself](#quick-practice)
+
 ## Learning Goals
 
 By the end of this demo, students should be able to:
@@ -91,3 +93,4 @@ evaluate performance separately for different groups or conditions
 
 </details>
 
+[Apply this in the lesson practice](../a4-machine-learning/bias-ethics-privacy#independent-practice) · [All demos](./)

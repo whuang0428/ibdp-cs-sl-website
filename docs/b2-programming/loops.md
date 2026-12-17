@@ -4,40 +4,11 @@ outline: [2, 2]
 
 # Loops
 
-## 1. Lesson Goals
-
-By the end of this lesson, students should be able to:
-
-- explain why loops are used in programs
-- distinguish **count-controlled** and **condition-controlled** loops
-- write and trace `FOR`, `WHILE`, and `DO WHILE` style loops
-- translate simple learning pseudocode loops into Java
-- identify common loop errors such as infinite loops and off-by-one errors
-- use loops to calculate totals, counts, and repeated outputs
-- answer exam-style tracing and explanation questions
-
----
-
-## 2. Syllabus Mapping
-
-| Item | Detail |
-|---|---|
-| Unit | B2 Programming |
-| Label | SL Core |
-| Main skill | Writing and tracing repetition structures |
-| Connected topics | Variables, selection, arrays, searching, sorting, testing |
-| Programming language focus | learning pseudocode + Java |
-| Exam relevance | Trace tables, output prediction, algorithm writing, error correction |
-
-::: tip Learning Focus
-Loops are one of the most important programming topics. If students cannot trace loops, they will struggle with arrays, searching, sorting, and file processing later.
-:::
-
----
-
 ## Start here: loops repeat steps
 
-[Detailed explanations](#detailed-explanations-and-worked-examples) · [Find the syllabus skill](../course-overview/syllabus-checklist)
+[Run the example](#run-example) · [Try it](#independent-practice) · [Detailed explanations](#detailed-explanations-and-worked-examples) · [Find the syllabus skill](../course-overview/syllabus-checklist)
+
+**Interactive** · [Trace a loop](../interactive-demos/trace-table-simulator#interactive-demo)
 
 A loop is used when a program needs to repeat instructions.
 
@@ -123,9 +94,41 @@ When tracing a loop, use this order:
 
 ---
 
+<details>
+<summary>Lesson goals and syllabus mapping</summary>
+
+### 1. Lesson Goals
+
+By the end of this lesson, students should be able to:
+
+- explain why loops are used in programs
+- distinguish **count-controlled** and **condition-controlled** loops
+- write and trace `FOR`, `WHILE`, and `DO WHILE` style loops
+- translate simple learning pseudocode loops into Java
+- identify common loop errors such as infinite loops and off-by-one errors
+- use loops to calculate totals, counts, and repeated outputs
+- answer exam-style tracing and explanation questions
+
+### 2. Syllabus Mapping
+
+| Item | Detail |
+|---|---|
+| Unit | B2 Programming |
+| Label | SL Core |
+| Main skill | Writing and tracing repetition structures |
+| Connected topics | Variables, selection, arrays, searching, sorting, testing |
+| Programming language focus | learning pseudocode + Java |
+| Exam relevance | Trace tables, output prediction, algorithm writing, error correction |
+
+::: tip Learning Focus
+Loops are one of the most important programming topics. If students cannot trace loops, they will struggle with arrays, searching, sorting, and file processing later.
+:::
+
+</details>
+
 ## Detailed explanations and worked examples
 
-Use these sections when you need another explanation or a different example. For a first pass, complete the core route above and then attempt the practice below.
+Ready to try it? [Go to independent practice](#independent-practice). If you need another explanation or a worked example, keep reading.
 
 ### 3. Key Terms
 
@@ -154,6 +157,8 @@ Use these sections when you need another explanation or a different example. For
 **Loop（循环）** 用来重复执行一段代码。如果没有循环，程序员可能需要重复写很多相似的语句。
 
 例如，如果要输出 1 到 5：
+
+*Inside main · fragment*
 
 ```java
 System.out.println(1);
@@ -188,6 +193,8 @@ System.out.println(5);
 A **loop** is used to repeat a block of code. Without loops, programmers may need to write many repeated statements.
 
 For example, to output numbers from 1 to 5:
+
+*Inside main · fragment*
 
 ```java
 System.out.println(1);
@@ -268,6 +275,8 @@ END FOR
 
 #### 7.2 Java Code Example
 
+<p id="run-example"><em>Complete program · ForLoopExample.java</em></p>
+
 ```java
 public class ForLoopExample {
     public static void main(String[] args) {
@@ -326,6 +335,8 @@ OUTPUT total
 ```
 
 #### 8.2 Java Code Example
+
+*Complete program · WhileLoopExample.java*
 
 ```java
 import java.util.Scanner;
@@ -400,6 +411,8 @@ Then check whether the choice is valid
 
 #### 9.2 Java Code Example
 
+*Complete program · DoWhileExample.java*
+
 ```java
 import java.util.Scanner;
 
@@ -473,6 +486,8 @@ OUTPUT total
 
 ##### Java
 
+*Complete program · TotalMarks.java*
+
 ```java
 import java.util.Scanner;
 
@@ -498,7 +513,11 @@ public class TotalMarks {
 
 A **counter** counts how many times something happens.
 
+This example previews [arrays](./arrays). Read `marks` as five marks in order. Its length is 5 and its positions run from 0 to 4. On each pass, `marks[i]` gives the mark at position `i`. Predict which marks will increase the counter before you run the code.
+
 ##### Java Example
+
+*Complete program · CountPasses.java*
 
 ```java
 public class CountPasses {
@@ -543,6 +562,8 @@ An **infinite loop** is a loop that never stops because its condition never beco
 
 #### 11.2 Infinite loop example: Wrong Code
 
+*Debugging exercise · trace on paper only*
+
 ```java
 int i = 1;
 
@@ -560,6 +581,8 @@ i never changes
 The condition `i <= 5` is always true.
 
 #### 11.3 Corrected Code
+
+*Inside main · fragment*
 
 ```java
 int i = 1;
@@ -586,6 +609,8 @@ An **off-by-one error** happens when a loop runs one too many or one too few tim
 
 #### 12.2 Off-by-one example
 
+*Inside main · fragment*
+
 ```java
 for (int i = 1; i < 5; i++) {
     System.out.println(i);
@@ -604,6 +629,8 @@ Output:
 This does **not** output 5 because the condition is `i < 5`, not `i <= 5`.
 
 #### 12.3 Correct Version
+
+*Inside main · fragment*
 
 ```java
 for (int i = 1; i <= 5; i++) {
@@ -625,6 +652,8 @@ Output:
 
 For arrays, this is correct:
 
+*Inside main · fragment*
+
 ```java
 for (int i = 0; i < values.length; i++) {
     System.out.println(values[i]);
@@ -632,6 +661,8 @@ for (int i = 0; i < values.length; i++) {
 ```
 
 This is wrong:
+
+*Debugging exercise · fragment*
 
 ```java
 for (int i = 0; i <= values.length; i++) {
@@ -656,6 +687,8 @@ Index `5` is out of bounds.
 A **nested loop** is a loop inside another loop.
 
 #### Example: Output a 3 by 4 grid
+
+*Complete program · NestedLoopPreview.java*
 
 ```java
 public class NestedLoopPreview {
@@ -710,6 +743,8 @@ Nested loops are important for 2D arrays, tables, grids, and some sorting algori
 
 ### Practice 1: Trace a FOR Loop
 
+*Inside main · fragment*
+
 ```java
 int total = 0;
 
@@ -742,6 +777,8 @@ Output:
 
 ### Practice 2: Predict the Output
 
+*Inside main · fragment*
+
 ```java
 for (int i = 2; i <= 8; i = i + 2) {
     System.out.println(i);
@@ -768,6 +805,8 @@ The loop starts at 2 and increases by 2 each time.
 
 ### Practice 3: Find the Error
 
+*Debugging exercise · trace on paper only*
+
 ```java
 int i = 1;
 
@@ -783,6 +822,8 @@ The variable `i` is not updated inside the loop. This causes an infinite loop.
 
 Corrected version:
 
+*Inside main · fragment*
+
 ```java
 int i = 1;
 
@@ -797,6 +838,8 @@ while (i <= 3) {
 ---
 
 ### Practice 4: Count Values
+
+*Inside main · fragment*
 
 ```java
 int[] scores = {40, 55, 70, 20, 90};
@@ -832,6 +875,8 @@ Output:
 
 ### Practice 5: WHILE Loop Trace
 
+*Inside main · fragment*
+
 ```java
 int x = 1;
 
@@ -864,68 +909,42 @@ Output:
 
 ---
 
-## 16. Independent Practice
+## 16. Independent practice {#independent-practice}
 
-### Question 1
+### B2.3.3 · Pack a donation box {#practice-b2-3-3}
 
-Write Java code to output numbers from 10 down to 1.
+A group makes four donations of 2, 4, 6 and 8 cans. Use a counted loop to generate and total them. Then use a conditional loop to remove full boxes of 6 cans. Trace the number of boxes and the cans left after each removal. Explain how you know both loops stop.
 
-### Question 2
+<details>
+<summary>Trace both loops and test an exact multiple</summary>
 
-Write learning pseudocode to input 5 numbers and output their total.
-
-### Question 3
-
-Write Java code to count how many numbers in this array are negative:
+*Inside main · fragment*
 
 ```java
-int[] values = {-2, 5, -8, 0, 11, -4};
-```
-
-### Question 4
-
-Trace the output:
-
-```java
-int total = 1;
-
-for (int i = 1; i <= 4; i++) {
-    total = total * i;
+int cans = 0;
+for (int day = 1; day <= 4; day++) {
+    cans += 2 * day;
 }
-
-System.out.println(total);
-```
-
-### Question 5
-
-Find and correct the error:
-
-```java
-int[] data = {3, 6, 9};
-
-for (int i = 0; i <= data.length; i++) {
-    System.out.println(data[i]);
+int boxes = 0;
+while (cans >= 6) {
+    cans -= 6;
+    boxes++;
 }
+System.out.println(boxes + " boxes, " + cans + " left");
 ```
 
-### Question 6
+The total after each day is `2, 6, 12, 20`. The day counter reaches 5 and the first loop ends.
 
-Write a `while` loop that keeps asking for a number until the user enters `0`.
+| Boxes packed | Cans left | Can another box be filled? |
+|---:|---:|---|
+| 0 | 20 | Yes |
+| 1 | 14 | Yes |
+| 2 | 8 | Yes |
+| 3 | 2 | No |
 
-### Question 7
+Expect `3 boxes, 2 left`. Each removal decreases the remaining count by 6. With just three days the total is 12, so expect `2 boxes, 0 left`. A condition of `cans > 6` would leave one full box unpacked.
 
-Explain the difference between a `while` loop and a `do while` loop.
-
-### Question 8
-
-Write a nested loop that outputs this pattern:
-
-```text
-# # #
-# # #
-# # #
-# # #
-```
+</details>
 
 ---
 
@@ -934,6 +953,8 @@ Write a nested loop that outputs this pattern:
 ### Question 1 [4 marks]
 
 Trace the following code and state the final output.
+
+*Inside main · fragment*
 
 ```java
 int count = 0;
@@ -975,6 +996,8 @@ Final output:
 
 Explain why the following loop may never stop.
 
+*Inside main · fragment*
+
 ```java
 int number = 5;
 
@@ -1000,6 +1023,8 @@ Write Java code to count how many students passed. A pass mark is 50 or above.
 
 <details>
 <summary>Mark Scheme Style Answer</summary>
+
+*Inside main · fragment*
 
 ```java
 int passCount = 0;
@@ -1039,57 +1064,7 @@ A `FOR` loop is usually used when the number of repetitions is known in advance.
 
 ---
 
-## 18. Independent practice
-### Independent practice part A: Trace
-
-Trace this code:
-
-```java
-int total = 0;
-
-for (int i = 5; i >= 1; i--) {
-    total = total + i;
-}
-
-System.out.println(total);
-```
-
-Create a trace table with columns:
-
-```text
-iteration, i, total
-```
-
-### Independent practice part B: Write Code
-
-Write a Java program that:
-
-1. asks the user to input 5 marks
-2. calculates the total
-3. calculates the average
-4. outputs the average
-5. outputs `"Pass average"` if the average is at least 50
-
-### Independent practice part C: Debug
-
-Find and correct the loop error:
-
-```java
-int i = 0;
-
-while (i < 10) {
-    System.out.println(i);
-    i = i - 1;
-}
-```
-
-### Independent practice part D: Explain
-
-In 4-5 sentences, explain why tracing loops is important when debugging programs.
-
----
-
-## 19. One-page Revision Summary
+## 18. One-page Revision Summary
 
 | Point | Summary |
 |---|---|
@@ -1107,16 +1082,21 @@ In 4-5 sentences, explain why tracing loops is important when debugging programs
 
 ---
 
-## 20. Quick Self-test
+## 19. Quick Self-test
 
-Before moving to arrays, students should be able to answer these:
+Answer from memory, then check your reasoning.
 
 1. What is the difference between `i < 5` and `i <= 5`?
 2. Why can a `while` loop run zero times?
 3. Why does a `do while` loop always run at least once?
-4. What causes an infinite loop?
-5. Why do Java arrays usually use `i < array.length`?
-6. What is the difference between a counter and an accumulator?
-7. What is the final value of `total` after a loop?
-8. How do you create a trace table?
+4. What is the difference between a counter and an accumulator?
 
+<details>
+<summary>Check your answers</summary>
+
+1. The second condition includes 5. The first excludes it.
+2. The first test may already be false before the body runs.
+3. The body comes before the first condition test.
+4. A counter records how many times something happens. An accumulator combines values across iterations.
+
+</details>

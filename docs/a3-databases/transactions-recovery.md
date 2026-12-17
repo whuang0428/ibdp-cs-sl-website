@@ -4,49 +4,13 @@ outline: [2, 2]
 
 # Transactions and Recovery
 
+**HL extension** · [Checklist](#study-checklist) · [Details](#detailed-explanations-and-worked-examples) · [Try it](#independent-practice) · [Recap](#one-page-revision-summary)
+
 ::: info Study scope
 Transaction commands and detailed ACID analysis are A3.3.6 (HL). For SL, recognize reliable updates as a database benefit and study [SQL data changes and indexes](./sql-relational-operations).
 :::
 
-## 1. Lesson Goals
-
-By the end of this lesson, students should be able to:
-
-- define a database transaction
-- explain why transactions are needed
-- explain commit and rollback
-- explain atomicity as an all-or-nothing rule
-- explain how transactions keep data consistent
-- describe examples such as bank transfers, online orders, ticket booking, library loans, and grade updates
-- explain why database recovery is needed after failure
-- describe backup, restore, transaction log, and checkpoint at a basic level
-- explain how transaction logs can help undo incomplete transactions and redo committed transactions
-- explain basic concurrency issues such as double booking or lost updates
-- connect transactions and recovery to integrity, security, and database reliability
-- answer exam-style questions about transactions and recovery
-
----
-
-## 2. Syllabus Mapping
-
-| Item | Detail |
-|---|---|
-| Unit | A3 Databases |
-| Label | HL extension |
-| Main skill | Keeping database data correct during updates and restoring data after failure |
-| Connected topics | Database fundamentals, SQL, keys, relationships, normalization, security and privacy |
-| Practical focus | Safe multi-step updates and recovery from crashes, deletion, corruption, or ransomware |
-| Exam relevance | Transaction definition, commit/rollback, consistency, backup/recovery, transaction logs |
-
-::: tip Learning Focus
-A transaction is a group of database operations treated as one unit. Either all operations are saved successfully, or the database rolls back so no partial update remains.
-:::
-
----
-
 ## Start here: complete every step or save none
-
-[Detailed explanations](#detailed-explanations-and-worked-examples) · [Find the syllabus skill](../course-overview/syllabus-checklist)
 
 A **transaction** groups related database operations into one logical unit. If every required operation succeeds, the system **commits** the transaction. If an important operation fails, it **rolls back** the changes so the database does not keep a half-completed update.
 
@@ -65,9 +29,26 @@ After studying this page, you should be able to:
 
 ---
 
+## Syllabus mapping
+
+| Item | Detail |
+|---|---|
+| Unit | A3 Databases |
+| Label | HL extension |
+| Main skill | Keeping database data correct during updates and restoring data after failure |
+| Connected topics | Database fundamentals, SQL, keys, relationships, normalization, security and privacy |
+| Practical focus | Safe multi-step updates and recovery from crashes, deletion, corruption, or ransomware |
+| Exam relevance | Transaction definition, commit/rollback, consistency, backup/recovery, transaction logs |
+
+::: tip Learning Focus
+A transaction is a group of database operations treated as one unit. Either all operations are saved successfully, or the database rolls back so no partial update remains.
+:::
+
+---
+
 ## Detailed explanations and worked examples
 
-Use these sections when you need another explanation or a different example. For a first pass, complete the core route above and then attempt the practice below.
+Use the examples below for extra help, or [try the independent practice](#independent-practice) now.
 
 ### 3. Key Terms
 
@@ -1042,49 +1023,19 @@ Because a backup is only useful if it can be restored successfully.
 
 ---
 
-## 34. Independent Practice
+## Independent practice
 
-### Question 1 (Review)
+### A failed seat transfer
 
-[Review: Define transaction](../exam-practice/a3-a4-practice#review-4858601949). Attempt the linked question again from memory before checking the explanation. This returns to the original exercise rather than introducing a new question.
+A theatre frees an old seat but the database fails before reserving the replacement. Explain how a transaction should protect the booking.
 
----
+<details><summary>Check your answer</summary>
 
-### Question 2
+Treat releasing and reserving as one transaction. If both operations succeed, commit. If the second fails, roll back the release. During recovery, the DBMS uses its log to undo incomplete changes so the original booking survives.
 
-Explain why transactions are needed.
+</details>
 
-### Question 3
-
-Explain commit and rollback.
-
-### Question 4
-
-Explain atomicity using a bank transfer example.
-
-### Question 5
-
-Explain how transactions can prevent double booking.
-
-### Question 6
-
-Explain why database recovery is needed.
-
-### Question 7
-
-Explain the role of backups.
-
-### Question 8
-
-Explain how transaction logs help recovery.
-
-### Question 9
-
-A school database crashes during a grade update. Explain how transactions and recovery can protect data.
-
-### Question 10
-
-Explain one benefit and one limitation of locking.
+**Review from memory** · [Review: Define transaction](../exam-practice/a3-a4-practice#review-4858601949)
 
 ---
 
@@ -1155,44 +1106,7 @@ Regular backups can be used to restore the database to a previous saved version.
 
 ---
 
-## 36. Independent practice
-### Independent practice part A: Concept Explanation
-
-In 6-8 sentences, explain what a transaction is and why commit and rollback are needed.
-
-### Independent practice part B: Scenario
-
-Choose one scenario:
-
-```text
-bank transfer
-online shop order
-flight seat booking
-library loan
-game item purchase
-```
-
-Write the transaction steps and explain what should happen if one step fails.
-
-### Independent practice part C: Recovery
-
-Explain how backups and transaction logs help recover a database after failure.
-
-### Independent practice part D: Misconception Correction
-
-Correct these statements:
-
-```text
-A transaction always means only one database operation.
-Commit cancels a transaction.
-Rollback saves changes permanently.
-Backups are unnecessary if transactions are used.
-A backup does not need to be tested.
-```
-
----
-
-## 37. One-page Revision Summary
+## One-page Revision Summary
 
 | Point | Summary |
 |---|---|
@@ -1214,9 +1128,9 @@ A backup does not need to be tested.
 
 ---
 
-## 38. Quick Self-test
+## Quick Self-test
 
-Before moving on, students should be able to answer these:
+Cover the [revision summary](#one-page-revision-summary). Answer from memory, then use the summary to check your terms.
 
 1. What is a database transaction?
 2. What does commit mean?

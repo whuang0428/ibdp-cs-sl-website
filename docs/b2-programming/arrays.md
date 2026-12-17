@@ -4,47 +4,11 @@ outline: [2, 2]
 
 # Arrays
 
-::: info Programming practice
-Pseudocode tasks on this page are algorithm-planning drills. Paper 2 programming questions use your chosen Java or Python option. After planning an answer, implement it in that language; use the [integrated practice set](../exam-practice/paper-2-integrated-practice) for paired Java/Python questions.
-:::
-
-## 1. Lesson Goals
-
-By the end of this lesson, students should be able to:
-
-- define what an array is
-- explain why arrays are useful in programming
-- declare and initialize arrays in Java
-- access array elements using an index
-- explain zero-based indexing
-- traverse an array using a loop
-- use arrays to calculate total, average, count, maximum, and minimum
-- write and trace array algorithms in learning pseudocode and Java
-- identify common array errors such as out-of-bounds errors
-- answer exam-style code tracing and algorithm writing questions
-
----
-
-## 2. Syllabus Mapping
-
-| Item | Detail |
-|---|---|
-| Unit | B2 Programming |
-| Label | SL Core |
-| Main skill | Storing and processing multiple values using arrays |
-| Connected topics | Variables, loops, selection, searching, sorting, testing |
-| Programming language focus | learning pseudocode + Java |
-| Exam relevance | Trace tables, array traversal, algorithm writing, output prediction, error correction |
-
-::: tip Learning Focus
-Arrays connect directly to loops. Most array algorithms use a loop to visit each element one by one.
-:::
-
----
-
 ## Start here: arrays before searching and sorting
 
-[Detailed explanations](#detailed-explanations-and-worked-examples) · [Find the syllabus skill](../course-overview/syllabus-checklist)
+[Run the example](#run-example) · [Try it](#independent-practice) · [Detailed explanations](#detailed-explanations-and-worked-examples) · [Find the syllabus skill](../course-overview/syllabus-checklist)
+
+**Interactive** · [Track the maximum and minimum](../interactive-demos/find-max-min-visualizer#interactive-demo) · [Track the running total](../interactive-demos/count-sum-average-visualizer#interactive-demo)
 
 Arrays store multiple values under one variable name. Each item is accessed using an index.
 
@@ -93,6 +57,8 @@ END FOR
 
 Java pattern:
 
+*Inside main · fragment*
+
 ```java
 for (int i = 0; i < array.length; i++) {
     // use array[i]
@@ -137,9 +103,44 @@ When tracing or writing array pseudocode, use this order:
 
 ---
 
+<details>
+<summary>Lesson goals and syllabus mapping</summary>
+
+### 1. Lesson Goals
+
+By the end of this lesson, students should be able to:
+
+- define what an array is
+- explain why arrays are useful in programming
+- declare and initialize arrays in Java
+- access array elements using an index
+- explain zero-based indexing
+- traverse an array using a loop
+- use arrays to calculate total, average, count, maximum, and minimum
+- write and trace array algorithms in learning pseudocode and Java
+- identify common array errors such as out-of-bounds errors
+- answer exam-style code tracing and algorithm writing questions
+
+### 2. Syllabus Mapping
+
+| Item | Detail |
+|---|---|
+| Unit | B2 Programming |
+| Label | SL Core |
+| Main skill | Storing and processing multiple values using arrays |
+| Connected topics | Variables, loops, selection, searching, sorting, testing |
+| Programming language focus | learning pseudocode + Java |
+| Exam relevance | Trace tables, array traversal, algorithm writing, output prediction, error correction |
+
+::: tip Learning Focus
+Arrays connect directly to loops. Most array algorithms use a loop to visit each element one by one.
+:::
+
+</details>
+
 ## Detailed explanations and worked examples
 
-Use these sections when you need another explanation or a different example. For a first pass, complete the core route above and then attempt the practice below.
+Ready to try it? [Go to independent practice](#independent-practice). If you need another explanation or a worked example, keep reading.
 
 ### 3. Key Terms
 
@@ -169,6 +170,8 @@ Use these sections when you need another explanation or a different example. For
 
 如果没有 array，我们可能要这样存很多个成绩：
 
+*Inside main · fragment*
+
 ```java
 int mark1 = 80;
 int mark2 = 75;
@@ -179,6 +182,8 @@ int mark4 = 62;
 这种写法很麻烦。如果有 100 个成绩，就要创建 100 个变量。
 
 使用 array 可以这样写：
+
+*Inside main · fragment*
 
 ```java
 int[] marks = {80, 75, 90, 62};
@@ -195,6 +200,8 @@ Java 中 array 使用 **zero-based indexing**：
 ```
 
 所以：
+
+*Illustration · read only*
 
 ```java
 marks[0] 是 80
@@ -221,6 +228,8 @@ An **array** is a data structure that stores multiple values under one name.
 
 Without an array, we may store several marks like this:
 
+*Inside main · fragment*
+
 ```java
 int mark1 = 80;
 int mark2 = 75;
@@ -231,6 +240,8 @@ int mark4 = 62;
 This becomes inconvenient. If there are 100 marks, we would need 100 variables.
 
 Using an array, we can write:
+
+*Inside main · fragment*
 
 ```java
 int[] marks = {80, 75, 90, 62};
@@ -247,6 +258,8 @@ The third element has index 2
 ```
 
 Therefore:
+
+*Illustration · read only*
 
 ```java
 marks[0] is 80
@@ -282,6 +295,8 @@ mark1, mark2, mark3, mark4, mark5 ...
 
 With an array:
 
+*Inside main · fragment*
+
 ```java
 int[] marks = {85, 72, 90, 66, 58};
 ```
@@ -306,6 +321,8 @@ Arrays are useful when a program needs to store and process many related values 
 
 #### 6.1 Java: Create an Array with Values
 
+*Inside main · fragment*
+
 ```java
 int[] marks = {80, 75, 90, 62};
 ```
@@ -320,6 +337,8 @@ int[] marks = {80, 75, 90, 62};
 
 #### 6.2 Java: Create an Empty Array with Fixed Size
 
+*Inside main · fragment*
+
 ```java
 int[] marks = new int[5];
 ```
@@ -333,6 +352,8 @@ Default values:
 ```
 
 Then values can be assigned:
+
+*Inside main · fragment*
 
 ```java
 marks[0] = 80;
@@ -365,6 +386,8 @@ Different teachers and resources may write pseudocode slightly differently. The 
 Java arrays start from index `0`.
 
 For this array:
+
+*Inside main · fragment*
 
 ```java
 int[] values = {4, 7, 9};
@@ -406,6 +429,8 @@ For an array with length `n`, valid Java indexes are from `0` to `n - 1`.
 
 #### 8.1 Access an Element
 
+*Inside main · fragment*
+
 ```java
 int[] marks = {80, 75, 90};
 
@@ -421,6 +446,8 @@ Output:
 Because `marks[1]` is the second element.
 
 #### 8.2 Update an Element
+
+*Inside main · fragment*
 
 ```java
 marks[1] = 88;
@@ -456,6 +483,8 @@ END FOR
 
 #### 9.2 Java Pattern
 
+*Inside main · fragment*
+
 ```java
 for (int i = 0; i < marks.length; i++) {
     System.out.println(marks[i]);
@@ -473,11 +502,15 @@ length: 5
 
 So the condition should be:
 
+*Syntax fragment · read only*
+
 ```java
 i < marks.length
 ```
 
 not:
+
+*Debugging exercise · fragment*
 
 ```java
 i <= marks.length
@@ -490,6 +523,8 @@ because index 5 does not exist.
 ### 10. Traversal example: output all elements
 
 #### Java Code
+
+<p id="run-example"><em>Complete program · OutputArray.java</em></p>
 
 ```java
 public class OutputArray {
@@ -552,6 +587,8 @@ OUTPUT total
 
 #### Java Code
 
+*Complete program · ArrayTotal.java*
+
 ```java
 public class ArrayTotal {
     public static void main(String[] args) {
@@ -591,6 +628,8 @@ The variable `total` is an accumulator because it stores a running total as the 
 ### 12. Worked Example 3: Calculate Average
 
 #### Java Code
+
+*Complete program · ArrayAverage.java*
 
 ```java
 public class ArrayAverage {
@@ -649,6 +688,8 @@ OUTPUT count
 
 #### Java Code
 
+*Complete program · CountPassMarks.java*
+
 ```java
 public class CountPassMarks {
     public static void main(String[] args) {
@@ -694,6 +735,8 @@ Find the largest value in an array.
 
 Start by assuming the first value is the maximum:
 
+*Inside main · fragment*
+
 ```java
 int max = values[0];
 ```
@@ -715,6 +758,8 @@ OUTPUT max
 ```
 
 #### Java Code
+
+*Complete program · FindMax.java*
 
 ```java
 public class FindMax {
@@ -759,6 +804,8 @@ Do not set `max = 0` unless you are sure all values are positive. If all values 
 
 #### Java Code
 
+*Complete program · FindMin.java*
+
 ```java
 public class FindMin {
     public static void main(String[] args) {
@@ -795,6 +842,8 @@ Searching will be covered in more detail in the next page, but arrays are the fo
 Check whether `target` exists in the array.
 
 #### Java Code
+
+*Complete program · SearchPreview.java*
 
 ```java
 public class SearchPreview {
@@ -840,6 +889,8 @@ Parallel arrays are two or more arrays where related data is stored at the same 
 
 Example:
 
+*Inside main · fragment*
+
 ```java
 String[] names = {"Alice", "Ben", "Clara"};
 int[] marks = {85, 72, 90};
@@ -860,6 +911,8 @@ Clara has 90
 ```
 
 #### 17.2 Java Example
+
+*Complete program · ParallelArrays.java*
 
 ```java
 public class ParallelArrays {
@@ -909,6 +962,8 @@ Parallel arrays can become hard to manage if data becomes complex. Later, OOP ca
 
 ### Practice 1: Identify Indexes
 
+*Inside main · fragment*
+
 ```java
 int[] data = {6, 11, 4, 20};
 ```
@@ -937,6 +992,8 @@ last valid index = 3
 ---
 
 ### Practice 2: Trace Total
+
+*Inside main · fragment*
 
 ```java
 int[] values = {3, 5, 2};
@@ -969,6 +1026,8 @@ Output:
 ---
 
 ### Practice 3: Count Even Values
+
+*Inside main · fragment*
 
 ```java
 int[] values = {4, 7, 10, 13, 16};
@@ -1003,6 +1062,8 @@ Output:
 ---
 
 ### Practice 4: Find Maximum
+
+*Inside main · fragment*
 
 ```java
 int[] values = {8, 2, 15, 6};
@@ -1041,6 +1102,8 @@ Output:
 
 ### Practice 5: Find the Error
 
+*Debugging exercise · fragment*
+
 ```java
 int[] data = {2, 4, 6};
 
@@ -1056,6 +1119,8 @@ The condition `i <= data.length` is wrong. If `data.length` is 3, valid indexes 
 
 Corrected code:
 
+*Inside main · fragment*
+
 ```java
 for (int i = 0; i < data.length; i++) {
     System.out.println(data[i]);
@@ -1066,79 +1131,39 @@ for (int i = 0; i < data.length; i++) {
 
 ---
 
-## 20. Independent Practice
+## 20. Independent practice {#independent-practice}
 
-### Question 1
+### Find a temperature peak
 
-Create an integer array with five values and output each value using a loop.
+A weather station records `[-6, -3, -7, -3]`. Write Java code to find the highest reading and its first index, count readings below −5 and calculate the average. Assume the array contains at least one reading.
 
-### Question 2
+<details>
+<summary>Check negative values and ties</summary>
 
-Write Java code to calculate the total of this array:
-
-```java
-int[] values = {10, 20, 30, 40};
-```
-
-### Question 3
-
-Write Java code to calculate the average of this array:
+*Inside main · fragment*
 
 ```java
-int[] marks = {60, 80, 75, 85};
-```
-
-### Question 4
-
-Write Java code to count how many values are greater than 100:
-
-```java
-int[] values = {120, 50, 300, 90, 101};
-```
-
-### Question 5
-
-Write Java code to find the smallest value in this array:
-
-```java
-int[] values = {14, 3, 18, 7, 2};
-```
-
-### Question 6
-
-Trace the output:
-
-```java
-int[] values = {2, 4, 6};
-int result = 1;
-
-for (int i = 0; i < values.length; i++) {
-    result = result * values[i];
+int[] readings = {-6, -3, -7, -3};
+int peak = 0;
+int cold = 0;
+int total = 0;
+for (int i = 0; i < readings.length; i++) {
+    if (readings[i] > readings[peak]) {
+        peak = i;
+    }
+    if (readings[i] < -5) {
+        cold++;
+    }
+    total += readings[i];
 }
-
-System.out.println(result);
+System.out.println(readings[peak] + " at " + peak);
+System.out.println(cold);
+System.out.println((double) total / readings.length);
 ```
 
-### Question 7
+Expect `-3 at 1`, `2` and `-4.75`. Start with an actual reading and use a strict comparison to keep the first maximum. For `[-5]` expect `-5 at 0`, `0` and `-5.0`. An empty array would need a separate check before indexing or dividing.
 
-Explain why this code causes an error:
-
-```java
-int[] data = {5, 10, 15};
-System.out.println(data[3]);
-```
-
-### Question 8
-
-Create two parallel arrays: one for student names and one for marks. Output each student's name and mark.
-
-### Question 9
-
-Write pseudocode to count how many numbers in an array are negative.
-
-### Question 10
-
-Modify the maximum algorithm so that it finds the minimum instead.
+</details>
 
 ---
 
@@ -1147,6 +1172,8 @@ Modify the maximum algorithm so that it finds the minimum instead.
 ### Question 1 [4 marks]
 
 Trace the following code and state the final output.
+
+*Inside main · fragment*
 
 ```java
 int[] values = {5, 3, 8, 4};
@@ -1183,6 +1210,8 @@ Final output:
 
 Explain why the following code causes an error.
 
+*Debugging exercise · fragment*
+
 ```java
 int[] numbers = {2, 4, 6};
 
@@ -1206,6 +1235,8 @@ Write Java code to count how many marks in an array called `marks` are below 50.
 
 <details>
 <summary>Mark Scheme Style Answer</summary>
+
+*Inside main · fragment*
 
 ```java
 int failCount = 0;
@@ -1238,6 +1269,8 @@ Write Java code to find the largest value in an integer array called `values`.
 
 <details>
 <summary>Mark Scheme Style Answer</summary>
+
+*Inside main · fragment*
 
 ```java
 int max = values[0];
@@ -1277,57 +1310,7 @@ An array can store many related values under one name, so the program does not n
 
 ---
 
-## 22. Independent practice
-### Independent practice part A: Trace
-
-Trace this code:
-
-```java
-int[] values = {4, 1, 7, 2};
-int total = 0;
-
-for (int i = 0; i < values.length; i++) {
-    if (values[i] > 3) {
-        total = total + values[i];
-    }
-}
-
-System.out.println(total);
-```
-
-Create a trace table with:
-
-```text
-i, values[i], condition, total
-```
-
----
-
-### Independent practice part B: Write Code
-
-Write a Java program that:
-
-1. creates an array of 6 marks
-2. calculates the total
-3. calculates the average
-4. finds the highest mark
-5. counts how many marks are at least 50
-
----
-
-### Independent practice part C: Pseudocode
-
-Write learning pseudocode to find the smallest value in an array.
-
----
-
-### Independent practice part D: Explain
-
-In 4-5 sentences, explain why `i < array.length` is usually used when traversing a Java array.
-
----
-
-## 23. One-page Revision Summary
+## 22. One-page Revision Summary
 
 | Point | Summary |
 |---|---|
@@ -1347,18 +1330,21 @@ In 4-5 sentences, explain why `i < array.length` is usually used when traversing
 
 ---
 
-## 24. Quick Self-test
+## 23. Quick Self-test
 
-Before moving to searching, students should be able to answer these:
+Answer from memory, then check your reasoning.
 
-1. What is an array?
-2. What is an element?
-3. What is an index?
-4. What is the first index in a Java array?
-5. If an array has length 8, what is the last valid index?
-6. Why is `i < array.length` safer than `i <= array.length`?
-7. How do you calculate the total of an array?
-8. How do you count values that match a condition?
-9. Why should maximum usually start as `array[0]`?
-10. What causes an out-of-bounds error?
+1. If an array has length 8, what is the last valid index?
+2. Why is `i < array.length` safer than `i <= array.length`?
+3. How do you count values that match a condition?
+4. Why should maximum usually start as `array[0]`?
 
+<details>
+<summary>Check your answers</summary>
+
+1. 7. Indexes start at 0.
+2. With a non-negative index, the strict test stops before the invalid index equal to the length.
+3. Start a counter at 0 and increase it once for each matching element.
+4. The first item is a real candidate, even if all values are negative. Check that the array is non-empty before using it.
+
+</details>

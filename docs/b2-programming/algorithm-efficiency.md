@@ -2,6 +2,8 @@
 
 ## Start here
 
+[Try the independent practice](#independent-practice)
+
 Big O describes how resource use grows as input size `n` grows. It is not an exact runtime in seconds. State the algorithm, input size, case and resource being analysed before giving a complexity.
 
 ## Syllabus mapping
@@ -47,16 +49,21 @@ Auxiliary space is extra working memory beyond the input. A loop using a few ind
 
 Increasing n from 100 to 1000 multiplies linear work by about 10 and quadratic work by about 100, ignoring constants. A binary search needs about 7 comparisons for 100 items and 10 for 1000 items in the worst case. Hardware and implementation still affect measured time.
 
-## Independent practice
+## Independent practice {#independent-practice}
 
-1. One loop visits n items and a second loop visits n items. Give the time complexity.
-2. An algorithm builds a new result list containing each input item. Give its extra-space complexity.
-3. Explain why selection sort remains quadratic even when its input is already sorted.
+### B2.4.1 · Estimate the cost of a badge check {#practice-b2-4-1}
 
-<details><summary>Answers</summary>
+An event app compares every badge ID with every later ID to find duplicates. For this analysis it always completes both loops. It stores only the array, two indexes and a counter.
 
-1. O(n): the two traversals are sequential.
-2. O(n): the result grows with the input.
-3. Each pass still scans the remaining unsorted portion to find its minimum; knowing the eventual swaps are unnecessary does not remove those comparisons in this implementation.
+1. Count the comparisons for 5 IDs and give a formula for `n`.
+2. State the time and auxiliary-space complexities. What if the program also copies the input array?
+3. An alternative scans the original array twice, once to count active badges and once to print them. Is its running time also quadratic?
+
+<details>
+<summary>Check your counts before simplifying</summary>
+
+For 5 IDs, the passes do `4 + 3 + 2 + 1 + 0 = 10` comparisons. For `n` IDs the sum is `n(n − 1)/2`. The dominant term grows quadratically, so time is **O(n²)**. Doubling a large input roughly quadruples the comparisons.
+
+The two indexes and counter occupy **O(1)** extra space. Copying the array uses **O(n)** extra space, even though the comparison time stays quadratic. Two separate scans perform `n + n` visits, so their time is **O(n)**. They solve a different task and cannot substitute for duplicate detection.
 
 </details>

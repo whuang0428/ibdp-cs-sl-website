@@ -8,6 +8,8 @@ import FindMaxMinVisualizer from '../.vitepress/components/demos/FindMaxMinVisua
 
 # Find Maximum / Minimum Visualizer
 
+[Lesson · Arrays](../b2-programming/arrays) · [Run the demo](#interactive-demo) · [Test yourself](#quick-practice)
+
 ## Learning Goals
 
 By the end of this demo, students should be able to:
@@ -88,3 +90,4 @@ Array traversal means visiting each element in an array, usually using a loop.
 
 </details>
 
+[Apply this in the lesson practice](../b2-programming/arrays#independent-practice) · [All demos](./)

@@ -4,44 +4,9 @@ outline: [2, 2]
 
 # Constructors
 
-## 1. Lesson Goals
-
-By the end of this lesson, students should be able to:
-
-- explain what a constructor is
-- explain when a constructor runs
-- distinguish a constructor from a normal method
-- write a default constructor in Java
-- write a parameterized constructor in Java
-- use constructor parameters to initialize attributes
-- explain the purpose of the `this` keyword
-- create objects using constructors
-- trace object state after constructor calls
-- identify common constructor errors
-- answer exam-style questions about constructors and object initialization
-
----
-
-## 2. Syllabus Mapping
-
-| Item | Detail |
-|---|---|
-| Unit | B3 Object-Oriented Programming |
-| Label | SL Core, with Java support |
-| Main skill | Initializing objects when they are created |
-| Connected topics | Classes, objects, attributes, methods, encapsulation, accessors/mutators, UML |
-| Programming language focus | Java |
-| Exam relevance | Constructor syntax, object creation, object state tracing, constructor vs method explanation |
-
-::: tip Learning Focus
-A constructor prepares a new object by giving its attributes initial values. Students should understand that a constructor runs automatically when `new` creates an object.
-:::
-
----
-
 ## Start here: constructors set up new objects
 
-[Detailed explanations](#detailed-explanations-and-worked-examples) · [Find the syllabus skill](../course-overview/syllabus-checklist)
+[Run two files](#run-example) · [Try it](#independent-practice) · [Detailed explanations](#detailed-explanations-and-worked-examples) · [Find the syllabus skill](../course-overview/syllabus-checklist)
 
 A constructor is a special method used when an object is created.
 
@@ -122,16 +87,52 @@ When reading constructor code, use this order:
 
 ---
 
+<details>
+<summary>Lesson goals and syllabus mapping</summary>
+
+### 1. Lesson Goals
+
+By the end of this lesson, students should be able to:
+
+- explain what a constructor is
+- explain when a constructor runs
+- distinguish a constructor from a normal method
+- write a no-argument constructor in Java
+- write a parameterized constructor in Java
+- use constructor parameters to initialize attributes
+- explain the purpose of the `this` keyword
+- create objects using constructors
+- trace object state after constructor calls
+- identify common constructor errors
+- answer exam-style questions about constructors and object initialization
+
+### 2. Syllabus Mapping
+
+| Item | Detail |
+|---|---|
+| Unit | B3 Object-Oriented Programming |
+| Label | SL Core, with Java support |
+| Main skill | Initializing objects when they are created |
+| Connected topics | Classes, objects, attributes, methods, encapsulation, accessors/mutators, UML |
+| Programming language focus | Java |
+| Exam relevance | Constructor syntax, object creation, object state tracing, constructor vs method explanation |
+
+::: tip Learning Focus
+A constructor prepares a new object by giving its attributes initial values. Students should understand that a constructor runs automatically when `new` creates an object.
+:::
+
+</details>
+
 ## Detailed explanations and worked examples
 
-Use these sections when you need another explanation or a different example. For a first pass, complete the core route above and then attempt the practice below.
+Ready to try it? [Go to independent practice](#independent-practice). If you need another explanation or a worked example, keep reading.
 
 ### 3. Key Terms
 
 | English Term | 中文解释 | Exam-style meaning |
 |---|---|---|
 | Constructor | 构造方法 / 构造器 | A special method-like block that runs when an object is created |
-| Default constructor | 默认构造器 | A constructor with no parameters |
+| No-argument constructor | 无参构造器 | A constructor with no parameters |
 | Parameterized constructor | 带参数构造器 | A constructor that receives values through parameters |
 | Initialize | 初始化 | Give a starting value to an attribute or variable |
 | Object creation | 创建对象 | Using `new` to create an object from a class |
@@ -162,6 +163,8 @@ mark
 
 如果没有 constructor，我们可能要这样写：
 
+*Inside main · fragment*
+
 ```java
 Student s1 = new Student();
 s1.name = "Alice";
@@ -171,6 +174,8 @@ s1.mark = 85;
 这样可以工作，但不够安全，也不够清晰。
 
 使用 constructor 后，可以在创建对象时直接给初始值：
+
+*Inside main · fragment*
 
 ```java
 Student s1 = new Student("Alice", 85);
@@ -209,6 +214,8 @@ mark
 
 Without a constructor, we may write:
 
+*Inside main · fragment*
+
 ```java
 Student s1 = new Student();
 s1.name = "Alice";
@@ -218,6 +225,8 @@ s1.mark = 85;
 This can work, but it is not very safe or clear.
 
 With a constructor, the object can receive starting values when it is created:
+
+*Inside main · fragment*
 
 ```java
 Student s1 = new Student("Alice", 85);
@@ -281,6 +290,8 @@ A constructor looks similar to a method, but it is different.
 
 #### Basic Constructor Pattern
 
+*Class member · outside main*
+
 ```java
 public ClassName(parameters) {
     // initialization code
@@ -288,6 +299,8 @@ public ClassName(parameters) {
 ```
 
 #### Example
+
+*Class member · outside main*
 
 ```java
 public Student(String studentName, int studentMark) {
@@ -308,13 +321,15 @@ public Student(String studentName, int studentMark) {
 
 ---
 
-### 7. Default Constructor
+### 7. No-argument Constructor
 
-Initial state example: a default constructor can give every new object the same safe starting values.
+A no-argument constructor can give every new object the same safe starting values.
 
-A **default constructor** has no parameters.
+A **no-argument constructor** has no parameters. If you write it yourself, it is explicit. Java supplies a **default constructor** for an ordinary class only when you declare no constructors.
 
 #### Student.java
+
+<p id="run-example"><em>Companion file · Student.java</em></p>
 
 ```java
 public class Student {
@@ -333,6 +348,8 @@ public class Student {
 ```
 
 #### TestStudent.java
+
+*Run TestStudent.java with Student.java*
 
 ```java
 public class TestStudent {
@@ -354,10 +371,10 @@ Unknown scored 0
 
 | Code | Meaning |
 |---|---|
-| `public Student()` | Default constructor |
+| `public Student()` | No-argument constructor |
 | `name = "Unknown";` | Gives name a starting value |
 | `mark = 0;` | Gives mark a starting value |
-| `new Student()` | Calls the default constructor |
+| `new Student()` | Calls the no-argument constructor |
 
 ---
 
@@ -368,6 +385,8 @@ Parameter example: constructor arguments are copied into parameters and then sto
 A **parameterized constructor** receives values from outside.
 
 #### Student.java
+
+*Companion file · Student.java*
 
 ```java
 public class Student {
@@ -386,6 +405,8 @@ public class Student {
 ```
 
 #### TestStudent.java
+
+*Run TestStudent.java with Student.java*
 
 ```java
 public class TestStudent {
@@ -420,6 +441,8 @@ Ben scored 42
 Initial state example: trace constructor calls by writing the attribute values created for each object.
 
 #### Code
+
+*Inside main · fragment*
 
 ```java
 Student s1 = new Student("Alice", 85);
@@ -460,6 +483,8 @@ Constructors look similar to methods, but they are not the same.
 
 #### Constructor
 
+*Class member · outside main*
+
 ```java
 public Student(String studentName, int studentMark) {
     name = studentName;
@@ -468,6 +493,8 @@ public Student(String studentName, int studentMark) {
 ```
 
 #### Normal Method
+
+*Class member · outside main*
 
 ```java
 public void displayInfo() {
@@ -488,6 +515,8 @@ this / self example: `this` identifies the current object's attribute when a par
 Sometimes constructor parameters have the same names as attributes.
 
 #### Example
+
+*Companion file · Student.java*
 
 ```java
 public class Student {
@@ -529,6 +558,8 @@ Constructors can also check whether starting values are valid.
 
 #### Example
 
+*Companion file · Student.java*
+
 ```java
 public class Student {
     String name;
@@ -551,6 +582,8 @@ public class Student {
 ```
 
 #### Test
+
+*Inside main · fragment*
 
 ```java
 Student s1 = new Student("Alice", 85);
@@ -583,6 +616,8 @@ A class can have more than one constructor if the parameter lists are different.
 
 #### Example
 
+*Companion file · Student.java*
+
 ```java
 public class Student {
     String name;
@@ -605,6 +640,8 @@ public class Student {
 ```
 
 #### Test
+
+*Inside main · fragment*
 
 ```java
 Student s1 = new Student();
@@ -636,6 +673,8 @@ If a class has no constructor written by the programmer, Java provides a default
 
 Example:
 
+*Companion file · Student.java*
+
 ```java
 public class Student {
     String name;
@@ -645,11 +684,15 @@ public class Student {
 
 Then this works:
 
+*Inside main · fragment*
+
 ```java
 Student s1 = new Student();
 ```
 
 But if you write a parameterized constructor:
+
+*Class member · outside main*
 
 ```java
 public Student(String name, int mark) {
@@ -662,6 +705,8 @@ Java no longer automatically provides the no-argument constructor.
 
 So this may not work unless you write it yourself:
 
+*Debugging exercise · fragment*
+
 ```java
 Student s1 = new Student(); // error if no no-argument constructor exists
 ```
@@ -669,6 +714,8 @@ Student s1 = new Student(); // error if no no-argument constructor exists
 ---
 
 ### 15. Complete Student Class Example
+
+*Companion file · Student.java*
 
 ```java
 public class Student {
@@ -701,6 +748,8 @@ public class Student {
 ```
 
 #### TestStudent.java
+
+*Run TestStudent.java with Student.java*
 
 ```java
 public class TestStudent {
@@ -756,6 +805,8 @@ The attributes are now `private`. This prepares students for the next topics: en
 
 Which one is a constructor for class `Book`?
 
+*Class member · outside main*
+
 ```java
 public void Book(String title) { }
 public Book(String title) { }
@@ -767,6 +818,8 @@ public String Book(String title) { return title; }
 <summary>Suggested Answer</summary>
 
 Correct constructor:
+
+*Class member · outside main*
 
 ```java
 public Book(String title) { }
@@ -781,6 +834,8 @@ It has the same name as the class and no return type.
 ### Practice 2: Object State
 
 Given:
+
+*Inside main · fragment*
 
 ```java
 Student s1 = new Student("Clara", 90);
@@ -802,6 +857,8 @@ What is the object state if the constructor assigns `name` and `mark`?
 ### Practice 3: Constructor vs Method
 
 Classify each as constructor or normal method.
+
+*Class member · outside main*
 
 ```java
 public Student(String name, int mark) { }
@@ -828,6 +885,8 @@ public Student() { }
 
 Explain this line:
 
+*Fragment · inside an instance method*
+
 ```java
 this.mark = mark;
 ```
@@ -843,6 +902,8 @@ this.mark = mark;
 
 ### Practice 5: Find the Error
 
+*Debugging exercise · fragment*
+
 ```java
 public void Student(String name, int mark) {
     this.name = name;
@@ -857,6 +918,8 @@ The constructor incorrectly has `void`. A constructor has no return type.
 
 Correct:
 
+*Class member · outside main*
+
 ```java
 public Student(String name, int mark) {
     this.name = name;
@@ -868,69 +931,47 @@ public Student(String name, int mark) {
 
 ---
 
-## 18. Independent Practice
+## 18. Independent practice {#independent-practice}
 
-### Question 1
+### B3.1.4 · Set up a trail marker {#practice-b3-1-4}
 
-Explain what a constructor is and when it runs.
+Define a `Marker` class with a label and a distance in metres. The constructor takes both values. A negative distance should start at 0. Create two independent objects and print each label and distance. Explain how Java distinguishes a field from a parameter with the same name.
 
-### Question 2
+<details>
+<summary>Run Marker.java and test the starting values</summary>
 
-Write a default constructor for a `Book` class that sets:
-
-```text
-title = "Untitled"
-pages = 0
-```
-
-### Question 3
-
-Write a parameterized constructor for a `Book` class with:
-
-```text
-title
-author
-pages
-```
-
-### Question 4
-
-Create two `Book` objects using your parameterized constructor.
-
-### Question 5
-
-Explain the difference between a default constructor and a parameterized constructor.
-
-### Question 6
-
-Explain why a constructor has no return type.
-
-### Question 7
-
-Correct this code:
+*Complete program · Marker.java*
 
 ```java
-public void Car(String colour) {
-    this.colour = colour;
+public class Marker {
+    private String label;
+    private int metres;
+
+    public Marker(String label, int metres) {
+        this.label = label;
+        if (metres < 0) {
+            this.metres = 0;
+        } else {
+            this.metres = metres;
+        }
+    }
+
+    public void show() {
+        System.out.println(label + " " + metres);
+    }
+
+    public static void main(String[] args) {
+        Marker lake = new Marker("Lake", 450);
+        Marker gate = new Marker("Gate", -5);
+        lake.show();
+        gate.show();
+    }
 }
 ```
 
-### Question 8
+Expect `Lake 450` followed by `Gate 0`. Each `new` creates a separate instance. In `this.label = label`, the left side names the current object's field and the right side names the parameter. Try 0 and 1 as distances to check both sides of the lower boundary.
 
-Write a constructor for a `Player` class that validates `score`. If score is below 0, set it to 0.
-
-### Question 9
-
-Explain why `this.name = name;` is clearer than `name = name;`.
-
-### Question 10
-
-Create an object state table after these calls:
-
-```java
-Student s1 = new Student("Alice", 85);
-Student s2 = new Student("Ben", 42);
-```
+</details>
 
 ---
 
@@ -968,6 +1009,8 @@ Write a Java constructor for a class `Book` with attributes `title`, `author`, a
 
 <details>
 <summary>Mark Scheme Style Answer</summary>
+
+*Class member · outside main*
 
 ```java
 public Book(String title, String author, int pages) {
@@ -1007,6 +1050,8 @@ The `this` keyword refers to the current object. In a constructor, it is often u
 
 Trace the final object states.
 
+*Inside main · fragment*
+
 ```java
 Student s1 = new Student("Alice", 80);
 Student s2 = new Student("Ben", 150);
@@ -1028,60 +1073,7 @@ Assume the constructor sets invalid marks to 0 if the mark is not between 0 and 
 
 ---
 
-## 20. Independent practice
-### Independent practice part A: Concept Explanation
-
-In 5-6 sentences, explain what a constructor is and how it is different from a normal method.
-
----
-
-### Independent practice part B: Java Code
-
-Create a `Laptop` class with:
-
-```text
-brand
-price
-ram
-```
-
-Write:
-
-1. a default constructor
-2. a parameterized constructor
-3. a `displayInfo()` method
-
----
-
-### Independent practice part C: Validation
-
-Create a `GameCharacter` constructor that accepts:
-
-```text
-name
-health
-```
-
-If health is below 0, set health to 0.  
-If health is above 100, set health to 100.
-
----
-
-### Independent practice part D: Trace
-
-Trace the object states:
-
-```java
-GameCharacter g1 = new GameCharacter("Hero", 120);
-GameCharacter g2 = new GameCharacter("Enemy", -10);
-GameCharacter g3 = new GameCharacter("NPC", 60);
-```
-
-Assume the constructor limits health to 0-100.
-
----
-
-## 21. One-page Revision Summary
+## 20. One-page Revision Summary
 
 | Point | Summary |
 |---|---|
@@ -1089,7 +1081,8 @@ Assume the constructor limits health to 0-100.
 | Runs when | `new` creates an object |
 | Name | Same as class name |
 | Return type | None, not even `void` |
-| Default constructor | Constructor with no parameters |
+| No-argument constructor | Constructor with no parameters |
+| Default constructor | Supplied by Java when an ordinary class declares no constructor |
 | Parameterized constructor | Constructor with parameters |
 | Initialize | Give starting values to attributes |
 | `this` | Refers to the current object |
@@ -1100,18 +1093,21 @@ Assume the constructor limits health to 0-100.
 
 ---
 
-## 22. Quick Self-test
+## 21. Quick Self-test
 
-Before moving on, students should be able to answer these:
+Answer from memory, then check your reasoning.
 
-1. What is a constructor?
-2. When does a constructor run?
-3. What must a constructor name match?
-4. Does a constructor have a return type?
-5. What is a default constructor?
-6. What is a parameterized constructor?
-7. What does `new Student("Alice", 85)` do?
-8. What does `this.name = name;` mean?
-9. How is a constructor different from a normal method?
-10. Why might a constructor validate input values?
+1. When does a constructor run?
+2. Does a constructor have a return type?
+3. What is a default constructor?
+4. What does `this.name = name;` mean?
 
+<details>
+<summary>Check your answers</summary>
+
+1. It runs when an instance is created.
+2. No. Even `void` would turn a constructor-like declaration into a method.
+3. Java supplies a no-argument default constructor for an ordinary class when no constructor is declared.
+4. Assign the parameter `name` to the field of the current object.
+
+</details>

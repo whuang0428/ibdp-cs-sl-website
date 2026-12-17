@@ -1,47 +1,10 @@
 # Paper 2 Theme B Integrated Practice
 
-## Page map
+**Timed practice 1 · 75 minutes · 50 marks · Java**
 
-- [Start here](#start-here-solve-one-connected-problem)
-- [Original scenario](#original-scenario-northbridge-equipment-loans)
-- [Trace practice](#part-1-trace-the-existing-logic)
-- [Algorithm design](#part-2-design-an-algorithm)
-- [Java and Python equivalence](#part-3-pseudocode-java-and-python-equivalence)
-- [OOP application](#part-4-apply-oop-to-the-scenario)
-- [Testing and debugging](#part-5-testing-and-debugging)
-- [Integrated practice set](#integrated-practice-set)
+Read the Northbridge rules and attempt Questions 1–8 without opening the answers. Stop at the end of Question 8. Use the worked examples only after marking. This original exercise uses the Java language option and includes questions that require no programming. Follow the instructions for your own examination session.
 
-## Learning goals
-
-By the end of this page, you should be able to:
-
-- decompose one scenario into data, processes, decisions, and outputs
-- trace variables, arrays, conditions, and loops in order
-- design an algorithm that matches stated requirements
-- recognize equivalent logic in Java and Python
-- apply classes, objects, attributes, methods, constructors, and encapsulation
-- choose normal, boundary, and invalid test data
-- explain and justify a solution using scenario evidence
-
-::: info Practice boundary
-The public 2027 subject brief identifies Paper 2 with Theme B computational thinking and problem-solving and states that equivalent Java and Python versions are provided for questions requiring programming. This page is an original integrated practice activity. Its scenario, questions, mark allocations, code, and suggested answers are not official IB material. The independent set totals 50 practice marks. Use Java or Python for programming answers; the optional pseudocode comparison is a learning aid.
-:::
-
-## Start here: solve one connected problem
-
-Paper 2 preparation should not become a list of disconnected syntax exercises. A longer scenario can test several connected skills:
-
-```text
-understand requirements
--> decompose the problem
--> trace existing logic
--> design or complete an algorithm
--> interpret code
--> apply OOP
--> test and justify the solution
-```
-
-Use the programming language studied by your class. When this page shows both Java and Python, compare the **logic**, not just punctuation.
+For another independent attempt, open [Paper 2 timed practice 2](./paper-2-timed-practice).
 
 ## Original scenario: Northbridge Equipment Loans
 
@@ -61,6 +24,146 @@ The main rules are:
 3. A return updates the item and loan together.
 4. A waiting-list request should not be duplicated for the same student and category.
 5. Staff need a report of overdue loans.
+
+## Integrated practice set
+
+Answer all eight questions. Assume valid, non-null inputs unless a question specifies otherwise. Use Java for programming answers.
+
+### Question 1: decomposition **[4 marks]**
+
+Outline two subproblems that must be solved when an item is returned.
+
+<details>
+<summary>Suggested answer points</summary>
+
+- Locate and validate the active loan record so the correct transaction is closed.
+- Update the return date/status in the loan record.
+- Update the item's condition and decide whether it becomes available or needs repair.
+- Decrease the correct student's active-loan count.
+- Treat related changes as one safe operation so partial state is not stored.
+
+Score two subproblems. For each, give one mark for a specific task and one for a correct link to a record or state change.
+
+</details>
+
+### Question 2: trace **[5 marks]**
+
+A separate diagnostic routine groups sample counts. Trace `current`, the comparison result, `accepted` and `waiting` after each iteration. State the final values of `waiting` and `accepted`.
+
+*Inside main · fragment*
+
+```java
+int[] requests = {2, 4, 1, 3};
+java.util.ArrayList<Integer> waiting = new java.util.ArrayList<>();
+int accepted = 0;
+for (int current : requests) {
+    if (current < 3) accepted++;
+    else waiting.add(current);
+}
+```
+
+<details>
+<summary>Suggested trace</summary>
+
+| `current` | `< 3` | `accepted` | `waiting` |
+|---:|:---:|---:|---|
+| 2 | true | 1 | `[]` |
+| 4 | false | 1 | `[4]` |
+| 1 | true | 2 | `[4]` |
+| 3 | false | 2 | `[4, 3]` |
+
+Final values are `accepted = 2`, `waiting = [4, 3]`. Give one mark per correct row and one for the complete pair of final values.
+
+</details>
+
+### Question 3: algorithm design **[7 marks]**
+
+Write a Java method for `canBorrow(activeLoanCount, itemAvailable, itemCondition)`. Return true only when all three borrowing rules hold. **[5]** Explain why the conditions use AND rather than OR. **[2]**
+
+<details>
+<summary>One possible solution</summary>
+
+*Class member · outside main*
+
+```java
+static boolean canBorrow(int activeLoanCount, boolean itemAvailable, String itemCondition) {
+    return activeLoanCount < 3 && itemAvailable && !itemCondition.equals("Repair");
+}
+```
+
+For this practice, award one mark each for parameters, the limit test, availability test, repair test and a correct Boolean return using all rules. AND requires every rule to hold [1]; OR could allow a repair item just because the student is below the limit [1].
+
+Equivalent logically correct structures are acceptable. The key evidence is that all three rules are tested and a Boolean result is returned on every path.
+
+</details>
+
+### Question 4: OOP **[6 marks]**
+
+A proposed `EquipmentItem` class has fields for condition and availability. It provides `issue()` and `returnItem(newCondition)` operations. Explain two ways to use encapsulation to protect the item’s state.
+
+<details>
+<summary>Suggested answer points</summary>
+
+- Java private attributes restrict direct changes. For example, another class cannot set the availability flag directly to bypass an issue check.
+- The `issue` method checks both availability and condition before changing state.
+- The return method updates condition and availability together, so an item marked `Repair` is not made available.
+- Public methods provide controlled behaviour while hiding the internal representation.
+
+Score two distinct examples. For each, give one mark for a mechanism, one for what the code checks or controls and one for the effect on a loan. For example, `issue()` can refuse an unavailable item so two students cannot borrow it at once.
+
+</details>
+
+### Question 5: testing **[6 marks]**
+
+Design three distinct tests for `canBorrow` and give the expected result for each.
+
+<details>
+<summary>Suggested test set</summary>
+
+| Inputs | Expected | Purpose |
+|---|:---:|---|
+| `2, true, "Good"` | `true` | boundary: one below the maximum |
+| `3, true, "Good"` | `false` | boundary: already at the maximum |
+| `1, true, "Repair"` | `false` | condition rule |
+
+Give one mark for each distinct input case and one for its expected result. Another useful test is `1, false, "Good" -> false` for an unavailable item.
+
+</details>
+
+
+### Question 6: string processing **[6 marks]**
+
+Each loan reference has the form `CAM-204`, with exactly three category letters, a hyphen and three digits. In Java, extract the category **[2]**, replace the numeric part with `305` **[2]**, and explain a validation check before extraction **[2]**.
+
+<details><summary>Suggested answer</summary>
+
+Java: `String category = reference.substring(0, 3); String changed = category + "-305";` Each pair of marks rewards correct bounds/operation and the required result. Check the length is 7 and the separator is at index 3 before processing [1]; reject an incorrectly formatted input rather than treating unrelated characters as a loan reference [1].
+
+</details>
+
+### Question 7: exception handling **[6 marks]**
+
+The program converts typed text to a whole-number loan count. Explain the roles of try, a specific catch handler and finally **[3]**. Give the expected behaviour for input `three` **[2]**, and explain why exception handling does not fix a wrong maximum-loan condition **[1]**.
+
+<details><summary>Suggested answer</summary>
+
+try encloses the conversion [1]; a matching NumberFormatException handler deals with conversion failure [1]; finally supports an action as control leaves the attempt in normal execution, whether conversion succeeds or fails [1]. `three` should produce an understandable input error [1] and no accepted count or loan update [1]. A valid conversion followed by a wrong comparison can produce an incorrect result without raising an exception [1].
+
+</details>
+
+### Question 8: search and scaling **[10 marks]**
+
+The sorted item IDs are `[12, 21, 35, 48, 60]`. Use an iterative binary search with `mid = low + floor((high − low)/2)` to find 48. Record low, high and mid for each iteration **[3]**. Explain why this requires sorted data **[2]**. Compare and contrast its worst-case time with linear search **[3]**, then distinguish the algorithm's auxiliary space from its input storage **[2]**.
+
+<details><summary>Suggested answer</summary>
+
+The intervals are `(0,4,2)` then `(3,4,3)`, returning index 3 [3: first interval, second interval, result]. Sorting tells the search which half cannot contain the target [1]; without that ordering it could discard the matching item [1]. Both compare candidate values with the target [1]. Linear search can inspect n items, O(n) [1]; binary search halves the remaining interval, O(log n) [1]. The iterative algorithm uses a fixed number of working variables, O(1) auxiliary space [1]; the n stored input items occupy O(n) space [1].
+
+</details>
+
+**End of timed practice.** Add your marks out of 50. If you lost marks on tracing or method design, use Parts 1–3 below. For state changes and testing, use Parts 4–5. Retry a weak question with different inputs.
+
+## Worked examples after marking
 
 ### Decomposition table
 
@@ -82,7 +185,7 @@ This is abstraction: keep information relevant to the problem and ignore unneces
 
 The array `activeLoans` stores the number of active loans for four students.
 
-::: code-group
+*Inside main · fragment*
 
 ```java
 int[] activeLoans = {1, 3, 2, 0};
@@ -96,19 +199,6 @@ for (int index = 0; index < activeLoans.length; index++) {
 System.out.println(java.util.Arrays.toString(activeLoans));
 System.out.println(approved);
 ```
-
-```python
-active_loans = [1, 3, 2, 0]
-approved = 0
-for index in range(len(active_loans)):
-    if active_loans[index] < 3:
-        active_loans[index] += 1
-        approved += 1
-print(active_loans)
-print(approved)
-```
-
-:::
 
 ### Trace table
 
@@ -154,9 +244,9 @@ Return `NOT_FOUND` if no item is suitable.
 
 ### Worked program fragments
 
-For this search, the records are represented by parallel arrays/lists of equal length. Each index describes one item. The Java method belongs inside a class. The return value is a String/string.
+For this search, the records are represented by parallel arrays of equal length. Each index describes one item. The Java method belongs inside a class. The return value is a Java `String`.
 
-::: code-group
+*Class member · outside main*
 
 ```java
 static String findAvailableItem(String[] ids, String[] categories,
@@ -171,17 +261,6 @@ static String findAvailableItem(String[] ids, String[] categories,
 }
 ```
 
-```python
-def find_available_item(ids, categories, available, conditions, requested_category):
-    for index in range(len(ids)):
-        if (categories[index] == requested_category
-                and available[index] and conditions[index] != "Repair"):
-            return ids[index]
-    return "NOT_FOUND"
-```
-
-:::
-
 ### Why this algorithm fits
 
 - it checks each item in order using linear search
@@ -193,7 +272,7 @@ def find_available_item(ids, categories, available, conditions, requested_catego
 
 A version may store the result in a variable and use a flag instead of returning immediately. Either design can be correct if it checks the same rules and terminates safely.
 
-## Part 3: pseudocode, Java, and Python equivalence
+## Part 3: turn a plan into Java
 
 The following subprogram counts active loans that are overdue. Assume `daysLate` contains a positive number for an overdue loan, `0` when due today, and a negative number before the due date.
 
@@ -213,6 +292,8 @@ ENDFUNCTION
 
 ### Java
 
+*Class member · outside main*
+
 ```java
 public static int countOverdue(int[] daysLate) {
     int count = 0;
@@ -226,32 +307,6 @@ public static int countOverdue(int[] daysLate) {
     return count;
 }
 ```
-
-### Python
-
-```python
-def count_overdue(days_late):
-    count = 0
-
-    for value in days_late:
-        if value > 0:
-            count += 1
-
-    return count
-```
-
-### Logic mapping
-
-| Idea | Pseudocode | Java | Python |
-|---|---|---|---|
-| parameter | `daysLate` | `int[] daysLate` | `days_late` |
-| initialise counter | `count = 0` | `int count = 0;` | `count = 0` |
-| visit each value | `FOR EACH` | enhanced `for` loop | `for ... in` loop |
-| compare | `value > 0` | `value > 0` | `value > 0` |
-| increment | `count = count + 1` | `count++` | `count += 1` |
-| send result back | `RETURN count` | `return count;` | `return count` |
-
-The syntax differs, but the state changes and output are equivalent.
 
 ### Quick trace
 
@@ -285,6 +340,8 @@ EquipmentItem
 ```
 
 ### Java version
+
+*Companion file · EquipmentItem.java*
 
 ```java
 public class EquipmentItem {
@@ -323,36 +380,9 @@ public class EquipmentItem {
 }
 ```
 
-### Python version
-
-```python
-class EquipmentItem:
-    def __init__(self, item_id, category):
-        self.__item_id = item_id
-        self.__category = category
-        self.__condition = "Good"
-        self.__available = True
-
-    def get_item_id(self):
-        return self.__item_id
-
-    def is_available(self):
-        return self.__available
-
-    def issue(self):
-        if self.__available and self.__condition != "Repair":
-            self.__available = False
-            return True
-        return False
-
-    def return_item(self, new_condition):
-        self.__condition = new_condition
-        self.__available = new_condition != "Repair"
-```
-
 ### OOP explanation
 
-Java enforces private member access. The Python example uses name mangling to discourage accidental access; this is not equivalent to enforced Java privacy or a security boundary. The `issue` method checks availability and condition before changing the object. The `returnItem` / `return_item` method keeps condition and availability changes together.
+Java restricts access to the private fields. The `issue` method checks availability and condition before changing the object. The `returnItem` method keeps condition and availability changes together.
 
 This is encapsulation: the class controls how its state is read and changed.
 
@@ -388,173 +418,13 @@ Faulty condition:
 
 Java: `if (activeLoanCount <= 3) { ... }`
 
-Python: `if active_loan_count <= 3:`
-
 When `activeLoanCount` is already `3`, the condition is true and incorrectly allows a fourth loan.
 
 Correction:
 
 Java: `if (activeLoanCount < 3) { ... }`
 
-Python: `if active_loan_count < 3:`
-
 The boundary test with starting count `3` exposes the logic error.
-
-## Integrated practice set
-
-**Total: 50 marks.** The allocations are instructional and support self-marking; they are not an official paper or markscheme. Attempt this set before opening its answers.
-
-### Question 1: decomposition **[4 marks]**
-
-Outline two subproblems that must be solved when an item is returned.
-
-<details>
-<summary>Suggested answer points</summary>
-
-- Locate and validate the active loan record so the correct transaction is closed.
-- Update the return date/status in the loan record.
-- Update the item's condition and decide whether it becomes available or needs repair.
-- Decrease the correct student's active-loan count.
-- Treat related changes as one safe operation so partial state is not stored.
-
-Two developed subproblems are enough for this practice allocation.
-
-</details>
-
-### Question 2: trace **[5 marks]**
-
-Trace the following code and state the final values of `waiting` and `accepted`.
-
-::: code-group
-
-```java
-int[] requests = {2, 4, 1, 3};
-java.util.ArrayList<Integer> waiting = new java.util.ArrayList<>();
-int accepted = 0;
-for (int current : requests) {
-    if (current < 3) accepted++;
-    else waiting.add(current);
-}
-```
-
-```python
-requests = [2, 4, 1, 3]
-waiting = []
-accepted = 0
-for current in requests:
-    if current < 3:
-        accepted += 1
-    else:
-        waiting.append(current)
-```
-
-:::
-
-<details>
-<summary>Suggested trace</summary>
-
-| `current` | `< 3` | `accepted` | `waiting` |
-|---:|:---:|---:|---|
-| 2 | true | 1 | `[]` |
-| 4 | false | 1 | `[4]` |
-| 1 | true | 2 | `[4]` |
-| 3 | false | 2 | `[4, 3]` |
-
-Final values: `accepted = 2`, `waiting = [4, 3]`.
-
-</details>
-
-### Question 3: algorithm design **[7 marks]**
-
-Write a Java method or Python function for `canBorrow(activeLoanCount, itemAvailable, itemCondition)`. Return true only when all three borrowing rules hold. **[5]** Explain why the conditions use AND rather than OR. **[2]**
-
-<details>
-<summary>One possible solution</summary>
-
-::: code-group
-
-```java
-static boolean canBorrow(int activeLoanCount, boolean itemAvailable, String itemCondition) {
-    return activeLoanCount < 3 && itemAvailable && !itemCondition.equals("Repair");
-}
-```
-
-```python
-def can_borrow(active_loan_count, item_available, item_condition):
-    return active_loan_count < 3 and item_available and item_condition != "Repair"
-```
-
-:::
-
-For this practice, award one mark each for parameters, the limit test, availability test, repair test and a correct Boolean return using all rules. AND requires every rule to hold [1]; OR could allow a repair item just because the student is below the limit [1].
-
-Equivalent logically correct structures are acceptable. The key evidence is that all three rules are tested and a Boolean result is returned on every path.
-
-</details>
-
-### Question 4: OOP **[6 marks]**
-
-Explain two ways in which the `EquipmentItem` class uses encapsulation to protect object state.
-
-<details>
-<summary>Suggested answer points</summary>
-
-- Java private attributes restrict direct changes. In Python, name mangling discourages accidental direct access; use the methods consistently, without claiming it enforces a security boundary.
-- The `issue` method checks both availability and condition before changing state.
-- The return method updates condition and availability together, so an item marked `Repair` is not made available.
-- Public methods provide controlled behaviour while hiding the internal representation.
-
-Each selected point should include the mechanism and its effect in the equipment-loan scenario.
-
-</details>
-
-### Question 5: testing **[6 marks]**
-
-Design three distinct tests for `canBorrow` and give the expected result for each.
-
-<details>
-<summary>Suggested test set</summary>
-
-| Inputs | Expected | Purpose |
-|---|:---:|---|
-| `2, TRUE, "Good"` | `TRUE` | boundary: one below the maximum |
-| `3, TRUE, "Good"` | `FALSE` | boundary: already at the maximum |
-| `1, TRUE, "Repair"` | `FALSE` | condition rule |
-
-Another useful test is `1, FALSE, "Good" -> FALSE` for an unavailable item.
-
-</details>
-
-
-### Question 6: string processing **[6 marks]**
-
-Each loan reference has the form `CAM-204`, with exactly three category letters, a hyphen and three digits. In your chosen language, extract the category **[2]**, replace the numeric part with `305` **[2]**, and explain a validation check before extraction **[2]**.
-
-<details><summary>Suggested answer</summary>
-
-Java: `String category = reference.substring(0, 3); String changed = category + "-305";` Python: `category = reference[0:3]; changed = category + "-305"`. Each pair of marks rewards correct bounds/operation and the required result. Check the length is 7 and the separator is at index 3 before processing [1]; reject an incorrectly formatted input rather than treating unrelated characters as a loan reference [1].
-
-</details>
-
-### Question 7: exception handling **[6 marks]**
-
-The program converts typed text to a whole-number loan count. Explain the roles of try, a specific catch/except handler and finally **[3]**. Give the expected behaviour for input `three` **[2]**, and explain why exception handling does not fix a wrong maximum-loan condition **[1]**.
-
-<details><summary>Suggested answer</summary>
-
-try encloses the conversion [1]; a matching NumberFormatException/ValueError handler deals with conversion failure [1]; finally supports an action as control leaves the attempt in normal execution, whether conversion succeeds or fails [1]. `three` should produce an understandable input error [1] and no accepted count or loan update [1]. A valid conversion followed by a wrong comparison can produce an incorrect result without raising an exception [1].
-
-</details>
-
-### Question 8: search and scaling **[10 marks]**
-
-The sorted item IDs are `[12, 21, 35, 48, 60]`. Use an iterative binary search with `mid = low + floor((high − low)/2)` to find 48. Record low, high and mid for each iteration **[3]**. Explain why this requires sorted data **[2]**. Compare and contrast its worst-case time with linear search **[3]**, then distinguish the algorithm's auxiliary space from its input storage **[2]**.
-
-<details><summary>Suggested answer</summary>
-
-The intervals are `(0,4,2)` then `(3,4,3)`, returning index 3 [3: first interval, second interval, result]. Sorting tells the search which half cannot contain the target [1]; without that ordering it could discard the matching item [1]. Both compare candidate values with the target [1]. Linear search can inspect n items, O(n) [1]; binary search halves the remaining interval, O(log n) [1]. The iterative algorithm uses a fixed number of working variables, O(1) auxiliary space [1]; the n stored input items occupy O(n) space [1].
-
-</details>
 
 ## Scenario-answer pattern
 
@@ -576,7 +446,7 @@ The school must prevent a fourth active loan. The program uses selection to comp
 |---|---|
 | Solving only the syntax | Identify requirements and state changes before writing code |
 | Mixing array indexes and stored values | Label both clearly in a trace table |
-| Translating word by word between languages | Preserve inputs, conditions, updates, repetition, and returned output |
+| Following a plan mechanically | Preserve inputs, conditions, updates, repetition, and returned output |
 | Changing private attributes directly | Use methods that validate and coordinate state changes |
 | Testing only one valid case | Include boundaries and each important refusal rule |
 | Giving code without explanation | Link the algorithm or class design to the equipment-loan requirement |
@@ -584,8 +454,8 @@ The school must prevent a fourth active loan. The program uses selection to comp
 ## Completion checklist
 
 - [ ] I can trace the two algorithms without looking at the answers.
-- [ ] I can write `findAvailableItem` in my class programming language.
-- [ ] I can explain why the Java and Python counting functions are logically equivalent.
+- [ ] I can write `findAvailableItem` in Java.
+- [ ] I can explain how the Java loop counts overdue loans.
 - [ ] I can identify object state before and after each method call.
 - [ ] I can design tests for the maximum-loan, availability, and repair rules.
 - [ ] I can justify a solution using details from the scenario.

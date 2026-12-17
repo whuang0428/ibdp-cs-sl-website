@@ -56,7 +56,7 @@ A balanced response need not have the same number of advantages and disadvantage
 
 ## Trace and construct
 
-When tracing, record changes in execution order, including the requested intermediate states and output. When constructing code, an ERD or a truth table, produce the representation asked for. For Paper 2 programming, use the selected Java or Python option and obey restrictions on built-in operations.
+When tracing, record changes in execution order, including the requested intermediate states and output. When constructing code, an ERD or a truth table, produce the representation asked for. For Paper 2 programming, follow the Java option on this route and obey restrictions on built-in operations.
 
 ## Answer check
 

@@ -8,6 +8,8 @@ import TraceTableSimulator from '../.vitepress/components/demos/TraceTableSimula
 
 # Trace Table Simulator
 
+[Lesson · Trace Tables](../b1-computational-thinking/trace-tables) · [Run the demo](#interactive-demo) · [Test yourself](#quick-practice)
+
 ## Learning Goals
 
 By the end of this demo, students should be able to:
@@ -87,3 +89,4 @@ An accumulator stores a running total. It is updated repeatedly, often inside a 
 
 </details>
 
+[Apply this in the lesson practice](../b1-computational-thinking/trace-tables#independent-practice) · [All demos](./)

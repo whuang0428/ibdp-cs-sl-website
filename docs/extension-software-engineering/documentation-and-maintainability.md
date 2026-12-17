@@ -76,7 +76,7 @@ Features
 - Save book records to a file
 
 How to run
-Run main.py from the project folder.
+From the src folder, compile with javac Main.java and launch with java Main.
 
 How data is stored
 Book records are saved in books.json.

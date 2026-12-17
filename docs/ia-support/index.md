@@ -26,19 +26,20 @@ The 35-hour allocation, 30% SL weighting, real-world problem, and computational-
 
 | Submission item | What it should show |
 |---|---|
-| Documentation / report | A written explanation of Criteria A-E; this site uses the current 2000-word maximum guidance |
-| Product | The working computational solution |
-| Video | This site uses the current 5-minute maximum guidance; show product functionality and examples of testing strategy |
-| Appendix | Full source code and any required supporting material under the current guidance |
+| One report PDF | Explain Criteria A–E in separate sections. Stay within 2,000 words and put the total on the first page. |
+| One video | Show the product working and demonstrate tests in up to five minutes. |
+| One appendix PDF | Include the full source code and resources referred to in the report. Point to each item from the report. |
 
-Before submission, confirm all three detailed limits and packaging requirements with your teacher or school. If their current official instructions differ from this site, follow the school instructions and report the difference so this page can be reviewed.
+**Keep the working product locally.** Run and test it before recording. The examiner sees its behaviour in your video. The executable product itself is outside the IB submission.
+
+Check the [submission checklist](./submission-checklist) against the [IB 2027 Computer science assessment instructions](https://ibpublishing.ibo.org/exinst/apps/exinst/index.html?chapter=3&doc=EX_instructions_2027_e&part=11) and follow your school’s current packaging and upload instructions.
 
 ## 3. The Five Criteria
 
 | Criterion | Name | Main question |
 |---|---|---|
 | A | Problem specification | What problem are you solving, and why is a computational solution suitable? |
-| B | Planning | What are your success criteria, timeline, resources, and development plan? |
+| B | Planning | How did you break the problem down and plan each part against your success criteria? |
 | C | System overview | How is your system structured, and what algorithms / models / testing strategy support it? |
 | D | Development | How did you build the product, and what techniques did you use? |
 | E | Evaluation | How well does the final product meet the success criteria, and what are its limitations? |
@@ -52,7 +53,7 @@ A strong IA does not treat the five criteria as separate essays. Each criterion 
 | Stage | What you create | How it should connect |
 |---|---|---|
 | Criterion A | Problem, user/context, requirements, success criteria | Success criteria become the targets for planning, testing, and evaluation |
-| Criterion B | Development plan, resources, risks, timeline | The plan should show how the success criteria will be built and checked |
+| Criterion B | Problem decomposition, development plan, resources, risks, timeline | The plan should show how the success criteria will be built and checked |
 | Criterion C | System model, algorithms, data/UI design, testing strategy | The design should explain how the product will meet the planned requirements |
 | Criterion D | Development explanation, code excerpts, test evidence, video evidence | The evidence should show important features working, not just describe them |
 | Criterion E | Judgement against success criteria, strengths, limitations, improvements | The evaluation should use evidence from testing and the video, not personal opinion |
@@ -107,7 +108,7 @@ Use these IA Support pages as a learning path while you plan, build, document, a
 | 1 | Computational Solution Overview | Understand the whole IA task |
 | 2 | Choosing a Suitable Problem | Choose a problem with enough complexity |
 | 3 | Criterion A: Problem Specification | Define the problem clearly |
-| 4 | Criterion B: Planning | Plan success criteria, resources, and timeline |
+| 4 | Criterion B: Planning | Break the problem into parts and plan work against the success criteria |
 | 5 | Criterion C: System Overview | Show structure, algorithms, models, and testing strategy |
 | 6 | Criterion D: Development | Explain how the product was built |
 | 7 | Criterion E: Evaluation | Judge the product against success criteria |

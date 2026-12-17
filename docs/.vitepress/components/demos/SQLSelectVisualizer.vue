@@ -192,15 +192,6 @@
         </table>
       </div>
     </div>
-
-    <details class="exam-box">
-      <summary>Exam-style explanation</summary>
-      <p>
-        The SELECT clause specifies which fields are displayed in the result. The FROM clause specifies the table being queried.
-        The WHERE clause filters records based on a condition, and ORDER BY sorts the output. SQL queries should use exact field
-        names and appropriate conditions for the scenario.
-      </p>
-    </details>
   </section>
 </template>
 
@@ -513,8 +504,7 @@ function previousStep() {
 .panel,
 .query-panel,
 .step-panel,
-.table-section,
-.exam-box {
+.table-section {
   border: 1px solid var(--vp-c-divider);
   border-radius: 16px;
   padding: 14px 16px;
@@ -598,8 +588,7 @@ input[type='text'] {
 
 .query-panel,
 .step-panel,
-.table-section,
-.exam-box {
+.table-section {
   margin-top: 16px;
 }
 
@@ -666,15 +655,6 @@ th {
 .empty-cell {
   text-align: center;
   color: var(--vp-c-text-2);
-}
-
-.exam-box summary {
-  cursor: pointer;
-  font-weight: 900;
-}
-
-.exam-box p {
-  margin-bottom: 0;
 }
 
 @media (max-width: 820px) {

@@ -8,6 +8,8 @@ import ObjectReferenceDemo from '../.vitepress/components/demos/ObjectReferenceD
 
 # Object Reference Demo
 
+[Lesson · Classes and Objects](../b3-oop/classes-objects) · [Run the demo](#interactive-demo) · [Test yourself](#quick-practice)
+
 ## Learning Goals
 
 By the end of this demo, students should be able to:
@@ -87,3 +89,4 @@ Yes. Two different objects can store the same values, but they are still separat
 
 </details>
 
+[Apply this in the lesson practice](../b3-oop/classes-objects#independent-practice) · [All demos](./)

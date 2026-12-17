@@ -1201,120 +1201,68 @@ The smallest or largest remaining item, depending on sort order.
 
 ---
 
-## 33. Independent Practice
+<a id="_33-independent-practice"></a>
+<a id="_34-independent-practice"></a>
 
-### Question 1 (Review)
+## 33. Independent practice {#independent-practice}
 
-[Review: Define linear search](#review-8769aa7e91). Attempt the linked question again from memory before checking the explanation. This returns to the original exercise rather than introducing a new question.
+Linear and binary search, bubble sort and selection sort also appear in SL. The insertion sort task is optional extension practice.
 
----
+### Search for present and missing values
 
-### Question 2
+Use zero-based indexes. Search `[3, 8, 2, 9]` linearly for 8 and then 5. Search `[4, 9, 12, 18, 30, 45, 60]` using binary search for 30 and then 31. Use inclusive limits and round the midpoint down. Explain which approach you would choose for a small unsorted list and for repeated lookups in a large sorted directory.
 
-Define binary search.
+<details>
+<summary>Check visited values and boundaries</summary>
 
-### Question 3
+Linear search checks 3 then 8 and stops at index 1. For 5 it checks all four values and reports no match. It needs no sorting, so it suits a single lookup in the small unsorted list.
 
-Explain why binary search is usually faster for large sorted lists.
+| Target | Successive (low, high, mid) triples | Result |
+|---|---|---|
+| 30 | (0,6,3) → (4,6,5) → (4,4,4) | index 4 |
+| 31 | (0,6,3) → (4,6,5) → (4,4,4) | low becomes 5, high stays 4, no match |
 
-### Question 4
+Binary search compares the middle value and uses sorted order to eliminate half the remaining range. Repeated searches can justify sorting a large directory of names first. After a mismatch use `mid + 1` or `mid - 1` to exclude the tested position. Reusing `mid` can leave the range unchanged.
 
-Trace linear search for target `8` in:
+</details>
 
-```text
-[3, 8, 2, 9]
-```
+### Trace two sorting algorithms
 
-### Question 5
+Sort in ascending order. Show one left-to-right bubble pass on `[9, 4, 7, 2]` and every bubble pass on `[8, 3, 6, 1]`. Then use selection sort on `[3, 1, 4, 2]`, moving the smallest remaining value to the left. Explain why a swap needs to preserve the original value.
 
-Trace binary search for target `30` in:
+<details>
+<summary>Check the array after each pass</summary>
 
-```text
-[4, 9, 12, 18, 30, 45, 60]
-```
+| Input and method | Pass 1 | Pass 2 | Pass 3 |
+|---|---|---|---|
+| First bubble example | `[4, 7, 2, 9]` | — | — |
+| Second bubble example | `[3, 6, 1, 8]` | `[3, 1, 6, 8]` | `[1, 3, 6, 8]` |
+| Selection sort | `[1, 3, 4, 2]` | `[1, 2, 4, 3]` | `[1, 2, 3, 4]` |
 
-### Question 6
+Bubble sort is simple to trace and can stop after a pass with no swaps. Large unsorted inputs can require many passes. Selection sort can swap distant positions, as in pass 2. A temporary variable saves the first value so the first assignment does not destroy it.
 
-Show the first pass of bubble sort on:
+</details>
 
-```text
-[9, 4, 7, 2]
-```
+### Optional insertion sort
 
-### Question 7
+Use your own three values to show how an item enters the sorted prefix. Include a step that shifts two values. Then try `[4, 7, 2]`.
 
-Show selection sort passes for:
+<details>
+<summary>Check the shifts</summary>
 
-```text
-[3, 1, 4, 2]
-```
+The prefix `[4, 7]` is already sorted. Save 2, shift 7 and then 4 one position right and place 2 at index 0. The result is `[2, 4, 7]`. The same approach can sort names alphabetically.
 
-### Question 8
+</details>
 
-Explain insertion sort using your own example.
+**Recall check.** Answer from memory before opening the linked solutions.
 
-### Question 9
-
-Choose linear or binary search for an unsorted small list and justify your choice.
-
-### Question 10
-
-Explain one common boundary error in binary search.
+[Review: Define linear search](#review-8769aa7e91)
 
 ---
 
-## 34. Independent practice
-### Independent practice part A
+<a id="_35-one-page-revision-summary"></a>
 
-Explain linear search and binary search in 8-10 sentences, including one scenario for each.
-
-### Independent practice part B
-
-Trace:
-
-```text
-1. linear search where target is found
-2. linear search where target is not found
-3. binary search where target is found
-4. binary search where target is not found
-```
-
-### Independent practice part C
-
-Sort these using bubble sort and show each pass:
-
-```text
-[8, 3, 6, 1]
-```
-
-### Independent practice part D
-
-Explain:
-
-```text
-1. why binary search needs sorted data
-2. why sorting can help searching
-3. one advantage and one limitation of bubble sort
-4. one common error in binary search
-5. why a temporary variable is used for swapping
-```
-
-### Independent practice part E
-
-Correct these misconceptions:
-
-```text
-Binary search works on any list.
-Linear search always checks every item.
-One pass of bubble sort always fully sorts the list.
-Selection sort swaps adjacent items only.
-Insertion sort never shifts elements.
-Sorting is only useful for numbers.
-```
-
----
-
-## 35. One-page Revision Summary
+## 34. One-page Revision Summary
 
 | Point | Summary |
 |---|---|

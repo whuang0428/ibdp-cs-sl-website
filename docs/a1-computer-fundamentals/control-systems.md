@@ -4,58 +4,13 @@ outline: [2, 2]
 
 # Control Systems
 
+**HL extension** · [Checklist](#study-checklist) · [Details](#detailed-explanations-and-worked-examples) · [Try it](#independent-practice) · [Recap](#one-page-revision-summary)
+
 ::: info Study scope
 A1.3.6–A1.3.7 are HL topics. This page offers optional control-system examples. For SL operating-system requirements, study [Operating Systems](./operating-systems).
 :::
 
-## Page map
-
-- [Lesson goals](#_1-lesson-goals)
-- [Syllabus mapping](#_2-syllabus-mapping)
-- [Core checklist](#study-checklist)
-- [Key terms and detailed lesson](#_3-key-terms)
-
----
-
-## 1. Lesson Goals
-
-By the end of this lesson, students should be able to:
-
-- explain what a control system is
-- distinguish input, processing, and output in a control system
-- explain the role of sensors
-- explain the role of actuators
-- explain how a microprocessor or controller uses sensor data
-- distinguish open-loop and closed-loop control systems
-- explain feedback in a closed-loop system
-- describe real-world examples of control systems
-- trace the steps in a simple control system
-- explain advantages and limitations of control systems
-- avoid common misconceptions about sensors, actuators, and feedback
-- answer exam-style questions about control systems
-
----
-
-## 2. Syllabus Mapping
-
-| Item | Detail |
-|---|---|
-| Unit | A1 Computer Fundamentals |
-| Label | HL extension |
-| Main skill | Understanding how computer systems monitor and control physical processes |
-| Connected topics | Hardware, input/output devices, embedded systems, sensors, actuators, operating systems, logic gates |
-| Practical focus | Explaining control system scenarios using input-process-output-feedback |
-| Exam relevance | Definitions, scenario explanation, open-loop vs closed-loop, sensor/actuator roles |
-
-::: tip Learning Focus
-A control system is not just a program. It connects the digital computer system to the physical world through sensors, processing, and actuators.
-:::
-
----
-
 ## Start here: sensors input, controller decides, actuator acts
-
-[Detailed explanations](#detailed-explanations-and-worked-examples) · [Find the syllabus skill](../course-overview/syllabus-checklist)
 
 A **control system** is a computer-based system that uses input data to control something in the physical world. It usually takes data from **sensors**, processes the data using a **processor/controller**, and controls output through **actuators**.
 
@@ -166,7 +121,10 @@ The arrow back to the environment shows the feedback loop: the system measures t
 
 ---
 
-## Exam focus
+<details>
+<summary>Exam phrasing, common mistakes and extra questions</summary>
+
+### Exam focus
 
 | Command term | What to write |
 |---|---|
@@ -197,7 +155,7 @@ Better answers explain each component's role: the sensor collects data, the cont
 
 ---
 
-## Reusable mark-scheme style phrases
+### Reusable mark-scheme style phrases
 
 - "A sensor collects data from the environment."
 - "A controller processes the sensor data and makes a decision."
@@ -210,7 +168,7 @@ Better answers explain each component's role: the sensor collects data, the cont
 
 ---
 
-## Common mistakes table
+### Common mistakes table
 
 | Mistake | Why it is wrong | Better understanding |
 |---|---|---|
@@ -225,7 +183,7 @@ Better answers explain each component's role: the sensor collects data, the cont
 
 ---
 
-## Quick-check questions with short answers
+### Quick-check questions with short answers
 
 1. What is a control system?  
    **Answer:** A system that uses input data to automatically control a physical process or device.
@@ -259,7 +217,7 @@ Better answers explain each component's role: the sensor collects data, the cont
 
 ---
 
-## Exam-style practice: control systems
+### Exam-style practice: control systems
 
 ### Question A [6 marks]
 
@@ -298,11 +256,28 @@ A temperature sensor measures the current greenhouse temperature and sends the v
 
 </details>
 
+</details>
+
+## Syllabus mapping
+
+| Item | Detail |
+|---|---|
+| Unit | A1 Computer Fundamentals |
+| Label | HL extension |
+| Main skill | Understanding how computer systems monitor and control physical processes |
+| Connected topics | Hardware, input/output devices, embedded systems, sensors, actuators, operating systems, logic gates |
+| Practical focus | Explaining control system scenarios using input-process-output-feedback |
+| Exam relevance | Definitions, scenario explanation, open-loop vs closed-loop, sensor/actuator roles |
+
+::: tip Learning Focus
+A control system is not just a program. It connects the digital computer system to the physical world through sensors, processing, and actuators.
+:::
+
 ---
 
 ## Detailed explanations and worked examples
 
-Use these sections when you need another explanation or a different example. For a first pass, complete the core route above and then attempt the practice below.
+Use the examples below for extra help, or [try the independent practice](#independent-practice) now.
 
 ### 3. Key Terms
 
@@ -1248,47 +1223,17 @@ Because a late response could cause loss of control or an accident. The system m
 
 ---
 
-## 27. Independent Practice
+## Independent practice
 
-### Question 1
+### A greenhouse vent
 
-Define control system.
+A motor opens a vent when a sensor detects more than 28 °C. Explain how feedback allows the vent to close after the room cools. What happens if the sensor stays at 32 °C?
 
-### Question 2
+<details><summary>Check your answer</summary>
 
-Explain the role of sensors in a control system.
+The sensor reports temperature to the controller, which runs the control algorithm and signals the motor. Opening the vent can lower the temperature. Fresh readings let the controller close the vent below a lower threshold such as 25 °C. A stuck reading may keep the vent open even when the room is cold. A timer alone would lack this temperature feedback.
 
-### Question 3
-
-Explain the role of actuators in a control system.
-
-### Question 4
-
-Distinguish between open-loop and closed-loop control systems.
-
-### Question 5
-
-Explain feedback using a thermostat example.
-
-### Question 6
-
-For an automatic door, identify input, processing, and output.
-
-### Question 7
-
-For a greenhouse control system, suggest two sensors and two actuators.
-
-### Question 8
-
-Write pseudocode for a fan that turns on when temperature is above 30°C.
-
-### Question 9
-
-Explain two advantages of computer control systems.
-
-### Question 10
-
-Explain two risks or limitations of control systems.
+</details>
 
 ---
 
@@ -1431,57 +1376,7 @@ They must justify their answers.
 
 ---
 
-## 30. Independent practice
-### Independent practice part A: Concept Explanation
-
-In 5-6 sentences, explain how a control system uses sensors, a controller, and actuators.
-
----
-
-### Independent practice part B: Scenario Analysis
-
-Choose one system:
-
-```text
-automatic door
-washing machine
-greenhouse
-smart street light
-traffic light
-```
-
-Identify:
-
-```text
-inputs
-processing
-outputs
-sensors
-actuators
-whether it is open-loop or closed-loop
-```
-
----
-
-### Independent practice part C: Pseudocode
-
-Write pseudocode for one of these systems:
-
-```text
-fan turns on if temperature is above 30°C
-light turns on if it is dark and motion is detected
-pump turns on if soil moisture is below threshold
-```
-
----
-
-### Independent practice part D: Written Answer
-
-Explain why feedback can make a control system more accurate, but also more complex.
-
----
-
-## 31. One-page Revision Summary
+## One-page Revision Summary
 
 | Point | Summary |
 |---|---|
@@ -1500,9 +1395,9 @@ Explain why feedback can make a control system more accurate, but also more comp
 
 ---
 
-## 32. Quick Self-test
+## Quick Self-test
 
-Before moving on, students should be able to answer these:
+Cover the [revision summary](#one-page-revision-summary). Answer from memory, then use the summary to check your terms.
 
 1. What is a control system?
 2. What does a sensor do?
